@@ -442,7 +442,10 @@
     "eraLabel": "Ruler · House Ashgar",
     "lineageId": "house-ashgar",
     "locationId": "ashenburg",
-    "parents": [],
+    "parents": [
+      "count-brennan-ashgar",
+      "lady-claire-ashgar"
+    ],
     "spouse": [
       "lady-helena-ashgar"
     ],
@@ -472,7 +475,8 @@
     "lineageId": "house-ashgar",
     "locationId": "ashenburg",
     "parents": [
-      "sir-rowan-ashgar"
+      "sir-rowan-ashgar",
+      "lady-tessa-ashgar"
     ],
     "spouse": [],
     "children": [],
@@ -524,7 +528,8 @@
     "lineageId": "house-greymoor",
     "locationId": "bellwether-keep",
     "parents": [
-      "lord-harlan-greymoor"
+      "lord-harlan-greymoor",
+      "lady-elspeth-greymoor"
     ],
     "spouse": [],
     "children": [],
@@ -596,7 +601,9 @@
     "eraLabel": "Deceased",
     "lineageId": "house-westford",
     "locationId": "the-eye",
-    "parents": [],
+    "parents": [
+      "edward-westford"
+    ],
     "spouse": [],
     "children": [
       "lya-westford"
@@ -893,7 +900,9 @@
     "eraLabel": "Gen 0 · Founder",
     "lineageId": "the-crown",
     "locationId": "the-eye",
-    "parents": [],
+    "parents": [
+      "lord-aldrin-elder"
+    ],
     "spouse": [
       "queen-isolde-solvane"
     ],
@@ -1200,7 +1209,8 @@
       "lady-maelle-halden"
     ],
     "children": [
-      "lady-rowena-solvane"
+      "lady-rowena-solvane",
+      "lord-gideon-solvane"
     ],
     "summary": "Son of Prince Vaelor who shifted the Solvane cadet branch closer to the quiet silver mines of Silvervein Hold.",
     "biography": "Steady, thrifty, and deliberately unassuming, second cadet lord Theron drifted southward from timbered [[location:oakhaven]] toward the cool silver-veined ridges around [[location:silvervein-hold]] upon wedding [[person:lady-maelle-halden]]. His quiet distance from palace affairs spared his branch from the bloody vault politics rocking [[location:the-eye]].\n\nAssay ledgers tucked in House Halden's chest hint that Theron quietly financed discreet mineral expeditions searching for ancient pre-Truce metals—possibly uncovering early whispers about unweathered white steel blades surviving out past the King's Road.",
@@ -1228,7 +1238,8 @@
       "lord-theron-solvane"
     ],
     "children": [
-      "lady-rowena-solvane"
+      "lady-rowena-solvane",
+      "lord-gideon-solvane"
     ],
     "summary": "Daughter of House Halden whose marriage gave the Solvane cadet branch silver-assay wealth and lifelong discretion.",
     "biography": "Calm, razor-sharp with balance scales, and famously reluctant to lend silver to anyone flashing a royal wax stamp, Maelle guarded [[lineage:house-halden]]'s hereditary coin-assay monopoly while raising [[person:lady-rowena-solvane]] far outside the gilded whisper-rings of [[location:the-eye]].\n\nShe drilled one stern survival rule into every cadet descendant: *Keep rich mines quiet, keep strange heirlooms buried deeper, and never let the High Spire remember your front door.*",
@@ -1260,7 +1271,8 @@
     ],
     "children": [
       "king-valen-solvane",
-      "prince-marcus-solvane"
+      "prince-marcus-solvane",
+      "prince-bastian-solvane"
     ],
     "summary": "Monarch presiding over the famed Sixty-Year Quiet Reign—remembered for low taxes in peace and ruthlessly exiling his own brother Gareth.",
     "biography": "Publicly crowned across sixty remarkably tranquil winters—the famed **Sixty-Year Quiet Reign**—Aldrin II presided over bursting [[location:grainford]] granaries, flourishing wool looms across [[location:wooltown]], expanding [[lineage:the-gilded-ledger]] caravans, and steady border peace secured alongside [[person:queen-catherine-greymoor]]. Citizens remembered his reign nostalgically once drought hit decades later.\n\nYet beneath golden prosperity sat cold steel: the single night his charming younger brother [[person:prince-gareth-solvane]] broke open a locked High Spire vault, Aldrin II signed permanent exile without shedding a single public tear—chaining Gareth outward past [[location:dreadthorn]] before sunrise.",
@@ -1289,7 +1301,8 @@
     ],
     "children": [
       "king-valen-solvane",
-      "prince-marcus-solvane"
+      "prince-marcus-solvane",
+      "prince-bastian-solvane"
     ],
     "summary": "Highland consort from Bellwether Keep remembered for funding beacon towers across Runestone Pass and winter relief wagons.",
     "biography": "Bringing weathered highland fortitude from [[location:bellwether-keep]] straight into the gilded salons of [[location:the-eye]], Catherine refused to ignore the misery growing beneath the marble retaining walls. Every Longfrost she personally oversaw wood-fuel wagons rolling into the Beggar Terraces and pushed funding for extra fire-beacons guarding [[location:runestone-pass]].\n\nShe never forgave herself for failing to halt the chaining of her brother-in-law [[person:prince-gareth-solvane]], lighting one quiet beeswax taper beside her window every spring anniversary until her death.",
@@ -1348,7 +1361,8 @@
     ],
     "children": [
       "lord-aldous-solvane",
-      "lord-cedric-solvane"
+      "lord-cedric-solvane",
+      "lady-helena-solvane"
     ],
     "summary": "Clever cadet matriarch rumored to have quietly hidden the forbidden white dagger Shard passed down to her granddaughter Lady Elara.",
     "biography": "Poised, deeply read, and fiercely discreet beneath silver-trimmed wool gowns, Lady Rowena anchored the third cadet generation between [[location:silvervein-hold]] and quiet estates around [[location:mirror-lake]] upon wedding [[person:lord-cassian-mire]]. Keeping hushed correspondence with archivists at [[location:sunspire-abbey]], she understood far better than capital nobles how dangerously sharp ancient relics could cut.\n\nFamily whispers preserved only inside her granddaughters' silence credit Rowena with secretly receiving—and hiding deep inside a lined oak chest—the forbidden **[[item:white-dagger-shard]]** that eventually traveled down to [[person:lady-elara]] in [[location:lakeshore]].",
@@ -1377,7 +1391,8 @@
     ],
     "children": [
       "lord-aldous-solvane",
-      "lord-cedric-solvane"
+      "lord-cedric-solvane",
+      "lady-helena-solvane"
     ],
     "summary": "Gentle landholder who shifted the Solvane cadet branch toward peaceful estates near Mirror Lake.",
     "biography": "Contented with quiet trout boats, misty reed banks, and warm timber eaves along the northern arc of [[location:mirror-lake]], gentle Lord Cassian willingly stepped clear of capital ambition to shield [[person:lady-rowena-solvane]]'s secretive family hearth. Neighbors remembered him as a patient angler who traded orchard pears for forged hooks and never raised his voice.\n\nBy shifting the cadet line permanently into the First Arm valley, Cassian unintentionally placed future royal blood right across the glassy lake from [[location:lakeshore]]—paving the eventual path for [[person:lady-elara]]'s marriage to [[person:count-paxis]].",
@@ -1408,7 +1423,8 @@
       "queen-elena-westford"
     ],
     "children": [
-      "the-king"
+      "the-king",
+      "prince-tobias-solvane"
     ],
     "summary": "Publicly the fifth monarch of House Solvane whose sudden quiet death opened the \"Cold Coronation\" of the current King.",
     "biography": "Tying the royal treasury tightly to [[lineage:house-westford]]'s wealthy caravan network through marriage to [[person:queen-elena-westford]], King Valen governed briskly through road repairs, stable grain tariffs, and polite distance from the outer Arms. Younger courtiers found him cautious and intensely private—spending long twilight hours staring silently down from the High Spire parapet.\n\nIn his final year, Valen sealed his bedchamber doors behind double [[lineage:the-royal-guard]] halberds, refusing Lantern Guild leeches and dying without a single public word—clearing the marble chair swiftly for [[event:cold-coronation-aldrin-iii]].",
@@ -1436,7 +1452,8 @@
       "king-valen-solvane"
     ],
     "children": [
-      "the-king"
+      "the-king",
+      "prince-tobias-solvane"
     ],
     "summary": "Sharp-eyed merchant heiress wed to King Valen—mother to the public persona of the reigning King.",
     "biography": "Equipped with the razor ledger instincts of [[lineage:house-westford]], Queen Elena streamlined grain assessments from [[location:grainford]] down to [[location:hollow-river-crossing]], trimming greedy factor cuts and swelling capital coin reserves before the dry spell struck. Her brisk merchant competence won quiet praise from guild elders across Spindle Market.\n\nEverything froze after [[event:cold-coronation-aldrin-iii]]: servants clearing silver trenchers whispered that once her newly crowned son walked out from the overnight Vigil, dowager Queen Elena folded her silk napkin silently and never once raised her eyes to meet his gaze again.",
@@ -1815,11 +1832,15 @@
     "eraLabel": "House Corvin",
     "lineageId": "house-corvin",
     "locationId": "oakhaven",
-    "parents": [],
+    "parents": [
+      "lord-alwin-corvin"
+    ],
     "spouse": [
       "lady-selene-corvin"
     ],
-    "children": [],
+    "children": [
+      "edward-corvin"
+    ],
     "summary": "Vigilant ruler of timber-walled Oakhaven—third-largest city in the realm—enforcing the dusk curfew bell and outer Elder Wood patrols.",
     "biography": "Broad-chested and iron-gray beneath a moss-dyed cloak clasped in heavy stag brass, Lord Roderick governs timber-walled [[location:oakhaven]]—the **third-largest city in the Spiral**—with disciplined woodland austerity. Commanding sawmills, cooperages, river quays, and mounted road-wardens stretching south to [[location:mossbridge]], he enforces the dusk curfew bell personally whenever storm fog thickens.\n\nEvery heirloom spear rack inside Antler Hall still bears ash shafts tipped with assayed [[location:silvervein-hold]] iron—honoring old stories of [[event:night-of-the-winged-night]]. Roderick distrusts soft Heartland councils and instructs every patrol captain squarely: *Cut the outer oak, keep the oil-lanterns burning, and never let a desperate fool walk deep beneath the silent trees.*",
     "quote": "Cut the edge, sell the oak, and leave the deep trees to their quiet.",
@@ -1845,7 +1866,9 @@
     "spouse": [
       "lord-roderick-corvin"
     ],
-    "children": [],
+    "children": [
+      "edward-corvin"
+    ],
     "summary": "Astute steward of Oakhaven's timber contracts and secret correspondent keeping watch over Elder Wood boundary anomalies.",
     "biography": "Sharp-witted, calm under sharp bargaining, and widely regarded as the finest timber accountant north of [[location:ashenburg]], Lady Selene runs [[lineage:house-corvin]]'s trade charters straight from a bright gable office overlooking Charter Oak Market. Factors representing [[lineage:the-gilded-ledger]] openly dread facing her across a dry ledger table.\n\nBehind commercial poise hides quiet vigilance: Selene privately records every disturbing report carried down from the eaves of [[location:elder-wood]]—scratched palms matching [[person:poacher-wren]]'s curved thorn mark, vanished charcoal burners, and whispers drifting outward from [[location:whispering-weir]].",
     "quote": "",
@@ -1867,8 +1890,12 @@
     "eraLabel": "House Bracken",
     "lineageId": "house-bracken",
     "locationId": "ironhearth",
-    "parents": [],
-    "spouse": [],
+    "parents": [
+      "baron-hal-bracken"
+    ],
+    "spouse": [
+      "lady-marta-bracken"
+    ],
     "children": [
       "talia-bracken"
     ],
@@ -1894,7 +1921,8 @@
     "lineageId": "house-bracken",
     "locationId": "ironhearth",
     "parents": [
-      "baron-rikard-bracken"
+      "baron-rikard-bracken",
+      "lady-marta-bracken"
     ],
     "spouse": [],
     "children": [],
@@ -1919,8 +1947,12 @@
     "eraLabel": "House Greymoor",
     "lineageId": "house-greymoor",
     "locationId": "bellwether-keep",
-    "parents": [],
-    "spouse": [],
+    "parents": [
+      "lord-duncan-greymoor"
+    ],
+    "spouse": [
+      "lady-elspeth-greymoor"
+    ],
     "children": [
       "lord-osric-greymoor",
       "sir-gyldon"
@@ -1947,7 +1979,8 @@
     "lineageId": "house-greymoor",
     "locationId": "bellwether-keep",
     "parents": [
-      "lord-harlan-greymoor"
+      "lord-harlan-greymoor",
+      "lady-elspeth-greymoor"
     ],
     "spouse": [],
     "children": [],
@@ -1973,8 +2006,12 @@
     "lineageId": "house-halden",
     "locationId": "silvervein-hold",
     "parents": [],
-    "spouse": [],
-    "children": [],
+    "spouse": [
+      "lady-clara-halden"
+    ],
+    "children": [
+      "thomas-halden"
+    ],
     "summary": "Polite, soft-spoken master of Silvervein Hold guarding the Spiral's premier coin-silver mines and silver-edging smiths.",
     "biography": "Soft-spoken, gloved in pale doeskin, and possessing sharp jeweler's eyes able to read alloy purity off a single scratch, Baron Darian oversees [[location:silvervein-hold]]'s steep haul roads and smelting chimneys above [[location:oakhaven]]. Holding the hereditary royal charter over every silver ingot entering [[location:the-eye]]'s mints, he commands discreet influence across every major merchant house.\n\nCourteous yet rigidly unyielding on ridge safety, Darian enforces one iron taboo across all mining drifts: **never dig within two miles of [[location:mount-umbra]]**, warning solemnly that silver pulled out of Umbra rock turns cold and black overnight as if remembering the shadow fortress carved above it.",
     "quote": "",
@@ -1996,7 +2033,9 @@
     "eraLabel": "House Westford",
     "lineageId": "house-westford",
     "locationId": "the-eye",
-    "parents": [],
+    "parents": [
+      "edward-westford"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Grieving surviving kin who took over House Westford's trading desks in The Eye after Lynoleus and Lya were murdered.",
@@ -2020,7 +2059,9 @@
     "eraLabel": "House Verne",
     "lineageId": "house-verne",
     "locationId": "the-eye",
-    "parents": [],
+    "parents": [
+      "lord-victor-verne"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Composed, razor-witted young noblewoman of House Verne—the \"long betrothed\" fiancé whom nervous Aris fled to join Sir Glenn.",
@@ -2339,7 +2380,7 @@
     "vitalStatus": "immortal",
     "lifespan": "Centuries-old",
     "eraLabel": "The Souled",
-    "lineageId": "court-of-the-iron-warden",
+    "lineageId": "the-howling-pack",
     "locationId": "third-arm-frontier",
     "parents": [],
     "spouse": [],
@@ -2363,7 +2404,7 @@
     "vitalStatus": "immortal",
     "lifespan": "Centuries-old",
     "eraLabel": "The Velvet Web",
-    "lineageId": "the-velvet-web",
+    "lineageId": "the-pale-court",
     "locationId": "crowspire-ruins",
     "parents": [],
     "spouse": [],
@@ -2483,7 +2524,7 @@
     "vitalStatus": "living",
     "lifespan": "Late sixties",
     "eraLabel": "Royal Library",
-    "lineageId": "house-verne",
+    "lineageId": "the-crown-archivists",
     "locationId": "the-eye",
     "parents": [],
     "spouse": [],
@@ -2746,7 +2787,7 @@
     "vitalStatus": "living",
     "lifespan": "Early fifties",
     "eraLabel": "Whitequarry",
-    "lineageId": "house-ashgar",
+    "lineageId": "the-quarry-brotherhood",
     "locationId": "whitequarry",
     "parents": [],
     "spouse": [],
@@ -2938,7 +2979,7 @@
     "vitalStatus": "living",
     "lifespan": "Late thirties",
     "eraLabel": "Blackbriar Market",
-    "lineageId": "the-gilded-ledger",
+    "lineageId": "the-whisper-brokers",
     "locationId": "blackbriar-market",
     "parents": [],
     "spouse": [],
@@ -3058,7 +3099,7 @@
     "vitalStatus": "living",
     "lifespan": "Late sixties",
     "eraLabel": "Greywater Landing",
-    "lineageId": "house-paxis",
+    "lineageId": "the-barge-masters",
     "locationId": "greywater-landing",
     "parents": [],
     "spouse": [],
@@ -3334,7 +3375,9 @@
     "lineageId": "house-ashgar",
     "locationId": "ashenburg",
     "parents": [],
-    "spouse": [],
+    "spouse": [
+      "lady-tessa-ashgar"
+    ],
     "children": [
       "sir-ecco"
     ],
@@ -3477,7 +3520,7 @@
     "vitalStatus": "immortal",
     "lifespan": "Centuries-old",
     "eraLabel": "The Souled",
-    "lineageId": "court-of-the-iron-warden",
+    "lineageId": "the-howling-pack",
     "locationId": "second-arm-wilds",
     "parents": [],
     "spouse": [],
@@ -3765,7 +3808,7 @@
     "vitalStatus": "living",
     "lifespan": "Late fifties",
     "eraLabel": "Saltmere",
-    "lineageId": "the-lantern-guild",
+    "lineageId": "the-leech-wardens",
     "locationId": "saltmere",
     "parents": [],
     "spouse": [],
@@ -3861,7 +3904,7 @@
     "vitalStatus": "living",
     "lifespan": "Seventies",
     "eraLabel": "Whispering Steppe",
-    "lineageId": "steppe-riders-of-the-pale",
+    "lineageId": "the-steppe-seers",
     "locationId": "whispering-steppe",
     "parents": [],
     "spouse": [],
@@ -3885,7 +3928,7 @@
     "vitalStatus": "living",
     "lifespan": "Late thirties",
     "eraLabel": "Chainmarket of Khor",
-    "lineageId": "the-chain-lords-of-khor",
+    "lineageId": "the-khor-gladiators",
     "locationId": "chainmarket-of-khor",
     "parents": [],
     "spouse": [],
@@ -3996,5 +4039,1778 @@
     ],
     "status": "expanded",
     "spoilerArc": 0
+  },
+  {
+    "id": "lord-aldrin-elder",
+    "name": "Lord Aldrin the Elder",
+    "title": "Pre-Truce Baron of the Eye Plateau",
+    "role": "Ancestral Founder (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Ancient Past (Pre-Truce)",
+    "eraLabel": "Gen -1 · Ancestor",
+    "lineageId": "the-crown",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "king-aldrin-i",
+      "lord-merek-solvane"
+    ],
+    "summary": "Grizzled pre-Truce mortal baron who rallied valley farmers on the volcanic plateau before his son Aldrin I forged the Spiral Kingdom.",
+    "biography": "Before any marble colonnade crowned [[location:the-eye]], Aldrin the Elder kept a stubborn timber watch-fort overlooking muddy mule tracks rising from [[location:grainford]]. Teaching both sons [[person:king-aldrin-i]] and [[person:lord-merek-solvane]] iron self-discipline amidst border chaos preceding [[event:shahs-sundering]], he died holding the ridge ford during the opening skirmishes of [[event:the-truce-event|The Truce]]—never living to see his eldest son raise the seven bronze braziers.",
+    "quote": "Stone holds longer than shouting. Build on the highest flat rock.",
+    "traits": [
+      "Stubborn",
+      "Practical",
+      "Ancestral"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lord-merek-solvane",
+    "name": "Lord Merek Solvane",
+    "title": "Younger Brother of King Aldrin I",
+    "role": "Royal Marshal (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Centuries ago",
+    "eraLabel": "Gen 0 · Marshal",
+    "lineageId": "the-crown",
+    "locationId": "crownwatch-gate",
+    "parents": [
+      "lord-aldrin-elder"
+    ],
+    "spouse": [],
+    "children": [
+      "duke-cassian-solvane"
+    ],
+    "summary": "Fierce war-leader who oversaw the earliest masonry defenses of Crownwatch Gate before founding the minor High-Spire collateral line.",
+    "biography": "Fighting bluntly at [[person:king-aldrin-i]]'s left shoulder during [[event:blood-signing-at-shah]], Merek preferred cold iron shields and muddy ditch-lines to gleaming velvet crowns. Tasked with raising the original double basalt towers anchoring [[location:crownwatch-gate]], he quietly grew uneasy as the **Witness Protocol** tightened—leaving his son [[person:duke-cassian-solvane]] proud of Royal Guard service yet suspicious of closed bronze doors.",
+    "quote": "",
+    "traits": [
+      "Blunt",
+      "Steadfast",
+      "Soldier"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "duke-cassian-solvane",
+    "name": "Duke Cassian Solvane",
+    "title": "Warden of the Gate · Collateral Line",
+    "role": "Royal Duke (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 1 · Collateral",
+    "lineageId": "the-crown",
+    "locationId": "crownwatch-gate",
+    "parents": [
+      "lord-merek-solvane"
+    ],
+    "spouse": [
+      "lady-odette-solvane"
+    ],
+    "children": [
+      "princess-seraphina-solvane"
+    ],
+    "summary": "Nephew of Aldrin I who commanded Crownwatch Gate during King Corvus's early reign and quietly mourned Princess Lyra.",
+    "biography": "Raised hearing firsthand tales of [[event:great-hunting-banners]], Cassian kept [[location:crownwatch-gate]] spotless alongside his diplomatic wife [[person:lady-odette-solvane]]. Unlike courtiers who nodded blindly when [[person:princess-lyra-solvane]] died abruptly, Cassian refused to burn her private reading lists—quietly passing three folded grain-charter copies down through his daughter [[person:princess-seraphina-solvane]].",
+    "quote": "",
+    "traits": [
+      "Honorable",
+      "Observant",
+      "Cautious"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "lady-odette-solvane",
+    "name": "Lady Odette Solvane",
+    "title": "Mistress of the Lower Gate Hospices",
+    "role": "Noblewoman (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 1 · Consort",
+    "lineageId": "the-crown",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [
+      "duke-cassian-solvane"
+    ],
+    "children": [
+      "princess-seraphina-solvane"
+    ],
+    "summary": "Kindhearted consort to Duke Cassian who organized the earliest soup kitchens along the switchback alleys below Spindle Market.",
+    "biography": "Before official relief tokens existed inside the **Beggar Terraces**, Odette hauled loaves and dry wool blankets down steep stairs below [[location:the-eye]] every winter frost—winning fierce gratitude from poor laborers and setting the charitable example later honored by [[person:queen-catherine-greymoor]].",
+    "quote": "",
+    "traits": [
+      "Kind",
+      "Practical",
+      "Tireless"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "princess-seraphina-solvane",
+    "name": "Lady Seraphina Solvane",
+    "title": "Keeper of the Gate Annals",
+    "role": "Collateral Scholar (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 2 · Scholar",
+    "lineageId": "the-crown",
+    "locationId": "sunspire-abbey",
+    "parents": [
+      "duke-cassian-solvane",
+      "lady-odette-solvane"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Unmarried royal cousin who retired up to Sunspire Abbey carrying duplicate grain charters signed before and after Corvus's Vigil.",
+    "biography": "Choosing chalk steps and mountain quiet over gilded marriage bids inside [[location:the-eye]], Seraphina entrusted her father's hidden charters safely into the brass vaults of [[location:sunspire-abbey]]—preserving the very handwriting comparison that later awakened [[lineage:the-vault-seekers]].",
+    "quote": "",
+    "traits": [
+      "Quiet",
+      "Discreet",
+      "Preserver"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "prince-bastian-solvane",
+    "name": "Prince Bastian Solvane",
+    "title": "The Harbor Prince",
+    "role": "Royal Prince (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 3 · Prince",
+    "lineageId": "the-crown",
+    "locationId": "ashen-coast",
+    "parents": [
+      "king-aldrin-ii",
+      "queen-catherine-greymoor"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Dreaming younger son of King Aldrin II who led an ill-fated mapping voyage southward seeking the sunken harbors of the Ashen Coast.",
+    "biography": "Captivated by salt-stained coastal charts resting inside the **Royal Library**, young Prince Bastian begged royal carts down past the Heartland toward black volcanic surf at [[location:ashen-coast]]—hoping to re-open ancient maritime links passing [[location:sunken-lighthouse]]. Swallowed in heavy spring gale fog, only his barnacle-crusted spyglass washed back ashore years later.",
+    "quote": "",
+    "traits": [
+      "Adventurous",
+      "Romantic",
+      "Lost at Sea"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lord-gideon-solvane",
+    "name": "Lord Gideon Solvane",
+    "title": "Scholar-Lord of the Cadet Line",
+    "role": "Cadet Noble (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 3 · Cadet",
+    "lineageId": "the-crown",
+    "locationId": "the-eye",
+    "parents": [
+      "lord-theron-solvane",
+      "lady-maelle-halden"
+    ],
+    "spouse": [
+      "lady-linnea-verne"
+    ],
+    "children": [
+      "lord-roland-solvane"
+    ],
+    "summary": "Brother to Lady Rowena who married into House Verne—quietly linking the cadet Solvane bloodline to Aris's scholarly patrons.",
+    "biography": "Splitting family duties with sister [[person:lady-rowena-solvane]], Gideon carried quiet silver wealth down into [[location:the-eye]]'s **Scholar's Tier** upon wedding [[person:lady-linnea-verne]]—endowing two entire ink-copying galleries inside the Royal Library while studiously avoiding political whispers.",
+    "quote": "",
+    "traits": [
+      "Bookish",
+      "Mild",
+      "Generous"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-linnea-verne",
+    "name": "Lady Linnea Verne",
+    "title": "Patroness of the Scholar's Tier",
+    "role": "Noblewoman (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 3 · Verne Pact",
+    "lineageId": "house-verne",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [
+      "lord-gideon-solvane"
+    ],
+    "children": [
+      "lord-roland-solvane"
+    ],
+    "summary": "Elder matriarch of House Verne whose royal marriage cemented her family's lasting stewardship of the Royal Library.",
+    "biography": "Sharp with ink accounts and ruthless over late book returns, Linnea funded clean stone lamps and heavy cedar binding presses across the capital archives—establishing the quiet tradition upheld generations later by [[person:lady-beatrice-verne]] and [[person:master-archivist-corwin]].",
+    "quote": "",
+    "traits": [
+      "Strict",
+      "Learned",
+      "Refined"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lord-roland-solvane",
+    "name": "Lord Roland Solvane",
+    "title": "Collector of Forgotten Maps",
+    "role": "Cadet Scholar (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Recent decades",
+    "eraLabel": "Gen 4 · Cadet",
+    "lineageId": "the-crown",
+    "locationId": "the-eye",
+    "parents": [
+      "lord-gideon-solvane",
+      "lady-linnea-verne"
+    ],
+    "spouse": [],
+    "children": [
+      "lady-mirabel-solvane"
+    ],
+    "summary": "Quiet fourth-generation scholar who quietly catalogued pre-Truce map fragments—secretly inspiring early Vault-Seekers.",
+    "biography": "Spending forty peaceful winters crouched beside brass magnifying glasses inside his [[lineage:house-verne]] townhouse, Roland cross-checked ancient references to [[location:starfall-crater]], [[location:obsidian-arch]], and [[location:whispering-weir]]. Before dying, he whispered to daughter [[person:lady-mirabel-solvane]] never to surrender key sketches bearing six equal sides.",
+    "quote": "",
+    "traits": [
+      "Patient",
+      "Meticulous",
+      "Secretive"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "lady-mirabel-solvane",
+    "name": "Lady Mirabel Solvane",
+    "title": "Elder Archivist of the Vault-Seekers",
+    "role": "Hidden Scholar",
+    "vitalStatus": "living",
+    "lifespan": "Late forties",
+    "eraLabel": "Gen 5 · Cadet",
+    "lineageId": "the-vault-seekers",
+    "locationId": "the-eye",
+    "parents": [
+      "lord-roland-solvane"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Distant living cousin of the King and Lady Elara—secretly guiding the Vault-Seekers from shuttered bookbinders' lofts in The Eye.",
+    "biography": "Gray-streaked dark hair coiled plain under linen kerchiefs, Mirabel passes unnoticed through Spindle Market carrying bundled rag-paper—yet inside candlelit lofts guides [[lineage:the-vault-seekers]] patiently. Quietly watching young [[person:princess-aurelia-solvane]] copy notes behind library stacks, she weeps silently hearing rumors of [[person:lady-elara]]'s fate far north by [[location:mirror-lake]].",
+    "quote": "Keep ink dry and lamps shuttered. Even marble listens.",
+    "traits": [
+      "Cautious",
+      "Brilliant",
+      "Weary"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "prince-tobias-solvane",
+    "name": "Prince Tobias Solvane",
+    "title": "Youngest Son of King Valen",
+    "role": "Royal Prince (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Died young (~25 yrs ago)",
+    "eraLabel": "Gen 5 · Prince",
+    "lineageId": "the-crown",
+    "locationId": "the-eye",
+    "parents": [
+      "king-valen-solvane",
+      "queen-elena-westford"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Sickly younger brother of the reigning King whose brief life ended peacefully before the Cold Coronation.",
+    "biography": "Born pale and breathless through cold Longfrost winters inside [[location:the-eye]], Tobias loved painting golden birds and singing beside his mother [[person:queen-elena-westford]]'s loom. His quiet passing spared him ever kneeling inside the bolted throne room—leaving Aldrin III sole living heir ahead of [[event:cold-coronation-aldrin-iii]].",
+    "quote": "",
+    "traits": [
+      "Gentle",
+      "Frail",
+      "Artistic"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-helena-solvane",
+    "name": "Lady Helena Solvane",
+    "title": "Abbess-Patroness of Sunspire",
+    "role": "Royal Sister (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "Gen 4 · Cadet",
+    "lineageId": "the-crown",
+    "locationId": "sunspire-abbey",
+    "parents": [
+      "lady-rowena-solvane",
+      "lord-cassian-mire"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Sister of Lord Aldous and Lord Cedric who funded Sunspire Abbey's brass dome repairs while keeping cadet secrets quiet.",
+    "biography": "Tall, calm, and fluent in old calendar stars, Helena spent quiet summers trading botanical notes between [[location:sunspire-abbey]] and sister-in-law [[person:lady-freya-solvane]]—never guessing her niece [[person:lady-elara]] would later pay the ultimate price for guarding their family's hidden white relic.",
+    "quote": "",
+    "traits": [
+      "Calm",
+      "Devout",
+      "Generous"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "count-oswald-ashgar",
+    "name": "Count Oswald Ashgar",
+    "title": "The Bell-Builder Count",
+    "role": "Former Count (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "House Ashgar",
+    "lineageId": "house-ashgar",
+    "locationId": "ashenburg",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "count-brennan-ashgar"
+    ],
+    "summary": "Grandfather of Count Ashgar who expanded Whitequarry walls and commissioned the gilded restoration of Ashenburg's bell tower.",
+    "biography": "Stern, brisk, and tireless with plumb lines, Oswald oversaw the booming stone economy supplying [[location:ashenburg]]'s pale gleaming walls from [[location:whitequarry]]—chartering [[lineage:the-bell-wardens]] and stepping up [[location:ashgar-vineyards]] above the warm southern ridge.",
+    "quote": "",
+    "traits": [
+      "Builder",
+      "Stern",
+      "Ambitious"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "count-brennan-ashgar",
+    "name": "Count Brennan Ashgar",
+    "title": "Father of Count Ashgar",
+    "role": "Former Count (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Died ~30 years ago",
+    "eraLabel": "House Ashgar",
+    "lineageId": "house-ashgar",
+    "locationId": "ashenburg",
+    "parents": [
+      "count-oswald-ashgar"
+    ],
+    "spouse": [
+      "lady-claire-ashgar"
+    ],
+    "children": [
+      "count-ashgar"
+    ],
+    "summary": "Steady administrator who expanded Ashenburg's City Archives and welcomed early Heartland trade houses.",
+    "biography": "Ruling peacefully throughout [[event:sixty-year-quiet-reign]], Brennan fostered warm ties with [[lineage:the-gilded-ledger]] and expanded the subterranean stone record rooms of City Hall—handing a gleaming prosperous city to [[person:count-ashgar]] upon [[event:count-ashgar-accession]].",
+    "quote": "",
+    "traits": [
+      "Steady",
+      "Civic-Minded",
+      "Cautious"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-claire-ashgar",
+    "name": "Lady Claire Ashgar",
+    "title": "Mother of Count Ashgar",
+    "role": "Countess (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Died decades ago",
+    "eraLabel": "House Ashgar",
+    "lineageId": "house-ashgar",
+    "locationId": "ashenburg",
+    "parents": [],
+    "spouse": [
+      "count-brennan-ashgar"
+    ],
+    "children": [
+      "count-ashgar"
+    ],
+    "summary": "Graceful Heartland hostess who shaped the silk pavilion etiquette around Ashenburg's annual games.",
+    "biography": "Fond of golden wine poured off [[location:ashgar-vineyards]], Claire transformed rough north-gate brawls into the dignified painted-banner festival still attracting nobility under [[lineage:the-tourney-brotherhood]].",
+    "quote": "",
+    "traits": [
+      "Graceful",
+      "Poised",
+      "Diplomatic"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-tessa-ashgar",
+    "name": "Lady Tessa Ashgar",
+    "title": "Mother of Sir Ecco",
+    "role": "Noblewoman (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Recent decades",
+    "eraLabel": "House Ashgar",
+    "lineageId": "house-ashgar",
+    "locationId": "ashenburg",
+    "parents": [],
+    "spouse": [
+      "sir-rowan-ashgar"
+    ],
+    "children": [
+      "sir-ecco"
+    ],
+    "summary": "Ambitious mother of Sir Ecco whose fierce pride fueled her son's vanity inside the Ashenburg tourney ring.",
+    "biography": "Doting tirelessly upon curly-haired [[person:sir-ecco]] after her husband [[person:sir-rowan-ashgar]] died beneath a broken axle, Tessa bought silk tunics and champion tutors—telling her boy daily he deserved a royal cloak inside [[location:the-eye]].",
+    "quote": "",
+    "traits": [
+      "Proud",
+      "Indulgent",
+      "Ambitious"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "lord-alwin-corvin",
+    "name": "Lord Alwin Corvin",
+    "title": "Former Warden of Oakhaven",
+    "role": "Regional Lord (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Generations past",
+    "eraLabel": "House Corvin",
+    "lineageId": "house-corvin",
+    "locationId": "oakhaven",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "lord-roderick-corvin"
+    ],
+    "summary": "Father of Lord Roderick who forged the sawyer peace following the Timber Riot of Oakhaven.",
+    "biography": "Calm under flaming torches shouted outside Antler Hall during [[event:timber-riot-oakhaven]], Alwin halved winter tax dues rather than break the red-paint line protecting deep silent [[location:elder-wood]]—passing quiet oak discipline down to [[person:lord-roderick-corvin]].",
+    "quote": "",
+    "traits": [
+      "Fair",
+      "Steady",
+      "Woodland-Wise"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "edward-corvin",
+    "name": "Edward Corvin",
+    "title": "Young Heir of Oakhaven",
+    "role": "Noble Heir",
+    "vitalStatus": "living",
+    "lifespan": "Early twenties",
+    "eraLabel": "Heir · Corvin",
+    "lineageId": "house-corvin",
+    "locationId": "oakhaven",
+    "parents": [
+      "lord-roderick-corvin",
+      "lady-selene-corvin"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Energetic son of Lord Roderick and Lady Selene patrolling the dusk road between Weeping Bluff and Pinehollow.",
+    "biography": "Quick with yew bow shaped by [[person:bowyer-gideon]] yet impatient with slow dusk curfew bells, Edward longs to track past [[location:weeping-bluff]] into the northern shadows—drawn by quiet admiration for [[person:the-stag-knight]].",
+    "quote": "",
+    "traits": [
+      "Eager",
+      "Sharp-Eyed",
+      "Restless"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "baron-hal-bracken",
+    "name": "Baron Hal Bracken",
+    "title": "Old Smelter-Lord of Ironhearth",
+    "role": "Former Baron (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Decades ago",
+    "eraLabel": "House Bracken",
+    "lineageId": "house-bracken",
+    "locationId": "ironhearth",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "baron-rikard-bracken"
+    ],
+    "summary": "Father of Baron Rikard who bolted Ironhearth's earliest iron furnace gates during the Redstone Blast era.",
+    "biography": "Smelling permanently of scorched oak bark and slag steam, Hal doubled bellows production after [[event:redstone-foundry-explosion]] and trained [[person:baron-rikard-bracken]] personally beside hot quenching troughs.",
+    "quote": "",
+    "traits": [
+      "Tough",
+      "Gruff",
+      "Industrious"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-marta-bracken",
+    "name": "Lady Marta Bracken",
+    "title": "Late Baroness of Ironhearth",
+    "role": "Noblewoman (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Died ~14 years ago",
+    "eraLabel": "House Bracken",
+    "lineageId": "house-bracken",
+    "locationId": "ironhearth",
+    "parents": [],
+    "spouse": [
+      "baron-rikard-bracken"
+    ],
+    "children": [
+      "talia-bracken"
+    ],
+    "summary": "Late sharp-witted wife of Baron Rikard who oversaw Saltmere brine accounting and taught Talia to read ledgers.",
+    "biography": "Born near the white crust flats of [[location:saltmere]], Marta balanced raw industrial roar inside [[location:ironhearth]] with patient careful coin tallies—mourned fiercely by both husband and daughter [[person:talia-bracken]].",
+    "quote": "",
+    "traits": [
+      "Sharp",
+      "Fair",
+      "Devoted"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lord-duncan-greymoor",
+    "name": "Lord Duncan Greymoor",
+    "title": "Old Warden of Bellwether",
+    "role": "Former Lord (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Decades ago",
+    "eraLabel": "House Greymoor",
+    "lineageId": "house-greymoor",
+    "locationId": "bellwether-keep",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "lord-harlan-greymoor"
+    ],
+    "summary": "Grandfather of Sir Gyldon who hung the triple-chime warning bell inside Bellwether Keep.",
+    "biography": "Remembered across [[location:pale-flock-downs]] for standing ten winters without losing a single sheepfold to northern frost raiders, Duncan commissioned the mighty ridge bell during [[event:first-bell-bellwether]].",
+    "quote": "",
+    "traits": [
+      "Resolute",
+      "Traditional",
+      "Proud"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-elspeth-greymoor",
+    "name": "Lady Elspeth Greymoor",
+    "title": "Lady of Bellwether Keep",
+    "role": "Noblewoman",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "House Greymoor",
+    "lineageId": "house-greymoor",
+    "locationId": "bellwether-keep",
+    "parents": [],
+    "spouse": [
+      "lord-harlan-greymoor"
+    ],
+    "children": [
+      "lord-osric-greymoor",
+      "sir-gyldon"
+    ],
+    "summary": "Steady matriarch of Bellwether Keep—proud mother of Osric and earnest melee knight Sir Gyldon.",
+    "biography": "Mending heavy oiled woolen cloaks beside roaring peat hearths while sleet rattles narrow arrow-slits, Elspeth balances her husband's iron pride with warm letters tucked inside [[person:sir-gyldon]]'s saddlebags.",
+    "quote": "",
+    "traits": [
+      "Warm",
+      "Resilient",
+      "Sharp"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lady-clara-halden",
+    "name": "Lady Clara Halden",
+    "title": "Wife of Lord Darian",
+    "role": "Noblewoman",
+    "vitalStatus": "living",
+    "lifespan": "Early forties",
+    "eraLabel": "House Halden",
+    "lineageId": "house-halden",
+    "locationId": "silvervein-hold",
+    "parents": [],
+    "spouse": [
+      "lord-darian-halden"
+    ],
+    "children": [
+      "thomas-halden"
+    ],
+    "summary": "Quiet co-keeper of Silvervein Hold's sealed coin ledgers and mother to heir Thomas.",
+    "biography": "Memorizing royal mint weights by feel alone, Clara watches every ore cart hauling silver down toward [[location:charcoal-hollow]] and protects her son [[person:thomas-halden]] from ridge cave-ins.",
+    "quote": "",
+    "traits": [
+      "Discreet",
+      "Exact",
+      "Protective"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "thomas-halden",
+    "name": "Thomas Halden",
+    "title": "Heir of Silvervein Hold",
+    "role": "Noble Heir",
+    "vitalStatus": "living",
+    "lifespan": "19 years old",
+    "eraLabel": "Heir · Halden",
+    "lineageId": "house-halden",
+    "locationId": "silvervein-hold",
+    "parents": [
+      "lord-darian-halden",
+      "lady-clara-halden"
+    ],
+    "spouse": [],
+    "children": [],
+    "summary": "Inquisitive young heir fascinated by why Umbra-ridge silver turns cold and black overnight.",
+    "biography": "Quietly slipping mineral chips past his father's assay bench beside [[item:silvervein-assay-scales]], young Thomas dreams of riding up to [[location:the-eye]] to trade notes with Royal Librarians—never realizing how fiercely dangerous dark [[location:mount-umbra]] rock truly burns.",
+    "quote": "",
+    "traits": [
+      "Curious",
+      "Earnest",
+      "Smart"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "edward-westford",
+    "name": "Edward Westford",
+    "title": "Senior Patriarch of House Westford",
+    "role": "Merchant Elder (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Decades ago",
+    "eraLabel": "House Westford",
+    "lineageId": "house-westford",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "lynoleus-westford",
+      "aldous-westford"
+    ],
+    "summary": "Late wealthy father of Lynoleus and Aldous who built House Westford's golden trade line across Spindle Market.",
+    "biography": "Turning three humble barley wagons into a sprawling stone townhouse dynasty inside [[location:the-eye]], Edward cemented peaceable links across [[location:grainford]] and [[location:ashenburg]] before leaving both sons wealthy beyond measure.",
+    "quote": "",
+    "traits": [
+      "Astute",
+      "Generous",
+      "Driven"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "lord-victor-verne",
+    "name": "Lord Victor Verne",
+    "title": "Patriarch of House Verne",
+    "role": "Noble Patron",
+    "vitalStatus": "living",
+    "lifespan": "Mid-fifties",
+    "eraLabel": "House Verne",
+    "lineageId": "house-verne",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [],
+    "children": [
+      "lady-beatrice-verne"
+    ],
+    "summary": "Fastidious father of Lady Beatrice—indignant yet secretly relieved his awkward future son-in-law fled with a Royal Knight.",
+    "biography": "Tapping jeweled cuffs politely against walnut desks two streets downhill from the **Royal Library**, Victor frets constantly over [[person:aris]]'s unannounced departure with [[lineage:glenn-company]]—yet boasts discreetly in parlor clubs that House Verne owns a link straight to Sir Glenn.",
+    "quote": "",
+    "traits": [
+      "Polished",
+      "Fussy",
+      "Status-Minded"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ser-garrick-thorne",
+    "name": "Ser Garrick Thorne",
+    "title": "Castellan of Cold-Ford Watch",
+    "role": "Border Knight",
+    "vitalStatus": "living",
+    "lifespan": "Late forties",
+    "eraLabel": "House Thorne",
+    "lineageId": "house-thorne",
+    "locationId": "cold-ford-watch",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Tough ridge knight commanding House Thorne's sleet-lashed keep between Bellwether and the Second Arm Wilds.",
+    "biography": "Wearing chipped matte steel stained dark by highland sleet, Ser Garrick watches [[location:sunken-mill-basin]] and [[location:wolf-fang-gorge]] with twin bronze horns hung permanently outside his shutter—sworn to die before a beast-pack slips behind [[location:bellwether-keep]].",
+    "quote": "",
+    "traits": [
+      "Stalwart",
+      "Blunt",
+      "Vigilant"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "captain-helena-kestrel",
+    "name": "Captain Helena Kestrel",
+    "title": "Commander of Frost-Wall Gate",
+    "role": "Ashen Watch Officer",
+    "vitalStatus": "living",
+    "lifespan": "Mid-thirties",
+    "eraLabel": "House Kestrel",
+    "lineageId": "house-kestrel",
+    "locationId": "frost-wall-gate",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Razor-disciplined officer upholding House Kestrel's exiled pride atop ice-bound Frost-Wall Gate and Bleak Cairn.",
+    "biography": "Bearing her family's tarnished hawk-and-iron pin proudly on oiled wool, Helena keeps coal braziers roaring around the frozen iron chains of [[location:frost-wall-gate]]—never dropping guard regardless of howling Third Arm squalls.",
+    "quote": "",
+    "traits": [
+      "Disciplined",
+      "Proud",
+      "Fearless"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "forgemaster-kael-prime",
+    "name": "Forgemaster Kael of the Seven Fires",
+    "title": "Mythic Smith of the Forgotten Kingdom",
+    "role": "Ancient Forgemaster (Legend)",
+    "vitalStatus": "unknown",
+    "lifespan": "Ancient Past (Old Way)",
+    "eraLabel": "Forgotten Kingdom",
+    "lineageId": "forgotten-kingdom",
+    "locationId": "mount-umbra",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Legendary ancient master smith credited with pouring fallen star-iron into the seven original Enchanted Weapons inside Mount Umbra.",
+    "biography": "Named only inside cracked runes copied from [[item:chronicles-forgotten-kingdom]], Kael allegedly forged beneath silver-veined vents deep under [[location:mount-umbra]] using bluish iron hauled from [[location:starfall-crater]]—binding elemental wind, lightning, flame, frost, venom, solar shock, and limitless length into the seven irreplaceable blades carried by [[lineage:the-royal-knights]]. When the seven furnaces cooled dark ([[event:naming-seven-forges]]), Kael vanished without leaving a single apprentice scroll.",
+    "quote": "",
+    "traits": [
+      "Mythic",
+      "Master Smith",
+      "Lost Art"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "artificer-nyx-of-umbra",
+    "name": "Artificer Nyx of the Silver Vein",
+    "title": "Architect of Shadowcliff's Veils",
+    "role": "Ancient Artificer (Legend)",
+    "vitalStatus": "unknown",
+    "lifespan": "Ancient Past (Old Way)",
+    "eraLabel": "Forgotten Kingdom",
+    "lineageId": "the-obsidian-sentinels",
+    "locationId": "shadowcliff-castle",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Enigmatic ancient engineer credited with forging the motionless Obsidian Sentinels lining Shadowcliff Castle's Shroud.",
+    "biography": "Remembered silently across cold onyx-eyed raven reliefs carved inside [[location:shadowcliff-castle]], Nyx allegedly cast volcanic glass plate and bound unblinking vigil oaths into [[lineage:the-obsidian-sentinels]]—sealing the Fortress of Veils before even mortal kings learned to count years.",
+    "quote": "",
+    "traits": [
+      "Enigmatic",
+      "Builder",
+      "Ancient"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "architect-velen-of-veils",
+    "name": "Lord-Mason Velen",
+    "title": "Founder of House Velen & the Weir",
+    "role": "Ancient Mason-Lord (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Ancient Past (Old Way)",
+    "eraLabel": "House Velen",
+    "lineageId": "house-velen",
+    "locationId": "whispering-weir",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Extinct First Arm builder whose mortarless crescent dam anchored the silent ward of the Elder Wood.",
+    "biography": "Directing silent quarry teams across what now sleeps beneath mossy timber at [[location:whispering-weir]] and [[location:mist-pine-ford]], Velen shaped seamless white blocks too tight for knife blades—raising the enduring hush that keeps [[lineage:the-souled]] outside the [[location:elder-wood]] millennia after his own house vanished.",
+    "quote": "",
+    "traits": [
+      "Visionary",
+      "Ancient",
+      "Mason"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "lord-saelor-of-sunlight",
+    "name": "Lord Saelor of the Sunlit Valley",
+    "title": "Pre-Truce Souled Peer",
+    "role": "Ancient Souled Lord (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Ancient Past (Old Way)",
+    "eraLabel": "Before the Truce",
+    "lineageId": "the-pale-court",
+    "locationId": "sunken-sanctum-of-kan",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Beloved ancient poet-lord who stood beside Dandan and Kan before the Truce—dissolved forever refusing to abandon human form.",
+    "biography": "Mourned softly inside cellar verses preserved by [[person:orenth-pale-scribe]] and [[lineage:the-pale-court]], Saelor once held golden harvest festivals alongside mortal neighbors before [[event:the-truce-event|The Truce]]. Branded monster overnight, he rode calmly unarmed against pursuing lances—choosing death in sunlight over degrading into beasts.",
+    "quote": "Better one honest ash heap than ten centuries crawling in mud.",
+    "traits": [
+      "Noble",
+      "Tragic",
+      "Poet"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "lady-alyssa-the-unbroken",
+    "name": "Lady Alyssa the Unbroken",
+    "title": "Pre-Truce Warrior-Lady",
+    "role": "Ancient Souled Champion (Unknown)",
+    "vitalStatus": "unknown",
+    "lifespan": "Ancient Past (Truce Era)",
+    "eraLabel": "Before the Truce",
+    "lineageId": "court-of-the-iron-warden",
+    "locationId": "graveyard-of-banners",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Formidable Souled swordswoman who fought beside the Iron Warden during the Great Hunting before vanishing beyond the ridges.",
+    "biography": "Clad in etched antique bronze echoing [[item:iron-wardens-armor]], Alyssa held the retreating flank beside [[person:malakor-ash-crowned]] until blizzard gusts scattered [[event:great-hunting-banners]]. Rumors whispered inside [[lineage:court-of-the-iron-warden]] claim she escaped alive far beyond [[location:celestial-falls]].",
+    "quote": "",
+    "traits": [
+      "Fierce",
+      "Honorable",
+      "Vanished"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "archon-drakus-the-bound",
+    "name": "Archon Drakus",
+    "title": "Elder Diplomat of the Old Rules",
+    "role": "Ancient Souled Judge (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Ancient Past (Old Way)",
+    "eraLabel": "Before the Truce",
+    "lineageId": "the-souled",
+    "locationId": "citadel-of-shah",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Silver-bearded Souled elder who vainly tried mediating between Kan's restraint and Shah's fiery defiance.",
+    "biography": "Standing calmly between drawn spears inside [[location:citadel-of-shah]] during [[event:shahs-sundering]], Drakus drafted three compromise drafts seeking to appease anxious mortal kings—cut down in the very first flare of ash that cracked the amphitheater glass.",
+    "quote": "",
+    "traits": [
+      "Peacemaker",
+      "Wise",
+      "Tragic"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "first-commander-garrick",
+    "name": "First Commander Garrick Stone-Wall",
+    "title": "Founder of the Royal Guard",
+    "role": "Guard Founder (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Centuries ago",
+    "eraLabel": "The Truce",
+    "lineageId": "the-royal-guard",
+    "locationId": "crownwatch-gate",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Stern veteran soldier appointed by King Aldrin I to forge the earliest disciplined ranks of the Royal Guard.",
+    "biography": "Taking raw Heartland shield-men shivering at wings overhead, Garrick drilled silent stair-watch etiquette and forged the original iron oaths still honored daily by [[person:commander-aldric-vance]] beneath [[location:crownwatch-gate]].",
+    "quote": "",
+    "traits": [
+      "Iron-Spined",
+      "Founder",
+      "Unflinching"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "first-abbess-solene",
+    "name": "First Abbess Solene",
+    "title": "Builder of the Brass Sundial",
+    "role": "Abbess Founder (Deceased)",
+    "vitalStatus": "deceased",
+    "lifespan": "Centuries ago",
+    "eraLabel": "The Truce",
+    "lineageId": "order-of-the-sun-dial",
+    "locationId": "sunspire-abbey",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Astronomer-matriarch who raised the colossal tilted brass sundial crowning Sunspire Abbey.",
+    "biography": "Working beside [[person:queen-isolde-solvane]] during [[event:founding-library-and-sundial]], Solene calibrated the four Spiral seasons—*Thaw, Highsun, Amberfall, Longfrost*—and secretly hid the earliest torn leaves of [[item:codex-of-kan-and-shah]] underneath the stone altar.",
+    "quote": "",
+    "traits": [
+      "Brilliant",
+      "Devout",
+      "Preserver"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "cinder-moth-krix",
+    "name": "Krix the Cinder-Moth",
+    "title": "Ash-Carrier of Brimstone Basin",
+    "role": "Winged Minor Demon",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "Cinder Choir",
+    "lineageId": "the-ash-smiths",
+    "locationId": "brimstone-basin",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Man-sized scorched moth-demon dropping yellow ember-dust down onto watchfires across the outer Third Arm.",
+    "biography": "Drifting sluggishly off boiling yellow vents inside [[location:brimstone-basin]], Krix shakes dry spark-powder over wet pine roofs and unguarded hay stacks—serving [[lineage:the-ash-smiths]] as spiteful saboteur ahead of Cinder Choir advances.",
+    "quote": "",
+    "traits": [
+      "Spiteful",
+      "Fiery",
+      "Erratic"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "whisper-jackal",
+    "name": "The Whisper-Jackal",
+    "title": "Mimic-Hound of the Cracked Causeway",
+    "role": "Beast-Form Trickster",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "The Souled",
+    "lineageId": "the-howling-pack",
+    "locationId": "cracked-causeway",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Scrawny pale jackal haunting outer Heartland ditches—imitating crying lost children to lure night riders clear of coach lamps.",
+    "biography": "Occasionally slipping boldly inward past [[location:mossbridge]] along dry gully shadows, the Whisper-Jackal never fights drawn steel directly—preferring to mimic weeping voices inside dry weeds until careless guards stumble into dark rocks.",
+    "quote": "",
+    "traits": [
+      "Sly",
+      "Cowardly",
+      "Mimic"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "salt-wraith-nira",
+    "name": "Nira of the Brine Pan",
+    "title": "White Mist Stalker of Saltmere",
+    "role": "Mist Demon",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "The Souled",
+    "lineageId": "the-souled",
+    "locationId": "saltmere",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Crusty salt-white apparition haunting foggy evaporation flats after dusk—searching endlessly for lost mortal moisture.",
+    "biography": "Emerging silent whenever heavy evening gray fog smothers [[location:saltmere]]'s timber flats, Nira leaves jagged glistening hand-prints across latched barn shutters—forcing [[person:salt-master-bren]]'s workers to double salt-bars indoors well before twilight.",
+    "quote": "",
+    "traits": [
+      "Melancholy",
+      "Desiccating",
+      "Creeping"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-bell-mimic",
+    "name": "The Bell-Mimic",
+    "title": "Echo-Spirit of the Belfries",
+    "role": "Illusion Demon",
+    "vitalStatus": "immortal",
+    "lifespan": "Unknown",
+    "eraLabel": "The Velvet Web",
+    "lineageId": "the-velvet-web",
+    "locationId": "ashenburg",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Rare acoustic trickster rumored to throw false bronze curfew chimes across foggy valleys to misdirect night watches.",
+    "biography": "Whispered of nervously by [[lineage:the-bell-wardens]] above [[location:ashenburg]] and ridge-men atop [[location:bellwether-keep]], the Bell-Mimic never touches bronze clappers—bending sound waves through mist so sleepy guards unlock gates half an hour early.",
+    "quote": "",
+    "traits": [
+      "Acoustic",
+      "Subtle",
+      "Trickster"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "frost-stalker-bor",
+    "name": "Bor the Frost-Stalker",
+    "title": "White Bear-Wraith of Dead-Spruce Hollow",
+    "role": "Beast-Form Demon",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "The Souled",
+    "lineageId": "the-howling-pack",
+    "locationId": "dead-spruce-hollow",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Gaunt sleet-pelted polar brute padding silently among bleached trees outside Lodgetown.",
+    "biography": "A distant degraded cousin to bear-form [[person:curran]], Bor tracks frostbitten firewood cutters straying deep into [[location:dead-spruce-hollow]]—vanishing straight into blowing snow squalls whenever [[person:hunter-draven]] fires pitch arrows uphill.",
+    "quote": "",
+    "traits": [
+      "Hungry",
+      "Bestial",
+      "Silent"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ink-leech-voss",
+    "name": "Scribe-Leech",
+    "title": "Parchment Parasite of Crowspire",
+    "role": "Subterranean Demon",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "The Pale Court",
+    "lineageId": "the-pale-court",
+    "locationId": "crowspire-ruins",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Strange pale grub-bodied spirit creeping over stolen books beneath Crowspire—whispering missing ink lines aloud for Orenth.",
+    "biography": "Curiously harmless to drawn blades yet prized fiercely by [[person:orenth-pale-scribe]], this tiny ink-stained spirit absorbs faded candle-soot words off ruined parchment and recites them softly back before [[lineage:the-pale-court]] copyists.",
+    "quote": "",
+    "traits": [
+      "Peculiar",
+      "Harmless",
+      "Archival"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "ash-crow-matron",
+    "name": "The Ash-Crow Matron",
+    "title": "Flock-Leader of Crow-Gallows Moor",
+    "role": "Swarm Controller",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "The Velvet Web",
+    "lineageId": "the-velvet-web",
+    "locationId": "crow-gallows",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "One-eyed bloated gray crow commanding hundreds of unblinking silent birds watching riders cross below Crowspire.",
+    "biography": "Perching motionless atop the tallest snapped pine across [[location:crow-gallows]], this ancient sentinel relays flock sweeps cleanly to [[person:corvax-the-ledger]]—turning ordinary winter birds into a living canopy of spies.",
+    "quote": "",
+    "traits": [
+      "Watchful",
+      "Ancient",
+      "Cunning"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "shadow-draper",
+    "name": "The Shadow-Draper",
+    "title": "Cloak-Eater of the Sulfur Steps",
+    "role": "Shadow Demon",
+    "vitalStatus": "immortal",
+    "lifespan": "Centuries-old",
+    "eraLabel": "The Velvet Web",
+    "lineageId": "the-velvet-web",
+    "locationId": "sulfur-steps",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Paper-thin oily shade gliding flat across yellow sulfur ledges—ambushing mortal climbers slipping past Crowspire.",
+    "biography": "Peeling effortlessly off steaming stone stairs inside [[location:sulfur-steps]], this suffocating sheet wraps boots and lanterns alike—falling back swiftly only when steel strikes dry hot sparks straight through its fold.",
+    "quote": "",
+    "traits": [
+      "Stealthy",
+      "Suffocating",
+      "Cold"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "bell-master-rolf",
+    "name": "Master Rolf Copper-Ear",
+    "title": "Grand Bell-Warden of Ashenburg",
+    "role": "Guildmaster Bell-Warden",
+    "vitalStatus": "living",
+    "lifespan": "Late fifties",
+    "eraLabel": "Ashenburg",
+    "lineageId": "the-bell-wardens",
+    "locationId": "ashenburg",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Half-deaf veteran tower-keeper who pulls the exact twelve chime codes atop Ashenburg's white-and-gold bell tower.",
+    "biography": "Climbing eighty steep spiral oak stairs twice daily despite stinging knees, Rolf remembers hearing [[event:bull-knight-bell]] as a stunned boy—polishing the dent chipped into [[item:bell-of-ashenburg]] tenderly while listening nervously for echoes mocking [[person:the-bell-mimic]].",
+    "quote": "Listen close to the third swing. Real bronze never stutters.",
+    "traits": [
+      "Stalwart",
+      "Half-Deaf",
+      "Watchful"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "vintner-marco-ashgar",
+    "name": "Marco of the Terraces",
+    "title": "Head Vintner of Ashgar Vineyards",
+    "role": "Vintner Steward",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "Heartland",
+    "lineageId": "house-ashgar",
+    "locationId": "ashgar-vineyards",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Sun-burned steward guarding drought-shrunk white wine cellars overlooking Ashenburg.",
+    "biography": "Tending knotted hardy grape stocks down chalky slopes of [[location:ashgar-vineyards]], Marco hides six prized oak barrels inside cool vaults strictly against [[person:count-ashgar]]'s tourney banquets while glaring sourly at [[person:factor-voss-ledger]]'s rising taxes.",
+    "quote": "",
+    "traits": [
+      "Proud",
+      "Frugal",
+      "Grumpy"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "quarry-healer-ruth",
+    "name": "Ruth Dust-Lung",
+    "title": "Brotherhood Salve-Keeper",
+    "role": "Quarry Healer",
+    "vitalStatus": "living",
+    "lifespan": "Late forties",
+    "eraLabel": "Whitequarry",
+    "lineageId": "the-quarry-brotherhood",
+    "locationId": "whitequarry",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Tough motherly herbalist treating chalk-cough and crushed ribs across Whitequarry's pale limestone benches.",
+    "biography": "Brewing soothing pine-steam kettles beside [[person:foreman-brigg]]'s shack, Ruth nursed both amnesia-struck miners dragged out of [[event:whitequarry-black-shaft]]—never forgetting the eerie cold breath clinging to their blank pale wrists.",
+    "quote": "",
+    "traits": [
+      "Blunt",
+      "Compassionate",
+      "Fearless"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lord-garran-marlowe",
+    "name": "Lord Garran Marlowe",
+    "title": "Master of Amberwell Corrals",
+    "role": "Minor Lord / Breeder",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "House Marlowe",
+    "lineageId": "house-marlowe",
+    "locationId": "amberwell",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Weathered horse-lord stewarding Amberwell's autumn horse fair and guarding the deep cisterns beside Ida.",
+    "biography": "Reading colt fetlocks faster than scholars read parchment, Garran fights bitterly through [[event:onset-heartland-drought]] to feed [[lineage:house-marlowe]]'s remaining blooded mares while posting reward riders hunting [[person:red-kaleb]]'s thieves around [[location:copper-cisterns]].",
+    "quote": "",
+    "traits": [
+      "Sharp",
+      "Fair",
+      "Weary"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "miller-betty-silverbrook",
+    "name": "Betty Stone-Wheel",
+    "title": "Head Miller of Silverbrook",
+    "role": "Royal Miller",
+    "vitalStatus": "living",
+    "lifespan": "Late forties",
+    "eraLabel": "Silverbrook Mill",
+    "lineageId": "the-crown",
+    "locationId": "silverbrook-mill",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Flour-streaked no-nonsense miller overseeing the three brisk spring-fed royal flour mills outside Crownwatch.",
+    "biography": "Keeping spotless sacks lined straight inside [[location:silverbrook-mill]] while feeding hungry guardsmen inside **The Dusty Hopper**, Betty quietly slips stale crusts down toward starving farmers trudging north from [[location:grainford]].",
+    "quote": "",
+    "traits": [
+      "Practical",
+      "Generous",
+      "Firm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "hermit-brother-tomas",
+    "name": "Brother Tomas of the Briars",
+    "title": "Keeper of Thornwall Shrine",
+    "role": "Wayside Hermit",
+    "vitalStatus": "living",
+    "lifespan": "Sixties",
+    "eraLabel": "First Arm",
+    "lineageId": "order-of-the-sun-dial",
+    "locationId": "thornwall-shrine",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Gentle old Sun-Dial monk keeping incense warm beneath the mossy hawthorn stones above the King's Road.",
+    "biography": " Sweeping autumn needles clear of seven standing stones at [[location:thornwall-shrine]], Tomas blesses nervous northbound carters with quiet whispers to the **plural Gods**—noting calmly that wild hares sleep undisturbed right beside ancient weathered runes.",
+    "quote": "",
+    "traits": [
+      "Gentle",
+      "Patient",
+      "Peaceful"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "charcoal-boss-hale",
+    "name": "Old Hale Ash-Beard",
+    "title": "Kiln-Boss of Charcoal Hollow",
+    "role": "Charcoal Burner",
+    "vitalStatus": "living",
+    "lifespan": "Late fifties",
+    "eraLabel": "Charcoal Hollow",
+    "lineageId": "the-timberwrights-guild",
+    "locationId": "charcoal-hollow",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Soot-blackened kiln tender burning hardwood smokelessly for Silvervein Hold and Oakhaven.",
+    "biography": "Measuring damp clay mound heat strictly by bare knuckle-hover across [[location:charcoal-hollow]], Hale enforces strict dusk stilt-hut lockups—knowing pine smoke hides strange shapes slipping along the [[location:pinehollow-camp]] treeline.",
+    "quote": "",
+    "traits": [
+      "Gruff",
+      "Experienced",
+      "Careful"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "barge-captain-jules",
+    "name": "Captain Jules Oar-Hand",
+    "title": "Elder of the Barge-Masters",
+    "role": "Boatman Captain",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "Greywater Landing",
+    "lineageId": "the-barge-masters",
+    "locationId": "greywater-landing",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Gruff flat-barge skipper poling smoked fish and oak rafts clear of Raven-Roost Crag's cold shadow.",
+    "biography": "Teaching nervous apprentices beside [[person:old-boatman-fenn]] never to moor beneath [[location:raven-roost-crag]], Jules keeps double pitch-lanterns nailed high on every barge crossing calm dark waters of [[location:mirror-lake]].",
+    "quote": "",
+    "traits": [
+      "Stoic",
+      "Protective",
+      "River-Wise"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "shepherd-colin-downs",
+    "name": "Colin Grey-Crook",
+    "title": "Lead Shepherd of Pale-Flock Downs",
+    "role": "Shepherd",
+    "vitalStatus": "living",
+    "lifespan": "Forties",
+    "eraLabel": "Second Arm",
+    "lineageId": "house-greymoor",
+    "locationId": "pale-flock-downs",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Wind-chapped ridge shepherd guarding gray mountain ewes with brass mist-horns above Mistford.",
+    "biography": "Counting fleeces briskly inside hawthorn-topped stone rings across [[location:pale-flock-downs]], Colin blows sharp twin horn-blasts warning [[location:kettleford]] whenever sleet fog swallows sightlines past thirty paces.",
+    "quote": "",
+    "traits": [
+      "Hardy",
+      "Watchful",
+      "Plain"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "dye-mistress-agatha",
+    "name": "Agatha Blue-Elbow",
+    "title": "Master Dyer of Kettleford",
+    "role": "Craftsman",
+    "vitalStatus": "living",
+    "lifespan": "Late forties",
+    "eraLabel": "Kettleford",
+    "lineageId": "house-greymoor",
+    "locationId": "kettleford",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Sharp-tongued master dyer running steaming copper indigo cauldrons supplying Wooltown's famed oiled cloaks.",
+    "biography": "Arms permanently stained slate-blue clear past her wrists, Agatha bosses boiling vats at **The Blue Thumb**'s doorstep inside [[location:kettleford]]—hammering iron mesh fiercely across her cellar ditches every autumn against sewer pests.",
+    "quote": "",
+    "traits": [
+      "Energetic",
+      "Tough",
+      "Sharp"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "bridge-warden-hugo",
+    "name": "Hugo Rivet-Arm",
+    "title": "Captain of Soot Bridges",
+    "role": "Bridge Captain",
+    "vitalStatus": "living",
+    "lifespan": "Mid-forties",
+    "eraLabel": "Soot Bridges",
+    "lineageId": "house-bracken",
+    "locationId": "soot-bridges",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Iron-plated watch captain guarding the twin blackened truss spans entering Ironhearth.",
+    "biography": "Scraping oily soot stains suspiciously off riveted walkways every freezing dawn, Hugo checks grease cauldrons and crossbows under [[person:baron-rikard-bracken]]'s blunt order—staying sharply alert against [[person:hearth-eater|ember-drinking shades]].",
+    "quote": "",
+    "traits": [
+      "Alert",
+      "Gritty",
+      "Loyal"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "tanner-boss-moll",
+    "name": "Moll Hide-Grip",
+    "title": "Overseer of Tanners' Crossing",
+    "role": "Master Tanner",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "Second Arm",
+    "lineageId": "house-bracken",
+    "locationId": "tanners-crossing",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Tough-nosed tanner stitching massive ox-hide bellows feeding Ironhearth's blast furnaces.",
+    "biography": "Unbothered by choking lime-vat odors across [[location:tanners-crossing]], Moll bargains fierce prices with [[location:iron-quarry-camp]] muleteers and keeps heavy oiled blacksmith aprons stocked year-round.",
+    "quote": "",
+    "traits": [
+      "Fearless",
+      "Practical",
+      "Blunt"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "night-lantern-rookie-luke",
+    "name": "Luke Ash-Boot",
+    "title": "Scout Recruit of the Night-Lanterns",
+    "role": "Junior Demon Hunter",
+    "vitalStatus": "living",
+    "lifespan": "21 years old",
+    "eraLabel": "Second Arm Hunter",
+    "lineageId": "the-night-lanterns",
+    "locationId": "bramblekeep",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Eager farmboy turned rookie hunter learning cold-iron footwork beside Captain Varen and Mira.",
+    "biography": "Fleeing dead parched soil outside [[location:grainford]], Luke carries heavy [[item:night-lanterns-oil-flask|oil-flasks]] and sweeps chalk warning marks across [[location:bramblekeep]]'s vaulted cellar—steadying shaking hands behind [[person:mira-cold-iron]]'s halberd.",
+    "quote": "",
+    "traits": [
+      "Eager",
+      "Nervous",
+      "Steadying"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "red-road-lieutenant-bren",
+    "name": "One-Ear Bren",
+    "title": "Second-in-Command to Red Kaleb",
+    "role": "Bandit Lieutenant",
+    "vitalStatus": "living",
+    "lifespan": "Early thirties",
+    "eraLabel": "Outlaw",
+    "lineageId": "the-red-road-outlaws",
+    "locationId": "cracked-causeway",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Bitter scout who survived the Westford ambush—and grows increasingly uneasy hiding from House Westford's gold bounty.",
+    "biography": "Missing half an ear clipped years ago in road brawls, Bren watches [[person:red-kaleb]] grow ever jumpier inside gullies flanking [[location:cracked-causeway]]—quietly weighing whether selling Kaleb's camp buys clean pardon silver from [[person:aldous-westford]].",
+    "quote": "",
+    "traits": [
+      "Sly",
+      "Restless",
+      "Opportunist"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "whisper-broker-talia",
+    "name": "Gossamer Tess",
+    "title": "Rumor-Factor of the Whisper-Brokers",
+    "role": "Information Broker",
+    "vitalStatus": "living",
+    "lifespan": "Late thirties",
+    "eraLabel": "Blackbriar Market",
+    "lineageId": "the-whisper-brokers",
+    "locationId": "blackbriar-market",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Sly feather-cloaked message runner linking neutral road rumors between Blackbriar and Hollow River.",
+    "biography": "Trading crisp wax slips under [[person:broker-sable]]'s watchful eye for two coppers a line, Tess refuses strictly to sell loyal names to [[person:the-serpent-knight]] or [[person:zyx]]—staying alive purely through honest neutrality.",
+    "quote": "I sell bad bridges and late snows. Angels and devils can pay somebody else.",
+    "traits": [
+      "Quick",
+      "Witty",
+      "Neutral"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "rimewatch-sergeant-dorn",
+    "name": "Sergeant Dorn Ice-Beard",
+    "title": "Tower Captain of Rimewatch Beacon",
+    "role": "Beacon Sergeant",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "Third Arm",
+    "lineageId": "the-ashen-watch",
+    "locationId": "rimewatch-beacon",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Frost-crusted veteran holding three blazing pitch cages high above Lodgetown through nine months of sleet.",
+    "biography": "Peering endlessly down through sleet toward [[location:dead-spruce-hollow]] and [[location:crowspire-ruins]], Dorn relies completely on [[person:hunter-draven]]'s supply mules and dry tinder stored tight behind thick iron shutters.",
+    "quote": "",
+    "traits": [
+      "Tough",
+      "Silent",
+      "Unbreakable"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "bleak-cairn-spotter-nina",
+    "name": "Nina Hawk-Eye",
+    "title": "Horn-Spotter at Bleak Cairn",
+    "role": "Ashen Watch Lookout",
+    "vitalStatus": "living",
+    "lifespan": "Mid-twenties",
+    "eraLabel": "Third Arm",
+    "lineageId": "house-kestrel",
+    "locationId": "bleak-cairn",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Keen-sighted young spotter of House Kestrel counting crimson eyes blinking across the distant horizon above Harrowgate.",
+    "biography": "Huddled beside a glowing coal tin twelve hours a watch beneath [[person:captain-helena-kestrel]], Nina first alerted [[location:harrowgate]] to drifting yellow smoke thickening unusually above [[location:brimstone-basin]].",
+    "quote": "",
+    "traits": [
+      "Sharp-Eyed",
+      "Calm",
+      "Dutiful"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "glass-scavenger-kora",
+    "name": "Kora Dune-Mask",
+    "title": "Leader of the Glass Scavengers",
+    "role": "Desert Scavenger",
+    "vitalStatus": "living",
+    "lifespan": "Late thirties",
+    "eraLabel": "Salt-Glass Flats",
+    "lineageId": "the-glass-scavengers",
+    "locationId": "salt-glass-flats",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Sun-squinting mask-wrapped scavenger captain harvesting translucent blades east of Salt-Tooth Crossing.",
+    "biography": "Crossing blinding white alkali crust strictly before noon heat burns boot leather, Kora trades chipped amber shards back toward [[person:caravan-captain-darik]] while nervously noting fresh shimmering tracks leading out past [[location:ochre-spire]].",
+    "quote": "",
+    "traits": [
+      "Wary",
+      "Hardy",
+      "Resourceful"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "khor-harbor-captain-voss",
+    "name": "Captain Rashid Iron-Chain",
+    "title": "Harbor Master of Khor's Copper Beacon",
+    "role": "Port Officer",
+    "vitalStatus": "living",
+    "lifespan": "Early fifties",
+    "eraLabel": "Chainmarket of Khor",
+    "lineageId": "the-chain-lords-of-khor",
+    "locationId": "khor-outer-lighthouse",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Merciless harbor commander raising heavy chain booms nightly beneath the glaring beacon of Khor.",
+    "biography": "Serving [[person:magister-khor-voss]] loyally inside [[location:khor-outer-lighthouse]], Rashid checks galley passenger manifests rigorously—watching nervously for any pale armored rider stepping ashore beyond [[location:dreadthorn]].",
+    "quote": "",
+    "traits": [
+      "Severe",
+      "Suspicious",
+      "Cruel"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "khor-gladiator-nyra",
+    "name": "Nyra Sand-Step",
+    "title": "Pit Fighter & Runaway Guide",
+    "role": "Sand-Ring Gladiator",
+    "vitalStatus": "living",
+    "lifespan": "Mid-twenties",
+    "eraLabel": "Chainmarket of Khor",
+    "lineageId": "the-khor-gladiators",
+    "locationId": "chainmarket-of-khor",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Agile dual-glass fighter beside Zarek who secretly smuggles thorn-gap sketches to frightened young captives.",
+    "biography": "Carrying jagged forearms scarred across thirty brutal sand bouts, Nyra hides folded linen notes gifted by [[person:smuggler-pippa-salt]] inside her boot wrap—determined no terrified child suffers what [[person:annie]] once endured.",
+    "quote": "",
+    "traits": [
+      "Defiant",
+      "Agile",
+      "Compassionate"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "crown-archivist-theron",
+    "name": "Senior Archivist Theron",
+    "title": "Keeper of Restricted Stacks",
+    "role": "Crown Archivist",
+    "vitalStatus": "living",
+    "lifespan": "Late fifties",
+    "eraLabel": "The Eye",
+    "lineageId": "the-crown-archivists",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Stern gray-robed Royal Library official guarding iron-grilled shelves behind Master Corwin.",
+    "biography": "Quietly sweeping royal coronation logs out of curious junior reach, Theron notices young [[person:princess-aurelia-solvane]] lingering far too late along the eastern cedar aisles—torn nervously between lifelong duty and growing dread.",
+    "quote": "",
+    "traits": [
+      "Severe",
+      "Discreet",
+      "Conflicted"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "vault-seeker-matthias",
+    "name": "Matthias the Bookbinder",
+    "title": "Cipher-Copyist of the Vault-Seekers",
+    "role": "Secret Scholar",
+    "vitalStatus": "living",
+    "lifespan": "Early forties",
+    "eraLabel": "The Eye",
+    "lineageId": "the-vault-seekers",
+    "locationId": "the-eye",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Quiet glue-stained craftsman stitching forbidden micro-scripts secretly inside ordinary coat linings beside Lady Mirabel.",
+    "biography": "Operating a cluttered tidy loft off Spindle Market, Matthias works peacefully beneath [[person:lady-mirabel-solvane]]'s direction—copying torn pages of [[item:codex-of-kan-and-shah]] and [[item:forgotten-hex-key]] sketches safe from royal eyes.",
+    "quote": "",
+    "traits": [
+      "Steady",
+      "Clever",
+      "Courageous"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "steppe-out-rider-bataar",
+    "name": "Bataar Wind-Mane",
+    "title": "Rift-Watcher of the Steppe",
+    "role": "Steppe Outrider",
+    "vitalStatus": "living",
+    "lifespan": "Late twenties",
+    "eraLabel": "Whispering Steppe",
+    "lineageId": "steppe-riders-of-the-pale",
+    "locationId": "nomads-well",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Swift young pony-archer scouting between Nomad's Well and the misty lip of the Abyssal Rift.",
+    "biography": "Riding tethered along sheer black cliff-edges beside [[person:khan-tark]]'s elders, Bataar brings back anxious sketches of warm metallic gusts echoing faint distant hammering up out of [[location:abyssal-rift]].",
+    "quote": "",
+    "traits": [
+      "Swift",
+      "Bold",
+      "Observant"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "leech-apprentice-clara",
+    "name": "Young Clara of Saltmere",
+    "title": "Apprentice Leech-Warden",
+    "role": "Apothecary Apprentice",
+    "vitalStatus": "living",
+    "lifespan": "18 years old",
+    "eraLabel": "Saltmere",
+    "lineageId": "the-leech-wardens",
+    "locationId": "saltmere",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Cheerful muddy-booted apprentice packing clean leech jars beneath Hester's wry supervision.",
+    "biography": "Braving cold knee-deep reed pools before dawn, Clara delivers corked [[item:red-flecked-leech-jar|glass jars]] safely north to [[lineage:the-lantern-guild]] clinics while laughing loudly at pale Heartland merchants who scream at worms.",
+    "quote": "",
+    "traits": [
+      "Cheerful",
+      "Fearless",
+      "Hardworking"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "iron-smith-petra",
+    "name": "Petra Red-Spark",
+    "title": "Quench-Master of Iron-Quarry Camp",
+    "role": "Quarry Smith",
+    "vitalStatus": "living",
+    "lifespan": "Early forties",
+    "eraLabel": "Iron-Quarry Camp",
+    "lineageId": "the-ironwright-conclave",
+    "locationId": "iron-quarry-camp",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Sharp-eyed smith mending ore sledges and crossbow hinges high above Ironhearth.",
+    "biography": "Pounding split ochre hematite picks straight again before morning shifts begin at [[location:iron-quarry-camp]], Petra swears she once pulled a smooth gleaming blue-black ore chunk too hard to crack even under [[person:talia-bracken]]'s heavy sledge.",
+    "quote": "",
+    "traits": [
+      "Skilled",
+      "Tough",
+      "Curious"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "tourney-herald-martin",
+    "name": "Martin Loud-Lungs",
+    "title": "Chief Announcer of the Tourney Brotherhood",
+    "role": "Tourney Herald",
+    "vitalStatus": "living",
+    "lifespan": "Late forties",
+    "eraLabel": "Ashenburg",
+    "lineageId": "the-tourney-brotherhood",
+    "locationId": "ashenburg",
+    "parents": [],
+    "spouse": [],
+    "children": [],
+    "summary": "Booming-voiced herald who shouted out every rival's name across the sandy grounds of the 29th Ashenburg melee.",
+    "biography": "Wearing checkered yellow-and-blue wool fluttering brightly above the sands, Martin announced *\"Caan Salvas of the Third Arm, champion of Lodgetown!\"* with booming flair—dropping his wooden megaphone cleanly onto his boots the instant red lightning cracked [[person:sir-ecco]]'s shield.",
+    "quote": "",
+    "traits": [
+      "Boisterous",
+      "Dramatic",
+      "Easily Shocked"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
   }
 ]

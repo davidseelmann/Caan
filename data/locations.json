@@ -14,7 +14,7 @@
     "population": "Largest city in the realm (~85,000)",
     "climate": "Temperate inner capital; mild winters, crisp golden autumns",
     "summary": "The central capital of the Spiral—seat of the King, the Royal Council, the Royal Library, Edric Ironhand's Royal Forge, and lower terraces lined with beggars.",
-    "description": "Sitting at the exact heart of [[lore:geography-of-the-spiral|The Spiral]], the Eye is the realm's largest city and the seat of [[lineage:the-crown]]. Built in concentric terraced rings climbing a gentle volcanic plateau, its architecture grows whiter, quieter, and more gilded with every staircase upward. At the summit stands the **High Spire** and the **Council Ring**, an open-air colonnade of pale marble ringed by seven bronze braziers where [[person:the-king]] summons all seven [[lineage:the-royal-knights]] to sit in judgment.\n\nBeneath the upper citadel lies the **Scholar's Tier**, home to the sprawling **Royal Library**—a vaulted labyrinth of cedar stacks, chained manuscripts, and ink-stained galleries where [[person:aris]] worked as a bookworm before [[person:sir-glenn]] recruited him. Adjacent stands the **Master's Court**, housing the thunderous **Royal Forge** of [[person:edric-ironhand]], where sixteen-year-old [[person:caan-salvas]] spent [[item:westford-treasure-bag]] to commission [[item:revenge]].\n\nTrade arrives along the spiral throat through [[location:crownwatch-gate]], funneling wagons of [[location:grainford]] wheat, [[location:ironhearth]] pig iron, [[location:oakhaven]] casks, and [[location:wooltown]] fleeces into the bustling **Spindle Market**. Wealthy merchant houses such as [[lineage:house-westford]] maintain stone townhouses along the middle rings, where oil lamps burn past midnight and town watchmen walk in pairs.\n\nFar beneath those gilded terraces sink the **Beggar Terraces**—cramped switchback alleys of damp slate and chalky plaster lined with displaced farmers from the Heartland drought, veteran sellswords missing limbs, and desperate laborers. Waste channels here drain into deep covered cisterns rumored to connect to old [[lineage:forgotten-kingdom]] tunnels sealed since before [[event:the-truce-event|The Truce]].\n\nTravel overland from [[location:lakeshore]] to the Eye takes roughly a week of steady carriage riding along the King's Road, yet [[person:the-dragon-knight]] crosses the distance on wings of fire in nearly a single day. To commoners, the Eye is the luminous heart that keeps the foulness of the outer Arms at bay; to the exiled [[lineage:the-souled]], it is a gilded cage ruled by a hypocrite king.\n\nFor a district-by-district guide from the marble Council Ring down to the Beggar Terraces, see [[lore:anatomy-of-the-eye]]. For author adventure seeds spanning the capital and beyond, consult [[lore:campaign-and-story-hooks]].",
+    "description": "Sitting at the exact heart of [[lore:geography-of-the-spiral|The Spiral]], the Eye is the realm's largest city and the seat of [[lineage:the-crown]]. Built in concentric terraced rings climbing a gentle volcanic plateau, its architecture grows whiter, quieter, and more gilded with every staircase upward. At the summit stands the **High Spire** and the **Council Ring**, an open-air colonnade of pale marble ringed by seven bronze braziers where [[person:the-king]] summons all seven [[lineage:the-royal-knights]] to sit in judgment.\n\nBeneath the upper citadel lies the **Scholar's Tier**, home to the sprawling **Royal Library**—a vaulted labyrinth of cedar stacks, chained manuscripts, and ink-stained galleries where [[person:aris]] worked as a bookworm before [[person:sir-glenn]] recruited him. Adjacent stands the **Master's Court**, housing the thunderous **Royal Forge** of [[person:edric-ironhand]], where sixteen-year-old [[person:caan-salvas]] spent [[item:westford-treasure-bag]] to commission [[item:revenge]].\n\nTrade arrives along the spiral throat through [[location:crownwatch-gate]], funneling wagons of [[location:grainford]] wheat, [[location:ironhearth]] pig iron, [[location:oakhaven]] casks, and [[location:wooltown]] fleeces into the bustling **Spindle Market**. Wealthy merchant houses such as [[lineage:house-westford]] maintain stone townhouses along the middle rings, where oil lamps burn past midnight and town watchmen walk in pairs.\n\nFar beneath those gilded terraces sink the **Beggar Terraces**—cramped switchback alleys of damp slate and chalky plaster lined with displaced farmers from the Heartland drought, veteran sellswords missing limbs, and desperate laborers. Waste channels here drain into deep covered cisterns rumored to connect to old [[lineage:forgotten-kingdom]] tunnels sealed since before [[event:the-truce-event|The Truce]].\n\nTravel overland from [[location:lakeshore]] to the Eye takes roughly a week of steady carriage riding along the King's Road, yet [[person:the-dragon-knight]] crosses the distance on wings of fire in nearly a single day. To commoners, the Eye is the luminous heart that keeps the foulness of the outer Arms at bay; to the exiled [[lineage:the-souled]], it is a gilded cage ruled by a hypocrite king.\n\nFor a district-by-district guide from the marble Council Ring down to the Beggar Terraces, see [[lore:anatomy-of-the-eye]]. For author adventure seeds spanning the capital and beyond, consult [[lore:campaign-and-story-hooks]].\n\nDay-to-day governance pulses beneath gilded balconies via clerks carrying [[item:seven-brazier-council-seal]], senior [[lineage:the-crown-archivists]] guarding cedar shelves beside [[person:master-archivist-corwin]], and apothecaries doling out [[item:beggar-terrace-brass-token]] relief bowls beneath the marble retaining walls.",
     "tags": [
       "capital",
       "royal-seat",
@@ -146,7 +146,7 @@
     "population": "Second largest city in the realm (~42,000)",
     "climate": "Sunny, dry Heartland drought; warm dusty afternoons",
     "summary": "Second-largest city in the realm, ringed by pale glowing white stone walls and ruled for thirty years by Count Ashgar.",
-    "description": "Rising in the [[lore:geography-of-the-spiral|Heartland]] behind high rounded walls of pale white stone cut from [[location:whitequarry]] that catch sunlight with an almost sacred glow, Ashenburg is the **second-largest city in the entire Spiral**, dwarfed only by [[location:the-eye]]. Crowning its skyline stands a towering **white-and-gold bell tower**—the official insignia worn on its city guards' dark leather vests. [[person:aris]] notes in the archives that the city may once have been the ancient capital of the [[lineage:forgotten-kingdom]], built atop older sunken terraces long paved over.\n\nThe city divides into five broad wards: the **White Gate Ward** (dominated by the Gatehouse Tower manned by [[person:willy-and-barney]], horse-trading pens, and caravan stables), the **Bell Square** (bustling central market where [[person:the-bull-knight]] once rang the high bell using the [[item:pike-of-infinity]] during [[event:bull-knight-bell]]), the **Civic Terrace** (home to **City Hall**, Count Ashgar's council chamber, antechamber, **City Archives**, and pitch-black underground dungeons), the **Tanners & Copper Quarter** (warren of crooked timber eaves and cheap rooms like **The Laughing Bear**, a filthy 1-copper inn), and the **Noble Crescent** (courtyard villas flanking the eastern ramparts).\n\nOutside the northern gate sprawl the broad sandy **Tourney Grounds**, ringed by painted timber pavilions, betting booths operated by [[lineage:the-gilded-ledger]], and weapon racks erected each year for [[person:count-ashgar]]'s annual tourney—now in its 29th year. The prolonged Heartland drought has pinched grain prices, filled inns with unemployed sellswords, and frayed local tempers.\n\nAshenburg's deep brick drainage conduits run beneath the Bell Square and lower alleys, spawning decades of tavern whispers about the **Black Imp**—a small subterranean creature said to barter dark favors with ambitious clerks and greedy bailiffs. City Hall guards laugh at the tale, yet [[person:aris]] finds unsettling parallels in [[location:wooltown]]'s sewer-imp folklore.\n\nPolitically, [[lineage:house-ashgar]] governs with weary caution, relying on legalistic magistrate [[person:judge-jason]] and guard captain [[person:sir-ecco]]—until [[event:ashenburg-melee]] exposes [[item:revenge]] before thousands, shattering thirty years of Heartland quiet and drawing both [[person:sir-glenn]] and the [[person:cloaked-shapeshifter]] inside the white walls.\n\nFounded in charter during [[event:charter-of-ashenburg-walls]], shaped by [[event:sewer-imp-scandals]] and [[event:sixty-year-quiet-reign]], and tied closely into regional histories of [[event:forging-of-seven-weapons]].",
+    "description": "Rising in the [[lore:geography-of-the-spiral|Heartland]] behind high rounded walls of pale white stone cut from [[location:whitequarry]] that catch sunlight with an almost sacred glow, Ashenburg is the **second-largest city in the entire Spiral**, dwarfed only by [[location:the-eye]]. Crowning its skyline stands a towering **white-and-gold bell tower**—the official insignia worn on its city guards' dark leather vests. [[person:aris]] notes in the archives that the city may once have been the ancient capital of the [[lineage:forgotten-kingdom]], built atop older sunken terraces long paved over.\n\nThe city divides into five broad wards: the **White Gate Ward** (dominated by the Gatehouse Tower manned by [[person:willy-and-barney]], horse-trading pens, and caravan stables), the **Bell Square** (bustling central market where [[person:the-bull-knight]] once rang the high bell using the [[item:pike-of-infinity]] during [[event:bull-knight-bell]]), the **Civic Terrace** (home to **City Hall**, Count Ashgar's council chamber, antechamber, **City Archives**, and pitch-black underground dungeons), the **Tanners & Copper Quarter** (warren of crooked timber eaves and cheap rooms like **The Laughing Bear**, a filthy 1-copper inn), and the **Noble Crescent** (courtyard villas flanking the eastern ramparts).\n\nOutside the northern gate sprawl the broad sandy **Tourney Grounds**, ringed by painted timber pavilions, betting booths operated by [[lineage:the-gilded-ledger]], and weapon racks erected each year for [[person:count-ashgar]]'s annual tourney—now in its 29th year. The prolonged Heartland drought has pinched grain prices, filled inns with unemployed sellswords, and frayed local tempers.\n\nAshenburg's deep brick drainage conduits run beneath the Bell Square and lower alleys, spawning decades of tavern whispers about the **Black Imp**—a small subterranean creature said to barter dark favors with ambitious clerks and greedy bailiffs. City Hall guards laugh at the tale, yet [[person:aris]] finds unsettling parallels in [[location:wooltown]]'s sewer-imp folklore.\n\nPolitically, [[lineage:house-ashgar]] governs with weary caution, relying on legalistic magistrate [[person:judge-jason]] and guard captain [[person:sir-ecco]]—until [[event:ashenburg-melee]] exposes [[item:revenge]] before thousands, shattering thirty years of Heartland quiet and drawing both [[person:sir-glenn]] and the [[person:cloaked-shapeshifter]] inside the white walls.\n\nFounded in charter during [[event:charter-of-ashenburg-walls]], shaped by [[event:sewer-imp-scandals]] and [[event:sixty-year-quiet-reign]], and tied closely into regional histories of [[event:forging-of-seven-weapons]].\n\nHigh above Bell Square, sworn [[lineage:the-bell-wardens]] regulate civic chimes around [[item:bell-of-ashenburg]] while tough brothers of [[lineage:the-quarry-brotherhood]] repair weathered pale blocks hauled off [[location:whitequarry]]. Out north past the vineyards of [[location:ashgar-vineyards]], tents of [[lineage:the-tourney-brotherhood]] gather loudly every summer.",
     "tags": [
       "city",
       "heartland",
@@ -251,7 +251,7 @@
     "population": "Uninhabited",
     "climate": "Cool forest dusk; heavy night dew",
     "summary": "A crumbling old watchtower perched atop a rocky outcrop beside the King's Road, one day north of Ashenburg.",
-    "description": "Roughly one day's ride north from [[location:ashenburg]] along the sparsely traveled King's Road, a granite rib shoulders upward from the valley pines, crowned by the broken cylindrical shell of an ancient watchtower. Long abandoned—its upper battlement collapsed inward centuries ago and its stair steps worn slick by lichen—the outcrop offers wide sightlines along both directions of the road and a sheltered lee against northern winds.\n\nLocal carters rarely linger here past noon, muttering that horses refuse to graze in the ring of waist-high brambles surrounding its foundation stones. A few faint mortar carvings beneath the doorway arch match boundary sigils found along the southern rim of the [[location:elder-wood]].\n\nHere [[lineage:glenn-company]] makes its first camp northward from Ashenburg during [[event:march-elder-wood]]. Around the small fire, [[person:sir-glenn]] probes the origins of [[item:revenge]]—noting [[person:caan-salvas]] never saw it drawn from the forge—and warns that [[location:shadowcliff-castle]] is a thin-veiled [[lore:thresholds-and-elder-wood|threshold]].\n\nThat night, Caan dreams of fire and a colossal golden **Dragon's Helm**, booming with unearthly certainty: *\"You carry what is not yours. And you will pay the price.\"* Waking drenched in sweat beneath the crumbling stone shadow, he leaves with the chill belief that something in the tower watches the road.",
+    "description": "Roughly one day's ride north from [[location:ashenburg]] along the sparsely traveled King's Road, a granite rib shoulders upward from the valley pines, crowned by the broken cylindrical shell of an ancient watchtower. Long abandoned—its upper battlement collapsed inward centuries ago and its stair steps worn slick by lichen—the outcrop offers wide sightlines along both directions of the road and a sheltered lee against northern winds.\n\nLocal carters rarely linger here past noon, muttering that horses refuse to graze in the ring of waist-high brambles surrounding its foundation stones. A few faint mortar carvings beneath the doorway arch match boundary sigils found along the southern rim of the [[location:elder-wood]].\n\nHere [[lineage:glenn-company]] makes its first camp northward from Ashenburg during [[event:march-elder-wood]]. Around the small fire, [[person:sir-glenn]] probes the origins of [[item:revenge]]—noting [[person:caan-salvas]] never saw it drawn from the forge—and warns that [[location:shadowcliff-castle]] is a thin-veiled [[lore:thresholds-and-elder-wood|threshold]].\n\nThat night, Caan dreams of fire and a colossal golden **Dragon's Helm**, booming with unearthly certainty: *\"You carry what is not yours. And you will pay the price.\"* Waking drenched in sweat beneath the crumbling stone shadow, he leaves with the chill belief that something in the tower watches the road.\n\nOld hunters whisper that [[location:weeping-bluff]] lies barely half a morning south along the damp forest bend, marking where cheerful valley inns give way unmistakably to the heavy cold shadow clinging to ancient thresholds.",
     "tags": [
       "ruin",
       "kings-road",
@@ -277,7 +277,7 @@
     "population": "Third largest city in the realm (~24,000)",
     "climate": "Cool damp temperate; resin-scented forest air",
     "summary": "The Spiral's third-largest city (smaller than Ashenburg), built from ancient seasoned heartwood and limestone along the southern eaves of the Elder Wood.",
-    "description": "Positioned along the broad southern skirt of the [[location:elder-wood]]—well clear of the eerie deep interior—Oakhaven is the **third-largest city in the Spiral**, noticeably smaller than white-walled [[location:ashenburg]] and [[location:the-eye]], yet indispensable to the kingdom's economy. Seat of [[lineage:house-corvin]], the city stands behind stout double-palisade ramparts reinforced with gray limestone bastions and brass roofed corner turrets.\n\nIts wealth rests entirely on timber felled carefully from the *outer* fringes of the woods (royal charter and folk terror alike forbid felling deep inside). Massive **sawmills**, **cooperages**, **bowyers' lanes**, and **charcoal kilns** line the rushing mill-race, sending barrels, wagon spokes, carriage frames, and construction beams up and down the King's Road. A sprawling **River Quay** links freight rafts toward [[location:mirror-lake]] tributaries and overland haulers bound for Ashenburg.\n\nOakhaven's civic life revolves around **Antler Hall**, House Corvin's pitched-gable manor decorated with stag trophies, and the **Charter Oak Market**, where trappers sell pelts, dried mushrooms, pitch, and iron arrowheads. Unlike the Heartland, Oakhaven maintains a rigorous nightly curfew bell; watchmen carry shuttered lanterns and tall ash spears topped with cold-iron heads.\n\nCitizens never forget the old tale of how the **Winged Night** once swept silently across their shingled rooftops in generations past, plucking watchmen from the battlements until House Corvin paid a heavy price to summon aid from [[lineage:the-royal-knights]]. Even today, residents place carved oak charms above gable peaks.\n\nSecured under [[event:treaty-of-oakhaven]] and scarred forever by [[event:night-of-the-winged-night]], the city remains the First Arm's timber bulwark.",
+    "description": "Positioned along the broad southern skirt of the [[location:elder-wood]]—well clear of the eerie deep interior—Oakhaven is the **third-largest city in the Spiral**, noticeably smaller than white-walled [[location:ashenburg]] and [[location:the-eye]], yet indispensable to the kingdom's economy. Seat of [[lineage:house-corvin]], the city stands behind stout double-palisade ramparts reinforced with gray limestone bastions and brass roofed corner turrets.\n\nIts wealth rests entirely on timber felled carefully from the *outer* fringes of the woods (royal charter and folk terror alike forbid felling deep inside). Massive **sawmills**, **cooperages**, **bowyers' lanes**, and **charcoal kilns** line the rushing mill-race, sending barrels, wagon spokes, carriage frames, and construction beams up and down the King's Road. A sprawling **River Quay** links freight rafts toward [[location:mirror-lake]] tributaries and overland haulers bound for Ashenburg.\n\nOakhaven's civic life revolves around **Antler Hall**, House Corvin's pitched-gable manor decorated with stag trophies, and the **Charter Oak Market**, where trappers sell pelts, dried mushrooms, pitch, and iron arrowheads. Unlike the Heartland, Oakhaven maintains a rigorous nightly curfew bell; watchmen carry shuttered lanterns and tall ash spears topped with cold-iron heads.\n\nCitizens never forget the old tale of how the **Winged Night** once swept silently across their shingled rooftops in generations past, plucking watchmen from the battlements until House Corvin paid a heavy price to summon aid from [[lineage:the-royal-knights]]. Even today, residents place carved oak charms above gable peaks.\n\nSecured under [[event:treaty-of-oakhaven]] and scarred forever by [[event:night-of-the-winged-night]], the city remains the First Arm's timber bulwark.\n\nMaster bowyers, coopers, and sawyers united inside [[lineage:the-timberwrights-guild]] turn outer pines milled at [[location:pinehollow-camp]] and kiln fuel smoked inside [[location:charcoal-hollow]] into the sturdy wheels, staves, and shafts carrying half the Spiral's trade.",
     "tags": [
       "city",
       "first-arm",
@@ -408,7 +408,7 @@
     "population": "Thousands (annihilated in Arc III)",
     "climate": "Crisp lake mist; heavy winter snows; pine-scented breeze",
     "summary": "Rustic timber-and-stone town between Mirror Lake and the Elder Wood, ruled by Count Paxis—destroyed during the demon siege and Dragon Knight's fire.",
-    "description": "Approached down a winding road lined with ancient runed stones worn smooth by centuries of rain, Lakeshore nestled peacefully between the glassy waters of [[location:mirror-lake]] and the emerald skirt of the [[location:elder-wood]]. Governed for decades by [[lineage:house-paxis]]—most recently [[person:count-paxis]] and his royal-blooded wife [[person:lady-elara]]—it thrived as a prosperous market and fishing town of several thousand souls.\n\nIts cobbled lanes wound around a squat ancient bell tower, the stone **Town Hall & Library**, a bustling **Market Square** filled with fishmongers and wool traders, the sturdy **Blacksmith's Forge** (worked by the uncle of [[person:nadya]] and [[person:zaya]]), a bakery, tailor, butcher, apothecary (directly across from the inn), a smoky waterside tavern, and **The Mirror's Fancy**—the grand thatched timber inn famed across the First Arm for meat pies and hospitality, tended by [[person:lakeshore-innkeeper]] and his two daughters.\n\nLife turned sharply five years before the town's ruin when [[person:lady-elara]] arrived from the capital, sparking quiet whispers of witchcraft and drawing [[person:sir-glenn]] to her door after [[event:shadowcliff-ambush]]. Her secret [[item:white-dagger-shard]] cured [[person:annie]] of [[lore:soulrot-and-shards|Soulrot]]—before accidental tragedy in [[event:elaras-disintegration]] unraveled Elara into ash and smoke and alerted the [[lineage:the-souled]].\n\nDuring the [[event:fall-of-lakeshore]], hundreds of demons gathered by [[person:the-iron-warden]] shattered the forest-road barricades held by [[person:orric]] and [[person:jarven]], before [[person:the-dragon-knight]] descended from the clouds and sealed the entire town inside a living cage of fire under the [[lore:royal-knights-and-secrecy|Witness Protocol]]. Today only blackened rubble, sheared stone chimneys, skeletal timber ribs, and drifting ash mark where the town once stood.\n\nDays before [[event:elaras-disintegration]], [[event:nyssa-informant-dispatch]] and [[event:annies-rescue]] set the distant wheels turning toward the final tragedy at [[location:mirror-lake]].",
+    "description": "Approached down a winding road lined with ancient runed stones worn smooth by centuries of rain, Lakeshore nestled peacefully between the glassy waters of [[location:mirror-lake]] and the emerald skirt of the [[location:elder-wood]]. Governed for decades by [[lineage:house-paxis]]—most recently [[person:count-paxis]] and his royal-blooded wife [[person:lady-elara]]—it thrived as a prosperous market and fishing town of several thousand souls.\n\nIts cobbled lanes wound around a squat ancient bell tower, the stone **Town Hall & Library**, a bustling **Market Square** filled with fishmongers and wool traders, the sturdy **Blacksmith's Forge** (worked by the uncle of [[person:nadya]] and [[person:zaya]]), a bakery, tailor, butcher, apothecary (directly across from the inn), a smoky waterside tavern, and **The Mirror's Fancy**—the grand thatched timber inn famed across the First Arm for meat pies and hospitality, tended by [[person:lakeshore-innkeeper]] and his two daughters.\n\nLife turned sharply five years before the town's ruin when [[person:lady-elara]] arrived from the capital, sparking quiet whispers of witchcraft and drawing [[person:sir-glenn]] to her door after [[event:shadowcliff-ambush]]. Her secret [[item:white-dagger-shard]] cured [[person:annie]] of [[lore:soulrot-and-shards|Soulrot]]—before accidental tragedy in [[event:elaras-disintegration]] unraveled Elara into ash and smoke and alerted the [[lineage:the-souled]].\n\nDuring the [[event:fall-of-lakeshore]], hundreds of demons gathered by [[person:the-iron-warden]] shattered the forest-road barricades held by [[person:orric]] and [[person:jarven]], before [[person:the-dragon-knight]] descended from the clouds and sealed the entire town inside a living cage of fire under the [[lore:royal-knights-and-secrecy|Witness Protocol]]. Today only blackened rubble, sheared stone chimneys, skeletal timber ribs, and drifting ash mark where the town once stood.\n\nDays before [[event:elaras-disintegration]], [[event:nyssa-informant-dispatch]] and [[event:annies-rescue]] set the distant wheels turning toward the final tragedy at [[location:mirror-lake]].\n\nBefore [[event:fall-of-lakeshore]] turned timber roofs to gray rib-bones, flat skiffs operated by [[lineage:the-barge-masters]] ferried salted perch from [[location:greywater-landing]] right up to the weathered pier—passing silently beneath the watching shadow of [[location:raven-roost-crag]].",
     "tags": [
       "town",
       "lakeshore",
@@ -488,7 +488,7 @@
     "population": "Fishermen along the southern pier",
     "climate": "Calm mist rolling off glassy slate-blue water",
     "summary": "Vast, still lake beside Lakeshore reflecting sky and forest like a mirror, fringed by a weathered pier and a curving swimming tree.",
-    "description": "Broad, deep, and famously motionless even under crisp mountain breezes, Mirror Lake earned its name from its glass-like surface reflecting twilight oranges, drifting clouds, and dark evergreen slopes like burnished silver. It sustained [[location:lakeshore]]'s fleets of narrow fishing boats moored beside a weathered long wooden pier.\n\nJust beside the pier leaned an old curving lakeside tree whose broad branches dipped softly to kiss the water—the beloved childhood swimming spot of [[person:nadya]] and [[person:zaya]], and the perch from which [[person:lady-elara]] famously dived laughing in her nightgown.\n\nOn its sandy shoreline roughly a hundred feet beyond the nearest timber houses, [[person:caan-salvas]] met hooded corpse-form [[person:curran]] and [[person:dandan]], inadvertently letting slip the word **\"shard.\"** One night after Lakeshore burned, a living tempest coiled across its black water to manifest [[person:the-iron-warden]] in ancient bronze armor ([[event:warden-kneels-to-caan]]).",
+    "description": "Broad, deep, and famously motionless even under crisp mountain breezes, Mirror Lake earned its name from its glass-like surface reflecting twilight oranges, drifting clouds, and dark evergreen slopes like burnished silver. It sustained [[location:lakeshore]]'s fleets of narrow fishing boats moored beside a weathered long wooden pier.\n\nJust beside the pier leaned an old curving lakeside tree whose broad branches dipped softly to kiss the water—the beloved childhood swimming spot of [[person:nadya]] and [[person:zaya]], and the perch from which [[person:lady-elara]] famously dived laughing in her nightgown.\n\nOn its sandy shoreline roughly a hundred feet beyond the nearest timber houses, [[person:caan-salvas]] met hooded corpse-form [[person:curran]] and [[person:dandan]], inadvertently letting slip the word **\"shard.\"** One night after Lakeshore burned, a living tempest coiled across its black water to manifest [[person:the-iron-warden]] in ancient bronze armor ([[event:warden-kneels-to-caan]]).\n\nAcross quiet dawn fog, [[lineage:the-barge-masters]] still pole nervously past [[location:mist-pine-ford]]'s chilly inlet—keeping eyes firmly off the silent obsidian watch perched high atop [[location:raven-roost-crag]].",
     "tags": [
       "lake",
       "pier",
@@ -592,7 +592,7 @@
     "population": "~3,800",
     "climate": "Brisk Second Arm highland; frequent misty rain",
     "summary": "Highland textile town famed for coarse weatherproof cloaks, dye vats, brick culverts, and chilling folklore of \"Wooltown's dark imp of the sewers.\"",
-    "description": "Built on terraced muddy hills threaded with rushing dye-streams and brick-arched drainage sewers, Wooltown produces the heavy rain-shedding oiled wool cloaks worn by carters, guards, and hunters across all three Arms of the Spiral. Rows of fulling mills thump day and night along its lower ditch, perfuming the valley air with lanolin, wet peat, and blue woad.\n\nYet the town owes its notoriety in scholar circles to its dark civic legend: **Wooltown's dark imp of the sewers**. As [[person:aris]] and [[person:annie]] note in [[location:ashenburg]], town folklore describes a small, whisper-voiced subterranean creature creeping up brick grates to strike bargains with aldermen, guildmasters, and magistrates—manipulating important people from beneath the streets.\n\nComparing those accounts directly against Ashenburg's **Black Imp** stories, Aris uncovers eerie shared traits: iron grate scratches, sudden unexplained wealth in greedy clerks, and tiny wet footprints vanishing beside dry cistern lids. Town councilors angrily deny any such creature exists, yet refuse to allow bricklayers into the oldest vaulted drains beneath the Dye Hall without three torches and a heavy cudgel.\n\nPolitically vassal to [[lineage:house-greymoor]], Wooltown pays steep textile taxes and relies on thick iron portcullises dropped over every street culvert whenever outer rumors grow grim.",
+    "description": "Built on terraced muddy hills threaded with rushing dye-streams and brick-arched drainage sewers, Wooltown produces the heavy rain-shedding oiled wool cloaks worn by carters, guards, and hunters across all three Arms of the Spiral. Rows of fulling mills thump day and night along its lower ditch, perfuming the valley air with lanolin, wet peat, and blue woad.\n\nYet the town owes its notoriety in scholar circles to its dark civic legend: **Wooltown's dark imp of the sewers**. As [[person:aris]] and [[person:annie]] note in [[location:ashenburg]], town folklore describes a small, whisper-voiced subterranean creature creeping up brick grates to strike bargains with aldermen, guildmasters, and magistrates—manipulating important people from beneath the streets.\n\nComparing those accounts directly against Ashenburg's **Black Imp** stories, Aris uncovers eerie shared traits: iron grate scratches, sudden unexplained wealth in greedy clerks, and tiny wet footprints vanishing beside dry cistern lids. Town councilors angrily deny any such creature exists, yet refuse to allow bricklayers into the oldest vaulted drains beneath the Dye Hall without three torches and a heavy cudgel.\n\nPolitically vassal to [[lineage:house-greymoor]], Wooltown pays steep textile taxes and relies on thick iron portcullises dropped over every street culvert whenever outer rumors grow grim.\n\nRaw gray fleeces sheared across [[location:pale-flock-downs]] soak inside boiling indigo vats at [[location:kettleford]] before Wooltown looms weave heavy rain-shedding cloaks shipped out via [[lineage:the-salt-caravan-pact]].",
     "tags": [
       "town",
       "folklore",
@@ -644,7 +644,7 @@
     "population": "Fourth largest city in the realm (~18,500)",
     "climate": "Sooty smoky valleys; warm furnace-lit nights even in snow",
     "summary": "The Spiral's fourth-largest city (smaller than Ashenburg and Oakhaven), famous for blast furnaces, cold-iron weapon foundries, and soot-stained ramparts.",
-    "description": "Glowering orange against the mountain walls after dusk, Ironhearth is the **fourth-largest city in the Spiral**—smaller than [[location:the-eye]], white-walled [[location:ashenburg]], and timbered [[location:oakhaven]], yet arguably the deadliest to attack. Seat of [[lineage:house-bracken]] and headquarters of [[lineage:the-ironwright-conclave]], the city thrives on rich iron ore hauled straight down from [[location:redstone-foundry]].\n\nIts thick dark-slag curtain walls bear iron-plated battlements bristling with heavy spike frames forged specifically to stop beast-form demons. Inside, every street rings with trip-hammers, roaring bellows, and quenching hiss: **Cold-Iron Alley** casts manacles, gate-chains, and barricade spikes; **The Guild Yard** tests blade tempers and armor breastplates; and **Cinder Row** crowds smoky alehouses with soot-blackened puddlers, bounty hunters, and caravan guards.\n\nIronhearth guards enforce iron law against sabotage and arson—an ember loosed near the charcoal storehouses means swift hanging from the Furnace Gate. Though no forge here can replicate a lost [[lore:seven-enchanted-weapons|Enchanted Weapon]], Ironhearth steel equips virtually every garrison between [[location:crownwatch-gate]] and [[location:harrowgate]].\n\nIn recent months, double shifts have burned through the night as [[lineage:house-bracken]] desperately stockpiles spike-frames and arrow bundles against rising demon activity moving inward across the Second Arm.\n\nRaised by royal grant during [[event:founding-of-ironhearth]] alongside the blast furnaces of [[location:redstone-foundry]], Ironhearth keeps the entire Spiral supplied with cold iron.",
+    "description": "Glowering orange against the mountain walls after dusk, Ironhearth is the **fourth-largest city in the Spiral**—smaller than [[location:the-eye]], white-walled [[location:ashenburg]], and timbered [[location:oakhaven]], yet arguably the deadliest to attack. Seat of [[lineage:house-bracken]] and headquarters of [[lineage:the-ironwright-conclave]], the city thrives on rich iron ore hauled straight down from [[location:redstone-foundry]].\n\nIts thick dark-slag curtain walls bear iron-plated battlements bristling with heavy spike frames forged specifically to stop beast-form demons. Inside, every street rings with trip-hammers, roaring bellows, and quenching hiss: **Cold-Iron Alley** casts manacles, gate-chains, and barricade spikes; **The Guild Yard** tests blade tempers and armor breastplates; and **Cinder Row** crowds smoky alehouses with soot-blackened puddlers, bounty hunters, and caravan guards.\n\nIronhearth guards enforce iron law against sabotage and arson—an ember loosed near the charcoal storehouses means swift hanging from the Furnace Gate. Though no forge here can replicate a lost [[lore:seven-enchanted-weapons|Enchanted Weapon]], Ironhearth steel equips virtually every garrison between [[location:crownwatch-gate]] and [[location:harrowgate]].\n\nIn recent months, double shifts have burned through the night as [[lineage:house-bracken]] desperately stockpiles spike-frames and arrow bundles against rising demon activity moving inward across the Second Arm.\n\nRaised by royal grant during [[event:founding-of-ironhearth]] alongside the blast furnaces of [[location:redstone-foundry]], Ironhearth keeps the entire Spiral supplied with cold iron.\n\nHides cured down in [[location:tanners-crossing]] fuel booming bellows while split ochre ore pours steeply downhill from [[location:iron-quarry-camp]] across the riveted basalt arches of [[location:soot-bridges]].",
     "tags": [
       "city",
       "second-arm",
@@ -723,7 +723,7 @@
     "population": "~720 retainers, knights & villagers",
     "climate": "Cold windswept ridge; driving autumn sleet",
     "summary": "A stout gray-stone highland fortress overlooking the Second Arm Reaches—ancestral home of House Greymoor and Sir Gyldon.",
-    "description": "Anchored atop a razor-backed outcrop above the central valley of the Second Arm, Bellwether Keep flies the wolf-and-bell banner of [[lineage:house-greymoor]]—homeland of young dual-blade knight [[person:sir-gyldon]]. Its squat rounded towers favor thick masonry and narrow arrow-slits over royal elegance, scarred in three places by claw gouges and scorch marks left by old border raids.\n\nInside the vaulted hall hang generations of rusted greataxes, boar spears, and twin short-sword racks taught to every Greymoor son from childhood. Its deep rock-hewn bell pit holds a bronze watch-bell rung in rapid triple chimes whenever demonic beasts appear on the valley rim.\n\nHouse Greymoor maintains fierce pride alongside growing financial strain: highland patrols bleed coin faster than wool taxes replace it, driving younger sons southward to tourneys like [[location:ashenburg]]'s in hopes of silver prizes and noble patronage.",
+    "description": "Anchored atop a razor-backed outcrop above the central valley of the Second Arm, Bellwether Keep flies the wolf-and-bell banner of [[lineage:house-greymoor]]—homeland of young dual-blade knight [[person:sir-gyldon]]. Its squat rounded towers favor thick masonry and narrow arrow-slits over royal elegance, scarred in three places by claw gouges and scorch marks left by old border raids.\n\nInside the vaulted hall hang generations of rusted greataxes, boar spears, and twin short-sword racks taught to every Greymoor son from childhood. Its deep rock-hewn bell pit holds a bronze watch-bell rung in rapid triple chimes whenever demonic beasts appear on the valley rim.\n\nHouse Greymoor maintains fierce pride alongside growing financial strain: highland patrols bleed coin faster than wool taxes replace it, driving younger sons southward to tourneys like [[location:ashenburg]]'s in hopes of silver prizes and noble patronage.\n\nConnected by warning horn blasts straight across sleet valleys to banneret knights of [[lineage:house-thorne]] holding [[location:cold-ford-watch]], the keep commands every foggy trail crossing [[location:pale-flock-downs]] and [[location:wulfgars-cairn]].",
     "tags": [
       "fortress",
       "second-arm",
@@ -749,7 +749,7 @@
     "population": "Sparse frontier steadings & roving watches",
     "climate": "Harsher outer highlands; sudden sleet & thick sulfurous hollows",
     "summary": "The harsher middle ring of the Spiral—homeland of Sir Gyldon and one origin of the restless demon hosts pouring inward.",
-    "description": "Beyond the Heartland and First Arm, the Spiral turns visibly harsher: pine forests thin into twisted thorn-scrub, wind-bitten moorland, and rocky scree valleys scarred by ancient landslides. Roadside inn stories across the Heartland speak darkly of monsters, blood-curses, and things without proper names stalking the Arms—the very frontier where [[lineage:the-royal-knights]] spend most of their endless campaigns.\n\nStone sheepfolds lie abandoned along many upper ravines, their walls knocked inward by forces no wolf could muster. Small fortified steadings huddle behind turf dykes and sharpened stakes, trading news via mounted couriers between [[location:wooltown]], [[location:ironhearth]], [[location:bellwether-keep]], and [[location:blackbriar-market]].\n\nHomeland of [[person:sir-gyldon]], the Second Arm Reaches have grown alarmingly loud in recent months. As [[person:the-dragon-knight]] warns above burning [[location:lakeshore]], vast restless hosts of [[lineage:the-souled]] have begun pouring inward from both the Second Arm and [[location:third-arm-frontier|Third Arm]] ahead of the urgent Council summoned at [[location:the-eye]].",
+    "description": "Beyond the Heartland and First Arm, the Spiral turns visibly harsher: pine forests thin into twisted thorn-scrub, wind-bitten moorland, and rocky scree valleys scarred by ancient landslides. Roadside inn stories across the Heartland speak darkly of monsters, blood-curses, and things without proper names stalking the Arms—the very frontier where [[lineage:the-royal-knights]] spend most of their endless campaigns.\n\nStone sheepfolds lie abandoned along many upper ravines, their walls knocked inward by forces no wolf could muster. Small fortified steadings huddle behind turf dykes and sharpened stakes, trading news via mounted couriers between [[location:wooltown]], [[location:ironhearth]], [[location:bellwether-keep]], and [[location:blackbriar-market]].\n\nHomeland of [[person:sir-gyldon]], the Second Arm Reaches have grown alarmingly loud in recent months. As [[person:the-dragon-knight]] warns above burning [[location:lakeshore]], vast restless hosts of [[lineage:the-souled]] have begun pouring inward from both the Second Arm and [[location:third-arm-frontier|Third Arm]] ahead of the urgent Council summoned at [[location:the-eye]].\n\nSteep shingle passes like [[location:wolf-fang-gorge]] hide lurking hounds of [[lineage:the-howling-pack]], while ruined mill-arches sinking inside [[location:sunken-mill-basin]] warn travelers starkly how fast blight swallows unguarded valleys.",
     "tags": [
       "region",
       "second-arm",
@@ -801,7 +801,7 @@
     "population": "~1,900 permanent; doubles on market days",
     "climate": "Chilly misty edge of the outer highlands",
     "summary": "A rowdy ramshackle trading town walled in thorny briar-hedges and timber stakes where frontier hunters buy iron, salt, rumors, and questionable charms.",
-    "description": "Standing just inward of the ridge ascent dividing the Second Arm from the foul [[location:third-arm-frontier|Third Arm]], Blackbriar Market earns its living off people brave, desperate, or criminal enough to travel outward. Protected by dense woven thorn-hedges laced with iron wire, its muddy lanes teem with horse traders, pelt brokers, unlicensed apothecaries, retired sellswords, and whisper-merchants peddling brass \"demon-wards.\"\n\nUnlike stricter inner cities, magistrates rarely visit Blackbriar—leaving [[lineage:the-gilded-ledger]] brokers and tavern bosses to keep rough peace by hiring cudgel-men. Here news from [[location:lodgetown]], [[location:harrowgate]], and [[location:frostfen]] arrives weeks before it reaches [[location:ashenburg]].\n\nUnder the rafters of **The Crooked Lantern**, bounties are quietly posted in chalk for wolf pelts, stolen iron crates, missing couriers, and confirmed sightings of glowing crimson eyes on the outer road.",
+    "description": "Standing just inward of the ridge ascent dividing the Second Arm from the foul [[location:third-arm-frontier|Third Arm]], Blackbriar Market earns its living off people brave, desperate, or criminal enough to travel outward. Protected by dense woven thorn-hedges laced with iron wire, its muddy lanes teem with horse traders, pelt brokers, unlicensed apothecaries, retired sellswords, and whisper-merchants peddling brass \"demon-wards.\"\n\nUnlike stricter inner cities, magistrates rarely visit Blackbriar—leaving [[lineage:the-gilded-ledger]] brokers and tavern bosses to keep rough peace by hiring cudgel-men. Here news from [[location:lodgetown]], [[location:harrowgate]], and [[location:frostfen]] arrives weeks before it reaches [[location:ashenburg]].\n\nUnder the rafters of **The Crooked Lantern**, bounties are quietly posted in chalk for wolf pelts, stolen iron crates, missing couriers, and confirmed sightings of glowing crimson eyes on the outer road.\n\nBehind **The Crooked Lantern**, neutral [[lineage:the-whisper-brokers]] trade chalk warnings beside [[lineage:the-night-lanterns]]—watching anxious wagoners mount [[location:cinder-trail-pass]] toward [[location:gallows-ridge]].",
     "tags": [
       "town",
       "second-arm",
@@ -827,7 +827,7 @@
     "population": "~900 warders & chained convicts",
     "climate": "Sleet-whipped ridges; pale drifting volcanic ash",
     "summary": "Grim outer penal fortress carved over coal seams where murderers, deserters, and disgraced debtors earn survival by digging fuel and guarding the Third Arm gate.",
-    "description": "Crowning the bleak gateway ridge overlooking the Third Arm, Ashveil Bastion is the realm's harshest prison—an austere black-stone citadel ringed by iron spiked walls and coal-smoke vents. Men sentenced in [[location:the-eye]] or [[location:ashenburg]] for treason, grave theft, or desertion march here in chained columns; few ever earn release back into the Heartland.\n\nOverseen by [[lineage:the-ashen-watch]], convicts haul coal and shale oil down to [[location:slag-hollow]] by day and mend fortress walls under crossbow watch at night. When a breach warning sounds, trusted long-term prisoners are issued iron-headed pikes and promised reduced sentences for standing the outer parapet.\n\nWarden-captains strictly inspect every prisoner arriving with unexplained black bruises or fever blisters, isolating any suspected [[lore:soulrot-and-shards|Soulrot]] carrier in dry stone shafts until [[lineage:the-lantern-guild]] decides their fate.",
+    "description": "Crowning the bleak gateway ridge overlooking the Third Arm, Ashveil Bastion is the realm's harshest prison—an austere black-stone citadel ringed by iron spiked walls and coal-smoke vents. Men sentenced in [[location:the-eye]] or [[location:ashenburg]] for treason, grave theft, or desertion march here in chained columns; few ever earn release back into the Heartland.\n\nOverseen by [[lineage:the-ashen-watch]], convicts haul coal and shale oil down to [[location:slag-hollow]] by day and mend fortress walls under crossbow watch at night. When a breach warning sounds, trusted long-term prisoners are issued iron-headed pikes and promised reduced sentences for standing the outer parapet.\n\nWarden-captains strictly inspect every prisoner arriving with unexplained black bruises or fever blisters, isolating any suspected [[lore:soulrot-and-shards|Soulrot]] carrier in dry stone shafts until [[lineage:the-lantern-guild]] decides their fate.\n\nIts bitter outer approach narrows tightly past [[location:cinder-trail-pass]] and [[location:frost-wall-gate]], manned by exiled officers of [[lineage:house-kestrel]] keeping iron chains locked tight against winter raids.",
     "tags": [
       "fortress",
       "third-arm",
@@ -879,7 +879,7 @@
     "population": "~1,350 trappers, hunters & exiles",
     "climate": "Rugged outer ring; long frozen winters, mud springs",
     "summary": "A rugged Third Arm timber-lodge settlement invoked by Caan during his Ashenburg melee bluff: \"Caan Salvas of the Third Arm, champion of Lodgetown.\"",
-    "description": "Named during the 29th [[location:ashenburg]] melee when [[person:caan-salvas]] loudly bluffed about his credentials—*\"Caan Salvas of the Third Arm, champion of Lodgetown\"*—to rattle [[person:sir-gyldon]] and [[person:sir-ecco]], Lodgetown is a real, stubborn survivor clinging to the harsh outer coil of the Spiral.\n\nConstructed around three massive communal log longhouses encircled by sharpened fir palisades and dry ditches, the town houses fur trappers, hardened frontier trackers, bitter exiles fleeing debts in the Heartland, and veteran sellswords who find soft cities intolerable. Most buildings feature double shutters bolted from within and roof-walk ladders connecting neighbor to neighbor so no citizen walks ground-level alone after dusk.\n\nEvery autumn, Lodgetown hosts a brutal bare-knuckle and wooden-cudgel ring match outside **The Split Antler** tavern—winner claiming a silver-trimmed wolf-pelt cloak and free winter ale. Ironically, the reigning local brawler never even heard that a tall stoic stranger used Lodgetown's name to shock noble crowds all the way in Ashenburg.\n\nIts proximity to the wilder reaches makes it a crucial listening post for [[lineage:the-ashen-watch]] riders tracking migrations inward toward [[location:blackbriar-market]].\n\nIts reigning local cudgel champion is veteran tracker [[person:hunter-draven]], who laughed heartily upon learning a tall stranger invoked Lodgetown's name in [[location:ashenburg]].",
+    "description": "Named during the 29th [[location:ashenburg]] melee when [[person:caan-salvas]] loudly bluffed about his credentials—*\"Caan Salvas of the Third Arm, champion of Lodgetown\"*—to rattle [[person:sir-gyldon]] and [[person:sir-ecco]], Lodgetown is a real, stubborn survivor clinging to the harsh outer coil of the Spiral.\n\nConstructed around three massive communal log longhouses encircled by sharpened fir palisades and dry ditches, the town houses fur trappers, hardened frontier trackers, bitter exiles fleeing debts in the Heartland, and veteran sellswords who find soft cities intolerable. Most buildings feature double shutters bolted from within and roof-walk ladders connecting neighbor to neighbor so no citizen walks ground-level alone after dusk.\n\nEvery autumn, Lodgetown hosts a brutal bare-knuckle and wooden-cudgel ring match outside **The Split Antler** tavern—winner claiming a silver-trimmed wolf-pelt cloak and free winter ale. Ironically, the reigning local brawler never even heard that a tall stoic stranger used Lodgetown's name to shock noble crowds all the way in Ashenburg.\n\nIts proximity to the wilder reaches makes it a crucial listening post for [[lineage:the-ashen-watch]] riders tracking migrations inward toward [[location:blackbriar-market]].\n\nIts reigning local cudgel champion is veteran tracker [[person:hunter-draven]], who laughed heartily upon learning a tall stranger invoked Lodgetown's name in [[location:ashenburg]].\n\nFlanked northward by frozen [[location:rimewatch-beacon]] and southward by rattling bare pines inside [[location:dead-spruce-hollow]], Lodgetown stays stubbornly bright with log-hearth smoke even when blizzard gales swallow the road.",
     "tags": [
       "town",
       "third-arm",
@@ -931,7 +931,7 @@
     "population": "Domain of Zyx's spies, ravens & watchers",
     "climate": "Razor-cold wind; swirling black bird clouds",
     "summary": "A shattered needle-tower rising from a jagged basalt cliff—haunted by silent ravens and rumored headquarters of demon strategist Zyx.",
-    "description": "Piercing low gray storm clouds on the outer mountain spine, Crowspire consists of one impossibly slender jagged spire cracked halfway down its shaft and surrounded by collapsed cloister vaults. Thousands of matte-black ravens, jackdaws, and gaunt crows roost among its hollowed window-slits, exploding outward in silent spirals whenever mortals approach within a mile.\n\nAmong hunters who read whispers from [[location:harrowgate]], Crowspire is rumored to serve as the unseen parlor of [[person:zyx]] and [[lineage:the-velvet-web]]—where intelligence gleaned from city gates, sewer-imps, and blinded witnesses is sorted into parchment debts and **Grievance** warrants.\n\nBeneath the broken altar-room runs a dizzying staircase hollowed directly into black basalt, rumored to hold stolen scrolls copied secretly from human archives over three centuries.",
+    "description": "Piercing low gray storm clouds on the outer mountain spine, Crowspire consists of one impossibly slender jagged spire cracked halfway down its shaft and surrounded by collapsed cloister vaults. Thousands of matte-black ravens, jackdaws, and gaunt crows roost among its hollowed window-slits, exploding outward in silent spirals whenever mortals approach within a mile.\n\nAmong hunters who read whispers from [[location:harrowgate]], Crowspire is rumored to serve as the unseen parlor of [[person:zyx]] and [[lineage:the-velvet-web]]—where intelligence gleaned from city gates, sewer-imps, and blinded witnesses is sorted into parchment debts and **Grievance** warrants.\n\nBeneath the broken altar-room runs a dizzying staircase hollowed directly into black basalt, rumored to hold stolen scrolls copied secretly from human archives over three centuries.\n\nSecret mossy switchbacks along [[location:sulfur-steps]] lift velvet-cloaked agents directly past [[location:crow-gallows]] toward the damp subterranean shelves guarded peacefully by [[lineage:the-pale-court]].",
     "tags": [
       "ruin",
       "third-arm",
@@ -983,7 +983,7 @@
     "population": "Small frontier garrison city (~6,200)",
     "climate": "Harsh, bitter winds; thick iron-smelling fog",
     "summary": "The smallest fortified city of the Spiral (far smaller than Ashenburg, Oakhaven, or Ironhearth), holding the last permanent Crown line in the Third Arm.",
-    "description": "Hardly a sixth the size of white-walled [[location:ashenburg]], Harrowgate barely earns the title of city—yet in the bleak stretches of the Third Arm it stands as the last beacon of organized human law. Seat of [[lineage:the-ashen-watch]], its double ring of thick slate walls bristles with iron-tipped chevaux-de-frise, tar cauldrons, and elevated horn towers linked down the valley to [[location:bone-ferry]] and [[location:ashveil-bastion]].\n\nInside, every lane curves tightly for crossbow defense: stone barracks surround a central **Roll-Call Square** dominated by a massive bronze bell and an ash-strewn funeral pyre pit burning constantly for fallen watchmen. Civilian life serves the wall—armorers, fletchers, lantern-oil renderers, and sober apothecaries trained in early **Soulrot** detection.\n\nDeserters, veterans with nowhere gentler to go, and younger noble sons seeking harsh glory man the crenellations together beneath a grim motto carved over the North Arch: *We Hold the Rim So the Eye May Sleep.* In the weeks before [[event:fall-of-lakeshore]], Harrowgate's signal beacons flared nearly every third night.\n\nChartered during [[event:charter-of-harrowgate]] after the crushing stand at [[event:great-hunting-banners]], Harrowgate anchors the thin northern wall.",
+    "description": "Hardly a sixth the size of white-walled [[location:ashenburg]], Harrowgate barely earns the title of city—yet in the bleak stretches of the Third Arm it stands as the last beacon of organized human law. Seat of [[lineage:the-ashen-watch]], its double ring of thick slate walls bristles with iron-tipped chevaux-de-frise, tar cauldrons, and elevated horn towers linked down the valley to [[location:bone-ferry]] and [[location:ashveil-bastion]].\n\nInside, every lane curves tightly for crossbow defense: stone barracks surround a central **Roll-Call Square** dominated by a massive bronze bell and an ash-strewn funeral pyre pit burning constantly for fallen watchmen. Civilian life serves the wall—armorers, fletchers, lantern-oil renderers, and sober apothecaries trained in early **Soulrot** detection.\n\nDeserters, veterans with nowhere gentler to go, and younger noble sons seeking harsh glory man the crenellations together beneath a grim motto carved over the North Arch: *We Hold the Rim So the Eye May Sleep.* In the weeks before [[event:fall-of-lakeshore]], Harrowgate's signal beacons flared nearly every third night.\n\nChartered during [[event:charter-of-harrowgate]] after the crushing stand at [[event:great-hunting-banners]], Harrowgate anchors the thin northern wall.\n\nOverlooked silently from summit stones atop [[location:bleak-cairn]], Harrowgate leans heavily on resolute [[lineage:house-kestrel]] veterans refusing ever to let the outer rim slip dark.",
     "tags": [
       "city",
       "third-arm",
@@ -1061,7 +1061,7 @@
     "population": "Stronghold of the Cinder Choir & ash-wraiths",
     "climate": "Stifling soot-heavy air; heat-shimmering obsidian rock",
     "summary": "The ruined volcanic-stone stronghold where the ancient Truce was sealed in blood—now the chanting sanctuary of the Cinder Choir.",
-    "description": "Half-collapsed into jagged stepped tiers above the desolate spine of the Third Arm, the Citadel of Shah preserves scorched obsidian arches fused smooth as black glass. Unlike the cold silver-veined stonework of [[location:shadowcliff-castle]], Shah's ruins breathe a dry, kiln-hot silence smelling of dead incense and cooled cinders.\n\nAccording to grim histories kept by [[lineage:the-cinder-choir]], here **Shah** shattered the ancient balance of Kan and signed away the right of the [[lineage:the-souled]] to wear human flesh—giving rise to centuries of persecution after [[event:the-truce-event|The Truce]]. Broken bronze standards still jut from its sunken amphitheater floor.\n\nNo mortal army has marched up the blackened switchbacks of Shah in living memory. Even Royal Knights approach only in pairs, for embers glow stubbornly beneath its cracked floor-tiles whenever ancient chants echo outward across the ridge.\n\nIts obsidian scorch-marks date directly back to [[event:blood-signing-at-shah]], where [[person:king-aldrin-i]] dictated the surrender terms that followed the ruinous Sundering.",
+    "description": "Half-collapsed into jagged stepped tiers above the desolate spine of the Third Arm, the Citadel of Shah preserves scorched obsidian arches fused smooth as black glass. Unlike the cold silver-veined stonework of [[location:shadowcliff-castle]], Shah's ruins breathe a dry, kiln-hot silence smelling of dead incense and cooled cinders.\n\nAccording to grim histories kept by [[lineage:the-cinder-choir]], here **Shah** shattered the ancient balance of Kan and signed away the right of the [[lineage:the-souled]] to wear human flesh—giving rise to centuries of persecution after [[event:the-truce-event|The Truce]]. Broken bronze standards still jut from its sunken amphitheater floor.\n\nNo mortal army has marched up the blackened switchbacks of Shah in living memory. Even Royal Knights approach only in pairs, for embers glow stubbornly beneath its cracked floor-tiles whenever ancient chants echo outward across the ridge.\n\nIts obsidian scorch-marks date directly back to [[event:blood-signing-at-shah]], where [[person:king-aldrin-i]] dictated the surrender terms that followed the ruinous Sundering.\n\nBelow its fused black glass amphitheater, [[lineage:the-ash-smiths]] scrape rusted battle-steel out of [[location:iron-grave-pit]] and boil pungent sulfur-tar inside [[location:brimstone-basin]] for [[lineage:the-cinder-choir]].",
     "tags": [
       "ruin",
       "third-arm",
@@ -1186,7 +1186,7 @@
     "population": "Foreign slaver port-city (~16,000, far beyond the Spiral)",
     "climate": "Sweltering coastal salt-heat; harsh dusty trade winds",
     "summary": "A sun-baked foreign walled port-city lying far beyond the Dreadthorn where open slavery flourishes—smaller than Ashenburg and outside the King's law.",
-    "description": "Lying across barren alkali flats beyond [[location:dreadthorn]] and [[location:salt-tooth-crossing]]—far outside the borders and laws of the Spiral Kingdom—the Chainmarket of Khor thrives as a harsh, sun-scorched port-city of ochre limestone walls, arched copper bazaars, and iron auction blocks. Though substantial for a foreign border port, it remains noticeably smaller than [[location:ashenburg]] and [[location:the-eye]].\n\nRuled by [[lineage:the-chain-lords-of-khor]], Khor deals openly in timber, desert glass, spices, pearls, and human bondage—the very trade that trapped young [[person:annie]] in childhood until [[person:sir-glenn]] carved through a Chain-Lord estate and freed her. Iron collars stamped with gilded numbers clink in the shaded colonnades beneath silk awnings while galleys ride at anchor beyond the breakwater.\n\nEven demons largely shun Khor's bustling harbor—some claim because the salt air blunts their host senses, others because the Chain-Lords unknowingly buy ancient protective amulets salvaged from distant coastal ruins.",
+    "description": "Lying across barren alkali flats beyond [[location:dreadthorn]] and [[location:salt-tooth-crossing]]—far outside the borders and laws of the Spiral Kingdom—the Chainmarket of Khor thrives as a harsh, sun-scorched port-city of ochre limestone walls, arched copper bazaars, and iron auction blocks. Though substantial for a foreign border port, it remains noticeably smaller than [[location:ashenburg]] and [[location:the-eye]].\n\nRuled by [[lineage:the-chain-lords-of-khor]], Khor deals openly in timber, desert glass, spices, pearls, and human bondage—the very trade that trapped young [[person:annie]] in childhood until [[person:sir-glenn]] carved through a Chain-Lord estate and freed her. Iron collars stamped with gilded numbers clink in the shaded colonnades beneath silk awnings while galleys ride at anchor beyond the breakwater.\n\nEven demons largely shun Khor's bustling harbor—some claim because the salt air blunts their host senses, others because the Chain-Lords unknowingly buy ancient protective amulets salvaged from distant coastal ruins.\n\nHarbor iron booms anchor nightly beneath [[location:khor-outer-lighthouse]] while bound arena fighters of [[lineage:the-khor-gladiators]] listen quietly for whispers carried southward past [[location:dreadthorn]].",
     "tags": [
       "city",
       "beyond",
@@ -1210,7 +1210,7 @@
     "population": "Unknown (rumored desert nomads & hermits)",
     "climate": "Scorching shimmering glare; freezing razor-cold nights",
     "summary": "A far-off sea of fused amber-and-obsidian glass far beyond the King's Road, read and dreamt of by Aris; echoes the Wastes Manrock vows to cross.",
-    "description": "Recorded inside the [[item:chronicles-forgotten-kingdom]] and dreamed of by [[person:aris]] while marching north to [[location:shadowcliff-castle]], the Glass Wastes sprawl beyond the outer mouth of the Spiral as an eerie sea of fused translucent quartz, amber dunes, and shattered obsidian ridges.\n\nTravelers who glimpse only its western edge claim midday sunlight strikes the glass hard enough to blind an unprotected eye, and winds scraping over cracked glassy crests sing like struck wine-glasses. Scholars argue whether the desert was melted by ancient celestial fire during the fall of the [[lineage:forgotten-kingdom]] or forged deliberately as a vast boundary barrier.\n\nAfter escaping Shadowcliff, [[person:manrock]] vows to cross [[location:dreadthorn]] and the Wastes toward a horizon where not even demons dare pursue him. Tales persist of a veiled immortal hermit dwelling inside a mirrored hollow near the desert's heart.\n\nDesert songs speak of [[person:sibyl-of-glass]] studying future starlight through the fabled [[item:glass-wastes-prism]].",
+    "description": "Recorded inside the [[item:chronicles-forgotten-kingdom]] and dreamed of by [[person:aris]] while marching north to [[location:shadowcliff-castle]], the Glass Wastes sprawl beyond the outer mouth of the Spiral as an eerie sea of fused translucent quartz, amber dunes, and shattered obsidian ridges.\n\nTravelers who glimpse only its western edge claim midday sunlight strikes the glass hard enough to blind an unprotected eye, and winds scraping over cracked glassy crests sing like struck wine-glasses. Scholars argue whether the desert was melted by ancient celestial fire during the fall of the [[lineage:forgotten-kingdom]] or forged deliberately as a vast boundary barrier.\n\nAfter escaping Shadowcliff, [[person:manrock]] vows to cross [[location:dreadthorn]] and the Wastes toward a horizon where not even demons dare pursue him. Tales persist of a veiled immortal hermit dwelling inside a mirrored hollow near the desert's heart.\n\nDesert songs speak of [[person:sibyl-of-glass]] studying future starlight through the fabled [[item:glass-wastes-prism]].\n\nEdged east by blinding [[location:salt-glass-flats]] combed cautiously by [[lineage:the-glass-scavengers]], every trek aims nervously toward the rust-red shadow of [[location:ochre-spire]] or the lone volcanic span of [[location:obsidian-arch]].",
     "tags": [
       "legendary",
       "wastes",
@@ -1279,7 +1279,7 @@
     "population": "Nomadic horse-clans (~9,000 roaming)",
     "climate": "Endless sweeping wind; mild dry summers, fierce winters",
     "summary": "Vast northern ocean of waist-high silver grass roamed by free horse-clans who trade resin amber and refuse ever to cross inside the Spiral.",
-    "description": "North-westward beyond the outer granite fangs of [[location:embercrag-watch]] rolls a sea of pale silver-blond grass stretching flat as sky for weeks on horseback. Known as the Whispering Steppe for the soft unbroken hiss of wind combing through dry seed-heads, these endless plains are home to [[lineage:steppe-riders-of-the-pale]].\n\nThe steppe clans prize fast shaggy ponies, laminated horn bows, felt yurts decorated with stitched horsehair spirals, and clear golden resin amber fished from ancient riverbeds. They welcome peaceful merchants at seasonal border fairs—yet turn flatly hostile to any armored knight riding under [[lineage:the-crown]]'s banner, calling the Spiral *\"the Stone Trap of Dead Kings.\"*\n\nFree riders navigate flat grass seas using carved disks known as the [[item:steppe-amber-compass]], whose needle points eerily straight toward [[location:the-eye]].",
+    "description": "North-westward beyond the outer granite fangs of [[location:embercrag-watch]] rolls a sea of pale silver-blond grass stretching flat as sky for weeks on horseback. Known as the Whispering Steppe for the soft unbroken hiss of wind combing through dry seed-heads, these endless plains are home to [[lineage:steppe-riders-of-the-pale]].\n\nThe steppe clans prize fast shaggy ponies, laminated horn bows, felt yurts decorated with stitched horsehair spirals, and clear golden resin amber fished from ancient riverbeds. They welcome peaceful merchants at seasonal border fairs—yet turn flatly hostile to any armored knight riding under [[lineage:the-crown]]'s banner, calling the Spiral *\"the Stone Trap of Dead Kings.\"*\n\nFree riders navigate flat grass seas using carved disks known as the [[item:steppe-amber-compass]], whose needle points eerily straight toward [[location:the-eye]].\n\nQuiet grassy barrows dot [[location:steppe-burial-mounds]] west of [[location:nomads-well]], guarded softly by blind elders inside [[lineage:the-steppe-seers]] reading amber fire against distant mist rising out of [[location:abyssal-rift]].",
     "tags": [
       "landmark",
       "beyond",
@@ -1325,7 +1325,7 @@
     "population": "Unknown (myths of blind pilgrims)",
     "climate": "Cool rainbow-mist air; thunderous endless roar",
     "summary": "A mythic cascade lying far beyond the comfort of the King's Road—dreamt of by Aris—where high highland rivers plunge off a towering sky-shelf into cloud.",
-    "description": "Referenced by [[person:aris]] alongside the [[location:glass-wastes]] and [[location:bone-cathedral]] during the march north to [[location:shadowcliff-castle]], the Celestial Falls mark one of the greatest marvels lying beyond the ordinary reach of the Spiral's King's Road.\n\nSurviving pages in the [[item:chronicles-forgotten-kingdom]] describe a sheer alabaster plateau miles wide over which turquoise rivers pour seamlessly into open clouds, generating unbroken double rainbows visible two days' ride away. Its lower mist feeds silver-barked groves untouched by frost or drought.\n\nBards sing that standing drenched beneath its falling roar washes away lies and reveals a mortal's true name—a ballad [[person:sir-glenn]] once heard in silence without offering comment.",
+    "description": "Referenced by [[person:aris]] alongside the [[location:glass-wastes]] and [[location:bone-cathedral]] during the march north to [[location:shadowcliff-castle]], the Celestial Falls mark one of the greatest marvels lying beyond the ordinary reach of the Spiral's King's Road.\n\nSurviving pages in the [[item:chronicles-forgotten-kingdom]] describe a sheer alabaster plateau miles wide over which turquoise rivers pour seamlessly into open clouds, generating unbroken double rainbows visible two days' ride away. Its lower mist feeds silver-barked groves untouched by frost or drought.\n\nBards sing that standing drenched beneath its falling roar washes away lies and reveals a mortal's true name—a ballad [[person:sir-glenn]] once heard in silence without offering comment.\n\nFar south-westward beneath rainbow mist, travelers whisper of [[location:starfall-crater]]'s dark magnetic dust sparkling softly beside ancient waterways older than human kings.",
     "tags": [
       "legendary",
       "landmark",
@@ -1814,6 +1814,615 @@
       "steppe",
       "spring",
       "trade"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "old-toll-house",
+    "name": "The Old Toll-House",
+    "subtitle": "Abandoned Customs Post of the Inner Road",
+    "type": "ruin",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 1.33,
+      "offset": -14
+    },
+    "lineageId": "the-crown",
+    "population": "Uninhabited (occasional drifter shelter)",
+    "climate": "Dry valley dust; hollow whistling eaves",
+    "summary": "A roofless stone customs post between Silverbrook Mill and Grainford—abandoned once Crownwatch Gate consolidated road tolls.",
+    "description": "Standing slightly askew beside an older grass-grown bend of the King's Road between [[location:silverbrook-mill]] and [[location:grainford]], the Old Toll-House once collected copper wheel-dues before [[location:crownwatch-gate]] grew tall enough to funnel every cart inside one iron inspection yard. Its oak shutters now swing raggedly off rusted hinges above a dry stone hearth stained dark with vagrant campfires.\n\nTraveling merchants rarely pause inside its shade, muttering that coin-boxes buried beneath cracked hearthstones still whisper faintly whenever wind whistles off the ridge—though skeptical [[lineage:the-royal-guard]] sergeants blame nesting barn owls and drought cracks.",
+    "tags": [
+      "ruin",
+      "heartland",
+      "road",
+      "customs",
+      "shelter"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ashgar-vineyards",
+    "name": "Ashgar Vineyards",
+    "subtitle": "Sun-Baked Terraces Above Ashenburg",
+    "type": "landmark",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 2.05,
+      "offset": 4
+    },
+    "lineageId": "house-ashgar",
+    "population": "~310 vintners, coopers & guards",
+    "climate": "Warm sheltered sun-slope; dry dusty soil",
+    "summary": "Stepped stony vineyard walls overlooking the Heartland plain—producing the crisp dry white wine poured across Ashenburg's Noble Crescent.",
+    "description": "Climbing sun-warmed inner limestone shelves northeast of [[location:ashenburg]], terraced rows of knotted hardy vines catch golden afternoon rays deflected cleanly off pale quarry cliffs. Funded proudly by [[lineage:house-ashgar]] across generations, the estate's chalk-cool stone wine cellars supply dry golden vintage poured at tourney banquets and traded north in waxed [[location:oakhaven]] oak casks.\n\nThree dry summers under [[event:onset-heartland-drought]] shriveled yields nearly in half—shrinking harvests into bitter sharp vintages fiercely hoarded by vintners and bitterly taxed by factor clerks wearing [[item:gilded-ledger-wax-stamp]].",
+    "tags": [
+      "landmark",
+      "heartland",
+      "vineyard",
+      "wine",
+      "house-ashgar"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "copper-cisterns",
+    "name": "The Copper Cisterns",
+    "subtitle": "Ancient Subterranean Water Vaults",
+    "type": "ruin",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 3,
+      "offset": 14
+    },
+    "lineageId": "house-marlowe",
+    "population": "Uninhabited (guarded perimeter)",
+    "climate": "Stagnant dry heat overhead; icy echoing vaults below",
+    "summary": "Collapsed bronze-lined underground basins east of Amberwell—dry on the surface yet echoing far down with cold invisible water.",
+    "description": "Marked above ground only by a ring of greenish tarnished copper hatch-rings protruding through dusty scrub near [[location:amberwell]], these pre-modern water chambers predated [[lineage:house-marlowe]]'s seven deep working town cisterns. Local herdsmen swear dropped stones fall four dizzying heartbeats before splashing loudly far underground.\n\nDrought-crazed farmers twice attempted rigging hemp windlasses to haul cool water upward—only to flee pale-faced after strange dry incense wafted cleanly out from below, echoing the exact eerie scent whispered inside [[location:whitequarry]].",
+    "tags": [
+      "ruin",
+      "heartland",
+      "cisterns",
+      "water",
+      "drought"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "weeping-bluff",
+    "name": "Weeping Bluff",
+    "subtitle": "Seep-Rock Overlook Above Mossbridge",
+    "type": "landmark",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 3.38,
+      "offset": 0
+    },
+    "lineageId": "house-corvin",
+    "population": "Uninhabited",
+    "climate": "Cool damp cliff; constantly trickling rock sheen",
+    "summary": "A dark slate cliff overhanging the northern King's Road bend where icy springs bead endlessly down vertical moss like silver tears.",
+    "description": "Towering sharply above misty pine bends just northward past [[location:mossbridge]], Weeping Bluff earned its poetic name from dozens of icy hairline fissures weeping constant clear drips across hanging ferns—forming shallow chilled basins where northbound coach drivers water sweating teams.\n\nLocal wardens serving [[lineage:house-corvin]] keep painted white stone arrows guiding riders safely clear of loose shale falls, warning newcomers never to climb the slick mossy ledges after sunset lest fog hide the drop back down to the road.",
+    "tags": [
+      "landmark",
+      "first-arm",
+      "cliff",
+      "spring",
+      "road"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "charcoal-hollow",
+    "name": "Charcoal Hollow",
+    "subtitle": "Smoldering Kilns of the Outer Pines",
+    "type": "town",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 4.02,
+      "offset": 16
+    },
+    "lineageId": "the-timberwrights-guild",
+    "population": "~290 burners & teamsters",
+    "climate": "Heavy wood-smoke haze; cool resin-scented nights",
+    "summary": "A ring of dome-shaped earth-covered charcoal mounds supplying smokeless forge fuel to Silvervein Hold and Oakhaven smiths.",
+    "description": "Tucked safely outside the red-painted [[location:elder-wood]] forestry line east of [[location:oakhaven]], Charcoal Hollow glows faintly orange beneath dozen turf-smothered clay kilns tended round the clock by soot-blackened burners affiliated with [[lineage:the-timberwrights-guild]]. Clean hardwood charcoal forged here burns fiercely hot enough to melt [[location:silvervein-hold]] ingots without tainting bright metal.\n\nBurners live strictly inside sturdy timber bunk-huts built on stilt posts—never stepping off packed ash paths at night, remembering old tales of glowing amber eyes slipping silently between smoking heaps.",
+    "tags": [
+      "town",
+      "first-arm",
+      "charcoal",
+      "kilns",
+      "timber"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "mist-pine-ford",
+    "name": "Mist-Pine Ford",
+    "subtitle": "Shaded Stepping-Stones Below Mount Umbra",
+    "type": "landmark",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 6.18,
+      "offset": 12
+    },
+    "lineageId": "house-velen",
+    "population": "Uninhabited",
+    "climate": "Chilly damp air; unnaturally still twilight",
+    "summary": "A row of flat mossy pre-Truce stepping-stones spanning a quiet metallic brook near the southern fringe of the Elder Wood.",
+    "description": "Resting silently where the dim canopy of [[location:elder-wood]] thins slightly approaching [[location:lakeshore]]'s runed road, these wide flat granite stepping-stones fit seamlessly into submerged river foundations older than [[lineage:house-paxis]]. Even during heavy autumn rains, the clear glassy stream creeps calmly without splashing above ankle height.\n\nTravelers heeding [[person:sir-glenn]]'s strict rule step briskly across dry stone crowns—never trailing a boot heel or palm through the shimmering metallic water feeding downward from [[location:whispering-weir]].",
+    "tags": [
+      "landmark",
+      "first-arm",
+      "ford",
+      "elder-wood",
+      "ancient"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "raven-roost-crag",
+    "name": "Raven-Roost Crag",
+    "subtitle": "Black Basalt Pillar Above Mirror Lake",
+    "type": "landmark",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 8.05,
+      "offset": 0
+    },
+    "lineageId": "court-of-the-iron-warden",
+    "population": "Uninhabited (haunted by black ravens)",
+    "climate": "Biting gusts; sweeping lake-mist view",
+    "summary": "A jagged needle pinnacle overlooking Mirror Lake where dozens of silent unblinking ravens watch riders crossing toward Runestone Pass.",
+    "description": "Piercing low pearly clouds above the eastern curve of [[location:mirror-lake]], Raven-Roost Crag commands sweeping unobstructed sightlines all the way back toward ruined [[location:lakeshore]] and up toward [[location:shadowcliff-castle]]. Matte-black ravens cluster tightly along every fractured basalt ledge, turning heads in eerie unison whenever carts clatter northward.\n\nBoatmen belonging to [[lineage:the-barge-masters]] steer fishing nets wide of the crag's cold afternoon shadow—knowing scouts like [[person:sable-wing]] and [[person:dandan]] watch every bright lantern below.",
+    "tags": [
+      "landmark",
+      "first-arm",
+      "ravens",
+      "crag",
+      "lookout"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "pale-flock-downs",
+    "name": "Pale-Flock Downs",
+    "subtitle": "High Sheep Pastures of Mistford",
+    "type": "landmark",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 9.54,
+      "offset": 14
+    },
+    "lineageId": "house-greymoor",
+    "population": "~160 seasonal shepherds",
+    "climate": "Raw windy turf; sweeping drizzle",
+    "summary": "Rolling heather-and-limestone grazing ridges supplying hardy gray fleeces sheared and hauled westward to Wooltown.",
+    "description": "Stretching softly outward above foggy [[location:mistford]] toward [[location:wooltown]], Pale-Flock Downs shelter tough thick-coated mountain ewes inside circular dry-stone sheepfolds capped with jagged hawthorn tops against prowling beasts. Young shepherds whistle coded horn-calls across gray turf whenever ridge mist drops suddenly below knee height.\n\nEach spring shearing drives booming wool carts straight down to [[location:kettleford]]'s steaming indigo dye-vats—paying [[lineage:house-greymoor]]'s vital ridge-watch dues.",
+    "tags": [
+      "landmark",
+      "second-arm",
+      "pastures",
+      "wool",
+      "sheep"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "iron-quarry-camp",
+    "name": "Iron-Quarry Camp",
+    "subtitle": "Upper Surface Cuts of Redstone",
+    "type": "town",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 10.55,
+      "offset": 0
+    },
+    "lineageId": "the-ironwright-conclave",
+    "population": "~480 ore-splitters & muleteers",
+    "climate": "Sharp iron-dust gusts; frosty ridge dawns",
+    "summary": "Stepped timber-and-stone miners' camp sitting directly above Ironhearth's northern blast chutes, splitting raw ochre hematite.",
+    "description": "Clinging stubbornly along rusted switchback ledges high above [[location:soot-bridges]] and [[location:ironhearth]], Iron-Quarry Camp houses tough families swinging sledges day-round to feed [[location:redstone-foundry]]'s roaring bins. Red oxide coats every boot, kettle, and slate shingle within half a mile.\n\nArmed crossbow towers overlook both hauling roads after recent alarms warned of ember-drinking shadows creeping straight out from deep sulfur vents.",
+    "tags": [
+      "town",
+      "second-arm",
+      "mining",
+      "iron",
+      "camp"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "tanners-crossing",
+    "name": "Tanners' Crossing",
+    "subtitle": "Hide-Curing Pits of the Lower Brook",
+    "type": "town",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 10.95,
+      "offset": 14
+    },
+    "lineageId": "house-bracken",
+    "population": "~590 tanners, saddlers & teamsters",
+    "climate": "Damp pungent hollow; drifting lime-vat steam",
+    "summary": "Pungent riverside hamlet south of Ironhearth curing stiff ox-hide aprons, saddle straps, and heavy furnace bellows.",
+    "description": "Placed deliberately downwind of [[location:ironhearth]]'s dense stone walls, Tanners' Crossing lines muddy brook bends with dozens of sunken lime-and-bark soaking pits transforming raw cattle hides from [[location:pale-flock-downs]] into tough heat-resistant blacksmith aprons, thick leather sword-frogs, and towering blast-bellows.\n\nTravelers pinch kerchiefs over noses crossing its plank footbridge—yet [[lineage:the-ironwright-conclave]] guards its smelly vats jealously, for no iron furnace breathes without stitched ox-hide.",
+    "tags": [
+      "town",
+      "second-arm",
+      "leather",
+      "craft",
+      "ironhearth"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "cold-ford-watch",
+    "name": "Cold-Ford Watch",
+    "subtitle": "Keep of House Thorne",
+    "type": "fortress",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 12.1,
+      "offset": 0
+    },
+    "lineageId": "house-thorne",
+    "population": "~210 garrison spears & kin",
+    "climate": "Sleet-bitten gray stone ridge; howling drafts",
+    "summary": "A stark square border-keep held by House Thorne watching rocky ravines between Bellwether Keep and the Second Arm Wilds.",
+    "description": "Crowning a blunt gray spur above steep shingle slides north of [[location:second-arm-wilds]], Cold-Ford Watch flies the silver-and-green thorn-rose banner of [[lineage:house-thorne]]. Built strictly for endurance rather than banquet comfort, its narrow central well and iron-barred gatehouse shield frightened shepherds whenever beast-packs spill downward off outer crags.\n\nHorn-men atop its single pitched slate tower trade brass alert blasts straight across misty air with [[location:bellwether-keep]] and patrols roaming near [[location:wulfgars-cairn]].",
+    "tags": [
+      "fortress",
+      "second-arm",
+      "keep",
+      "house-thorne",
+      "border"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "sunken-mill-basin",
+    "name": "Sunken Mill Basin",
+    "subtitle": "Drowned Waterwheel Ruins",
+    "type": "ruin",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.38,
+      "offset": 14
+    },
+    "lineageId": "house-thorne",
+    "population": "Uninhabited",
+    "climate": "Stagnant misty bowl; slippery mossy stone",
+    "summary": "A flooded grassy hollow containing shattered stone flour-wheels abandoned decades ago when blight struck nearby orchards.",
+    "description": "Downhill of [[location:cold-ford-watch]] where an old mill-pond dike burst unmended after [[event:weeping-orchards-purge]], jagged stone wheel-arches poke miserably out of dark reed pools. No cart tracks enter the muddy rim; iron mill-axles lie red with rust half-buried inside cattails.\n\nScouts passing between [[location:bellwether-keep]] and [[location:blackbriar-market]] avoid lighting campfires along its wet gravel floor—swearing damp mist holds faint rhythmic splashing long after dusk stills every wind.",
+    "tags": [
+      "ruin",
+      "second-arm",
+      "mill",
+      "flooded",
+      "haunted"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "wolf-fang-gorge",
+    "name": "Wolf-Fang Gorge",
+    "subtitle": "Jagged Ravine of the Pack Trails",
+    "type": "pass",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 12.8,
+      "offset": 0
+    },
+    "lineageId": "the-howling-pack",
+    "population": "Uninhabited (pack ambush corridor)",
+    "climate": "Funneled freezing winds; echoing bark & howl",
+    "summary": "A narrow razor-sided shale ravine overlooking Weeping Orchards—notorious hunting corridor haunted by beast-form packs.",
+    "description": "Sliced steeply through fractured slate ridges flanking [[location:weeping-orchards]], Wolf-Fang Gorge earns its stark name from jagged limestone pinnacles lining the rim like yellowed canine teeth. Wind funnels straight down its tight gravel chute carrying chilling metallic howls from half a league away.\n\n[[lineage:the-howling-pack]] runs fast night sweeps through these crooked rock bends under [[person:varg-sulfur-hound]] and [[person:vein-drinker]]—leaving wise caravan drivers under [[lineage:the-salt-caravan-pact]] circling two full hours out of the way.",
+    "tags": [
+      "pass",
+      "second-arm",
+      "gorge",
+      "hounds",
+      "danger"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "cinder-trail-pass",
+    "name": "Cinder-Trail Pass",
+    "subtitle": "Scorched Switchback to Ashveil",
+    "type": "pass",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 13.38,
+      "offset": -12
+    },
+    "lineageId": "the-ashen-watch",
+    "population": "~35 checkpoint spears",
+    "climate": "Dry soot-choked gusts; icy nights",
+    "summary": "A bleak stone-cut road notch ascending steeply from Blackbriar Market up toward Gallows Ridge and the Third Arm penal line.",
+    "description": "Every convict wagon, coal sled, and heavily armed scout column leaving the lively clamor of [[location:blackbriar-market]] grinds uphill along black shale dust lining Cinder-Trail Pass. A cramped squat guardhouse manned by grumpy [[lineage:the-ashen-watch]] spearmen verifies iron leg-shackles and oil-pitch barrels before unlocking the heavy bar leading over [[location:gallows-ridge]].\n\nLookout posts hang iron wind-chimes beside every shutter to catch strange howling blasts dropping cleanly off the Third Arm ridge.",
+    "tags": [
+      "pass",
+      "second-arm",
+      "border",
+      "ashen-watch",
+      "road"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "dead-spruce-hollow",
+    "name": "Dead-Spruce Hollow",
+    "subtitle": "Gray Timber Basin of the Outer Coil",
+    "type": "landmark",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 14.3,
+      "offset": 12
+    },
+    "lineageId": "the-ashen-watch",
+    "population": "Uninhabited",
+    "climate": "Bone-chilling frost; bleached gray branches",
+    "summary": "A ghostly valley choked with barkless silver-white dead spruces killed long ago by drifting sulfur winds from the outer spine.",
+    "description": "Stretching eerily between [[location:slag-hollow]] and [[location:lodgetown]], hundreds of bare bleached spruce trunks rattle dryly together whenever bitter northern gusts blow inward—producing clicking wooden rhythms unsettlingly like skeletal knucklebones. No lichen or bird nest clings to the gray wood.\n\nTrappers serving [[person:hunter-draven]] gather dry kindling along its sunny lip in daylight, never lingering once long blue shadows crawl across the hollow floor.",
+    "tags": [
+      "landmark",
+      "third-arm",
+      "dead-forest",
+      "sulfur",
+      "bleak"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "frost-wall-gate",
+    "name": "Frost-Wall Gate",
+    "subtitle": "Ice-Mortared Outpost Barricade",
+    "type": "fortress",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 14.32,
+      "offset": 0
+    },
+    "lineageId": "house-kestrel",
+    "population": "~110 rotating border watch",
+    "climate": "Subzero glare-ice; whistling ridge storms",
+    "summary": "A squat dark-stone choke wall blocking a narrow highland shortcut above Ashveil Bastion—held steadfastly by House Kestrel officers.",
+    "description": "Wedged squarely between twin sheer basalt cliffs northeast of [[location:ashveil-bastion]], Frost-Wall Gate freezes into a solid gleaming tooth of ice-crusted masonry every Longfrost. Officers bearing the hawk-and-iron badge of [[lineage:house-kestrel]] hold iron chains shut across the narrow arch—blocking stray raiders and scouting packs creeping inward toward [[location:rimewatch-beacon]].\n\nSoldiers burn thick coal sacks hauled uphill from [[location:slag-hollow]] day and night merely to keep hinge-locks thawed enough to swing open.",
+    "tags": [
+      "fortress",
+      "third-arm",
+      "gate",
+      "house-kestrel",
+      "winter"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "sulfur-steps",
+    "name": "The Sulfur Steps",
+    "subtitle": "Yellow-Crusted Ridge Switchbacks",
+    "type": "pass",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 15.32,
+      "offset": 0
+    },
+    "lineageId": "the-velvet-web",
+    "population": "Uninhabited",
+    "climate": "Pungent warm gas vents; stinging fog",
+    "summary": "Steep stepped rock staircases stained bright mineral yellow climbing dangerously past Frostfen toward Crowspire Ruins.",
+    "description": "Carved painstakingly centuries back into sharp shale cliffs overlooking [[location:frostfen]] and [[location:crow-gallows]], the Sulfur Steps zigzag upward through drifting warm mineral vapors that sting eyes and tarnish brass buttons green within a single day.\n\nMortals avoid the yellow stair entirely; hooded agents belonging to [[lineage:the-velvet-web]] glide cleanly up and down through foul steam carrying stolen letters and bone whistles straight to [[person:corvax-the-ledger]].",
+    "tags": [
+      "pass",
+      "third-arm",
+      "sulfur",
+      "stairs",
+      "velvet-web"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "bleak-cairn",
+    "name": "Bleak Cairn",
+    "subtitle": "High Watch-Stone Above Harrowgate",
+    "type": "landmark",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "ridge",
+      "theta": 16.58,
+      "offset": 0
+    },
+    "lineageId": "house-kestrel",
+    "population": "~12 horn-spotters",
+    "climate": "Shrieking snow squalls; brutal visibility",
+    "summary": "A wind-scoured granite summit cairn commanding wide northern vistas past Harrowgate toward the Bleeding Mire.",
+    "description": "Stacked chest-thick around a tiny shuttered iron stove clinging above [[location:harrowgate]]'s slate wall, Bleak Cairn houses twelve grim rotating outriders listening intently across whistling wind for hoofbeats, horn blasts, or unnatural drumbeats rolling out of [[location:brimstone-basin]].\n\nEvery watch-change brings one fresh leather flask of hot spiced tea and chalk checks marking every glowing red pinprick counted along the horizon.",
+    "tags": [
+      "landmark",
+      "third-arm",
+      "lookout",
+      "cairn",
+      "ashen-watch"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "iron-grave-pit",
+    "name": "The Iron Grave-Pit",
+    "subtitle": "Sunken Battlefield Scrap Basin",
+    "type": "ruin",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.78,
+      "offset": 14
+    },
+    "lineageId": "the-ash-smiths",
+    "population": "Occasional Ash-Smith scavengers",
+    "climate": "Dry cindery gusts; rust-stained gravel",
+    "summary": "A cratered hollow choked with corroded pre-Truce spearheads and shattered bronze plates mined secretly by Ash-Smiths.",
+    "description": "Scarring the desolate ash valley below [[location:citadel-of-shah]] far east of [[location:bleeding-mire]], this wide sunken pit collects centuries of bent halberds, rusted breastplates, and broken shield bosses washed downward from ancient post-Truce clashes. Mortal blacksmiths refuse to touch its brittle cursed scrap.\n\nBy contrast, furnace crews of [[lineage:the-ash-smiths]] rake the pit nightly under dark sky—dragging oxidized metal up toward [[location:brimstone-basin]] to re-forge jagged weapons for [[lineage:the-cinder-choir]].",
+    "tags": [
+      "ruin",
+      "third-arm",
+      "scrap",
+      "ash-smiths",
+      "battlefield"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "obsidian-arch",
+    "name": "The Obsidian Arch",
+    "subtitle": "Lone Black Gateway of the Northeast",
+    "type": "ruin",
+    "turn": "outer-beyond",
+    "x": 1390,
+    "y": 415,
+    "lineageId": "forgotten-kingdom",
+    "population": "Uninhabited",
+    "climate": "Dry whistling wind; pale shimmering sky",
+    "summary": "A towering solitary archway cut from seamless black volcanic glass standing isolated halfway between Mirror-Sea Dunes and Bone Cathedral.",
+    "description": "No crumbling curtain wall flanks either base of the Obsidian Arch—only forty vertical feet of gleaming matte-black glass framing empty horizon straight toward [[location:bone-cathedral]]. Travelers daring the dry trek northeast past [[location:ochre-spire]] report sudden icy quiet descending inside the arch's narrow shadow even when noon air shimmers blisteringly outside.\n\nPersistent desert folklore warns never to toss pebbles through the hollow span lest an unseen foot kick them sharply back out from the opposite side.",
+    "tags": [
+      "ruin",
+      "beyond",
+      "obsidian",
+      "arch",
+      "bone-cathedral"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "salt-glass-flats",
+    "name": "Salt-Glass Flats",
+    "subtitle": "Razor Alkali Mirrors of the East",
+    "type": "landmark",
+    "turn": "outer-beyond",
+    "x": 1495,
+    "y": 665,
+    "lineageId": "the-glass-scavengers",
+    "population": "Uninhabited (seasonal scavengers)",
+    "climate": "Blinding furnace noon; freezing clear nights",
+    "summary": "Blinding flat plains of white crystalline salt crusted over splintered amber glass east of the Glass Wastes.",
+    "description": "Cracking loud as thin pond ice beneath thick leather boots, these razor-flat alkali pans blind unprotected eyes inside an hour of noon sun. Scavengers of [[lineage:the-glass-scavengers]] cross strictly wrapped in linen face-masks—prying loose translucent green chips sold westward across [[location:salt-tooth-crossing]] for knapping [[item:khor-salt-glass-dagger]] blades.\n\nOn dead-calm starlit nights, the entire white pan reflects constellations cleanly underfoot—making careless wanderers feel dizzyingly suspended between two black skies.",
+    "tags": [
+      "landmark",
+      "beyond",
+      "salt",
+      "glass",
+      "desert"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "khor-outer-lighthouse",
+    "name": "The Copper Beacon of Khor",
+    "subtitle": "Harbor Spire Beyond the Breakwater",
+    "type": "fortress",
+    "turn": "outer-beyond",
+    "x": 1475,
+    "y": 910,
+    "lineageId": "the-chain-lords-of-khor",
+    "population": "~60 harbor guards & oil-tenders",
+    "climate": "Blistering salt-spray winds; humid evenings",
+    "summary": "A sun-glaring octagonal copper-capped sea tower lighting spice and slave galleys into Chainmarket of Khor.",
+    "description": "Standing starkly atop the ochre limestone breakwater east of [[location:chainmarket-of-khor]], the Copper Beacon burns imported sea-oil inside tall brass mirrors guiding merchant hulls clear of razor reef ledges. Heavy iron chain booms stretch across the inner harbor channel every dusk under orders from [[person:magister-khor-voss]].\n\nPrisoners shackled below decks spot its harsh green-copper flare first—marking the dreaded arrival inside foreign auction courts far beyond [[location:dreadthorn]].",
+    "tags": [
+      "fortress",
+      "beyond",
+      "lighthouse",
+      "khor",
+      "port"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "steppe-burial-mounds",
+    "name": "Steppe Burial Mounds",
+    "subtitle": "Grass-Crowned Tombs of Ancient Riders",
+    "type": "ruin",
+    "turn": "outer-beyond",
+    "x": 145,
+    "y": 375,
+    "lineageId": "the-steppe-seers",
+    "population": "Uninhabited (sacred clan ground)",
+    "climate": "Endless pale wind; sweet silver grass",
+    "summary": "Sweeping grassy barrows ringed in weathered horse-skull stones honoring free Steppe chieftains since before the Truce.",
+    "description": "Rolling softly across the western wind-sea south of [[location:whispering-steppe]], dozens of mossy turf-covered mounds mark fallen chieftains buried sitting upright holding wooden bows alongside cherished amber beads. Blind seers belonging to [[lineage:the-steppe-seers]] visit each solstice leaving small bowls of fermented milk across white threshold rocks.\n\nNot even the boldest treasure-thief dares dig inside a rider barrow—fearing swift arrows from [[person:khan-tark]]'s watching ridge pickets far more than spirits.",
+    "tags": [
+      "ruin",
+      "beyond",
+      "barrows",
+      "steppe",
+      "sacred"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "starfall-crater",
+    "name": "The Starfall Crater",
+    "subtitle": "Glass-Lined Basin of the Southwest",
+    "type": "landmark",
+    "turn": "outer-beyond",
+    "x": 295,
+    "y": 855,
+    "lineageId": "forgotten-kingdom",
+    "population": "Uninhabited",
+    "climate": "Cool damp mist; unnaturally magnetic dust",
+    "summary": "A wide circular emerald-rimmed bowl south-west of the Spiral where pale bluish iron nodules refuse ever to rust.",
+    "description": "Resting silently halfway between [[location:abyssal-rift]] and the rainbow mist of [[location:celestial-falls]], Starfall Crater stretches nearly a mile across—lined smoothly inside with dark glassy sand sparkling faintly under cold moonlight. Compass needles spun inside [[item:steppe-amber-compass]] whip wildly around its rim rather than pointing straight inward toward [[location:the-eye]].\n\nBold scholars reading [[item:chronicles-forgotten-kingdom]] quietly speculate ancient forgemasters harvested fallen star-iron from rims just like this to quench [[lore:seven-enchanted-weapons|original Enchanted Weapons]] centuries before the seven furnaces cooled dark.",
+    "tags": [
+      "landmark",
+      "beyond",
+      "crater",
+      "star-iron",
+      "mystery"
     ],
     "status": "expanded",
     "spoilerArc": 0

@@ -580,7 +580,7 @@
       "emblem": "lantern-eye"
     },
     "summary": "Independent mortal demon-hunting brotherhood operating across the Second Arm out of Blackbriar Market and Bramblekeep.",
-    "description": "Born decades back when rural towns grew tired waiting months for winged [[lineage:the-royal-knights]] to answer minor beast-raids, the Night-Lanterns unite hardened ex-watchmen, smith-daughters, and sharp-eyed orphans lacking magic or Enchanted steel. Led today by grizzled [[person:captain-varen-night]], forge-trained [[person:mira-cold-iron]], and nimble [[person:young-pip-lantern]], the band shelters between [[location:blackbriar-market]]'s **The Crooked Lantern** and the briar-choked cellar of [[location:bramblekeep]].\n\nThey survive purely on practical craft: heavy [[item:ashen-watch-lantern|pitch lanterns]], [[item:silver-salt-ward|Saltmere salt]], cold-iron halberds edged at [[location:silvervein-hold]], and ruthless caution. Unlike [[lineage:glenn-company]], the Night-Lanterns charge honest silver bounties per pelt or cleared cellar—never guessing the true angelic terror behind royal wings.",
+    "description": "Born decades back when rural towns grew tired waiting months for winged [[lineage:the-royal-knights]] to answer minor beast-raids, the Night-Lanterns unite hardened ex-watchmen, smith-daughters, and sharp-eyed orphans lacking magic or Enchanted steel. Led today by grizzled [[person:captain-varen-night]], forge-trained [[person:mira-cold-iron]], and nimble [[person:young-pip-lantern]], the band shelters between [[location:blackbriar-market]]'s **The Crooked Lantern** and the briar-choked cellar of [[location:bramblekeep]].\n\nThey survive purely on practical craft: heavy [[item:ashen-watch-lantern|pitch lanterns]], [[item:silver-salt-ward|Saltmere salt]], cold-iron halberds edged at [[location:silvervein-hold]], and ruthless caution. Unlike [[lineage:glenn-company]], the Night-Lanterns charge honest silver bounties per pelt or cleared cellar—never guessing the true angelic terror behind royal wings.\n\nEvery recruit lights a brass flint-cage inside [[location:bramblekeep]]'s vaulted cellar and memorizes three blunt rules drilled by [[person:captain-varen-night]]: *Count your exits before lighting oil, burn the shadow before drawing steel, and trust zero voices calling from thick mist.*",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -600,7 +600,7 @@
       "emblem": "wolf-fang"
     },
     "summary": "Drought-swollen forest-road bandit syndicate led by scarred deserter Red Kaleb—responsible for the Westford convoy ambush.",
-    "description": "Emerging out of bitter Heartland patrol pay-cuts and three parched drought summers ([[event:onset-heartland-drought]]), the Red-Road Outlaws operate along wooded stretches linking [[location:amberwell]], [[location:cracked-causeway]], and the forest road toward [[location:the-eye]]. Led by paranoid deserter sergeant [[person:red-kaleb]], the gang struck [[event:westford-convoy-ambush]]—losing two men to sixteen-year-old [[person:caan-salvas]] before tracking down [[person:lynoleus-westford]] and [[person:lya-westford]] the following dawn.\n\nHunted today by both [[person:aldous-westford]]'s gold bounty and [[lineage:the-royal-guard]] patrols, Kaleb's ragged band survives by bribing crooked stable-boys, shifting fires nightly, and avoiding any knight flying winged crests.",
+    "description": "Emerging out of bitter Heartland patrol pay-cuts and three parched drought summers ([[event:onset-heartland-drought]]), the Red-Road Outlaws operate along wooded stretches linking [[location:amberwell]], [[location:cracked-causeway]], and the forest road toward [[location:the-eye]]. Led by paranoid deserter sergeant [[person:red-kaleb]], the gang struck [[event:westford-convoy-ambush]]—losing two men to sixteen-year-old [[person:caan-salvas]] before tracking down [[person:lynoleus-westford]] and [[person:lya-westford]] the following dawn.\n\nHunted today by both [[person:aldous-westford]]'s gold bounty and [[lineage:the-royal-guard]] patrols, Kaleb's ragged band survives by bribing crooked stable-boys, shifting fires nightly, and avoiding any knight flying winged crests.\n\nOperating largely through fear and swift forest ponies stashed down ravines beside [[location:cracked-causeway]], [[person:red-kaleb]]'s riders survive on extortion tolls and stolen merchant flour while ducking mounted watchmen out of [[location:amberwell]] and [[location:ashenburg]].",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 1
@@ -620,7 +620,7 @@
       "emblem": "scales-sword"
     },
     "summary": "Itinerant fraternity of melee fighters, armor-menders, referees, and heralds following Ashenburg's annual games and Heartland fairs.",
-    "description": "Every high summer ahead of [[person:count-ashgar]]'s annual tourney outside [[location:ashenburg]]'s north gate, a noisy wagon-train of hammered tin shields, painted pavilions, betting clerks tied to [[lineage:the-gilded-ledger]], and seasoned ring veterans rolls in across the Heartland. Uniting proud noble entrants like [[person:sir-gyldon]] and [[person:sir-ecco]] with brutal prize-fighters like [[person:manrock]] and weary mentors like [[person:old-knight-tourney-mentor|Old Ser Hal]], the Brotherhood enforces written tourney rules forbidding lethal blows.\n\nBehind loud cheers and silver purses, their camp serves as a lively rumor mill—carrying tales from [[location:amberwell]] horse fairs to [[location:lodgetown]]'s Split Antler brawls straight into Heartland ears.",
+    "description": "Every high summer ahead of [[person:count-ashgar]]'s annual tourney outside [[location:ashenburg]]'s north gate, a noisy wagon-train of hammered tin shields, painted pavilions, betting clerks tied to [[lineage:the-gilded-ledger]], and seasoned ring veterans rolls in across the Heartland. Uniting proud noble entrants like [[person:sir-gyldon]] and [[person:sir-ecco]] with brutal prize-fighters like [[person:manrock]] and weary mentors like [[person:old-knight-tourney-mentor|Old Ser Hal]], the Brotherhood enforces written tourney rules forbidding lethal blows.\n\nBehind loud cheers and silver purses, their camp serves as a lively rumor mill—carrying tales from [[location:amberwell]] horse fairs to [[location:lodgetown]]'s Split Antler brawls straight into Heartland ears.\n\nEvery spring before banners rise outside [[location:ashenburg]], armorers patch dented steel plates, referees chalk clean disarm lines in yellow sand, and bookies double-check wax tallies with [[lineage:the-gilded-ledger]] so games stay loud, profitable, and blood-shy.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 1
@@ -640,7 +640,7 @@
       "emblem": "anvil-peak"
     },
     "summary": "Wealthy Oakhaven consortium of master sawyers, bowyers, coopers, and wagonwrights controlling lumber trade across the First Arm.",
-    "description": "Backed closely by [[lineage:house-corvin]]'s royal forestry charter inside [[location:oakhaven]], the Timberwrights operate the roaring water-mills, cooperages, and bowyer stalls lining the river race—led in craft pride by artisans like [[person:bowyer-gideon]]. From seasoned wine barrels to stout carriage frames rolling past [[location:mossbridge]] and cutting teams at [[location:pinehollow-camp]], nearly every oak beam in the Spiral bears a Timberwright brand.\n\nTheir single unbreakable guild law forbids cutting a single silver-barked sapling inside the silent deep heart of [[location:elder-wood]]—enforced fiercely by both [[person:lord-roderick-corvin]] and cold superstitious dread.",
+    "description": "Backed closely by [[lineage:house-corvin]]'s royal forestry charter inside [[location:oakhaven]], the Timberwrights operate the roaring water-mills, cooperages, and bowyer stalls lining the river race—led in craft pride by artisans like [[person:bowyer-gideon]]. From seasoned wine barrels to stout carriage frames rolling past [[location:mossbridge]] and cutting teams at [[location:pinehollow-camp]], nearly every oak beam in the Spiral bears a Timberwright brand.\n\nTheir single unbreakable guild law forbids cutting a single silver-barked sapling inside the silent deep heart of [[location:elder-wood]]—enforced fiercely by both [[person:lord-roderick-corvin]] and cold superstitious dread.\n\nGuild apprentices train seven hard winters seasoning heartwood staves, fitting oak carriage hubs, and checking wagon wheels destined for rough climbs across [[location:runestone-pass]]—earning sturdy wealth feeding every city downstream.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -660,7 +660,7 @@
       "emblem": "wheat-coil"
     },
     "summary": "Mutual-escort convoy alliance hauling Saltmere brine, Wooltown cloaks, and border goods across foggy Second Arm passes to Salt-Tooth Crossing.",
-    "description": "Forged after harsh winter raids battered lone peddlers between [[location:saltmere]] and [[location:blackbriar-market]], the Salt-Caravan Pact pools merchant silver to hire armored spearmen, spare mules, and iron-tipped escort carts. Working alongside [[person:salt-master-bren]], [[person:mistford-bailiff-otto]], and border well-master [[person:caravan-captain-darik]], Pact wagon-masters enforce strict convoy discipline: minimum four carts, double pitch-lanterns after dusk, and shared salt rations during whiteouts.",
+    "description": "Forged after harsh winter raids battered lone peddlers between [[location:saltmere]] and [[location:blackbriar-market]], the Salt-Caravan Pact pools merchant silver to hire armored spearmen, spare mules, and iron-tipped escort carts. Working alongside [[person:salt-master-bren]], [[person:mistford-bailiff-otto]], and border well-master [[person:caravan-captain-darik]], Pact wagon-masters enforce strict convoy discipline: minimum four carts, double pitch-lanterns after dusk, and shared salt rations during whiteouts.\n\nDrivers share brass horn signals echoing miles across overcast hills; whenever a lead cart hits ambush or sudden whiteout, four wagons wheel sharply tail-to-nose forming a makeshift barricade hung thick with oil-lanterns.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -680,7 +680,7 @@
       "emblem": "portcullis"
     },
     "summary": "Eerie, motionless black-armored guardians standing permanent vigil atop Shadowcliff Castle's Shroud curtain wall.",
-    "description": "Lining the jagged black-granite parapets of **the Shroud** overlooking the twin-tower Gatehouse of [[location:shadowcliff-castle]], the Obsidian Sentinels appear at first glance like carved basalt statues—until hollow visors track moving intruders silently across the frost-slick bailey. Commanded by towering [[person:silent-sentinel-umbra]], they wear matte-black volcanic plate forged long before [[event:the-truce-event|The Truce]].\n\nWhether ancient Souled bound in unbreakable sentinel oath or hollow constructs shaped by lost [[lineage:forgotten-kingdom]] craft remains fiercely debated even among hunters inside [[lineage:glenn-company]].",
+    "description": "Lining the jagged black-granite parapets of **the Shroud** overlooking the twin-tower Gatehouse of [[location:shadowcliff-castle]], the Obsidian Sentinels appear at first glance like carved basalt statues—until hollow visors track moving intruders silently across the frost-slick bailey. Commanded by towering [[person:silent-sentinel-umbra]], they wear matte-black volcanic plate forged long before [[event:the-truce-event|The Truce]].\n\nWhether ancient Souled bound in unbreakable sentinel oath or hollow constructs shaped by lost [[lineage:forgotten-kingdom]] craft remains fiercely debated even among hunters inside [[lineage:glenn-company]].\n\nEven veterans of [[lineage:court-of-the-iron-warden]] tread politely past the Gate-Warden's towering dark halberd—never quite sure whether the silent armored shapes watch for mortals, rival demons, or something far older lurking below the yawning mine.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 2
@@ -700,7 +700,7 @@
       "emblem": "oar-wheel"
     },
     "summary": "Solitary wreck-salvagers combing volcanic black beaches and the Sunken Lighthouse for ancient brass, ambergris, and spiral shells.",
-    "description": "Living light behind driftwood lean-tos along the howling surf of [[location:ashen-coast]], these tough coastal scavengers—exemplified by keen-eyed [[person:wreck-salvager-yara]]—map low spring tides exposing pre-Truce stone piers reaching toward [[location:sunken-lighthouse]]. Clannish, salt-toughened, and deeply suspicious of royal tax collectors, they trade antique sea-bleached spiral shells and brass curiosities cautiously northward only twice a year.",
+    "description": "Living light behind driftwood lean-tos along the howling surf of [[location:ashen-coast]], these tough coastal scavengers—exemplified by keen-eyed [[person:wreck-salvager-yara]]—map low spring tides exposing pre-Truce stone piers reaching toward [[location:sunken-lighthouse]]. Clannish, salt-toughened, and deeply suspicious of royal tax collectors, they trade antique sea-bleached spiral shells and brass curiosities cautiously northward only twice a year.\n\nEvery autumn storm throws strange relics onto volcanic grit—rusted ship spikes, pale sea-carved spirals, and fragments of frosted glass—binding solitary beach-camps loosely under shared beacon warnings against fog banks.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -720,9 +720,329 @@
       "emblem": "lantern-eye"
     },
     "summary": "Whispered underground circle of scholars and nervous noble sympathizers inside The Eye piecing together Lyra's and Gareth's forbidden discoveries.",
-    "description": "Born silently in candlelit cellars beneath [[location:the-eye]]'s Scholar's Tier after [[event:exile-of-prince-gareth]], the Vault-Seekers possess zero armies and zero public crest—only copied margin scraps, locked duplicate charters smuggled down from [[location:sunspire-abbey]], and quiet horror over the **Vigil of the Crown**. Sympathetic minds inside the circle whisper of [[person:princess-lyra-solvane]]'s reversed handwriting discovery and eagerly guard copies of [[item:codex-of-kan-and-shah]].\n\nThough [[person:princess-aurelia-solvane]] walks dangerously close to their shadows clutching [[item:isolde-silver-locket]], the Seekers stay terrified of drawing a single sideways glance from [[person:the-serpent-knight]]'s informants.",
+    "description": "Born silently in candlelit cellars beneath [[location:the-eye]]'s Scholar's Tier after [[event:exile-of-prince-gareth]], the Vault-Seekers possess zero armies and zero public crest—only copied margin scraps, locked duplicate charters smuggled down from [[location:sunspire-abbey]], and quiet horror over the **Vigil of the Crown**. Sympathetic minds inside the circle whisper of [[person:princess-lyra-solvane]]'s reversed handwriting discovery and eagerly guard copies of [[item:codex-of-kan-and-shah]].\n\nThough [[person:princess-aurelia-solvane]] walks dangerously close to their shadows clutching [[item:isolde-silver-locket]], the Seekers stay terrified of drawing a single sideways glance from [[person:the-serpent-knight]]'s informants.\n\nTrading safe meeting spots between damp wine cellars, quiet bookbinders' lofts, and rainy bridge arches, the Seekers copy forbidden scraps onto tiny linen squares sewn neatly inside wool coat linings—hoping truth survives long enough to spare [[person:crown-prince-julian]].",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 4
+  },
+  {
+    "id": "house-velen",
+    "name": "House Velen (Extinct)",
+    "type": "noble-house",
+    "motto": "Built Into the Root of Stone",
+    "seatId": "whispering-weir",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#3d3933",
+      "secondary": "#7a6c54",
+      "accent": "#c9b385",
+      "pattern": "spiral-field",
+      "emblem": "thorn-rose"
+    },
+    "summary": "Extinct pre-Truce First Arm noble line credited in Sunspire fragments with overseeing the mortarless masonry of the Whispering Weir and old shrines.",
+    "description": "Remembered solely inside brittle ink margins copied by [[lineage:order-of-the-sun-dial]], House Velen governed the ancient forested valleys spanning the northern First Arm long before [[event:the-truce-event|The Truce]]. Neither fully aligned with modern [[lineage:the-crown]] nor identical to the cursed [[lineage:the-souled]], its mason-lords left behind seamless mortarless crescent stonework across [[location:whispering-weir]] and worn weathered runes matching the ridge border above [[location:lakeshore]].\n\nNo living heir survived the Great Hunting; yet whenever scholars inside [[location:the-eye]] pry loose flagstones along [[location:cracked-causeway]] or whisper of [[item:thorn-woven-crown]], the forgotten spiral-and-rose mark of House Velen reappears stubbornly on dark unweathered granite.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "house-marlowe",
+    "name": "House Marlowe",
+    "type": "noble-house",
+    "motto": "Deep Water, Swift Hoof",
+    "seatId": "amberwell",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#8c5a2b",
+      "secondary": "#3d2c1e",
+      "accent": "#e5cf99",
+      "pattern": "fess",
+      "emblem": "wheat-coil"
+    },
+    "summary": "Minor Heartland noble house vassal to House Ashgar—stewards of Amberwell's autumn horse fairs and deep limestone cisterns.",
+    "description": "Holding hereditary lease over the dusty corrals and seven deep arched cisterns of [[location:amberwell]] beneath [[lineage:house-ashgar]], House Marlowe breeds hardy Heartland carriage geldings prized across every road between [[location:the-eye]] and [[location:oakhaven]]. Before [[event:onset-heartland-drought]] dried scrub pastures down to yellow bristle, Marlowe buyers kept royal stables overflowing with chestnut trotters.\n\nToday the house balances fierce pride against shrinking fodder bills—relying upon stern [[person:well-keeper-ida]] to ration every copper bucket fairly while fretting quietly over [[lineage:the-red-road-outlaws]] picking off prized stallions near [[location:cracked-causeway]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-thorne",
+    "name": "House Thorne",
+    "type": "noble-house",
+    "motto": "Steel Fast Along the Cold Ford",
+    "seatId": "bellwether-keep",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#4a4e54",
+      "secondary": "#2c3d32",
+      "accent": "#d1d5db",
+      "pattern": "saltire",
+      "emblem": "thorn-rose"
+    },
+    "summary": "Stubborn banneret knight-house sworn to House Greymoor, defending rocky ravines and icy stream-fords across the Second Arm Wilds.",
+    "description": "Smaller and poorer than [[lineage:house-greymoor]] yet fierce beyond its modest hearth count, House Thorne holds stark stone watch-towers flanking rough mule trails down toward [[location:weeping-orchards]] and [[location:blackbriar-market]]. Generations of Thorne spears learned early never to camp beneath leafless orchards or leave horses untethered in sleet fog.\n\nBound tightly by blood and fosterage to [[person:lord-harlan-greymoor]] and [[person:lord-osric-greymoor]], Thorne riders act as the first horn-blowers warning [[location:bellwether-keep]] whenever beast-packs spill down off higher ridges.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-kestrel",
+    "name": "House Kestrel",
+    "type": "noble-house",
+    "motto": "Exile Keeps the Eye Sharp",
+    "seatId": "harrowgate",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#37474f",
+      "secondary": "#54332a",
+      "accent": "#e0d6be",
+      "pattern": "chevron",
+      "emblem": "raven-wing"
+    },
+    "summary": "Fallen minor border lineage whose surviving sons and daughters serve perpetually as veteran officers of the Ashen Watch.",
+    "description": "Once holding modest wheat meadows along the outer Heartland generations ago, House Kestrel lost its estates during a bitter succession dispute—choosing proud penance outward at [[location:harrowgate]] over rotting in debtors' cells beneath [[location:crownwatch-gate]].\n\nFour generations later, the Kestrel hawk-and-iron pin gleams stubbornly upon soot-dark cloaks across [[lineage:the-ashen-watch]]—earning fierce respect from [[person:marshal-kane-ashen]] for steady nerves during freezing watch shifts.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-bell-wardens",
+    "name": "The Bell-Wardens of Ashenburg",
+    "type": "guild",
+    "motto": "One Chime Wakes the White Wall",
+    "seatId": "ashenburg",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#b58d3b",
+      "secondary": "#ede2c9",
+      "accent": "#3d332a",
+      "pattern": "party-per-pale",
+      "emblem": "sun-spiral"
+    },
+    "summary": "Sworn guild of tower-keepers, bell-founders, and watch-spotters tending Ashenburg's gleaming white-and-gold bell tower.",
+    "description": "Operating from narrow spiral timber landings directly beneath the colossal bronze [[item:bell-of-ashenburg]], the Bell-Wardens regulate civic time across the realm's second-largest city: dawn markets, noon water-pulls, dusk curfews, funeral tolls, and fire-alarms. Every rope-puller memorizes twelve distinct chime patterns distinguishing grain riots from armed invaders.\n\nThey guard the bright scuff mark chipped into the bell's southern lip during [[event:bull-knight-bell]] like a sacred relic—quietly refusing locksmith apprentices unauthorized entry near the upper lantern gallery after nightfall.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-quarry-brotherhood",
+    "name": "The Quarry Brotherhood",
+    "type": "guild",
+    "motto": "Cut Straight, Leave the Deep Alone",
+    "seatId": "whitequarry",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#7a7267",
+      "secondary": "#ede5d5",
+      "accent": "#3b352d",
+      "pattern": "fess",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Tight-knit stonecutters' fraternity working Whitequarry's blinding pale limestone ledges under House Ashgar royalty.",
+    "description": "Hands cracked raw from iron wedges and chalk dust, members of the Quarry Brotherhood cleave luminous mica-rich stone blocks sustaining [[location:ashenburg]]'s pale curtain walls. Operating strictly by bell shifts led by tough [[person:foreman-brigg]], they pride themselves on plumb walls, straight stairs, and stout loyalty toward injured brothers.\n\nSince [[event:whitequarry-black-shaft]] exposed smooth unweathered black hexagons far below the normal limestone floor, every Brotherhood apprentice swears an unwritten pact: **spike the timbers tight, ignore cool drafts, and never drop a rope down unlit black stone.**",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-barge-masters",
+    "name": "The Barge-Masters' Guild",
+    "type": "guild",
+    "motto": "Quiet Water Carries Heavy Timber",
+    "seatId": "greywater-landing",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#2a5c62",
+      "secondary": "#4a3d33",
+      "accent": "#d9c8a2",
+      "pattern": "bend",
+      "emblem": "oar-wheel"
+    },
+    "summary": "River and lake boatmen poling smoked fish, thatch reeds, and timber rafts across Mirror Lake and lower First Arm channels.",
+    "description": "Tying tarred flat-bottomed skiffs along [[location:greywater-landing]]'s mossy piers—and formerly thriving along [[location:lakeshore]]'s lively shore before fire silenced its boats—the Barge-Masters hauled salted perch, reed-bundles, and [[location:oakhaven]] timber rafts cheaply down misty channels where wagon axles snapped.\n\nShaken badly since [[event:fall-of-lakeshore]] turned glassy [[location:mirror-lake]] glaring crimson across half the sky, surviving captains guided by [[person:old-boatman-fenn]] now anchor tight before twilight and double every pine-pitch lantern hung over their bows.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-glass-scavengers",
+    "name": "The Glass Scavengers",
+    "type": "guild",
+    "motto": "Walk Before Noon, Hide Before Starlight",
+    "seatId": "salt-tooth-crossing",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#b57b3b",
+      "secondary": "#362c24",
+      "accent": "#f5e1a4",
+      "pattern": "saltire",
+      "emblem": "compass-quill"
+    },
+    "summary": "Hardy alkali-edge trackers venturing past Salt-Tooth Crossing to harvest fused desert glass shards and lost caravan iron.",
+    "description": "Wrapping raw linen tightly across faces to shield eyes from blinding glare bouncing off [[location:glass-wastes]], small scavenger bands trade chipped translucent green shards, salt-crust flasks, and antique bronze buckles back at [[location:salt-tooth-crossing]]. Unaligned with either [[lineage:the-crown]] or [[lineage:the-chain-lords-of-khor]], they navigate solely by [[location:ochre-spire]] and dry winter rain-pockets.\n\nOldest scavengers warn recruits starkly never to camp on pale singing slopes near [[location:mirror-sea-dunes]]—nor stare twice at a veiled silhouette glowing amber in the noon haze.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-steppe-seers",
+    "name": "Circle of the Amber Hearth",
+    "type": "order",
+    "motto": "Listen to Grass Before Iron Speaks",
+    "seatId": "whispering-steppe",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#a67b2e",
+      "secondary": "#455447",
+      "accent": "#f0e3c0",
+      "pattern": "spiral-field",
+      "emblem": "sun-spiral"
+    },
+    "summary": "Nomadic elders and blind seers of the Whispering Steppe reading river amber, wind-hiss, and mists rising out of the Abyssal Rift.",
+    "description": "Led by blind matriarch [[person:steppe-shaman-sura]] alongside [[person:khan-tark]]'s painted yurts around [[location:nomads-well]], the Amber Hearth preserves oral astronomy, medicinal plains-herbs, and generations of memories spanning before [[event:the-truce-event|The Truce]]. Neither kings nor priests sit inside their smoke-ring—only wind-wise elders reading warm amber lenses.\n\nThey alone keep calm watch over thick pearly plumes rising out of [[location:abyssal-rift]], repeating an ancient warning older than [[location:the-eye]]: *When the center pulls iron too hard, ride north.*",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-leech-wardens",
+    "name": "The Leech-Wardens of Saltmere",
+    "type": "guild",
+    "motto": "Clean Water, Steady Hand",
+    "seatId": "saltmere",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#2d5952",
+      "secondary": "#d8e0d5",
+      "accent": "#8c3329",
+      "pattern": "chevron",
+      "emblem": "flame-chalice"
+    },
+    "summary": "Specialized apothecary-harvesters tending Saltmere's clean spring pools to supply living bloodletting leeches across the Spiral.",
+    "description": "Operating quietly alongside [[lineage:the-lantern-guild]] under dry-humored [[person:leech-keeper-hester]], the Leech-Wardens wade through icy reed-pools clear of salt crust to net fat clean worms packed neatly into [[item:red-flecked-leech-jar|blown-glass jars]]. Every clinic between [[location:ironhearth]] and [[location:the-eye]] depends upon their monthly mule-train deliveries to slow raging fevers and buy vital hours against [[lore:soulrot-and-shards|Soulrot]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-pale-court",
+    "name": "The Pale Court",
+    "type": "order",
+    "motto": "Memory Outlives Flesh",
+    "seatId": "crowspire-ruins",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#4a4552",
+      "secondary": "#1c1821",
+      "accent": "#d1c7b8",
+      "pattern": "party-per-pale",
+      "emblem": "compass-quill"
+    },
+    "summary": "Melancholy circle of ancient Souled poets, librarians, and scholars sheltered below Crowspire Ruins around Orenth the Pale Scribe.",
+    "description": "Rejecting both [[lineage:the-cinder-choir]]'s fiery fanaticism and reckless mortal slaughter, the Pale Court clings fiercely to fragments of lost human grace—gathering soot-stained diaries, pre-Truce ballads, and stolen royal histories deep underneath [[location:crowspire-ruins]] beside [[person:orenth-pale-scribe]].\n\nThough uneasily tolerated by [[person:zyx]] because their dusty archives occasionally turn up useful legal precedents and forgotten vault-maps, the Court dreams solely of reading under ordinary daylight once more.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "the-howling-pack",
+    "name": "The Howling Pack",
+    "type": "order",
+    "motto": "Follow the Iron Scent",
+    "seatId": "third-arm-frontier",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#40342f",
+      "secondary": "#1a1412",
+      "accent": "#b83b2d",
+      "pattern": "saltire",
+      "emblem": "wolf-fang"
+    },
+    "summary": "Feral beast-form hunting packs roaming the Second and Third Arm ridges under Varg the Sulfur Hound and Vein-Drinker.",
+    "description": "Degraded past courtly memory into matted wolf-and-hound husks reeking of brimstone and wet char, the Howling Pack serves [[lineage:court-of-the-iron-warden]] strictly as relentless bloodhounds tracking essence anchors. Led across sleet-scoured shale by colossal [[person:varg-sulfur-hound]] and swift [[person:vein-drinker]], the Pack runs silently around [[location:second-arm-wilds]]—capable of locking onto slow [[lore:soulrot-and-shards|Soulrot]] trails forty leagues away.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "the-ash-smiths",
+    "name": "The Ash-Smiths of Shah",
+    "type": "guild",
+    "motto": "Beat Ruin Into Ember",
+    "seatId": "citadel-of-shah",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#52291e",
+      "secondary": "#171211",
+      "accent": "#e07a2f",
+      "pattern": "fess",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Sulfur-crusted demonic armorers forging jagged scrap blades and ember-smeared shields out of volcanic pits feeding the Cinder Choir.",
+    "description": "Hammering cooled slag inside boiling fissures flanking [[location:brimstone-basin]] and the lower black vaults of [[location:citadel-of-shah]], the Ash-Smiths supply serrated spears, hooked blades, and sulfur-tar cauldrons to zealots following [[person:vespera-of-the-ash]]. Crude beside [[lineage:the-ironwright-conclave]] steel, their brittle black weapons still leave blistering ash-burns that resist ordinary salves.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "the-whisper-brokers",
+    "name": "The Whisper-Brokers",
+    "type": "guild",
+    "motto": "Two Coppers for Truth, Ten for Silence",
+    "seatId": "blackbriar-market",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#4a3d4f",
+      "secondary": "#241e26",
+      "accent": "#d9b56c",
+      "pattern": "quarter",
+      "emblem": "raven-wing"
+    },
+    "summary": "Informal network of sharp-eared tavern keepers, coach boys, and ferrymen trading road rumors between Blackbriar and Hollow River.",
+    "description": "Neither spying for [[person:the-serpent-knight]] nor answering [[person:zyx]]'s crows, neutral Whisper-Brokers—anchored informally around [[person:broker-sable]] at [[location:blackbriar-market]] and sharp innkeepers like [[person:innkeeper-nora-briar]]—sell simple practical survival news: washed-out bridges, bandit camps, bloated river corpses, and fresh sightings of crimson eyes along foggy passes.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-khor-gladiators",
+    "name": "Sand-Ring Fighters of Khor",
+    "type": "guild",
+    "motto": "Bleed on Sand, Never Kneel in Chains",
+    "seatId": "chainmarket-of-khor",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#8c4427",
+      "secondary": "#2b1e16",
+      "accent": "#f0d8a8",
+      "pattern": "chevron",
+      "emblem": "scales-sword"
+    },
+    "summary": "Fraternity of captive and freed arena fighters enduring sand-pit duels beneath the copper awnings of Chainmarket of Khor.",
+    "description": "Bound loosely by quiet solidarity beneath [[person:magister-khor-voss]]'s shouting auction decks, fighters led in reputation by scarred [[person:khor-pit-champion-zarek]] share salt-bread, clean water cloths, and secret rumors of [[person:sir-glenn]]'s lightning raid. A quiet handful hide tiny thorn-gap maps smuggled inward from [[person:smuggler-pippa-salt]] hoping to guide runaways northward past [[location:dreadthorn]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "the-crown-archivists",
+    "name": "The Crown Archivists",
+    "type": "order",
+    "motto": "Catalog All, Speak Little",
+    "seatId": "the-eye",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#233852",
+      "secondary": "#dcd3bd",
+      "accent": "#9c6f23",
+      "pattern": "fess",
+      "emblem": "compass-quill"
+    },
+    "summary": "Inner circle of senior Royal Library keepers preserving official royal annals—and quietly locking away politically inconvenient scrolls.",
+    "description": "Ranked strictly above junior clerks like cobweb-haired [[person:aris]], the Crown Archivists answer directly to [[person:master-archivist-corwin]] inside [[location:the-eye]]'s **Scholar's Tier**. They compile spotless genealogies for [[lineage:the-crown]], maintain drought records, and slide sensitive files bearing strange handwriting—or torn pre-Truce runes—quietly behind iron grilles out of public sight.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
   }
 ]
