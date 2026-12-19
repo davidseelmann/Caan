@@ -1,0 +1,125 @@
+/* ==========================================================================
+   Spiral Kingdom of Caan — Design Tokens
+   Default: Illuminated Parchment | [data-theme="night"]: Archivist's Lamp
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Crimson Pro', Georgia, 'Palatino Linotype', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Illuminated Parchment Palette */
+  --bg-page: #ede2c9;
+  --bg-surface: #f5edd9;
+  --bg-elevated: #fbf6e9;
+  --bg-inset: #e5d8b9;
+  --bg-overlay: rgba(34, 24, 15, 0.54);
+
+  --ink: #231a12;
+  --ink-soft: #433528;
+  --ink-muted: #695846;
+  --ink-faint: #8c7b66;
+
+  --gold: #9c6f23;
+  --gold-bright: #b8872f;
+  --gold-soft: rgba(156, 111, 35, 0.14);
+  --crimson: #8c2d23;
+  --crimson-soft: rgba(140, 45, 35, 0.11);
+  --teal: #2a5c62;
+  --teal-soft: rgba(42, 92, 98, 0.12);
+  --moss: #496244;
+  --moss-soft: rgba(73, 98, 68, 0.13);
+  --ochre: #9c572b;
+
+  --border: rgba(62, 44, 28, 0.18);
+  --border-strong: rgba(62, 44, 28, 0.32);
+  --border-gold: rgba(156, 111, 35, 0.42);
+
+  /* Cartographic Map Surface Tokens */
+  --map-bg: #e7d9b8;
+  --map-outer: #d7c59d;
+  --map-eye-glow: #f7eed6;
+  --map-river: #3c737b;
+  --map-river-bank: #264d54;
+  --map-road: #7b5531;
+  --map-pass: #8c2d23;
+  --map-contour: rgba(112, 84, 52, 0.22);
+  --map-forest: rgba(73, 98, 68, 0.38);
+  --map-forest-stroke: rgba(52, 74, 48, 0.45);
+  --map-peak-light: #c8b28d;
+  --map-peak-shade: #7c6244;
+  --map-peak-ridge: #4f3b28;
+  --map-peak-snow: #f7f1e3;
+  --map-foothill: rgba(132, 102, 66, 0.19);
+  --map-label: #2c2015;
+  --map-label-halo: #f2e8d0;
+  --map-valley-label: rgba(64, 46, 28, 0.48);
+
+  /* Elevation */
+  --shadow-sm: 0 1px 3px rgba(38, 25, 12, 0.08);
+  --shadow-md: 0 8px 24px rgba(38, 25, 12, 0.12), 0 2px 6px rgba(38, 25, 12, 0.08);
+  --shadow-lg: 0 18px 48px rgba(28, 18, 9, 0.2), 0 4px 12px rgba(28, 18, 9, 0.12);
+
+  /* Layout */
+  --header-h: 64px;
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --max-content: 1180px;
+  --transition: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Archivist's Lamp — Warm Obsidian Dark Theme */
+[data-theme="night"] {
+  --bg-page: #15110e;
+  --bg-surface: #1d1813;
+  --bg-elevated: #261f19;
+  --bg-inset: #110e0b;
+  --bg-overlay: rgba(8, 6, 4, 0.72);
+
+  --ink: #ebe0c8;
+  --ink-soft: #d2c4a8;
+  --ink-muted: #9e8e74;
+  --ink-faint: #756752;
+
+  --gold: #cf9f4b;
+  --gold-bright: #e2b969;
+  --gold-soft: rgba(207, 159, 75, 0.16);
+  --crimson: #c75a4c;
+  --crimson-soft: rgba(199, 90, 76, 0.16);
+  --teal: #5e9ba2;
+  --teal-soft: rgba(94, 155, 162, 0.15);
+  --moss: #7a9b72;
+  --moss-soft: rgba(122, 155, 114, 0.15);
+  --ochre: #cc804e;
+
+  --border: rgba(226, 198, 148, 0.14);
+  --border-strong: rgba(226, 198, 148, 0.26);
+  --border-gold: rgba(207, 159, 75, 0.44);
+
+  --map-bg: #231d17;
+  --map-outer: #191410;
+  --map-eye-glow: #30261b;
+  --map-river: #4d8a93;
+  --map-river-bank: #25454a;
+  --map-road: #b68a52;
+  --map-pass: #cc5c4e;
+  --map-contour: rgba(205, 174, 126, 0.14);
+  --map-forest: rgba(96, 126, 86, 0.34);
+  --map-forest-stroke: rgba(126, 160, 114, 0.36);
+  --map-peak-light: #7c674c;
+  --map-peak-shade: #3d3124;
+  --map-peak-ridge: #241c14;
+  --map-peak-snow: #c8bfa9;
+  --map-foothill: rgba(140, 110, 74, 0.18);
+  --map-label: #f0e5ce;
+  --map-label-halo: #1d1712;
+  --map-valley-label: rgba(224, 198, 152, 0.44);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 26px rgba(0, 0, 0, 0.42), 0 2px 6px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 20px 52px rgba(0, 0, 0, 0.56), 0 4px 14px rgba(0, 0, 0, 0.38);
+}

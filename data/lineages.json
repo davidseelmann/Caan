@@ -1,0 +1,137 @@
+[
+  {
+    "id": "house-solvane",
+    "name": "House Solvane",
+    "type": "royal-house",
+    "motto": "Still at the Center, Sure on the Turn",
+    "seatId": "aurelia",
+    "foundedEra": "first-crown",
+    "heraldry": {
+      "primary": "#9c6f23",
+      "secondary": "#2a2018",
+      "accent": "#f1dfb4",
+      "pattern": "spiral-field",
+      "emblem": "sun-spiral"
+    },
+    "summary": "The solar dynasty ruling from Aurelia inside the Eye, keepers of the Spiral Calendar and supreme arbiters of the Winding Road.",
+    "description": "House Solvane rose to primacy during the [[event:founding-of-the-first-crown]] by mediating the bitter water disputes between the upper orchards and lower foundries. Rather than conquering by iron alone, they codified the [[lore:law-of-the-winding-road]] and bound the three valleys together with shared tolls and astronomical reckoning.\n\nTheir legitimacy rests visibly upon custody of the [[item:astrolabe-of-the-eye]] and the quiet support of the [[lineage:order-unwound-scroll]].",
+    "territoryTurns": [
+      { "type": "eye" }
+    ],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-vaelor",
+    "name": "House Vaelor",
+    "type": "noble-house",
+    "motto": "Cut True Through Stone",
+    "seatId": "ochrehold",
+    "foundedEra": "first-crown",
+    "heraldry": {
+      "primary": "#7d2d24",
+      "secondary": "#2e2824",
+      "accent": "#d8a85c",
+      "pattern": "chevron",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Industrious iron-lords of the Second Valley who control the realm's deepest mines, High Passes, and bridge-works.",
+    "description": "Hard-edged and pragmatic, House Vaelor carved wealth directly out of the slate spines separating the coils. Both [[location:cinderstep]] and [[location:whispering-bore]] remain under their sworn wardenship, granting them unmatched strategic leverage whenever royal decrees displease the foundry masters.\n\nTheir charter—embodied in the [[item:vaelor-iron-charter]]—was reaffirmed in blood and ink at the [[event:cinderstep-accord]].",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 7.2, "thetaEnd": 10.0, "offset": 56 }
+    ],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-oakhaven",
+    "name": "House Oakhaven",
+    "type": "noble-house",
+    "motto": "Every Root Remembers Rain",
+    "seatId": "veridale",
+    "foundedEra": "age-of-coiling",
+    "heraldry": {
+      "primary": "#496244",
+      "secondary": "#e6dbc1",
+      "accent": "#a47a2d",
+      "pattern": "party-per-pale",
+      "emblem": "wheat-coil"
+    },
+    "summary": "Custodians of the terraced orchards, granaries, and saffron estates winding through the sheltered First Valley.",
+    "description": "Claiming descent from the earliest terrace-builders who turned [[location:veridale]] into a year-round garden, House Oakhaven rarely shouts in council—yet no siege or winter lasts long without their consent. Their marriage ties to [[lineage:house-solvane]] date back over three centuries.\n\nDuring the [[event:blight-of-the-silver-frost]], Oakhaven opened its private seed-vaults freely, winning fierce devotion from commoners across the inner realm.",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 1.3, "thetaEnd": 3.5, "offset": 56 },
+      { "type": "band", "thetaStart": 5.2, "thetaEnd": 6.8, "offset": 56 }
+    ],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-ferren",
+    "name": "House Ferren",
+    "type": "noble-house",
+    "motto": "First to See the Storm",
+    "seatId": "helixgate",
+    "foundedEra": "first-crown",
+    "heraldry": {
+      "primary": "#384654",
+      "secondary": "#d8ccb0",
+      "accent": "#b84435",
+      "pattern": "quarter",
+      "emblem": "portcullis"
+    },
+    "summary": "Warden lineage guarding the Spiral Mouth, outer ramparts, and cavalry flats of the Third Valley.",
+    "description": "Tasked with keeping the outer world at arm's length while letting silver flow inward, House Ferren governs [[location:helixgate]], [[location:galewatch]], and the salt flats around [[location:saltbend]]. Generations of border skirmishes shaped a blunt, watchful culture suspicious of inner-coil court etiquette.\n\nThe devastation of the [[event:burning-of-ashcrown]] still haunts their hall; a broken banner hangs above every table in remembrance.",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 15.5, "thetaEnd": 20.5, "offset": 54 }
+    ],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "order-unwound-scroll",
+    "name": "Order of the Unwound Scroll",
+    "type": "order",
+    "motto": "Straight Lines Lie; Read the Curve",
+    "seatId": "mistmere-abbey",
+    "foundedEra": "age-of-coiling",
+    "heraldry": {
+      "primary": "#2e3c43",
+      "secondary": "#eadec2",
+      "accent": "#c09341",
+      "pattern": "bend",
+      "emblem": "compass-quill"
+    },
+    "summary": "Scholarly brotherhood of cartographers, archivists, bell-tuners, and heliograph observers tending the kingdom's memory.",
+    "description": "Holding neutrality above house banners, the Order maintains the libraries of [[location:mistmere-abbey]], the acoustic relays of [[location:bellspire]], and the high lenses atop [[location:mount-solis]]. Their oath forbids taking arms or altering a verified map at a lord's whim.\n\nEvery cartographer carries a brass divider and swears fidelity to the [[lore:cartographers-guild|True Survey]]—though rumors persist that the senior wardens conceal missing charts inside the locked vaults.",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 3.6, "thetaEnd": 5.1, "offset": 56 },
+      { "type": "band", "thetaStart": 11.4, "thetaEnd": 13.0, "offset": 56 }
+    ],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "riverwright-guild",
+    "name": "The Riverwright Guild",
+    "type": "guild",
+    "motto": "Current Pays No Tribute",
+    "seatId": "siltport",
+    "foundedEra": "first-crown",
+    "heraldry": {
+      "primary": "#2a5c62",
+      "secondary": "#ede2c7",
+      "accent": "#b58536",
+      "pattern": "party-per-pale",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Mighty mercantile syndicate operating the barges, flood-locks, bridges, and wharves along the Winding Silver.",
+    "description": "If the royal houses own the cliffs, the Riverwright Guild owns the artery between them. Centered at [[location:siltport]], the Guild maintains the arched span at [[location:lanternford]] and the massive counterweight basins of the [[location:drowned-steps]].\n\nWithout their pilots and lock-keys, heavy iron from [[location:ochrehold]] would never reach [[location:helixgate]], and grain from [[location:veridale]] would spoil on the piers.",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 10.0, "thetaEnd": 11.3, "offset": 56 },
+      { "type": "band", "thetaStart": 13.7, "thetaEnd": 15.4, "offset": 56 }
+    ],
+    "status": "placeholder",
+    "spoilerArc": 0
+  }
+]

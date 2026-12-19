@@ -1,0 +1,40 @@
+[
+  {
+    "id": "prologue-coiled-kingdom",
+    "number": "Prologue",
+    "arc": 0,
+    "title": "On the Reading of Coiled Maps",
+    "subtitle": "An Archivist's Prelude",
+    "wordCount": 310,
+    "publishedDate": "Placeholder Draft",
+    "status": "placeholder",
+    "featuredLocations": ["aurelia", "mirror-tarn", "siltport", "helixgate", "mistmere-abbey"],
+    "featuredPeople": ["matthias-reed", "aldric-solvane"],
+    "featuredLore": ["geography-of-the-spiral", "cartographers-guild"],
+    "content": [
+      "Strangers who dock below the iron chains of [[location:helixgate]] always make the same mistake: they buy a flat compass, point north toward the distant sunlit crest of [[location:aurelia]], and ask how many days' march will bring them to the throne.",
+      "The barge-hands laugh until the fog swallows the sound. Here inside the Spiral Kingdom, the shortest line ends against a thousand feet of wet slate.",
+      "To know Caan is to accept the curve. From the glass-calm headwaters of [[location:mirror-tarn]] down through the saffron terraces, the foundry smoke of [[location:ochrehold]], and the clattering cranes of [[location:siltport]], every road, every grievance, and every river lock coils patiently around the Eye. Old [[person:matthias-reed]] knew this when he inked the first leaf of the [[lore:cartographers-guild|True Survey]] inside the damp quiet of [[location:mistmere-abbey]].",
+      "For thirty years since the peace of the [[event:cinderstep-accord]], King [[person:aldric-solvane]] has kept the realm balanced between valley pride and guild ledger. Yet parchment grows brittle at the creases. The toll freeze signed after the [[event:toll-strike-of-728]] is nearly spent, and this morning—just as dawn struck the outer beacon above [[location:galewatch]]—something dark moved along the eastern horizon.",
+      "This folio holds the living map and placeholder records of the realm, awaiting the true chronicle to be written upon them."
+    ]
+  },
+  {
+    "id": "ch-01-mouth-of-the-spiral",
+    "number": "Chapter I",
+    "arc": 1,
+    "title": "The Mouth of the Spiral",
+    "subtitle": "Draft Outline — Awaiting Story Instructions",
+    "wordCount": 145,
+    "publishedDate": "Placeholder Outline",
+    "status": "placeholder",
+    "featuredLocations": ["galewatch", "helixgate", "siltport", "drowned-steps"],
+    "featuredPeople": ["nora-ferren", "corvin-ferren", "ira-solvane", "maren-tallow"],
+    "featuredLore": ["echo-craft", "river-economy"],
+    "content": [
+      "[Scene Beat 1 — Dawn on the Horn]: Captain [[person:nora-ferren]] spots three unmarked dark-sailed ships drifting outside the sea-fog below [[location:galewatch]]. She orders the [[item:sun-glass-lens]] uncovered and fires an urgent amber flash down to [[location:helixgate]].",
+      "[Scene Beat 2 — The Iron Arch]: Lord Warden [[person:corvin-ferren]] inspects the harbor capstan and double-checks the [[item:outer-portcullis-key]] while merchants clamor to clear customs before the chains rise.",
+      "[Scene Beat 3 — Below the Locks]: Meanwhile in [[location:siltport]], Princess [[person:ira-solvane]] meets Chartermaster [[person:maren-tallow]] over steaming barley-broth near the [[location:drowned-steps]], learning that whispers of the dark sails reached the barge-pilots two days before the official mirror signal."
+    ]
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "geography-of-the-spiral",
+    "name": "Geography of the Spiral",
+    "category": "Nature & Cartography",
+    "summary": "How the coiled mountain spine shapes weather, travel times, river flow, and politics across Caan.",
+    "sections": [
+      {
+        "heading": "The Coiled Spine",
+        "body": "Unlike kingdoms spread across open plains, Caan curls inward within a continuous rampart of folded slate and granite nearly three and three-quarter turns long. At the quiet center lies the Eye—home to [[location:aurelia]] and [[location:mirror-tarn]]—shielded from coastal storms by three concentric ridges of stone."
+      },
+      {
+        "heading": "Microclimates of the Valleys",
+        "body": "Each coil traps a distinct sky. The First Valley around [[location:veridale]] catches warm mountain meltwater and sunlit terrace air; the Second Valley at [[location:ochrehold]] stays drier and wind-scoured; the Third Valley around [[location:siltport]] and [[location:saltbend]] feels heavy lowland fog spilling inland through [[location:helixgate]]."
+      },
+      {
+        "heading": "The Long Road vs. The Steep Pass",
+        "body": "Travelers always choose between comfort and speed. Following the valley Coilway keeps grades gentle enough for freight wagons, but spirals for weeks. Cutting across a ridge via [[location:cinderstep]] or [[location:whispering-bore]] saves days—at the price of steep climbs, snows, and House Vaelor's tolls."
+      }
+    ],
+    "relatedIds": ["lore:law-of-the-winding-road", "lore:river-economy", "location:mount-solis"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "spiral-calendar",
+    "name": "The Spiral Calendar",
+    "category": "Time & Custom",
+    "summary": "Reckoning years in Solar Turnings (SC) measured from the Eye's solstice alignments.",
+    "sections": [
+      {
+        "heading": "Count of the Turnings",
+        "body": "Dates in the realm bear the suffix SC—meaning Since the Coiling, anchored to the mythic settlement of the caldera. Each year divides into four arcs named for the mountain winds: Melt, High Sun, Ochre Fall, and Rime."
+      },
+      {
+        "heading": "The Solstice Proclamation",
+        "body": "Every midwinter noon, astronomers atop [[location:aurelia]] align the [[item:astrolabe-of-the-eye]] with a narrow sun-notch along [[location:mount-solis]]. Once the golden beam touches the central bronze plate, [[location:bellspire]] rings twelve long notes that echo valley by valley down to the sea."
+      }
+    ],
+    "relatedIds": ["item:astrolabe-of-the-eye", "location:mount-solis", "event:founding-of-the-first-crown"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "echo-craft",
+    "name": "Echo-Craft & Heliograph Relays",
+    "category": "Arts & Signaling",
+    "summary": "How bronze bells and brass mirrors carry news across the coiled walls faster than any horse.",
+    "sections": [
+      {
+        "heading": "Bell-Codes of the First Valley",
+        "body": "Scholars at [[location:bellspire]] discovered that specific harmonic intervals bounce cleanly off curved granite faces rather than dissolving into wind. A trained listener can distinguish a landslide warning from a grain-rate update five miles down-valley."
+      },
+      {
+        "heading": "Sun-Glass Lines",
+        "body": "On clear days, the [[lineage:order-unwound-scroll]] flashes shuttered sunlight from [[location:galewatch]] up to [[location:mount-solis]], where mirrors bend the code straight down into [[location:aurelia]]. Fog banks remain the relay's chief enemy."
+      }
+    ],
+    "relatedIds": ["location:bellspire", "location:mount-solis", "item:sun-glass-lens", "item:chime-hammer"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "law-of-the-winding-road",
+    "name": "Law of the Winding Road",
+    "category": "Law & Governance",
+    "summary": "The founding compact guaranteeing safe passage, water-sharing, and toll limits along the coiled valleys.",
+    "sections": [
+      {
+        "heading": "Right of the Unstopped Oar",
+        "body": "Drafted during the [[event:founding-of-the-first-crown]], the Law declares the Winding Silver and primary Coilway royal neutral strips. No noble house may dam the river or refuse drink to a passing courier carrying a stamped brass disc."
+      },
+      {
+        "heading": "Pass Tolls & Disputes",
+        "body": "Shortcut passes such as [[location:cinderstep]] and [[location:whispering-bore]] remain exempt from the free-road clause, allowing [[lineage:house-vaelor]] to levy repair tolls capped by the [[event:cinderstep-accord]]."
+      }
+    ],
+    "relatedIds": ["lineage:house-solvane", "event:cinderstep-accord", "event:toll-strike-of-728"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "cartographers-guild",
+    "name": "The True Survey",
+    "category": "Scholarship",
+    "summary": "The cartographic standards maintained by the Order of the Unwound Scroll to keep spiral maps legible.",
+    "sections": [
+      {
+        "heading": "Why Straight Maps Deceive",
+        "body": "Foreigners arriving at [[location:helixgate]] often try to chart Caan as a grid of roads and north-south miles. Such sheets break quickly: a cliff two hundred yards thick can separate neighbors by ten days of walking. The [[lineage:order-unwound-scroll]] therefore plots every place by both compass bearing and Coil-Turn."
+      },
+      {
+        "heading": "Red-Seal Copies",
+        "body": "Only maps stamped at [[location:mistmere-abbey]] may be cited in border hearings or tax suits. Rumors persist that [[person:matthias-reed]] left unsealed leaves omitting sensitive hidden vents along the outer rim."
+      }
+    ],
+    "relatedIds": ["lineage:order-unwound-scroll", "person:matthias-reed", "item:unwound-atlas"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "coiled-mythology",
+    "name": "Myth of the Sleeping Coil",
+    "category": "Religion & Myth",
+    "summary": "Folk legends explaining why the mountains wind inward around a mirror lake.",
+    "sections": [
+      {
+        "heading": "The First Shell",
+        "body": "Old ballads sung in [[location:veridale]] tell of a vast stone leviathan that curled itself asleep to shelter a fallen ember of sky—the glowing waters of [[location:mirror-tarn]]. So long as the kingdom honors harmony on the turns, the mountain sleeps."
+      },
+      {
+        "heading": "Superstitions of the Miners",
+        "body": "Smelters in [[location:ochrehold]] never whistle inside deep tunnels lest they mimic the breath drafting through [[location:whispering-bore]] and wake whatever lies beneath the slate roots."
+      }
+    ],
+    "relatedIds": ["location:mirror-tarn", "location:whispering-bore"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  },
+  {
+    "id": "river-economy",
+    "name": "Trade & the River Economy",
+    "category": "Economy",
+    "summary": "The circular flow of ore, saffron, grain, salt, and imported goods along the Winding Silver.",
+    "sections": [
+      {
+        "heading": "Downstream Heavy, Upstream Light",
+        "body": "Heavy timber, barrels of amber wine from [[location:saffron-terraces]], and ingots from [[location:ochrehold]] glide smoothly downstream toward [[location:siltport]]. Hauling imported glass, sea-salt, and spices upstream demands mule-teams on towpaths and counterweight lifts at [[location:drowned-steps]]."
+      },
+      {
+        "heading": "Guild Credit Tallies",
+        "body": "Rather than hauling chests of silver coins along mountain passes, trusted factors settle accounts using notched cedar tallies stamped by the [[lineage:riverwright-guild]] in [[location:lanternford]] and [[location:siltport]]."
+      }
+    ],
+    "relatedIds": ["lineage:riverwright-guild", "location:siltport", "location:lanternford", "location:drowned-steps"],
+    "status": "placeholder",
+    "spoilerArc": 0
+  }
+]
