@@ -1031,7 +1031,7 @@
     "locationId": "mount-umbra",
     "lineageId": "forgotten-kingdom",
     "summary": "Stone-carved quenching vat rumored to rest deep inside Mount Umbra's sealed mine—filled once with bluish star-iron slag.",
-    "description": "Described dimly across cracked glyphs in [[item:chronicles-forgotten-kingdom]], this monolithic granite trough allegedly cooled [[lore:seven-enchanted-weapons|original Enchanted Weapons]] poured by [[person:forgemaster-kael-prime]] using iron dust hauled from [[location:starfall-crater]]. Hunters climbing near [[location:shadowcliff-castle]] swear cold metallic drafts still carry the sharp tang of quenched stone upward from the pit.",
+    "description": "Described dimly across cracked glyphs in [[item:chronicles-forgotten-kingdom]], this monolithic granite trough allegedly cooled [[lore:seven-enchanted-weapons|original Enchanted Weapons]] poured by [[person:forgemaster-kael-prime]] using iron dust hauled from [[location:starfall-crater]]. Hunters climbing near [[location:shadowcliff-castle]] swear cold metallic drafts still carry the sharp tang of quenched stone upward from the pit.\n\nThick soapstone walls still retain oily blue soot along the waterline, refusing rust even where mountain drizzle pools inside. Modern apprentices dare not chip a crumb loose lest the ancient hearth lose its quiet reputation.",
     "status": "expanded",
     "spoilerArc": 2
   },
@@ -1045,7 +1045,7 @@
     "locationId": "shadowcliff-castle",
     "lineageId": "the-obsidian-sentinels",
     "summary": "Sliver of polished volcanic onyx fitted silently behind Shadowcliff sentinel visors—tracking motion through pitch cold darkness.",
-    "description": "Crafted long ago by [[person:artificer-nyx-of-umbra]], dark curved lenses allow [[lineage:the-obsidian-sentinels]] to follow every footstep crossing [[location:shadowcliff-castle]]'s frost-slick outer bailey without torchlight or breath—glinting faintly violet only when an Enchanted blade passes below.",
+    "description": "Crafted long ago by [[person:artificer-nyx-of-umbra]], dark curved lenses allow [[lineage:the-obsidian-sentinels]] to follow every footstep crossing [[location:shadowcliff-castle]]'s frost-slick outer bailey without torchlight or breath—glinting faintly violet only when an Enchanted blade passes below.\n\nTilted across candle flame, the wafer-thin quartz separates flickering soot from true silhouette—revealing pale hairline doubles wherever illusion or hurried glamour bends light.",
     "status": "expanded",
     "spoilerArc": 2
   },
@@ -1059,7 +1059,7 @@
     "locationId": "whispering-weir",
     "lineageId": "house-velen",
     "summary": "Tarnished spiral-weighted mason's plumb carved with extinct House Velen's rose—resting half-sunk behind the Whispering Weir.",
-    "description": "Supposedly used to align mortarless crescent blocks across [[location:whispering-weir]] and [[location:mist-pine-ford]], its bronze drop-weight refuses to hang dead-plumb near [[location:mount-umbra]]—leaning gently outward as if recoiling from the mountain's chill.",
+    "description": "Supposedly used to align mortarless crescent blocks across [[location:whispering-weir]] and [[location:mist-pine-ford]], its bronze drop-weight refuses to hang dead-plumb near [[location:mount-umbra]]—leaning gently outward as if recoiling from the mountain's chill.\n\nA thumb-worn copper teardrop hanging from braided horsehair that hangs dead still inside gusty arches, prized by masons testing vertical lintels before mortar sets.",
     "status": "expanded",
     "spoilerArc": 2
   },
@@ -1073,7 +1073,7 @@
     "locationId": "starfall-crater",
     "lineageId": "forgotten-kingdom",
     "summary": "Fist-sized smooth bluish metal chunk exhibiting zero rust and deflecting compass needles wildly.",
-    "description": "Echoing the strange unbreakable chunk discovered secretly by [[person:iron-smith-petra]] high above [[location:iron-quarry-camp]], rare blue-iron lumps litter the dark glass floor of [[location:starfall-crater]]—suspected by [[person:master-garrick-anvil]] to be the true vanished secret behind lost Enchanted crafting.",
+    "description": "Echoing the strange unbreakable chunk discovered secretly by [[person:iron-smith-petra]] high above [[location:iron-quarry-camp]], rare blue-iron lumps litter the dark glass floor of [[location:starfall-crater]]—suspected by [[person:master-garrick-anvil]] to be the true vanished secret behind lost Enchanted crafting.\n\nHeavy as lead and cold against bare palms even beside glowing coals, the raw lump rings like a dull pewter bell when flicked sharply with steel.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1087,7 +1087,7 @@
     "locationId": "obsidian-arch",
     "lineageId": "the-glass-scavengers",
     "summary": "Palm-long shard of matte volcanic glass broken near the base of the Obsidian Arch—chilled even under desert noon sun.",
-    "description": "Traded discreetly by mask-wrapped [[person:glass-scavenger-kora]] past [[location:salt-glass-flats]], this razor-sharp black glass shard absorbs firelight cleanly rather than reflecting orange glints.",
+    "description": "Traded discreetly by mask-wrapped [[person:glass-scavenger-kora]] past [[location:salt-glass-flats]], this razor-sharp black glass shard absorbs firelight cleanly rather than reflecting orange glints.\n\nChipped off fallen scree below the ancient gate, its glassy edge refuses dulling against lime-stone and smells faintly dry even soaked under rain.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1101,7 +1101,7 @@
     "locationId": "ashen-coast",
     "lineageId": "the-wreckers-of-ashen-coast",
     "summary": "Salt-encrusted brass telescope washed ashore after Prince Bastian vanished probing coastal fog near the Sunken Lighthouse.",
-    "description": "Carried carefully wrapped in oil-rag inside [[person:wreck-salvager-yara]]'s driftwood tent along [[location:ashen-coast]], its tarnished ring still bears the tiny engraved crown crest of [[person:prince-bastian-solvane]].",
+    "description": "Carried carefully wrapped in oil-rag inside [[person:wreck-salvager-yara]]'s driftwood tent along [[location:ashen-coast]], its tarnished ring still bears the tiny engraved crown crest of [[person:prince-bastian-solvane]].\n\nCrusted green sea-salt rims the brass collar; sliding the draw-tube reveals sharp hairline scratches marked to judge mast-heights and heat-mirages across open flats.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1115,7 +1115,7 @@
     "locationId": "copper-cisterns",
     "lineageId": "house-marlowe",
     "summary": "Heavy green-tarnished tri-spoke iron key fitting rusted outer hatch-rings guarding the deep echoing vaults east of Amberwell.",
-    "description": "Kept locked nervously inside [[person:lord-garran-marlowe]]'s cedar strongbox beside [[location:amberwell]]'s horse ledgers, this ancient key opens vaults whose dry incense breeze reminds quarrymen uncomfortably of [[location:whitequarry]].",
+    "description": "Kept locked nervously inside [[person:lord-garran-marlowe]]'s cedar strongbox beside [[location:amberwell]]'s horse ledgers, this ancient key opens vaults whose dry incense breeze reminds quarrymen uncomfortably of [[location:whitequarry]].\n\nDouble-lugged bronze heavy enough to bruise knuckles, kept on leather cord by night engineers sealing water intakes ahead of ash-storms or unrest.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1129,7 +1129,7 @@
     "locationId": "wulfgars-cairn",
     "lineageId": "house-greymoor",
     "summary": "Twisted antique neck-ring dug generations past beside Wulfgar's Cairn—honored symbol of stubborn highland defense.",
-    "description": "Hanging silently beneath the twin-sword rack inside [[location:bellwether-keep]], this crude cold-iron collar honors the forgotten border chief whose stacked slate stones anchor [[location:wulfgars-cairn]].",
+    "description": "Hanging silently beneath the twin-sword rack inside [[location:bellwether-keep]], this crude cold-iron collar honors the forgotten border chief whose stacked slate stones anchor [[location:wulfgars-cairn]].\n\nRough-twisted hearth iron scarred with small axe-nicks celebrating winters survived on bare ridges—less jewelry than blunt northern oath.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1143,7 +1143,7 @@
     "locationId": "the-eye",
     "lineageId": "the-crown",
     "summary": "Scratched iron signet ring predating the High Spire—worn quietly on a cord beneath Prince Julian's linen tunic.",
-    "description": "Far simpler than gleaming [[item:crown-of-the-eye]], this blunt iron ring carried by [[person:lord-aldrin-elder]] grounds anxious eighteen-year-old [[person:crown-prince-julian]] whenever marble court whispers grow suffocating.",
+    "description": "Far simpler than gleaming [[item:crown-of-the-eye]], this blunt iron ring carried by [[person:lord-aldrin-elder]] grounds anxious eighteen-year-old [[person:crown-prince-julian]] whenever marble court whispers grow suffocating.\n\nCarved heart-oak worn silky across the crown face, leaving faint grain whorls pressed permanently inside raw beeswax timber deeds.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1157,7 +1157,7 @@
     "locationId": "sunspire-abbey",
     "lineageId": "order-of-the-sun-dial",
     "summary": "Pair of grain grants signed right-handed and left-handed across the exact month of King Corvus's coronation Vigil.",
-    "description": "Preserved silently beneath brass floor slabs by [[person:princess-seraphina-solvane]] and [[person:abbess-mira-dawn]], these twin calfskin grants hold undeniable ink proof supporting [[person:princess-lyra-solvane]]'s haunting final warning.",
+    "description": "Preserved silently beneath brass floor slabs by [[person:princess-seraphina-solvane]] and [[person:abbess-mira-dawn]], these twin calfskin grants hold undeniable ink proof supporting [[person:princess-lyra-solvane]]'s haunting final warning.\n\nTied crosswise in faded silk cord brittle with vault-damp, these folded grants explain half the boundary grudges nobles still swallow silently at banquets.",
     "status": "expanded",
     "spoilerArc": 4
   },
@@ -1171,7 +1171,7 @@
     "locationId": "the-eye",
     "lineageId": "the-vault-seekers",
     "summary": "Interlocking cardboard-and-brass ring decoding secret coat-lining messages stitched by Matthias the Bookbinder.",
-    "description": "Rotated cleanly over candle tallow inside [[person:vault-seeker-matthias]]'s cramped loft, [[person:lady-mirabel-solvane]]'s cipher masks dangerous names like *Lyra*, *Gareth*, and *Shard* beneath dull wheat tallies.",
+    "description": "Rotated cleanly over candle tallow inside [[person:vault-seeker-matthias]]'s cramped loft, [[person:lady-mirabel-solvane]]'s cipher masks dangerous names like *Lyra*, *Gareth*, and *Shard* beneath dull wheat tallies.\n\nTwo nested brass rings notched with household beasts rather than letters, letting illiterate couriers shift meeting times without exposing names.",
     "status": "expanded",
     "spoilerArc": 4
   },
@@ -1185,7 +1185,7 @@
     "locationId": "the-eye",
     "lineageId": "the-crown-archivists",
     "summary": "Rattling iron ring opening locked cedar cages housing pre-Truce chronicles and forbidden map tubes.",
-    "description": "Guarded fiercely against cobweb-haired junior clerks inside [[location:the-eye]]'s Royal Library by [[person:crown-archivist-theron]] and [[person:master-archivist-corwin]], these heavy cold-iron keys barred [[person:aris]] from peeking too deep until [[person:sir-glenn]] stepped inside.",
+    "description": "Guarded fiercely against cobweb-haired junior clerks inside [[location:the-eye]]'s Royal Library by [[person:crown-archivist-theron]] and [[person:master-archivist-corwin]], these heavy cold-iron keys barred [[person:aris]] from peeking too deep until [[person:sir-glenn]] stepped inside.\n\nFive long square-bitted keys blackened with mutton tallow to turn silently inside cold dungeon tumblers long before midnight patrol lamps sweep past.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1199,7 +1199,7 @@
     "locationId": "ashgar-vineyards",
     "lineageId": "house-ashgar",
     "summary": "Wax-sealed oak barrel holding crisp pre-drought white vintage hoarded solely for Noble Crescent feasts.",
-    "description": "Harvested before [[event:onset-heartland-drought]] scorched vines across [[location:ashgar-vineyards]], [[person:vintner-marco-ashgar]] locks these six prized barrels behind iron staves—worth a full purse of silver inside dry tavern rooms.",
+    "description": "Harvested before [[event:onset-heartland-drought]] scorched vines across [[location:ashgar-vineyards]], [[person:vintner-marco-ashgar]] locks these six prized barrels behind iron staves—worth a full purse of silver inside dry tavern rooms.\n\nSealed inside dusty dark green bottles, its peppery plum aroma opens diplomatic purses faster than silver bribes inside crowded parlors.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1213,7 +1213,7 @@
     "locationId": "ashenburg",
     "lineageId": "the-bell-wardens",
     "summary": "Vellum toll chart hung inside Ashenburg's belfry translating dawn, curfew, riot, fire, and royal-arrival bell rhythms.",
-    "description": "Memorized by heart by half-deaf [[person:bell-master-rolf]], these twelve crisp rhythms prevent [[person:the-bell-mimic]]'s eerie mist echoes from tricking night gate guards into lowering iron bars early.",
+    "description": "Memorized by heart by half-deaf [[person:bell-master-rolf]], these twelve crisp rhythms prevent [[person:the-bell-mimic]]'s eerie mist echoes from tricking night gate guards into lowering iron bars early.\n\nFaded rhythm strokes paired with dot-lengths teach new belfry boys how to ring fog warnings cleanly without cracking heavy brass bells in frost.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1227,7 +1227,7 @@
     "locationId": "cold-ford-watch",
     "lineageId": "house-thorne",
     "summary": "Curved frost-hardened brass watch-horn carrying crisp double blasts cleanly across Second Arm valleys to Bellwether Keep.",
-    "description": "Polished bright nightly by [[person:ser-garrick-thorne]] atop [[location:cold-ford-watch]], one double blast alerts [[person:lord-harlan-greymoor]]'s bell-men well before howling packs spill past [[location:wolf-fang-gorge]].",
+    "description": "Polished bright nightly by [[person:ser-garrick-thorne]] atop [[location:cold-ford-watch]], one double blast alerts [[person:lord-harlan-greymoor]]'s bell-men well before howling packs spill past [[location:wolf-fang-gorge]].\n\nBanded twice in dented copper to mend an old wolf-crag drop, its low booming note echoes cleanly back off both walls of [[location:wolf-fang-gorge]].",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1241,7 +1241,7 @@
     "locationId": "frost-wall-gate",
     "lineageId": "house-kestrel",
     "summary": "Tarnished blackened-silver hawk pin honoring House Kestrel's centuries of proud penance guarding the Third Arm rim.",
-    "description": "Worn sternly atop oiled wool by [[person:captain-helena-kestrel]] and keen lookout [[person:bleak-cairn-spotter-nina]], this modest pin commands instant silent salute across every slate tower inside [[lineage:the-ashen-watch]].",
+    "description": "Worn sternly atop oiled wool by [[person:captain-helena-kestrel]] and keen lookout [[person:bleak-cairn-spotter-nina]], this modest pin commands instant silent salute across every slate tower inside [[lineage:the-ashen-watch]].\n\nTarnished matte gray rather than court silver so glare never betrays scouts crouched behind dry grass waiting along cold ridge lines.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1255,7 +1255,7 @@
     "locationId": "oakhaven",
     "lineageId": "the-timberwrights-guild",
     "summary": "Crisp six-foot outer-pine yew bow carved by Oakhaven's master bowyer—explicitly avoiding forbidden deep Elder Wood heartwood.",
-    "description": "Shaped lovingly beside the mill-race by [[person:bowyer-gideon]] for eager young heir [[person:edward-corvin]], this supple bow throws heavy iron-tipped goose-feathered shafts clear across misty valleys below [[location:weeping-bluff]].",
+    "description": "Shaped lovingly beside the mill-race by [[person:bowyer-gideon]] for eager young heir [[person:edward-corvin]], this supple bow throws heavy iron-tipped goose-feathered shafts clear across misty valleys below [[location:weeping-bluff]].\n\nDarkened by pine smoke and beeswax till the grain glows chestnut, its stiff draw demands broad shoulders trained through bitter outer winters.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1269,7 +1269,7 @@
     "locationId": "the-eye",
     "lineageId": "house-verne",
     "summary": "Three witty, patient letters tied neat in navy silk—waiting unread beside Aris's old townhouse inkwell.",
-    "description": "Penned calmly over twelve lonely months since [[person:sir-glenn]] swept nervous [[person:aris]] out through [[location:crownwatch-gate]], [[person:lady-beatrice-verne]] tucked these warm notes safely alongside [[person:master-archivist-corwin]]'s spare keys hoping her scholar comes home alive.",
+    "description": "Penned calmly over twelve lonely months since [[person:sir-glenn]] swept nervous [[person:aris]] out through [[location:crownwatch-gate]], [[person:lady-beatrice-verne]] tucked these warm notes safely alongside [[person:master-archivist-corwin]]'s spare keys hoping her scholar comes home alive.\n\nCreased soft along every fold and scented faintly with lavender stalks, these guarded notes hide quiet family pleas beneath polite court greetings.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1283,7 +1283,7 @@
     "locationId": "crowspire-ruins",
     "lineageId": "the-pale-court",
     "summary": "Fragile ash-edged parchment preserving ancient harvest ballads composed before the Truce stripped human form from the Souled.",
-    "description": "Protected tenderly beneath [[location:crowspire-ruins]] by [[person:orenth-pale-scribe]] and his whispering [[person:ink-leech-voss|scribe-leech]], these tender lines penned by [[person:lord-saelor-of-sunlight]] reveal how deeply human laughter once echoed inside Souled halls.",
+    "description": "Protected tenderly beneath [[location:crowspire-ruins]] by [[person:orenth-pale-scribe]] and his whispering [[person:ink-leech-voss|scribe-leech]], these tender lines penned by [[person:lord-saelor-of-sunlight]] reveal how deeply human laughter once echoed inside Souled halls.\n\nScorched cleanly down the bottom rhyme, preserving just enough ink to warn generations how slowly ancient pride forgets a burning perch.",
     "status": "expanded",
     "spoilerArc": 4
   },
@@ -1297,7 +1297,7 @@
     "locationId": "iron-grave-pit",
     "lineageId": "the-ash-smiths",
     "summary": "Brittle blackened barbed spear forged from rusted battlefield scrap dipped hot inside Brimstone Basin sulfur-tar.",
-    "description": "Hammered crude yet viciously burning across [[location:iron-grave-pit]] by [[lineage:the-ash-smiths]], serrated barbs sear shallow blisters into leather jerkins and sting like boiling pitch for hours after withdrawal.",
+    "description": "Hammered crude yet viciously burning across [[location:iron-grave-pit]] by [[lineage:the-ash-smiths]], serrated barbs sear shallow blisters into leather jerkins and sting like boiling pitch for hours after withdrawal.\n\nCruelly notched behind the tip to snag wool cloaks and tear shields loose, despised by guild masters who curse its brittle sulfur-quenched temper.",
     "status": "expanded",
     "spoilerArc": 4
   },
@@ -1311,7 +1311,7 @@
     "locationId": "citadel-of-shah",
     "lineageId": "the-cinder-choir",
     "summary": "Fused perforated brass face-mask amplifying dissonant Choir chants clear across dark valleys to the Graveyard of Banners.",
-    "description": "Riveted tightly over charred blind brow-bone by [[person:vespera-of-the-ash]], this horn-lipped brass shell throws [[person:ash-singer-lyris]]'s ringing alto notes miles through gale sleet—stirring sleeping bones underneath [[location:graveyard-of-banners]].",
+    "description": "Riveted tightly over charred blind brow-bone by [[person:vespera-of-the-ash]], this horn-lipped brass shell throws [[person:ash-singer-lyris]]'s ringing alto notes miles through gale sleet—stirring sleeping bones underneath [[location:graveyard-of-banners]].\n\nHollow eyes and fixed serene lips force wearers to speak without blinking—turning plain sentences into chilled verdicts inside echoing chambers.",
     "status": "expanded",
     "spoilerArc": 4
   },
@@ -1325,7 +1325,7 @@
     "locationId": "blackbriar-market",
     "lineageId": "the-souled",
     "summary": "Greenish iridescent ditch slick scraped from wells brushed by Blight-Tongue—triggering sharp nausea echoing early Soulrot.",
-    "description": "Cautiously bottled behind wax by [[lineage:the-lantern-guild]] investigators checking complaints around [[location:blackbriar-market]], its sour metallic fumes sicken mules within minutes—reminding town watchmen to keep oil-rags burning down dry wells.",
+    "description": "Cautiously bottled behind wax by [[lineage:the-lantern-guild]] investigators checking complaints around [[location:blackbriar-market]], its sour metallic fumes sicken mules within minutes—reminding town watchmen to keep oil-rags burning down dry wells.\n\nSealed inside beeswax cork and wrapped in dry tow, this murky clay sediment numbs leather gloves and stains clean linen permanent ash-gray.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1339,7 +1339,7 @@
     "locationId": "graveyard-of-banners",
     "lineageId": "court-of-the-iron-warden",
     "summary": "Tarnished left forearm guard etched identically to the Iron Warden's armor—symbolizing vanished pre-Truce peerage.",
-    "description": "Whispers among [[lineage:court-of-the-iron-warden]] claim [[person:lady-alyssa-the-unbroken]] dropped this etched bronze bracer while vanishing past [[location:celestial-falls]], leaving a silent vow that one surviving noble swordswoman remained unbroken.",
+    "description": "Whispers among [[lineage:court-of-the-iron-warden]] claim [[person:lady-alyssa-the-unbroken]] dropped this etched bronze bracer while vanishing past [[location:celestial-falls]], leaving a silent vow that one surviving noble swordswoman remained unbroken.\n\nDeep diagonal claw-gouges mark the outer forearm ridge, battered straight back onto oak knees by generations respecting steady nerve over spotless polish.",
     "status": "expanded",
     "spoilerArc": 3
   },
@@ -1353,7 +1353,7 @@
     "locationId": "crow-gallows",
     "lineageId": "the-velvet-web",
     "summary": "Tiny stamped iron leg-ring etched with three microscopic tally strokes worn by the silent flock-controller above Crow-Gallows Moor.",
-    "description": "Older hunters swearing blind oaths tell tales of snapping iron leg-bands off dead [[person:glass-bellied-crow|scouts]]—bearing tiny [[lineage:the-velvet-web]] numerals cataloged neatly inside [[location:crowspire-ruins]].",
+    "description": "Older hunters swearing blind oaths tell tales of snapping iron leg-bands off dead [[person:glass-bellied-crow|scouts]]—bearing tiny [[lineage:the-velvet-web]] numerals cataloged neatly inside [[location:crowspire-ruins]].\n\nToo wide for mortal thumbs and warm to bare touch, left behind on scorched stone like a quiet taunt aimed straight at nervous watchers.",
     "status": "expanded",
     "spoilerArc": 2
   },
@@ -1367,7 +1367,7 @@
     "locationId": "bleeding-mire",
     "lineageId": "the-cinder-choir",
     "summary": "Curved rib-bone sewing awl slick with bog-iron sludge used inside the Bleeding Mire to lace patchwork giants together.",
-    "description": "Thick enough to pierce cured ox-hide and cracked horse ribs smoothly, [[person:grimjaw-the-stitcher]]'s dreaded tool stitches shattered bones into looming horrors matching the colossus cloven during [[event:fall-of-lakeshore]].",
+    "description": "Thick enough to pierce cured ox-hide and cracked horse ribs smoothly, [[person:grimjaw-the-stitcher]]'s dreaded tool stitches shattered bones into looming horrors matching the colossus cloven during [[event:fall-of-lakeshore]].\n\nPolished glossy from thousands of tight waxed passes, capable of closing ripped boot-heels or deep saddle-gashes cleanly in swaying wagon light.",
     "status": "expanded",
     "spoilerArc": 3
   },
@@ -1381,7 +1381,7 @@
     "locationId": "citadel-of-shah",
     "lineageId": "the-souled",
     "summary": "Half-melted copper wax-stamp cracked down the middle during the first fiery clash at the Citadel of Shah.",
-    "description": "Intended to stamp the peace compromise [[person:archon-drakus-the-bound]] drafted between Kan and Shah during [[event:shahs-sundering]], its split rims still rest inside ash drifts under the broken volcanic arches.",
+    "description": "Intended to stamp the peace compromise [[person:archon-drakus-the-bound]] drafted between Kan and Shah during [[event:shahs-sundering]], its split rims still rest inside ash drifts under the broken volcanic arches.\n\nHalved jagged bronze bearing scorched oath-marks matching ancient precedents carved above steaming vents at [[location:sulfur-steps]].",
     "status": "expanded",
     "spoilerArc": 4
   },
@@ -1395,7 +1395,7 @@
     "locationId": "ironhearth",
     "lineageId": "the-night-lanterns",
     "summary": "Heavy seven-foot Ironhearth poleaxe inlaid with thin assayed Silvervein edging—forged personally by Mira for beast hunts.",
-    "description": "Balanced stout enough to cleave wolf-ribs clean inside cellar doorways at [[location:bramblekeep]], [[person:mira-cold-iron]]'s prized poleaxe proves mortal grit + pure silver still holds the dark edge at bay.",
+    "description": "Balanced stout enough to cleave wolf-ribs clean inside cellar doorways at [[location:bramblekeep]], [[person:mira-cold-iron]]'s prized poleaxe proves mortal grit + pure silver still holds the dark edge at bay.\n\nBalanced cleanly along ash-wood wrapped in ribbed twine so chilled fingers keep firm purchase under sleet or night drizzle.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1409,7 +1409,7 @@
     "locationId": "blackbriar-market",
     "lineageId": "the-whisper-brokers",
     "summary": "Pocket-sized hinged shale tablet chalked rapidly with neutral road warnings—wiping clean inside a single wet thumb-swipe.",
-    "description": "Carried smoothly between **The Crooked Lantern** tables by [[person:whisper-broker-talia]], two fast coppers earn honest warnings on washed-out bridges, bandit camps, or fresh howls echoing along [[location:wolf-fang-gorge]].",
+    "description": "Carried smoothly between **The Crooked Lantern** tables by [[person:whisper-broker-talia]], two fast coppers earn honest warnings on washed-out bridges, bandit camps, or fresh howls echoing along [[location:wolf-fang-gorge]].\n\nEdges worn round from thousands of hurried thumb-wipes, hiding street rumors safely behind ordinary tavern grease marks.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1423,7 +1423,7 @@
     "locationId": "whitequarry",
     "lineageId": "the-quarry-brotherhood",
     "summary": "Copper inhaler pot steeped thick with crushed pine needles, honey, and hot spring mint easing limestone dust lungs.",
-    "description": "Every quarryman coughing gray chalk after steep afternoon lifts stops gratefully inside [[person:quarry-healer-ruth]]'s clean canvas shed for a scorching breath of aromatic steam.",
+    "description": "Every quarryman coughing gray chalk after steep afternoon lifts stops gratefully inside [[person:quarry-healer-ruth]]'s clean canvas shed for a scorching breath of aromatic steam.\n\nPungent green grease pressed into bent tin lids; one pinch rubbed across stiff nostrils clears freezing fog-cough before dawn patrol mounts.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1437,7 +1437,7 @@
     "locationId": "greywater-landing",
     "lineageId": "the-barge-masters",
     "summary": "Twin shuttered brass lanterns mounted forward on every Mirror Lake barge—keeping foggy water bright past Raven-Roost Crag.",
-    "description": "Instituted nervously by [[person:barge-captain-jules]] and [[lineage:the-barge-masters]] after [[event:fall-of-lakeshore]], twin flames cut crisp reflections across slate mist so pilots never lose the pier.",
+    "description": "Instituted nervously by [[person:barge-captain-jules]] and [[lineage:the-barge-masters]] after [[event:fall-of-lakeshore]], twin flames cut crisp reflections across slate mist so pilots never lose the pier.\n\nShuttered copper hood rotates smoothly to flash clean yellow or red signal arcs across black river mist without blinding pilots.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1451,7 +1451,7 @@
     "locationId": "kettleford",
     "lineageId": "house-greymoor",
     "summary": "Heavy slate-blue waterproof wool mantle boiled thick inside Kettleford indigo vats and waxed against sleet gales.",
-    "description": "Universal uniform of carters, scouts like [[person:scout-tamsin]], and shivering hunters across every damp bend past [[location:mossbridge]]—smelling faintly of lanolin, wet peat, and [[person:dye-mistress-agatha]]'s steaming copper pots.",
+    "description": "Universal uniform of carters, scouts like [[person:scout-tamsin]], and shivering hunters across every damp bend past [[location:mossbridge]]—smelling faintly of lanolin, wet peat, and [[person:dye-mistress-agatha]]'s steaming copper pots.\n\nHeavy rain-shedding indigo wool smelling faintly of cold dye-pots and wood-ash, immediately signaling rural trade origins at every road gate.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1465,7 +1465,7 @@
     "locationId": "mossbridge",
     "lineageId": "house-corvin",
     "summary": "Twisted bundle of dried white-ash twigs lashed with hemp twine—hung on wagon hooks northbound into the First Arm.",
-    "description": "Sold for half a copper beside steaming barley bowls at **The Briar & Wheel** by [[person:innkeeper-nora-briar]]. Scholars smirk softly; every veteran driver ties one tightly before leaving [[location:weeping-bluff]] behind.",
+    "description": "Sold for half a copper beside steaming barley bowls at **The Briar & Wheel** by [[person:innkeeper-nora-briar]]. Scholars smirk softly; every veteran driver ties one tightly before leaving [[location:weeping-bluff]] behind.\n\nThree dry twigs lashed crosswise with hemp twine—cheap folk courage hung quietly beside door-bolts whenever fog drifts from the trees.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1479,7 +1479,7 @@
     "locationId": "chainmarket-of-khor",
     "lineageId": "the-khor-gladiators",
     "summary": "Hand-sewn pale linen scrap marking three narrow donkey gaps slicing north through razor black briars toward Salt-Tooth.",
-    "description": "Copied discreetly between sand-pit bouts by [[person:khor-gladiator-nyra]] and [[person:smuggler-pippa-salt]]—hidden inside boot soles so runaway bond-servants can dodge [[person:khor-harbor-captain-voss]]'s patrols.",
+    "description": "Copied discreetly between sand-pit bouts by [[person:khor-gladiator-nyra]] and [[person:smuggler-pippa-salt]]—hidden inside boot soles so runaway bond-servants can dodge [[person:khor-harbor-captain-voss]]'s patrols.\n\nGreasy hide marked solely with crooked anchor scratches, cistern notches, and skull-dots warning fugitives past bitter salt reefs.",
     "status": "expanded",
     "spoilerArc": 3
   },
@@ -1493,7 +1493,7 @@
     "locationId": "steppe-burial-mounds",
     "lineageId": "the-steppe-seers",
     "summary": "Smooth turned willow bowl rimmed in river amber—left brimming with fermented mare's milk beside ancient rider barrows.",
-    "description": "Carried solemnly across [[location:steppe-burial-mounds]] each high summer solstice by blind [[person:steppe-shaman-sura]] to honor ancestors who refused ever to step inside stone walls.",
+    "description": "Carried solemnly across [[location:steppe-burial-mounds]] each high summer solstice by blind [[person:steppe-shaman-sura]] to honor ancestors who refused ever to step inside stone walls.\n\nDarkened smooth inside from decades of tangy fermented mare-milk, gifted cleanly only across unbarred threshold rugs.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1507,7 +1507,7 @@
     "locationId": "cracked-causeway",
     "lineageId": "the-red-road-outlaws",
     "summary": "Crooked iron brand used secretly inside rocky gullies around Amberwell to disguise stolen Heartland mares.",
-    "description": "Stolen from a sleeping corral hand near [[location:copper-cisterns]] and carried reluctantly by [[person:red-road-lieutenant-bren]], masking prized stallions lifted off [[lineage:house-marlowe]] pastures.",
+    "description": "Stolen from a sleeping corral hand near [[location:copper-cisterns]] and carried reluctantly by [[person:red-road-lieutenant-bren]], masking prized stallions lifted off [[lineage:house-marlowe]] pastures.\n\nBent forge iron carried tucked inside burlap sacks to keep red-hot emblem work hidden until midnight paddock gates swing quiet.",
     "status": "expanded",
     "spoilerArc": 1
   },
@@ -1521,7 +1521,7 @@
     "locationId": "crownwatch-gate",
     "lineageId": "the-royal-guard",
     "summary": "Ancient brass halberd head displayed behind iron mounts inside Crownwatch Gate honoring the Guard's first commander.",
-    "description": "Every fresh trooper sworn under [[person:commander-aldric-vance]] taps two bare knuckles against [[person:first-commander-garrick]]'s worn brass collar before walking their first shift along the basalt ramparts.",
+    "description": "Every fresh trooper sworn under [[person:commander-aldric-vance]] taps two bare knuckles against [[person:first-commander-garrick]]'s worn brass collar before walking their first shift along the basalt ramparts.\n\nBlunt bronze ferrule chipped along one ear, preserved inside watch racks to remind proud recruits that disciplined stance beats shiny steel.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1535,7 +1535,7 @@
     "locationId": "sunspire-abbey",
     "lineageId": "order-of-the-sun-dial",
     "summary": "Engraved bronze equinox ring mounted beside Sunspire's grand dial marking exact turnings of Thaw, Highsun, Amberfall, and Longfrost.",
-    "description": "Aligned painstakingly centuries back by [[person:first-abbess-solene]], this heavy ring never slips off noon alignment—confirming [[person:brother-hale-scribe]]'s crisp drought charts across three centuries.",
+    "description": "Aligned painstakingly centuries back by [[person:first-abbess-solene]], this heavy ring never slips off noon alignment—confirming [[person:brother-hale-scribe]]'s crisp drought charts across three centuries.\n\nEngraved with hairline horizon notches matching the rim of [[location:the-eye]], anchoring farming calendars across stubborn ash-cloud years.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1549,7 +1549,7 @@
     "locationId": "tanners-crossing",
     "lineageId": "house-bracken",
     "summary": "Double-stitched grease-soaked ox-hide valve keeping blast air roaring smoothly inside Ironhearth foundries.",
-    "description": "Cut tough across lime-pit racks by [[person:tanner-boss-moll]], a single split bellows valve halts an entire blast lane—making [[location:tanners-crossing]] quietly as vital to war supply as [[location:redstone-foundry]].",
+    "description": "Cut tough across lime-pit racks by [[person:tanner-boss-moll]], a single split bellows valve halts an entire blast lane—making [[location:tanners-crossing]] quietly as vital to war supply as [[location:redstone-foundry]].\n\nSupple oak-barked leather stitched double at every pleat to push dry hot air into deep coal hearths without cracking in winter.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1563,7 +1563,7 @@
     "locationId": "soot-bridges",
     "lineageId": "house-bracken",
     "summary": "Blackened tar-and-fat bucket slung under Soot Bridges protecting riveted iron spans against rust—and doubling as boiling wall defense.",
-    "description": "Checked sharply each morning by [[person:bridge-warden-hugo]] alongside salt-pots keeping ember-drinking shades off the basalt anchors entering [[location:ironhearth]].",
+    "description": "Checked sharply each morning by [[person:bridge-warden-hugo]] alongside salt-pots keeping ember-drinking shades off the basalt anchors entering [[location:ironhearth]].\n\nTallow blended with gritty ash keeps bridge chains gliding quiet and discourages cold rust beneath dripping riverside beams.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1577,7 +1577,7 @@
     "locationId": "ashenburg",
     "lineageId": "the-gilded-ledger",
     "summary": "Frayed hemp bridle left draped angrily over Ashenburg's Gatehouse counter after Caan rode in atop Silas's sluggish stolen mare.",
-    "description": "Brandished wildly by loud purple-vested [[person:silas-horse-merchant]] before [[person:willy-and-barney]] forged the notorious melee bargain launching [[event:ashenburg-melee]].",
+    "description": "Brandished wildly by loud purple-vested [[person:silas-horse-merchant]] before [[person:willy-and-barney]] forged the notorious melee bargain launching [[event:ashenburg-melee]].\n\nFrayed hemp softened by sweat and stubborn pulling—humble comic luggage dragged straight into the wildest destiny of the realm.",
     "status": "expanded",
     "spoilerArc": 1
   },
@@ -1591,7 +1591,7 @@
     "locationId": "blackbriar-market",
     "lineageId": "the-night-lanterns",
     "summary": "Beeswax-sealed pocket tin keeping charred linen and steel flint sparks dry even inside soaking Second Arm sleet.",
-    "description": "Prized above silver coins by quick-footed [[person:young-pip-lantern]], one crisp click lights [[item:night-lanterns-oil-flask]] torches faster than any damp lantern wick—buying precious heartbeats against phasing shadows.",
+    "description": "Prized above silver coins by quick-footed [[person:young-pip-lantern]], one crisp click lights [[item:night-lanterns-oil-flask]] torches faster than any damp lantern wick—buying precious heartbeats against phasing shadows.\n\nDented pocket box snapped tightly shut inside waxed cloth so spark-tinder stays bone-dry through knee-deep marsh rain.",
     "status": "expanded",
     "spoilerArc": 0
   },
@@ -1605,7 +1605,7 @@
     "locationId": "sunspire-abbey",
     "lineageId": "order-of-the-sun-dial",
     "summary": "Wax-backed slate tablet bearing fresh side-by-side guesses translating ancient runes from Runestone Pass and Kan's Sanctum.",
-    "description": "Scribbled excitedly by candlelight beneath [[person:abbess-mira-dawn]]'s calm eye by young [[person:archivist-novice-jude]], uncovering startling repeating nouns tying [[item:codex-of-kan-and-shah]] straight back to [[location:whispering-weir]].",
+    "description": "Scribbled excitedly by candlelight beneath [[person:abbess-mira-dawn]]'s calm eye by young [[person:archivist-novice-jude]], uncovering startling repeating nouns tying [[item:codex-of-kan-and-shah]] straight back to [[location:whispering-weir]].\n\nTiny chalk ticks crowd every corner where forbidden margin-ciphers briefly jumped out of old hymnals before nervous hands wiped them pale.",
     "status": "expanded",
     "spoilerArc": 3
   }

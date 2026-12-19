@@ -94,7 +94,7 @@
       "codex-of-kan-and-shah"
     ],
     "summary": "The Souled and Unsouled live in balance; the Souled relinquish unions among themselves to halt the Offspring while keeping the right to slip into new forms.",
-    "description": "Recounted by [[person:the-iron-warden]] in [[location:lakeshore]]'s blackened ruins—and echoed faintly inside charred fragments of [[item:codex-of-kan-and-shah]] kept beneath [[location:sunspire-abbey]]—before **Kan and Shah** there existed no endless war between human and demon. Under the Old Rules, [[lineage:the-souled|the Souled]] convened at places such as [[location:sunken-sanctum-of-kan]] and gave up unions among themselves to halt **the Offspring**, retaining the power to slip cleanly into new bodies whenever their old flesh withered.",
+    "description": "Recounted by [[person:the-iron-warden]] in [[location:lakeshore]]'s blackened ruins—and echoed faintly inside charred fragments of [[item:codex-of-kan-and-shah]] kept beneath [[location:sunspire-abbey]]—before **Kan and Shah** there existed no endless war between human and demon. Under the Old Rules, [[lineage:the-souled|the Souled]] convened at places such as [[location:sunken-sanctum-of-kan]] and gave up unions among themselves to halt **the Offspring**, retaining the power to slip cleanly into new bodies whenever their old flesh withered.\n\nSurvived only inside chipped stonelintels and nervous hearth-tales, the Old Way framed an era when mortals navigated monstrous height and burning pride directly beneath open skies.",
     "impact": "Establishes the lost covenant the Souled still fight to restore.",
     "status": "canon",
     "spoilerArc": 4
@@ -173,7 +173,7 @@
       "sunbreaker-maul"
     ],
     "summary": "The ancient Fortress of Veils is carved into Mount Umbra and the seven original Enchanted Weapons are forged using arts now lost to history.",
-    "description": "Already ancient to the ancients, the [[lineage:forgotten-kingdom]] hollowed [[location:shadowcliff-castle|the Fortress of Veils]] directly inside silver-veined [[location:mount-umbra]], possibly ruling from terraces now paved beneath [[location:ashenburg]]. Their lost forging mastery produced the **[[lore:seven-enchanted-weapons|seven original Enchanted Weapons]]**—among which [[item:lightning-sword]] stands alone as the only longsword, balanced by a horn bow, polearm, arming blade, greataxe, war-scythe, and greatmaul.",
+    "description": "Already ancient to the ancients, the [[lineage:forgotten-kingdom]] hollowed [[location:shadowcliff-castle|the Fortress of Veils]] directly inside silver-veined [[location:mount-umbra]], possibly ruling from terraces now paved beneath [[location:ashenburg]]. Their lost forging mastery produced the **[[lore:seven-enchanted-weapons|seven original Enchanted Weapons]]**—among which [[item:lightning-sword]] stands alone as the only longsword, balanced by a horn bow, polearm, arming blade, greataxe, war-scythe, and greatmaul.\n\nKael’s closed count set the realm’s iron arithmetic for centuries—making [[item:lightning-sword]] singular among the Seven and leaving zero quiet room for an impossible eighth blade.",
     "impact": "Left behind thin-veiled thresholds and the seven unmatched weapons that enforce royal rule millennia later.",
     "status": "canon",
     "spoilerArc": 0
@@ -486,7 +486,7 @@
     ],
     "itemIds": [],
     "summary": "The Souled are forbidden human form, hunted across the mountains, and forced to degrade from lords into beasts and corpses.",
-    "description": "Following **the Truce**, former human lords like [[person:dandan]] and [[person:curran]] were branded *\"demons,\"* stripped of their lands, names, and souls, and hunted across the mountains for centuries. Forbidden to take human form, all save a few lost the art—while [[person:the-king]] continued slipping between bodies across countless lives beneath [[location:the-eye]].",
+    "description": "Following **the Truce**, former human lords like [[person:dandan]] and [[person:curran]] were branded *\"demons,\"* stripped of their lands, names, and souls, and hunted across the mountains for centuries. Forbidden to take human form, all save a few lost the art—while [[person:the-king]] continued slipping between bodies across countless lives beneath [[location:the-eye]].\n\nNeither conqueror’s feast nor clean forgiveness, the Truce held purely because both mortals and ancient Souled grew exhausted counting unburied ashes.",
     "impact": "Created the modern hierarchy between the Crown, Royal Knights, and the banished Souled.",
     "status": "canon",
     "spoilerArc": 3
@@ -1792,7 +1792,7 @@
       "lightning-sword"
     ],
     "summary": "More than fifty years prior to the 29th tourney, the Dragon Knight makes his last recorded visit to white-walled Ashenburg.",
-    "description": "Royal Knights rarely enter the peaceful Heartland. [[person:the-dragon-knight]] has not visited [[location:ashenburg]] in over half a century, making rumors of his [[item:lightning-sword]] resurfacing in the 29th melee doubly horrifying to [[person:count-ashgar]] and [[person:sir-ecco]].",
+    "description": "Royal Knights rarely enter the peaceful Heartland. [[person:the-dragon-knight]] has not visited [[location:ashenburg]] in over half a century, making rumors of his [[item:lightning-sword]] resurfacing in the 29th melee doubly horrifying to [[person:count-ashgar]] and [[person:sir-ecco]].\n\nDust hung motionless across the market stalls as ordinary bakers dropped baskets flat, realizing tall ballads wore live horned steel.",
     "impact": "Made Caan's dark bastard sword look unmistakably scandalous to Heartland nobles.",
     "status": "canon",
     "spoilerArc": 1
@@ -1875,7 +1875,7 @@
       "bell-of-ashenburg"
     ],
     "summary": "Standing in the market square below, the Bull Knight extends the Pike of Infinity to ring Ashenburg's high bell tower.",
-    "description": "Remembered vividly by [[person:count-ashgar]] decades later, [[person:the-bull-knight|Sir Torvald, the Bull Knight]] rode briefly down from [[location:cinderwatch-citadel]] and demonstrated the limitless reach of the [[lore:seven-enchanted-weapons]]—striking [[item:bell-of-ashenburg]] clean from the cobblestones of Bell Square below using [[item:pike-of-infinity]].",
+    "description": "Remembered vividly by [[person:count-ashgar]] decades later, [[person:the-bull-knight|Sir Torvald, the Bull Knight]] rode briefly down from [[location:cinderwatch-citadel]] and demonstrated the limitless reach of the [[lore:seven-enchanted-weapons]]—striking [[item:bell-of-ashenburg]] clean from the cobblestones of Bell Square below using [[item:pike-of-infinity]].\n\nIron reverberations rattled roof tiles miles downriver—quiet notice that royal impatience had stopped drafting polite parchment letters.",
     "impact": "Remained the only Enchanted Weapon Ashgar had ever seen with his own eyes.",
     "status": "canon",
     "spoilerArc": 1
@@ -1904,7 +1904,7 @@
       "dragon-knights-armor"
     ],
     "summary": "The Dragon Knight burns Caan's thatched home and kills his mother and father while young Caan hides under the kitchen table.",
-    "description": "Blood-armored [[person:the-dragon-knight]] stepped calmly through smoke and screams with a wet sword during a nameless night in the valley, slaying [[person:caan-mother]] and blacksmith [[person:caan-father]] without glancing under the overturned chair and kitchen table where young [[person:caan-salvas]] trembled unseen.",
+    "description": "Blood-armored [[person:the-dragon-knight]] stepped calmly through smoke and screams with a wet sword during a nameless night in the valley, slaying [[person:caan-mother]] and blacksmith [[person:caan-father]] without glancing under the overturned chair and kitchen table where young [[person:caan-salvas]] trembled unseen.\n\nAn ordinary family hearth extinguished cleanly inside a cruel hour, leaving behind grit and cold memory that forged Caan’s sharp survival instincts.",
     "impact": "Forged Caan's lifelong vow of vengeance against the Dragon Knight.",
     "status": "canon",
     "spoilerArc": 0
@@ -2031,7 +2031,7 @@
       "elaras-botanical-journal"
     ],
     "summary": "After Count Paxis's first wife dies, young royal-blooded Lady Elara moves to Lakeshore—sparking whispers of witchcraft.",
-    "description": "Just of age when wed to [[person:count-paxis]], cadet-royal [[person:lady-elara]] carried [[item:white-dagger-shard]] quietly into [[location:lakeshore]] from her parents' estate. Soon townsfolk whispered she healed wounds, spoke to birds, and coaxed green stems out of cold earth.",
+    "description": "Just of age when wed to [[person:count-paxis]], cadet-royal [[person:lady-elara]] carried [[item:white-dagger-shard]] quietly into [[location:lakeshore]] from her parents' estate. Soon townsfolk whispered she healed wounds, spoke to birds, and coaxed green stems out of cold earth.\n\nSilk ribbons masked anxious noble math tying distant royal blood quietly onto calm timber shores far from capital eyes.",
     "impact": "Positioned a forbidden Shard silently beside Mirror Lake for five years.",
     "status": "canon",
     "spoilerArc": 3
@@ -2060,7 +2060,7 @@
       "khor-iron-collar"
     ],
     "summary": "Sir Glenn crosses the Dreadthorn, kills Annie's cruel slave master in Chainmarket of Khor, and takes her into his company.",
-    "description": "Far beyond [[location:dreadthorn]] inside the slave-ports of [[location:chainmarket-of-khor]], [[person:sir-glenn]] struck apart the [[item:khor-iron-collar]] binding young [[person:annie]] and slew her cruel Chain-Lord master—earning a permanent grudge from [[person:magister-khor-voss]] and Annie's unshakable loyalty.",
+    "description": "Far beyond [[location:dreadthorn]] inside the slave-ports of [[location:chainmarket-of-khor]], [[person:sir-glenn]] struck apart the [[item:khor-iron-collar]] binding young [[person:annie]] and slew her cruel Chain-Lord master—earning a permanent grudge from [[person:magister-khor-voss]] and Annie's unshakable loyalty.\n\nSurvival bound fast between cold blades and fierce guarded trust, turning solitary grit into stubborn shared endurance.",
     "impact": "Anchored Annie's fierce devotion to Sir Glenn and stark belief in light vs. darkness.",
     "status": "canon",
     "spoilerArc": 3
@@ -2113,7 +2113,7 @@
       "revenge"
     ],
     "summary": "Sixteen-year-old Caan rescues Lynoleus and Lya Westford from Red Kaleb's bandits, buys Revenge at the Eye, and loses them the next day.",
-    "description": "Guarding the rear of [[person:lynoleus-westford]]'s convoy along the forest road to [[location:the-eye]], sixteen-year-old [[person:caan-salvas]] fled [[person:red-kaleb]]'s treetop ambush before turning back to slay two bandits (his first kills). Rewarded with [[item:westford-treasure-bag]], he paid [[person:edric-ironhand]] upfront for [[item:revenge]]. Bandits tracked and murdered Lynoleus and [[person:lya-westford]] at a nearby farm the very next day.",
+    "description": "Guarding the rear of [[person:lynoleus-westford]]'s convoy along the forest road to [[location:the-eye]], sixteen-year-old [[person:caan-salvas]] fled [[person:red-kaleb]]'s treetop ambush before turning back to slay two bandits (his first kills). Rewarded with [[item:westford-treasure-bag]], he paid [[person:edric-ironhand]] upfront for [[item:revenge]]. Bandits tracked and murdered Lynoleus and [[person:lya-westford]] at a nearby farm the very next day.\n\nSplit timber boxes and vanished coin turned routine trade friction straight into regional suspicion across inner roads.",
     "impact": "Placed the inexplicable eighth Enchanted Weapon into Caan's hands.",
     "status": "canon",
     "spoilerArc": 1
@@ -2327,7 +2327,7 @@
     ],
     "itemIds": [],
     "summary": "Aris joins Sir Glenn from the Royal Library, and Sir Leonard's fever death opens a coveted seat in the Royal Guard.",
-    "description": "Over the past year, [[person:sir-glenn]] rescued bookish [[person:aris]] from imminent dismissal by [[person:master-archivist-corwin]]. One week before the 29th [[location:ashenburg]] tourney, frail veteran [[person:sir-leonard]] died of fever—driving [[person:manrock]] to chase a [[lineage:the-royal-guard]] appointment.",
+    "description": "Over the past year, [[person:sir-glenn]] rescued bookish [[person:aris]] from imminent dismissal by [[person:master-archivist-corwin]]. One week before the 29th [[location:ashenburg]] tourney, frail veteran [[person:sir-leonard]] died of fever—driving [[person:manrock]] to chase a [[lineage:the-royal-guard]] appointment.\n\nHis absence hung heavy inside every saddle-strap checked afterward—proof even sworn veterans pay full flesh when blades clash past dusk.",
     "impact": "Set Manrock, Caan, and Sir Glenn on a direct collision course at Ashenburg.",
     "status": "canon",
     "spoilerArc": 1
@@ -2654,7 +2654,7 @@
       "twin-blades-of-greymoor"
     ],
     "summary": "Caan disarms Sir Gyldon, breaks Sir Ecco's arm with red lightning, and unconsciously summons Revenge back on wind—sparking cries of \"Sorcery!\"",
-    "description": "Entering the 50-man melee to pay off horse theft to [[person:willy-and-barney]], [[person:caan-salvas]] uses [[person:old-knight-tourney-mentor|Old Ser Hal]]'s survival rules until forced to draw [[item:revenge]]. In the round of four, red lightning arcs along the blade and dislocates [[person:sir-ecco]]'s left arm. In the final, [[person:manrock]] offers money and Dragon Knight intel to throw the bout; Caan refuses, gets disarmed, and furiously summons Revenge straight back on wind before the panicked crowd.",
+    "description": "Entering the 50-man melee to pay off horse theft to [[person:willy-and-barney]], [[person:caan-salvas]] uses [[person:old-knight-tourney-mentor|Old Ser Hal]]'s survival rules until forced to draw [[item:revenge]]. In the round of four, red lightning arcs along the blade and dislocates [[person:sir-ecco]]'s left arm. In the final, [[person:manrock]] offers money and Dragon Knight intel to throw the bout; Caan refuses, gets disarmed, and furiously summons Revenge straight back on wind before the panicked crowd.\n\nSweat, bruised shins, and roaring wooden bleachers turned a petty horse-dispute into open thunder shaking crown secrets awake.",
     "impact": "Exposed Revenge publicly and brought Caan before Sir Glenn.",
     "status": "canon",
     "spoilerArc": 1
@@ -2684,7 +2684,7 @@
       "revenge"
     ],
     "summary": "Caan stalls torture for 10 pages of fake confessions; Sir Glenn reveals Revenge is not the Dragon Knight's sword and takes Caan as squire.",
-    "description": "While [[person:count-ashgar]], [[person:judge-jason]], and [[person:sir-ecco]] debate Caan's fate, [[person:sir-glenn]] arrives, stops the dungeon torture, cracks Caan's thumbnail with a thumbscrew to hear the Westford story, and shocks [[person:annie]] and [[person:aris]] by naming Caan his squire.",
+    "description": "While [[person:count-ashgar]], [[person:judge-jason]], and [[person:sir-ecco]] debate Caan's fate, [[person:sir-glenn]] arrives, stops the dungeon torture, cracks Caan's thumbnail with a thumbscrew to hear the Westford story, and shocks [[person:annie]] and [[person:aris]] by naming Caan his squire.\n\nFormal robes met blunt road pride, wrapping wild freedom inside heavy obligations nobody explained neatly beforehand.",
     "impact": "Bound Caan directly to Sir Glenn's demon-hunting company.",
     "status": "canon",
     "spoilerArc": 1
@@ -2714,7 +2714,7 @@
       "grievance-quill"
     ],
     "summary": "The yellow-eyed shapeshifter infiltrates City Hall, his raven blinds Sir Ecco, Revenge is stolen, and Manrock is cursed with a Grievance to kill Glenn.",
-    "description": "Mimicking [[person:sir-ecco]] and [[person:count-ashgar]], the [[person:cloaked-shapeshifter]] glides into [[location:ashenburg]]'s pitch-black dungeons as his laughing raven claws out the real Sir Ecco's eyes, stealing [[item:revenge]]. The next morning in a rampart tower, Manrock is cursed with [[lore:the-grievance|a Grievance]] (and slow Soulrot) for lying about the thieves' route, ordered to kill [[person:sir-glenn]].",
+    "description": "Mimicking [[person:sir-ecco]] and [[person:count-ashgar]], the [[person:cloaked-shapeshifter]] glides into [[location:ashenburg]]'s pitch-black dungeons as his laughing raven claws out the real Sir Ecco's eyes, stealing [[item:revenge]]. The next morning in a rampart tower, Manrock is cursed with [[lore:the-grievance|a Grievance]] (and slow Soulrot) for lying about the thieves' route, ordered to kill [[person:sir-glenn]].\n\nPlain spoken words carried surprising iron weight, proving even towering outlaws respect clean oaths over smooth flattery.",
     "impact": "Sent Sir Glenn's company north toward Shadowcliff Castle—with Manrock stalking close behind.",
     "status": "canon",
     "spoilerArc": 1
@@ -2745,7 +2745,7 @@
       "dark-curved-thorn"
     ],
     "summary": "At Watchtower Outcrop Caan dreams of the golden Dragon's Helm; inside the silent Elder Wood a dream-vine leaves a real thorn in his palm.",
-    "description": "Riding north from [[location:ashenburg]] along the King's Road, the company camps at [[location:watchtower-outcrop]], abandons the carriage at the [[location:elder-wood]]'s edge, and marches silently toward [[location:mount-umbra]]—where [[person:caan-salvas]] wakes with [[item:dark-curved-thorn]] embedded in his palm and [[person:the-old-driver]] inexplicably appears in camp serving metallic mushrooms.",
+    "description": "Riding north from [[location:ashenburg]] along the King's Road, the company camps at [[location:watchtower-outcrop]], abandons the carriage at the [[location:elder-wood]]'s edge, and marches silently toward [[location:mount-umbra]]—where [[person:caan-salvas]] wakes with [[item:dark-curved-thorn]] embedded in his palm and [[person:the-old-driver]] inexplicably appears in camp serving metallic mushrooms.\n\nBoots muffled sharply under wet moss as birds hushed mile by mile—every step trading daylight familiarity for silent dread.",
     "impact": "Revealed the Elder Wood's dream-reality bleed and deepened mystery around the old driver.",
     "status": "canon",
     "spoilerArc": 2
@@ -2777,7 +2777,7 @@
       "iron-wardens-whip"
     ],
     "summary": "Bear-form Curran chains Annie and paralyzes Caan; Manrock rescues them, and Mount Umbra trembles as the Iron Warden awakens.",
-    "description": "Inside the freezing corridors of [[location:shadowcliff-castle]], bear-form [[person:curran]] drags [[person:annie]] away and kills an annoying bat-owl demon. [[person:manrock]] breaks Curran's paralyzing roar with [[item:manrocks-spiked-club]], frees Annie, and leads them onto a sunlit balcony—just as thunderous impacts herald [[person:the-iron-warden]]'s awakening.",
+    "description": "Inside the freezing corridors of [[location:shadowcliff-castle]], bear-form [[person:curran]] drags [[person:annie]] away and kills an annoying bat-owl demon. [[person:manrock]] breaks Curran's paralyzing roar with [[item:manrocks-spiked-club]], frees Annie, and leads them onto a sunlit balcony—just as thunderous impacts herald [[person:the-iron-warden]]'s awakening.\n\nCold slate turned instantly into vertical trap, rewarding steady footing and razor timing over polished parade posture.",
     "impact": "Forced an uneasy alliance between Manrock, Caan, and Annie—and poisoned Annie with Soulrot.",
     "status": "canon",
     "spoilerArc": 2
@@ -2809,7 +2809,7 @@
       "iron-wardens-whip"
     ],
     "summary": "Sir Glenn reveals white-and-gold feathered wings and blue lightning to duel the flame-winged Iron Warden above the Spine of the Mountain.",
-    "description": "Pursued up the exterior cliff staircase by [[person:the-iron-warden]]'s molten whip, the fugitives are saved when [[person:sir-glenn]] hovers overhead on radiant white-and-gold wings and blasts the Warden with blue lightning from [[item:sir-glenns-sword]]. Both plunge below fighting; Manrock's raven handler is found charred dead on the stone.",
+    "description": "Pursued up the exterior cliff staircase by [[person:the-iron-warden]]'s molten whip, the fugitives are saved when [[person:sir-glenn]] hovers overhead on radiant white-and-gold wings and blasts the Warden with blue lightning from [[item:sir-glenns-sword]]. Both plunge below fighting; Manrock's raven handler is found charred dead on the stone.\n\nWind sheared sparks above sheer black stone as hidden wings ripped open centuries of carefully maintained mortal illusion.",
     "impact": "Revealed Sir Glenn's true angelic/supernatural nature to Caan for the first time.",
     "status": "canon",
     "spoilerArc": 2
@@ -2844,7 +2844,7 @@
       "iron-wardens-armor"
     ],
     "summary": "Revenge teleports into Caan's palm in sync with his heartbeat; Caan brokers peace in the bailey as the Warden learns Revenge is brand new.",
-    "description": "Called by a heartbeat vibration inside [[location:shadowcliff-castle]]'s peak corridor, [[item:revenge]] slams into Caan's palm through a crack of light. At sunset in the bailey, Caan persuades [[person:manrock]] to surrender his club so [[person:sir-glenn]] lets them crank open the iron gate. Inside the Throne Room, [[person:the-iron-warden]] reveals to [[person:dandan]] that Revenge is a **new** enchanted weapon—and notes [[person:zyx]] followed from Ashenburg.",
+    "description": "Called by a heartbeat vibration inside [[location:shadowcliff-castle]]'s peak corridor, [[item:revenge]] slams into Caan's palm through a crack of light. At sunset in the bailey, Caan persuades [[person:manrock]] to surrender his club so [[person:sir-glenn]] lets them crank open the iron gate. Inside the Throne Room, [[person:the-iron-warden]] reveals to [[person:dandan]] that Revenge is a **new** enchanted weapon—and notes [[person:zyx]] followed from Ashenburg.\n\nBattered limbs, cold mist, and fierce loyalty dragged survivors downhill ahead of rising dread and ruthless protocol.",
     "impact": "Turned Caan and Revenge into the central mystery sought by both Crown and Souled.",
     "status": "canon",
     "spoilerArc": 2
@@ -3014,7 +3014,7 @@
       "white-dagger-shard"
     ],
     "summary": "Lady Elara uses a forbidden white dagger shard to cure Annie's Soulrot—and disintegrates into ash when Caan accidentally knocks it into her neck.",
-    "description": "Racing to [[location:lakeshore]] after [[person:aris]] slows [[person:annie]]'s [[lore:soulrot-and-shards|Soulrot]] by bloodletting, [[person:sir-glenn]] begs [[person:lady-elara]] for her hidden [[item:white-dagger-shard]]. Bursting in mid-healing, [[person:caan-salvas]] accidentally causes the blade to bounce into Elara's neck—dissolving her instantly into ash and smoke. Panicking, Caan buries the shard beneath a boulder (seen by [[person:zaya]]), then inadvertently speaks the word *\"shard\"* before corpse-form [[person:curran]] and [[person:dandan]] at [[location:mirror-lake]].",
+    "description": "Racing to [[location:lakeshore]] after [[person:aris]] slows [[person:annie]]'s [[lore:soulrot-and-shards|Soulrot]] by bloodletting, [[person:sir-glenn]] begs [[person:lady-elara]] for her hidden [[item:white-dagger-shard]]. Bursting in mid-healing, [[person:caan-salvas]] accidentally causes the blade to bounce into Elara's neck—dissolving her instantly into ash and smoke. Panicking, Caan buries the shard beneath a boulder (seen by [[person:zaya]]), then inadvertently speaks the word *\"shard\"* before corpse-form [[person:curran]] and [[person:dandan]] at [[location:mirror-lake]].\n\nOne flash of forbidden pale edge turned living warmth silently into drifting ash—searing permanent grief across every witness’s memory.",
     "impact": "Alerted the Iron Warden to the Shard's presence—triggering the siege of Lakeshore.",
     "status": "canon",
     "spoilerArc": 3
@@ -3057,7 +3057,7 @@
       "white-dagger-shard"
     ],
     "summary": "Hundreds of demons overwhelm Lakeshore; the Dragon Knight seals the town in fire, Caan awakens Revenge (accidentally killing Nadya), and only the party and unconscious Zaya escape.",
-    "description": "At dusk, [[person:orric]] and [[person:jarven]]'s barricade falls to demonic crows and phasing shadow-demons. Inside **The Mirror's Fancy**, demonic birds devour the [[person:lakeshore-innkeeper]]. Arriving from the clouds, [[person:the-dragon-knight]] slays a 20-foot patchwork colossus and seals [[location:lakeshore]] inside a living dome of fire to kill all witnesses. Triggered by memories of his parents, [[person:caan-salvas]] awakens [[item:revenge]]'s golden cutting waves, snuffing out the Dragon Knight's sword-fire—only for a wild slash to collapse a roof onto [[person:nadya]]. [[person:sir-glenn]] shields the party and extracts unconscious [[person:zaya]]; terrified skiffs carry distant whispers northward toward [[location:greywater-landing]]. Warning of demon hosts from the Second and Third Arms, the Dragon Knight sets the Council at [[location:the-eye]] for one week later.",
+    "description": "At dusk, [[person:orric]] and [[person:jarven]]'s barricade falls to demonic crows and phasing shadow-demons. Inside **The Mirror's Fancy**, demonic birds devour the [[person:lakeshore-innkeeper]]. Arriving from the clouds, [[person:the-dragon-knight]] slays a 20-foot patchwork colossus and seals [[location:lakeshore]] inside a living dome of fire to kill all witnesses. Triggered by memories of his parents, [[person:caan-salvas]] awakens [[item:revenge]]'s golden cutting waves, snuffing out the Dragon Knight's sword-fire—only for a wild slash to collapse a roof onto [[person:nadya]]. [[person:sir-glenn]] shields the party and extracts unconscious [[person:zaya]]; terrified skiffs carry distant whispers northward toward [[location:greywater-landing]]. Warning of demon hosts from the Second and Third Arms, the Dragon Knight sets the Council at [[location:the-eye]] for one week later.\n\nTimber roofs fed orange smoke onto dark reeds as ordinary families scrambled barefoot into flat boats fleeing shattered peace.",
     "impact": "Reduced Lakeshore to blackened ashes and shattered Caan's innocence forever.",
     "status": "canon",
     "spoilerArc": 3
@@ -3090,7 +3090,7 @@
       "annies-blades"
     ],
     "summary": "After Dandan and Curro ambush Caan and Annie in Lakeshore's ruins, the Iron Warden descends from a storm, kneels before Caan Salvas, and reveals the Old Way.",
-    "description": "Sneaking back into [[location:lakeshore]]'s ruins, [[person:caan-salvas]] and [[person:annie]] are ambushed by [[person:dandan]]'s horde; Annie's sword shatters and [[person:curran|Curro]] has her strangled until Caan recovers the [[item:white-dagger-shard]] from the scorched inn floorboard. Dissolving two attackers into ash, Caan faces [[person:the-iron-warden]] rising from a storm over [[location:mirror-lake]]. The Warden **kneels** before *\"Caan Salvas, Forbidden Child,\"* reveals the history of [[lore:the-souled-and-the-old-way|the Old Way]], Kan and Shah, the Offspring, and [[person:the-king]]'s body-hopping—then vanishes with his demons, declaring Caan has *\"no choice.\"*",
+    "description": "Sneaking back into [[location:lakeshore]]'s ruins, [[person:caan-salvas]] and [[person:annie]] are ambushed by [[person:dandan]]'s horde; Annie's sword shatters and [[person:curran|Curro]] has her strangled until Caan recovers the [[item:white-dagger-shard]] from the scorched inn floorboard. Dissolving two attackers into ash, Caan faces [[person:the-iron-warden]] rising from a storm over [[location:mirror-lake]]. The Warden **kneels** before *\"Caan Salvas, Forbidden Child,\"* reveals the history of [[lore:the-souled-and-the-old-way|the Old Way]], Kan and Shah, the Offspring, and [[person:the-king]]'s body-hopping—then vanishes with his demons, declaring Caan has *\"no choice.\"*\n\nBronze bowed softly against ash beside flat moonlit ripples—rearranging ancient pride across the entire Spiral in one silent breath.",
     "impact": "Leaves Caan holding both Revenge and the Shard as the decisive Council at the Eye looms.",
     "status": "canon",
     "spoilerArc": 4

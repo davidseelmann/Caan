@@ -543,6 +543,10 @@
       {
         "heading": "Rare Variant Horrors Across the Outer Rings",
         "body": "Beyond common packs, outer veterans warn against singular terrors: ember-drinking **Hearth-Eaters** snuffing furnace grates inside [[location:ironhearth]]; translucent-ribbed **[[person:glass-bellied-crow|Glass-Bellied Crows]]** relaying troop counts straight to [[location:crowspire-ruins]]; whispering **[[person:blight-tongue|Blight-Tongue]]** tainting [[location:blackbriar-market]] wells; polite toll-road mimics like **[[person:hollow-bailiff]]**; tar-jawed **[[person:vein-drinker]]** spreading slow Soulrot; tireless **[[person:oath-gnawer]]** enforcing broken Grievances; and the massive dormant **[[person:mire-mother]]** sunk across [[location:bleeding-mire]]."
+      },
+      {
+        "heading": "Recent Outer Sightings",
+        "body": "Border patrols and caravan trackers continue logging lesser or solitary threats along outer approaches: [[person:whisper-jackal]] mimicking dying sheep cries across dry gullies, [[person:frost-stalker-bor]] shadowing sled-tracks beyond winter passes, and [[person:shadow-draper]] clinging motionless beneath blackened rafters waiting for hearth embers to sink low."
       }
     ],
     "relatedIds": [
@@ -985,7 +989,8 @@
       "lore:geography-of-the-spiral",
       "lore:secrets-of-the-elder-wood",
       "lore:outer-lands-and-slavery",
-      "lore:informant-networks-and-espionage"
+      "lore:informant-networks-and-espionage",
+      "lore:guide-to-running-campaigns"
     ],
     "status": "expanded",
     "spoilerArc": 0
@@ -1387,6 +1392,18 @@
       {
         "heading": "Additional Relics & Equipment",
         "body": "Cross-referenced codex records: [[item:corvax-raven-whistle]], [[item:vespera-cinder-mask]], [[item:ash-crowned-war-horn]], [[item:hollow-bailiff-brass-scales]]."
+      },
+      {
+        "heading": "Extended Chronological Cross-Index",
+        "body": "Key turning points spanning every era include ancient works like [[event:raising-of-the-obsidian-arch]], [[event:nyx-optics-at-mount-umbra]], [[event:drakus-bound-at-sulfur-steps]], [[event:saelor-embassy-to-the-ash-courts]], [[event:first-steppe-burial-mounds]], and [[event:garrick-first-pike-wall]]; early Truce compacts such as [[event:charter-of-the-crown-archivists]], [[event:bell-wardens-oath-sworn]], [[event:founding-of-the-quarry-brotherhood]], [[event:opening-of-copper-cisterns]], [[event:leech-wardens-first-quarantine]], and [[event:khor-outer-lighthouse-relit]]; Crown-era friction spanning [[event:vineyard-charter-of-ashgar]], [[event:weeping-bluff-landslide]], [[event:raven-roost-watch-founded]], [[event:pale-flock-downs-tithe-war]], [[event:thorne-wall-charter]], [[event:charcoal-hollow-timber-pact]], [[event:frost-wall-gate-completion]], [[event:ash-smiths-schism]], [[event:dead-spruce-hollow-disappearances]], and [[event:whisper-brokers-first-cipher]]."
+      },
+      {
+        "heading": "Recent Storm & Arc Parallels",
+        "body": "Immediately before and alongside the main chronicle unfold [[event:bleak-cairn-signal-failure]], [[event:salt-glass-caravan-mutiny]], [[event:howling-pack-winter-raid]], [[event:jude-secret-translation]], [[event:ashenburg-tourney-herald-dispute]], [[event:caan-steals-the-sluggish-mare]], [[event:night-lantern-rookie-patrol]], [[event:manrock-tavern-standoff]], [[event:shadowcliff-supply-cache-raid]], [[event:bell-mimic-tricks-patrol]], [[event:ash-crow-flock-over-shadowcliff]], [[event:elder-wood-edge-hush]], [[event:whisper-network-lakeshore-panic]], and [[event:salt-wraith-shoreline-omen]]."
+      },
+      {
+        "heading": "Curated Relics & Notable Curios",
+        "body": "Among lesser-documented heirlooms and workshop pieces cataloged across the Spiral stand [[item:kaels-quenching-trough]], [[item:wulfgars-iron-torc]], [[item:aldrin-elder-timber-seal]], [[item:corwin-iron-grille-keys]], [[item:gideons-outer-longbow]], [[item:beatrice-ribboned-letters]], [[item:lyris-brass-choir-mask]], [[item:blight-tongue-silt-vial]], [[item:stitchers-bone-needle]], and [[item:mira-silver-halberd]]."
       }
     ],
     "relatedIds": [
@@ -2091,13 +2108,20 @@
       {
         "heading": "Scaling Up from Village to Crown",
         "body": "Start players small—protecting a [[location:silverbrook-mill]] ferry run or tracking a stolen [[item:whisper-broker-chalk-slate|cipher slate]] through rainy alleys. Let rumors of the Seven, [[location:chainmarket-of-khor]] fugitives, or [[item:white-dagger-shard]] leak slowly through burnt tavern songs until survival drags them right up to the glowing braziers of [[location:the-eye]]."
+      },
+      {
+        "heading": "Recommended Codex Companion Reading",
+        "body": "Authors and game-masters preparing arcs can draw directly from [[lore:ancient-souled-civilization]], [[lore:architecture-across-the-rings]], [[lore:physics-and-geology-of-the-spiral]], [[lore:forgotten-kingdom-astronomy-and-time]], [[lore:heraldry-banners-and-seals]], [[lore:mining-quarrying-and-deep-shafts]], [[lore:rivers-lakes-and-waterborne-trade]], [[lore:apothecary-herbarium-of-the-spiral]], [[lore:tavern-games-wagers-and-pastimes]], [[lore:omens-of-the-eighth-blade]], [[lore:the-council-ring-protocol]], and [[lore:character-creation-backgrounds]]."
       }
     ],
     "relatedIds": [
       "lore:campaign-and-story-hooks",
       "lore:chronology-and-unsolved-mysteries",
       "lore:geography-of-the-spiral",
-      "lore:the-grievance"
+      "lore:the-grievance",
+      "lore:ancient-souled-civilization",
+      "lore:omens-of-the-eighth-blade",
+      "lore:the-council-ring-protocol"
     ],
     "status": "expanded",
     "spoilerArc": 0
