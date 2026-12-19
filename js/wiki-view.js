@@ -182,7 +182,9 @@ export function renderWikiDirectory(container, store, options = {}) {
         const extra =
           type === 'lineage'
             ? renderHeraldryShield(rec.heraldry, 40, rec.name)
-            : '';
+            : rec.portrait
+              ? `<a class="card-portrait-link" href="#/wiki/${type}/${rec.id}" aria-label="${escapeHtml(rec.name)} portrait"><img class="card-portrait" src="${escapeHtml(rec.portrait)}" alt="${escapeHtml(rec.name)}" loading="lazy" /></a>`
+              : '';
         const typeLabel = TYPE_META[type]?.label || type;
         const turnName = rec.turn ? store.getEntity('turn', rec.turn)?.shortName : null;
         const mapBtn =
@@ -469,7 +471,13 @@ export function renderWikiArticle(container, store, type, id, options = {}) {
             <h3>${escapeHtml(rec.name)}</h3>
             <p>${escapeHtml(meta.label)}</p>
           </div>
-          ${emblemHtml ? `<div class="infobox-emblem">${emblemHtml}</div>` : ''}
+          ${
+            rec.portrait
+              ? `<div class="infobox-portrait"><img src="${escapeHtml(rec.portrait)}" alt="${escapeHtml(rec.name)}" /></div>`
+              : emblemHtml
+                ? `<div class="infobox-emblem">${emblemHtml}</div>`
+                : ''
+          }
           <dl class="infobox-rows">
             ${infoboxRows
               .map(([k, v]) => `<div class="infobox-row"><dt>${escapeHtml(k)}</dt><dd>${v}</dd></div>`)

@@ -9,15 +9,25 @@
     "eraLabel": "Protagonist",
     "lineageId": "house-salvas",
     "locationId": "elder-wood",
-    "parents": ["caan-father", "caan-mother"],
+    "parents": [
+      "caan-father",
+      "caan-mother"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Tall, stoic young sellsword driven by vengeance against the Dragon Knight; unwitting wielder of the anomalous eighth Enchanted Weapon, Revenge, and holder of the white dagger shard.",
     "biography": "Orphaned in childhood when [[person:the-dragon-knight]] burned his home and slew [[person:caan-mother]] and [[person:caan-father]] while he hid under the kitchen table, Caan hardened into a tall, lean, broad-shouldered drifter with short brown hair, bloodshot green eyes, and rough stubble. Illiterate and cynical about noble \"honor,\" he prizes personal freedom above all.\n\nAt sixteen, he guarded [[person:lynoleus-westford]]'s convoy on the forest road to [[location:the-eye]], fleeing the ambush before rescuing Lynoleus and [[person:lya-westford]] (his first kills). Paid with a [[item:westford-treasure-bag]], he commissioned [[item:revenge]] from [[person:edric-ironhand]]—haunted by guilt that the Westfords were killed the next day.\n\nDuring the [[event:ashenburg-melee]], Revenge arcs red lightning and flies back into his hand, leading [[person:sir-glenn]] to rescue him from Count Ashgar's dungeons and name him squire. At [[location:shadowcliff-castle]], he summons Revenge through stone and light and brokers peace between Glenn and [[person:manrock]]. At [[location:lakeshore]], he accidentally causes [[person:lady-elara]]'s disintegration, hides the [[item:white-dagger-shard]], awakens Revenge's golden cutting waves, and accidentally collapses a roof onto [[person:nadya]]. In the ruins, [[person:the-iron-warden]] kneels before him as **\"Caan Salvas, Forbidden Child\"**—and Caan vows that if he ever claims power, he will use it for peace.",
     "quote": "I'm going to kill him. And neither you, nor this wretched town, nor any man under the sky will stand in my way.",
-    "traits": ["Stoic", "Resourceful", "Vengeful", "Haunted", "Illiterate"],
+    "traits": [
+      "Stoic",
+      "Resourceful",
+      "Vengeful",
+      "Haunted",
+      "Illiterate"
+    ],
     "status": "canon",
-    "spoilerArc": 0
+    "spoilerArc": 0,
+    "portrait": "./assets/portraits/caan-salvas.jpg"
   },
   {
     "id": "caan-father",
@@ -30,12 +40,18 @@
     "lineageId": "house-salvas",
     "locationId": "ashenburg",
     "parents": [],
-    "spouse": ["caan-mother"],
-    "children": ["caan-salvas"],
+    "spouse": [
+      "caan-mother"
+    ],
+    "children": [
+      "caan-salvas"
+    ],
     "summary": "Caan Salvas's father, remembered in flashes of a forge smelling of hot iron beside green hills and a bending river before the Dragon Knight killed him.",
     "biography": "Though Caan tells [[person:curran]] he comes from \"Nowhere,\" memories flash in [[location:shadowcliff-castle]] of green hills, a river bending through a valley, and his father's forge smelling of hot iron. He was killed alongside [[person:caan-mother]] during the [[event:murder-of-caans-parents]] when [[person:the-dragon-knight]] attacked their home.",
     "quote": "",
-    "traits": ["Blacksmith"],
+    "traits": [
+      "Blacksmith"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -50,8 +66,12 @@
     "lineageId": "house-salvas",
     "locationId": "ashenburg",
     "parents": [],
-    "spouse": ["caan-father"],
-    "children": ["caan-salvas"],
+    "spouse": [
+      "caan-father"
+    ],
+    "children": [
+      "caan-salvas"
+    ],
     "summary": "Caan Salvas's mother, killed before young Caan's eyes when the Dragon Knight burned their thatched home.",
     "biography": "During the [[event:murder-of-caans-parents]], young [[person:caan-salvas]] cowered beneath the kitchen table as [[person:the-dragon-knight]] burst into their burning wood-and-stone house and slew both his parents without sparing him a glance.",
     "quote": "",
@@ -75,9 +95,16 @@
     "summary": "Cold, ethereal Royal Knight with white-blond hair, bone-white griffin armor, hidden white-and-gold wings, and a lightning-commanding sword.",
     "biography": "One of the seven [[lineage:the-royal-knights]] and leader of [[lineage:glenn-company]], Sir Glenn wears [[item:sir-glenns-armor]] emblazoned with a white/silver griffin, sharp angled features, piercing blue eyes \"cold as a winter sea,\" and long white-blond hair tied back indoors. [[person:manrock]] believes him immortal, and [[person:curran]] hints he possesses a hidden *\"true name.\"*\n\nSent to [[location:ashenburg]] by Royal Knight informants tracking [[item:revenge]], he unexpectedly takes [[person:caan-salvas]] as his squire despite refusing squires for years. He freed [[person:annie]] from slavery beyond [[location:dreadthorn]] and recruited [[person:aris]] from the Royal Library in [[location:the-eye]].\n\nAt [[location:shadowcliff-castle]], he reveals **great white-and-gold feathered wings**, blasts [[person:the-iron-warden]] with blue lightning from [[item:sir-glenns-sword]], returns wreathed in dark smoky tendrils, and compels Aris aside with a single commanding shout. An old confidant of [[person:lady-elara]], he persuades her to save Annie using the [[item:white-dagger-shard]], shields Caan's group from [[person:the-dragon-knight]]'s fire, and bluntly discloses the Royal Knights' mandate to kill all witnesses when revealed.",
     "quote": "But when Royal Knights reveal their forms, we are bound to eliminate all witnesses. No one will escape. Neither demon nor man.",
-    "traits": ["Impassive", "Authoritative", "Winged", "Calculating", "Immortal?"],
+    "traits": [
+      "Impassive",
+      "Authoritative",
+      "Winged",
+      "Calculating",
+      "Immortal?"
+    ],
     "status": "canon",
-    "spoilerArc": 0
+    "spoilerArc": 0,
+    "portrait": "./assets/portraits/sir-glenn.jpg"
   },
   {
     "id": "annie",
@@ -95,9 +122,16 @@
     "summary": "Fierce, disciplined fighter at Sir Glenn's side—freed from slavery beyond the Dreadthorn, cured of Soulrot in Lakeshore, and deeply loyal to a stark code of light vs. evil.",
     "biography": "With bowl-cut brown hair, hazel/steel-dark eyes, practical dress, and lethal swordsmanship (wielding [[item:annies-blades]]), Annie has served [[person:sir-glenn]] for three to five years (the manuscript gives both spans). Illiterate and fiercely protective of Glenn's habits, she initially resents Caan taking the squirehood she long sought.\n\n[[person:aris]] confides to [[person:caan-salvas]] that Annie grew up a **slave far beyond [[location:dreadthorn]]** until Sir Glenn killed her cruel master and freed her—warning Caan never to pity her. Bound in chains by bear-form [[person:curran]] at [[location:shadowcliff-castle]] and struck with rapid [[lore:soulrot-and-shards|Soulrot]] by [[person:the-iron-warden]], she survives only after [[person:lady-elara]] heals her with the [[item:white-dagger-shard]]. She saves Caan and unconscious [[person:zaya]] during [[event:fall-of-lakeshore]], fights Dandan's ruin horde until her sword shatters, and is nearly strangled by a skeletal demon before Caan recovers the shard.",
     "quote": "There is good and evil in this world. I fight for the light, and I will cut down darkness wherever it hides.",
-    "traits": ["Fierce", "Loyal", "Disciplined", "Illiterate", "Idealistic"],
+    "traits": [
+      "Fierce",
+      "Loyal",
+      "Disciplined",
+      "Illiterate",
+      "Idealistic"
+    ],
     "status": "canon",
-    "spoilerArc": 0
+    "spoilerArc": 0,
+    "portrait": "./assets/portraits/annie.jpg"
   },
   {
     "id": "aris",
@@ -115,9 +149,16 @@
     "summary": "Disheveled young nobleman and former Royal Library bookworm who cross-references folklore, demonic curses, and Forgotten Kingdom chronicles.",
     "biography": "Wearing dark blue robes with spiderweb-catching black hair, Aris is a nervous, gentle nobleman (\"long betrothed,\" as he blurts out to Caan) recruited a year earlier by [[person:sir-glenn]] from the **Royal Library** in [[location:the-eye]]—just before he was likely to be fired.\n\nHe carries the [[item:chronicles-forgotten-kingdom]] and brittle volumes on demon lore, compares [[location:ashenburg]]'s Black Imp to [[location:wooltown]]'s dark imp, diagnoses [[person:annie]]'s [[lore:soulrot-and-shards|Soulrot]], and slows its spread via bloodletting on the frantic carriage dash to [[location:lakeshore]]. Terrified of combat, he survives [[location:shadowcliff-castle]] by hiding in a small hay-filled room near the peak cavern, and escapes the [[event:fall-of-lakeshore]] alongside Glenn, Annie, Caan, and Zaya.",
     "quote": "That’s not a poison. It’s a corruption of the body. A disease of the very essence.",
-    "traits": ["Bookish", "Gentle", "Observant", "Nervous", "Literate"],
+    "traits": [
+      "Bookish",
+      "Gentle",
+      "Observant",
+      "Nervous",
+      "Literate"
+    ],
     "status": "canon",
-    "spoilerArc": 0
+    "spoilerArc": 0,
+    "portrait": "./assets/portraits/aris.jpg"
   },
   {
     "id": "the-old-driver",
@@ -135,7 +176,11 @@
     "summary": "Gnarled, twig-bearded carriage driver who shows unsettling strength and mysteriously appears inside the deep Elder Wood without anyone noticing.",
     "biography": "With a long white beard tangled with twigs, thin wiry arms, and a cold unreadable gaze, the old driver accompanies [[lineage:glenn-company]] along the King's Road. [[person:caan-salvas]] watches him heave heavy trunks effortlessly, and—most inexplicably—after being left behind with the horses and carriage at the edge of the [[location:elder-wood]], the driver turns up in their deep-woods camp the next morning serving faintly metallic-tasting mushrooms and greens. Later, he drives the frantic nonstop dash to [[location:lakeshore]] carrying dying [[person:annie]].",
     "quote": "",
-    "traits": ["Enigmatic", "Unnaturally Strong", "Silent"],
+    "traits": [
+      "Enigmatic",
+      "Unnaturally Strong",
+      "Silent"
+    ],
     "status": "canon",
     "spoilerArc": 2
   },
@@ -155,9 +200,15 @@
     "summary": "Towering, scholarly-in-private champion who wins Ashenburg's melee, fights demons in his youth, and is bound by a demonic Grievance to kill Sir Glenn.",
     "biography": "Publicly roaring in bear pelts with [[item:manrocks-spiked-club]] as \"Manrock the Beast,\" in private he reads stacks of parchments by candlelight and speaks with refined calculation. Seeking a Royal Guard post replacing the late [[person:sir-leonard]], he claims to have met [[person:the-dragon-knight]] once.\n\nAfter winning the [[event:ashenburg-melee]] (shaken when [[item:revenge]] flies back to Caan), he witnesses the [[person:cloaked-shapeshifter]] blind [[person:sir-ecco]]—then is trapped inside an Ashenburg tower and cursed with a [[lore:the-grievance|Grievance]] (and slower-acting Soulrot) requiring proof of [[person:sir-glenn]]'s death. Inside [[location:shadowcliff-castle]], he saves Caan and Annie from [[person:curran]], rejoices when his raven handler dies, surrenders his club out of trust for Caan, and vows to cross [[location:dreadthorn]] and the Wastes. After fleeing again at Caan's swordpoint to cure Annie, he meets a pale crimson-eyed owl in the Elder Wood and learns his own Soulrot can only be severed by demon-killing weapons.",
     "quote": "You don't fight demons. You survive them.",
-    "traits": ["Calculating", "Towering", "Pragmatic", "Secretly Learned"],
+    "traits": [
+      "Calculating",
+      "Towering",
+      "Pragmatic",
+      "Secretly Learned"
+    ],
     "status": "canon",
-    "spoilerArc": 0
+    "spoilerArc": 0,
+    "portrait": "./assets/portraits/manrock.jpg"
   },
   {
     "id": "the-dragon-knight",
@@ -175,9 +226,15 @@
     "summary": "Blood-armored, horned Royal Knight wielding wings of fire and the Lightning Sword—murderer of Caan's parents and destroyer of Lakeshore.",
     "biography": "One of the seven [[lineage:the-royal-knights]], wearing [[item:dragon-knights-armor]] crowned by a two-horned helm over glowing ember eyes and wielding the [[item:lightning-sword]] (\"the Bloody Bastard\"). Last seen in [[location:ashenburg]] over fifty years ago, and met once by [[person:manrock]].\n\nYears ago, he walked into Caan's burning house and slew [[person:caan-mother]] and [[person:caan-father]]. During [[event:fall-of-lakeshore]], he descends from the clouds, obliterates a 20-foot patchwork colossus and sky-tentacles, and seals [[location:lakeshore]] in a living dome of fire to erase all witnesses. Staggered when Caan's awakened [[item:revenge]] extinguishes his flames, he yields to [[person:sir-glenn]]'s intervention, warns of demon hosts pouring from the Second and Third Arms, sets the Council at [[location:the-eye]] for one week later, and rockets northward.",
     "quote": "We shall meet to discuss this further in one week’s time. At the council, in the Eye.",
-    "traits": ["Merciless", "Blazing", "Swift", "Unstoppable"],
+    "traits": [
+      "Merciless",
+      "Blazing",
+      "Swift",
+      "Unstoppable"
+    ],
     "status": "canon",
-    "spoilerArc": 0
+    "spoilerArc": 0,
+    "portrait": "./assets/portraits/the-dragon-knight.jpg"
   },
   {
     "id": "the-bull-knight",
@@ -195,7 +252,9 @@
     "summary": "One of the seven Royal Knights, remembered in Ashenburg for ringing the city's bell tower from the market square with the extending Pike of Infinity.",
     "biography": "Referenced by [[person:count-ashgar]] during the council debate after the [[event:ashenburg-melee]], the Bull Knight wields the [[item:pike-of-infinity]]. Years ago, during Ashgar's lifetime, he visited [[location:ashenburg]] and extended the pike skyward from the market square below to ring the great white-and-gold bell.",
     "quote": "",
-    "traits": ["Legendary"],
+    "traits": [
+      "Legendary"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -215,7 +274,11 @@
     "summary": "Ruler of the Spiral from the Eye, summoning all Royal Knights to Council—accused by the Iron Warden of slipping between bodies for eternity.",
     "biography": "Feared across the realm by local lords like [[person:count-paxis]] and served by [[lineage:the-royal-knights]] and the Royal Guard, the King calls all seven knights to a Council at [[location:the-eye]]. Neither he nor the demons know the provenance of [[item:revenge]]. In [[location:lakeshore]]'s ruins, [[person:the-iron-warden]] reveals the King *\"slips from one body to the next, living countless lives, but denies us the same freedom.\"*",
     "quote": "",
-    "traits": ["Secretive", "Immortal?", "Feared"],
+    "traits": [
+      "Secretive",
+      "Immortal?",
+      "Feared"
+    ],
     "status": "canon",
     "spoilerArc": 0
   },
@@ -235,9 +298,15 @@
     "summary": "Colossal ancient warrior-demon seated on Shadowcliff's black stone throne, wearing spiral-etched bronze armor and wielding a molten-steel whip.",
     "biography": "Master of [[location:shadowcliff-castle]], the Iron Warden takes a towering flame-winged shadow form in battle against [[person:sir-glenn]], wielding [[item:iron-wardens-whip]]. Unveiled inside his Throne Room (and later rising from a storm over [[location:mirror-lake]]), he appears as a lean, pale, weary mythic warrior in ancient battle-cracked bronze hoplite armor ([[item:iron-wardens-armor]]) with blue flames burning in sunken eyes.\n\nHe poisoned [[person:annie]] with rapid [[lore:soulrot-and-shards|Soulrot]], yet deliberately spared Caan's group in the prison cells and returned [[item:revenge]] upon realizing it is a **brand-new** enchanted weapon. Gathering hundreds of restless souls to besiege [[location:lakeshore]] once the [[item:white-dagger-shard]] was exposed, he shocks Caan by **kneeling before him** as **\"Caan Salvas, Forbidden Child\"**, revealing the history of [[lore:the-souled-and-the-old-way|the Old Way]], Kan and Shah, the Offspring, and the King before prophesying Caan has \"no choice.\"",
     "quote": "Caan Salvas. Forbidden Child… do not raise your hand against the Souled.",
-    "traits": ["Ancient", "Weary", "Formidable", "Prophetic"],
+    "traits": [
+      "Ancient",
+      "Weary",
+      "Formidable",
+      "Prophetic"
+    ],
     "status": "canon",
-    "spoilerArc": 2
+    "spoilerArc": 2,
+    "portrait": "./assets/portraits/the-iron-warden.jpg"
   },
   {
     "id": "dandan",
@@ -255,9 +324,15 @@
     "summary": "Ashen-gray, crimson-eyed owl demon who once walked in sunlight as a proud human lord of men; serves as scout and envoy for the Iron Warden.",
     "biography": "Capable of dissolving into swirling smoke and speaking with a smooth, mocking, lilting voice (that turns shrill in rage), Dandan reports to [[person:the-iron-warden]] in [[location:shadowcliff-castle]] and is tasked with uncovering the truth behind [[item:revenge]]. Almost certainly the same pale crimson-eyed owl who confronts [[person:manrock]] in the [[location:elder-wood]] (whom Manrock wonders might be the Grievance shifted from raven form).\n\nAt [[location:mirror-lake]], Dandan recoils at the word *\"shard\"* before realizing a shard cured Annie—calling it demons' *\"first real chance in centuries.\"* In Lakeshore's ruins, Dandan confesses to having once been *\"a lord of men, a master of the earth and sky\"* before being cursed and stripped of lands, name, and soul, then ambushes Caan and Annie with a shadow-horde.",
     "quote": "I was once a lord of men, a master of the earth and sky!",
-    "traits": ["Cunning", "Bitter", "Eloquent", "Ancient"],
+    "traits": [
+      "Cunning",
+      "Bitter",
+      "Eloquent",
+      "Ancient"
+    ],
     "status": "canon",
-    "spoilerArc": 2
+    "spoilerArc": 2,
+    "portrait": "./assets/portraits/dandan.jpg"
   },
   {
     "id": "curran",
@@ -275,9 +350,15 @@
     "summary": "Demon who first stalked Shadowcliff as a massive bear—then shed his form into an agonized decomposing corpse (also called Curro) after Manrock wounded him.",
     "biography": "*(Note: spelled **Curran** in Shadowcliff and early Lakeshore, shifting to **Curro** in Lakeshore Part 6 and The Council.)*\n\nAt [[location:shadowcliff-castle]], Curran wore a massive bipedal bear body capable of a reality-warping paralyzing roar—chaining [[person:annie]], swatting an annoying bat-owl demon dead, and nearly killing Caan until [[person:manrock]] smashed him with [[item:manrocks-spiked-club]]. Badly injured, he \"shed his form\" and painfully forced himself into a twitching **decomposing human corpse** wearing a dark hood.\n\nOutside [[location:lakeshore]], he reveals his skull to [[person:caan-salvas]], describes degrading from man to beast to corpse since [[event:the-truce-event|The Truce]], and reveals Caan's sword is an impossible eighth enchanted weapon. In the ruins, he coerces Caan into fetching the [[item:white-dagger-shard]] by having a skeletal demon strangle Annie.",
     "quote": "I have degraded myself continually, first as a man, then a beast, and now a corpse.",
-    "traits": ["Territorial", "Tormented", "Ruthless", "Weary"],
+    "traits": [
+      "Territorial",
+      "Tormented",
+      "Ruthless",
+      "Weary"
+    ],
     "status": "canon",
-    "spoilerArc": 2
+    "spoilerArc": 2,
+    "portrait": "./assets/portraits/curran.jpg"
   },
   {
     "id": "zyx",
@@ -295,7 +376,10 @@
     "summary": "Respected high-ranking demon noted by the Iron Warden as having certainly tracked Sir Glenn's company from Ashenburg.",
     "biography": "When [[person:dandan]] reports to [[person:the-iron-warden]] inside [[location:shadowcliff-castle]]'s Throne Room and asks whether to notify Zyx, the Warden replies knowingly: *\"Zyx is no fool. He has certainly followed them from Ashenburg.\"* His true form and full agenda remain unrevealed in the manuscript.",
     "quote": "",
-    "traits": ["Shrewd", "Watchful"],
+    "traits": [
+      "Shrewd",
+      "Watchful"
+    ],
     "status": "canon",
     "spoilerArc": 2
   },
@@ -315,7 +399,11 @@
     "summary": "Hooded yellow-eyed demon accompanied by a laughing raven who stole Revenge from Ashenburg's dungeons, blinded Sir Ecco, and cast Manrock's Grievance.",
     "biography": "With yellow eyes, a deep guttural voice, dark-vision, and a vicious perched raven, this shapeshifter mimics **[[person:sir-ecco]]** to stroll into [[location:ashenburg]]'s City Hall, shifts into **[[person:count-ashgar]]** before [[person:manrock]], then morphs into an unremarkable middle-aged man. While his raven claws out the real Sir Ecco's eyes, he descends into the pitch-black dungeons unopposed to steal Caan's belongings and [[item:revenge]]. In an Ashenburg rampart tower, the hooded figure binds Manrock under [[lore:the-grievance|a Grievance]] to kill Sir Glenn.",
     "quote": "Death catches up even to those who are immortal, young one.",
-    "traits": ["Shapeshifter", "Sinister", "Calculated"],
+    "traits": [
+      "Shapeshifter",
+      "Sinister",
+      "Calculated"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -335,7 +423,11 @@
     "summary": "Aging ruler of Ashenburg for thirty years—hosting his 29th annual tourney when Caan Salvas triggers uproar with Revenge.",
     "biography": "A father and grandfather past fifty and distant cousin to [[person:sir-ecco]], Count Ashgar paces anxiously when crisis hits his 29th tourney. Assuming [[item:revenge]] is the [[person:the-dragon-knight]]'s blade, he orders Caan tortured for a confession—yet grows uncomfortable hearing the groans and halts it immediately when [[person:sir-glenn]] arrives. He remembers witnessing [[person:the-bull-knight]] ring Ashenburg's bell from the market square.",
     "quote": "Damned if I do, damned if I don't.",
-    "traits": ["Anxious", "Indecisive", "Weary"],
+    "traits": [
+      "Anxious",
+      "Indecisive",
+      "Weary"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -355,7 +447,12 @@
     "summary": "Vain, golden-haired defending melee champion and distant cousin of Count Ashgar—dislocated by Revenge and blinded by the shapeshifter's raven.",
     "biography": "With wavy golden hair \"like a halo\" and wide cold blue eyes, Sir Ecco blows kisses to tourney crowds and sneers at Caan as a dishonorable trickster. Defeated in the round of four when Caan's red-lightning strike dislocates his left arm, he urges Count Ashgar to execute Caan immediately. Later that evening, stepping out of the dungeon door at City Hall, the [[person:cloaked-shapeshifter]]'s raven violently claws out and blinds both his eyes.",
     "quote": "In all my years, I’ve never met such a dishonorable trickster.",
-    "traits": ["Vain", "Proud", "Vindictive", "Blinded"],
+    "traits": [
+      "Vain",
+      "Proud",
+      "Vindictive",
+      "Blinded"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -375,7 +472,11 @@
     "summary": "Bald, rotund legalist of Ashenburg who advises sending Caan Salvas directly to the Eye and seizing Revenge.",
     "biography": "Equipped with a walking stick and thick stacks of legal parchments, Judge Jason advises [[person:count-ashgar]] calmly against illegal execution, insisting cases touching royal relics belong strictly to [[location:the-eye]].",
     "quote": "Justice comes from two places: the written law and the king's authority. When the law is silent, it is the king's power that speaks.",
-    "traits": ["Legalistic", "Calm", "Patient"],
+    "traits": [
+      "Legalistic",
+      "Calm",
+      "Patient"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -395,7 +496,10 @@
     "summary": "Young knight from the Second Arm wielding two short swords, instantly disarmed by Caan's 'Look out!' feint during the Ashenburg melee.",
     "biography": "Clad in a gray breastplate with a pair of balanced short swords, Sir Gyldon challenges [[person:caan-salvas]] during the [[event:ashenburg-melee]]—only to fall instantly to Caan's bluff.",
     "quote": "",
-    "traits": ["Earnest", "Gullible"],
+    "traits": [
+      "Earnest",
+      "Gullible"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -435,7 +539,10 @@
     "summary": "Master smith running the royal forge in the Eye who took sixteen-year-old Caan's jewels to forge Revenge—yet is thought incapable of making an Enchanted Weapon.",
     "biography": "Operating the royal forge in [[location:the-eye]] (seen by [[person:sir-glenn]] the previous year), Edric accepted [[item:westford-treasure-bag|Lynoleus Westford's jewels]] upfront from sixteen-year-old [[person:caan-salvas]] to craft [[item:revenge]]. Both Glenn and [[person:the-iron-warden]] remain baffled how a mortal smith could ever produce a brand-new Enchanted Weapon—prompting Glenn to note Caan never actually saw it emerge from the fire.",
     "quote": "",
-    "traits": ["Masterwork Smith", "Mysterious"],
+    "traits": [
+      "Masterwork Smith",
+      "Mysterious"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -451,11 +558,16 @@
     "locationId": "the-eye",
     "parents": [],
     "spouse": [],
-    "children": ["lya-westford"],
+    "children": [
+      "lya-westford"
+    ],
     "summary": "Wealthy merchant whose convoy hired sixteen-year-old Caan—rewarding him with jewels after Caan saved him and his daughter, before bandits killed them the next day.",
     "biography": "During the [[event:westford-convoy-ambush]], bandits struck Lynoleus's caravan on the forest road to [[location:the-eye]]. Caan rescued Lynoleus and [[person:lya-westford]] a mile down the road and received a [[item:westford-treasure-bag]] in gratitude. Tragically, waiting at a nearby farm for his wounded driver, Lynoleus and Lya were found and murdered by bandits the very next day—fueling Caan's lasting guilt.",
     "quote": "",
-    "traits": ["Wealthy", "Grateful"],
+    "traits": [
+      "Wealthy",
+      "Grateful"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -469,7 +581,9 @@
     "eraLabel": "Deceased",
     "lineageId": "house-westford",
     "locationId": "the-eye",
-    "parents": ["lynoleus-westford"],
+    "parents": [
+      "lynoleus-westford"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Daughter of Lynoleus Westford, rescued once by Caan Salvas during the forest ambush before being slain the next day at a nearby farm.",
@@ -490,12 +604,19 @@
     "lineageId": "house-paxis",
     "locationId": "lakeshore",
     "parents": [],
-    "spouse": ["lady-elara"],
+    "spouse": [
+      "lady-elara"
+    ],
     "children": [],
     "summary": "Heavy-drinking, proud ruler of Lakeshore terrified of Sir Glenn and royal wrath after his royal-blooded wife Lady Elara vanishes.",
     "biography": "A wealthy noble of considerable girth twice [[person:lady-elara]]'s age, Count Paxis wed the distant royal relation five years before the Lakeshore arc after his first wife died. Though philandering and careless, he grew frantic when Elara disappeared—sending [[person:edgar]] with an urgent secret message and drunkenly confronting [[person:sir-glenn]] holding her favorite dress. Broken and weeping in the library before the [[event:fall-of-lakeshore]], he issued the emergency barricade decree and is presumed dead in the town's fiery destruction.",
     "quote": "You think you can come here and do whatever you want, unchecked? You tyrannical emissaries of the king!",
-    "traits": ["Proud", "Heavy Drinker", "Terrified", "Frantic"],
+    "traits": [
+      "Proud",
+      "Heavy Drinker",
+      "Terrified",
+      "Frantic"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -510,14 +631,22 @@
     "lineageId": "house-paxis",
     "locationId": "lakeshore",
     "parents": [],
-    "spouse": ["count-paxis"],
+    "spouse": [
+      "count-paxis"
+    ],
     "children": [],
     "summary": "Spirited, royal-blooded wife of Count Paxis rumored to be a witch—secretly hid the white dagger shard and disintegrated into ash and smoke when struck by it.",
     "biography": "Arriving in [[location:lakeshore]] five years prior when just of age, Lady Elara bore distant royal blood and shared an old, warm friendship with [[person:sir-glenn]]. Townsfolk whispered she healed wounds, spoke with animals, grew plants by touch, and knew hidden things—rumors that sharpened after she dived laughing into [[location:mirror-lake]] in her nightgown.\n\nSecretly keeping the forbidden [[item:white-dagger-shard]], she agreed to cure [[person:annie]]'s [[lore:soulrot-and-shards|Soulrot]]. When [[person:caan-salvas]] burst in and shoved her during the healing, the white dagger bounced into her neck—blackening her like spilled ink and dissolving her completely into ash and smoke with a hiss and burning-flesh stench, strongly suggesting she was herself tied to the [[lineage:the-souled|Souled]].",
     "quote": "I'm no healer.",
-    "traits": ["Spirited", "Fearless", "Secretive", "Mysterious"],
+    "traits": [
+      "Spirited",
+      "Fearless",
+      "Secretive",
+      "Mysterious"
+    ],
     "status": "canon",
-    "spoilerArc": 3
+    "spoilerArc": 3,
+    "portrait": "./assets/portraits/lady-elara.jpg"
   },
   {
     "id": "edgar",
@@ -535,7 +664,10 @@
     "summary": "Ginger-haired, easily flustered servant of Count Paxis dispatched with an urgent secret message after Sir Glenn arrived.",
     "biography": "Alerting hungover [[person:count-paxis]] to the Griffin Knight's arrival, Edgar escorted Paxis and [[person:lady-elara]] to **The Mirror's Fancy** before being entrusted with delivering an urgent secret message whose recipient remains unstated. Presumed dead in [[event:fall-of-lakeshore]].",
     "quote": "",
-    "traits": ["Loyal", "Flustered"],
+    "traits": [
+      "Loyal",
+      "Flustered"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -551,11 +683,18 @@
     "locationId": "lakeshore",
     "parents": [],
     "spouse": [],
-    "children": ["nadya", "zaya"],
+    "children": [
+      "nadya",
+      "zaya"
+    ],
     "summary": "Portly, stern father famed for Lakeshore's finest meat pies—died swinging a chair against the demonic bird swarm to defend his daughters.",
     "biography": "Brother to [[location:lakeshore]]'s strongest blacksmith and widowed father of [[person:nadya]] and [[person:zaya]], the innkeeper ran **The Mirror's Fancy** with a nervous smile for nobles and strict care for his daughters. During the [[event:fall-of-lakeshore]], he stood bravely in front of his girls swinging a chair (*\"Stay behind me!\"*) before a swarm of demonic birds stripped him to bone in seconds.",
     "quote": "Stay behind me!",
-    "traits": ["Stern", "Hardworking", "Brave"],
+    "traits": [
+      "Stern",
+      "Hardworking",
+      "Brave"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -569,15 +708,23 @@
     "eraLabel": "Deceased (Lakeshore)",
     "lineageId": "mirrors-fancy-family",
     "locationId": "lakeshore",
-    "parents": ["lakeshore-innkeeper"],
+    "parents": [
+      "lakeshore-innkeeper"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Warm, mischievous raven-haired innkeeper's daughter who comforted Caan—tragedied when Caan's stray awakened sword-slash collapsed a roof onto her.",
     "biography": "With curly raven-black hair, mischievous blue eyes, and a faded blue dress, Nadya caught [[person:caan-salvas]] spying on Glenn and Elara, trading her silence for adventure stories. Fiercely protective of [[person:zaya]] yet candid and affectionate, she comforted Caan after he wept over killing the Westfords (*\"My noble knight\"*).\n\nDuring the [[event:fall-of-lakeshore]], she watched her father devoured by demonic birds before Caan and [[person:annie]] carried her into the street. As she faintly woke whispering his name, Caan's wild slash at [[person:the-dragon-knight]] split a house roof that crashed directly onto her—leaving only her pale left ankle showing beneath the rubble.",
     "quote": "Bad men don't rue their crimes, Caan. You are a good man. A noble knight. My noble knight…",
-    "traits": ["Warm", "Bold", "Affectionate", "Mischievous"],
+    "traits": [
+      "Warm",
+      "Bold",
+      "Affectionate",
+      "Mischievous"
+    ],
     "status": "canon",
-    "spoilerArc": 3
+    "spoilerArc": 3,
+    "portrait": "./assets/portraits/nadya.jpg"
   },
   {
     "id": "zaya",
@@ -589,13 +736,19 @@
     "eraLabel": "Survivor",
     "lineageId": "mirrors-fancy-family",
     "locationId": "elder-wood",
-    "parents": ["lakeshore-innkeeper"],
+    "parents": [
+      "lakeshore-innkeeper"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Sweet, dark-eyed younger sister of Nadya who tracked Caan to the buried shard—the sole townsfolk survivor carried unconscious out of burning Lakeshore.",
     "biography": "Two years younger than [[person:nadya]] and proud of rolling dough for her father's meat pies, Zaya secretly followed [[person:caan-salvas]] the night [[person:lady-elara]] vanished, seeing him hide the [[item:white-dagger-shard]] in his boots and bury it beneath a boulder. When she confessed in the kitchen, panicked Caan slapped her.\n\nPulled unconscious from the burning inn by [[person:annie]], Zaya was spared by [[person:sir-glenn]] under the [[lore:royal-knights-and-secrecy|witness protocol]] solely because she remained unconscious and saw nothing. She rests at the [[location:elder-wood]] camp.",
     "quote": "",
-    "traits": ["Shy", "Curious", "Survivor"],
+    "traits": [
+      "Shy",
+      "Curious",
+      "Survivor"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -611,11 +764,16 @@
     "locationId": "lakeshore",
     "parents": [],
     "spouse": [],
-    "children": ["jarven"],
+    "children": [
+      "jarven"
+    ],
     "summary": "Steady Lakeshore guard officer commanding youthful defenders at the forest barricade during the demon attack.",
     "biography": "Stationed at the spiked wooden barricade facing the forest outside [[location:lakeshore]] alongside his son [[person:jarven]], Orric steadied terrified youths under twenty as thousands of crows blotted out the sun—watching in horror as shadow-demons exploded into smoke and phased straight through their wall.",
     "quote": "",
-    "traits": ["Steady", "Brave"],
+    "traits": [
+      "Steady",
+      "Brave"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -629,13 +787,18 @@
     "eraLabel": "Lakeshore Guard",
     "lineageId": "house-paxis",
     "locationId": "lakeshore",
-    "parents": ["orric"],
+    "parents": [
+      "orric"
+    ],
     "spouse": [],
     "children": [],
     "summary": "Son of guard officer Orric; first defender to spot the shrieking swarm of demonic crows bursting from the forest.",
     "biography": "Wearing a rusted helm beside his father [[person:orric]] at the [[location:lakeshore]] barricade, Jarven raised the alarm as the demon host descended at sunset.",
     "quote": "",
-    "traits": ["Young", "Watchful"],
+    "traits": [
+      "Young",
+      "Watchful"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -655,7 +818,10 @@
     "summary": "Tall, rusted-pike gate guards who arrest Caan Salvas for horse theft—with Willy agreeing to free Caan for half his melee winnings.",
     "biography": "Stationed beneath [[location:ashenburg]]'s white walls, Barney confirms Caan's name while Willy recognizes the stolen mare's owner. Ever greedy, Willy frees Caan into the 29th melee in exchange for 10 silver coins—half the promised grand prize.",
     "quote": "",
-    "traits": ["Greedy", "Practical"],
+    "traits": [
+      "Greedy",
+      "Practical"
+    ],
     "status": "canon",
     "spoilerArc": 1
   }
