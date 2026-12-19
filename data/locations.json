@@ -3011,5 +3011,590 @@
     ],
     "status": "expanded",
     "spoilerArc": 0
+  },
+  {
+    "id": "rowan-orchards",
+    "name": "Rowan Orchards",
+    "subtitle": "Grafted Apple Terraces",
+    "type": "town",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 0.2,
+      "offset": -16
+    },
+    "lineageId": "house-rowan",
+    "population": "~1,150",
+    "climate": "Mild & blossom-sweet",
+    "summary": "Sunlit sloped groves supplying sweet cider barrels and dried apple rings throughout inner winter markets.",
+    "description": "Gnarled boughs knit tight overhead along stone lane dividers while wicker ladders lean waiting beside autumn sorting sheds. Crisp cider fumes drift cleanly downhill toward nearby [[location:the-eye]] cart tracks.",
+    "tags": [
+      "heartland",
+      "orchards",
+      "food"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "chandlers-hollow",
+    "name": "Chandlers' Hollow",
+    "subtitle": "Wax & Seal-Pigment Quarter",
+    "type": "town",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 0.8,
+      "offset": -24
+    },
+    "lineageId": "the-wax-chandlers",
+    "population": "~920",
+    "climate": "Warm & beeswax-scented",
+    "summary": "Low stone boiling sheds blending clean hive-wax, cedar oil, and graded royal sealing pigments.",
+    "description": "Bright skeins of dipped wick cool slowly on ceiling hooks above copper kettles guarded by strict apprentice locks—every ounce of crimson or white seal wax leaves weighed to the grain.",
+    "tags": [
+      "heartland",
+      "wax",
+      "craft"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "bridge-masons-yard",
+    "name": "Bridge-Masons Yard",
+    "subtitle": "Arch-Cutting Stoneworks",
+    "type": "landmark",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 1.76,
+      "offset": -24
+    },
+    "lineageId": "the-bridge-masons",
+    "population": "~460",
+    "climate": "Dusty & crisp",
+    "summary": "Chiseling benches and timber arch-frames preparing fitted limestone voussoirs for valley bridges.",
+    "description": "White chisel chips crunch loudly underfoot beside numbered stone templates waiting greased wagon haulage across washed-out creeks.",
+    "tags": [
+      "heartland",
+      "masonry",
+      "bridges"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "green-spring-chapel",
+    "name": "Green Spring Chapel",
+    "subtitle": "Moss-Roofed Roadside Shrine",
+    "type": "landmark",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 3.68,
+      "offset": -24
+    },
+    "lineageId": "the-ash-monks-of-pyre",
+    "population": "~45",
+    "climate": "Cool & shady",
+    "summary": "Small fieldstone traveler sanctuary beside an icy bubbling well offering plain silent rest.",
+    "description": "Carters leave tin pennies or dry bread stubs beside clean wooden benches beneath trailing ivy, washing muddy knuckles safely before entering crowded inner gates.",
+    "tags": [
+      "heartland",
+      "shrine",
+      "water"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "old-cider-mill",
+    "name": "Old Cider Mill",
+    "subtitle": "Pressing House & Cellars",
+    "type": "landmark",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 4.4,
+      "offset": 16
+    },
+    "lineageId": "house-rowan",
+    "population": "~210",
+    "climate": "Cool apple-cellar air",
+    "summary": "Heavy oak screw-press crushing baskets of windfall apples into dark tangy autumn casks.",
+    "description": "Wet pomace draws humming late-season wasps across mossy cobblestone gutters while stout cellar hands roll oak barrels smoothly down sloped rampways into damp limestone caves.",
+    "tags": [
+      "heartland",
+      "cider",
+      "trade"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "mercer-cloth-hall",
+    "name": "Mercer Cloth Hall",
+    "subtitle": "Highland Wool Exchange",
+    "type": "town",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 6.32,
+      "offset": 24
+    },
+    "lineageId": "house-mercer",
+    "population": "~2,200",
+    "climate": "Brisk & dry",
+    "summary": "Wide stone warehouse hall weighing, grading, and sealing woolen bolts headed toward city tailors.",
+    "description": "Faint indigo dye dust and raw lanolin hang sharp around bustling oak inspection benches where keen stewards catch damp shrinkage before coins leave heavy purses.",
+    "tags": [
+      "first-arm",
+      "wool",
+      "trade"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "bell-foundry-pit",
+    "name": "Bell-Foundry Pit",
+    "subtitle": "Bronze Casting Yard",
+    "type": "landmark",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 6.56,
+      "offset": 24
+    },
+    "lineageId": "the-bell-founders",
+    "population": "~340",
+    "climate": "Blistering furnace heat",
+    "summary": "Deep clay casting pits pouring massive bronze warning bells for fog-bound passes.",
+    "description": "Silent tension locks the soot-darkened shed whenever white molten bronze runs cleanly down packed sand channels—one cough or cold seam ruins months of painstaking wax sculpting.",
+    "tags": [
+      "first-arm",
+      "bronze",
+      "bells"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "drovers-rest-pass",
+    "name": "Drover's Rest",
+    "subtitle": "Mule-Train Saddle Yard",
+    "type": "town",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 6.92,
+      "offset": -16
+    },
+    "lineageId": "the-mule-drovers-pact",
+    "population": "~690",
+    "climate": "Windy foothill saddle",
+    "summary": "Corralled gravel yard where stubborn pack-trains swap worn straps and boil thick pea stew.",
+    "description": "Braying mules stamp shallow bowls beside battered stone troughs while weathered drivers grease canvas tarps tight against afternoon mountain drizzle.",
+    "tags": [
+      "first-arm",
+      "mules",
+      "pass"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "glass-kiln-ridge",
+    "name": "Glass-Kiln Ridge",
+    "subtitle": "Sand-Melting Terraces",
+    "type": "town",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 7.28,
+      "offset": -24
+    },
+    "lineageId": "the-glass-blowers-guild",
+    "population": "~780",
+    "climate": "Hot gusts & clear sun",
+    "summary": "High stone ovens turning washed silica sand into green medicine vials and cellar wine bottles.",
+    "description": "Iron blowpipes spin cherry-hot bulbs steadily beside shaded cooling racks while sharp apprentices pack straw crates carefully for bumpy highway carts.",
+    "tags": [
+      "first-arm",
+      "glass",
+      "craft"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "pine-float-boom",
+    "name": "Pine-Float Boom",
+    "subtitle": "Chained River Log-Gate",
+    "type": "landmark",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 7.76,
+      "offset": 0
+    },
+    "lineageId": "the-timber-floaters",
+    "population": "~190",
+    "climate": "Cold river spray",
+    "summary": "Heavy linked timber chain corralling spring log runs ahead of narrow lowland arches.",
+    "description": "Clogged bark perfumes roaring white foam while iron-booted drivers hop rolling wet trunks swiftly with hooked poles to break dangerous jams before dusk.",
+    "tags": [
+      "first-arm",
+      "river",
+      "timber"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "brennan-slate-keep",
+    "name": "Brennan Slate Keep",
+    "subtitle": "Second Arm Quarry Bastion",
+    "type": "fortress",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.4,
+      "offset": -24
+    },
+    "lineageId": "house-brennan",
+    "population": "~980",
+    "climate": "Grey sleet & rock dust",
+    "summary": "Squared dark-roofed fortress guarding deep blue roofing-slate quarries above twisting freight bends.",
+    "description": "Every window lintel wears thick overlapping slate sheds deflecting wind-driven ice sideways; grim quarrymen respect clean straight wedges louder than fancy noble speeches.",
+    "tags": [
+      "second-arm",
+      "fortress",
+      "slate"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "apothecary-cloister",
+    "name": "Apothecary Cloister",
+    "subtitle": "Herb Courts & Triage Hall",
+    "type": "landmark",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.64,
+      "offset": 24
+    },
+    "lineageId": "the-apothecary-circle",
+    "population": "~310",
+    "climate": "Sheltered & aromatic",
+    "summary": "Quiet walled courtyard growing bitter medicinal roots around bubbling copper distillation pots.",
+    "description": "Clean vinegar washes sting nostrils past cool tile drying rooms where physicians compile grim field notebooks fighting fever, burns, and dark claw cuts.",
+    "tags": [
+      "second-arm",
+      "medicine",
+      "herbs"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "road-warden-post",
+    "name": "Road-Warden Post",
+    "subtitle": "Drainage & Ditch Station",
+    "type": "fortress",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.88,
+      "offset": -16
+    },
+    "lineageId": "the-road-wardens-oath",
+    "population": "~160",
+    "climate": "Damp & muddy",
+    "summary": "Compact gravel depot storing iron spades, cedar drain-planks, and night oil for rural patrols.",
+    "description": "Hardworking men clear landslide scree silently before heavy flour wagons bog axle-deep—never waiting for gilded capital orders to keep highways open.",
+    "tags": [
+      "second-arm",
+      "roads",
+      "patrol"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "mud-lock-sluice",
+    "name": "Mud-Lock Sluice",
+    "subtitle": "Lowland Drainage Gate",
+    "type": "landmark",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 13.12,
+      "offset": -16
+    },
+    "lineageId": "the-road-wardens-oath",
+    "population": "~95",
+    "climate": "Wet reed-fog",
+    "summary": "Timber-braced spillway diverting spring snowmelt safely away from soaked wheel tracks.",
+    "description": "Croaking frogs replace market noise after dark beside mossy crank-gears kept heavily smeared in mutton tallow against seizing.",
+    "tags": [
+      "second-arm",
+      "water",
+      "roads"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "copper-creek-hamlet",
+    "name": "Copper Creek",
+    "subtitle": "Tarnished Brook Village",
+    "type": "town",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 13.24,
+      "offset": 0
+    },
+    "lineageId": "house-brennan",
+    "population": "~480",
+    "climate": "Cool valley shadow",
+    "summary": "Small clustered hamlet beside bluish mineral ripples panning stray ore flecks from shale beds.",
+    "description": "Tin basins clink softly along wet shoals while cautious families buy fresh bread from traveling carts climbing slowly past steeper switchbacks.",
+    "tags": [
+      "second-arm",
+      "mining",
+      "village"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ash-judges-ledge",
+    "name": "Ash Judges' Ledge",
+    "subtitle": "Court of Broken Oaths",
+    "type": "landmark",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.74,
+      "offset": -16
+    },
+    "lineageId": "the-ash-judges",
+    "population": "Demonic parley",
+    "climate": "Icy soot drafts",
+    "summary": "Bleak shelf overhanging misty chasms where ancient Souled weigh broken Grievances silently.",
+    "description": "No human crown owns authority atop this flat grey stone bench scarred faintly with ash-burn witness lines. Wise travelers keep voices clipped and footsteps respectful.",
+    "tags": [
+      "third-arm",
+      "demons",
+      "law"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "split-tooth-crag",
+    "name": "Split-Tooth Crag",
+    "subtitle": "Lightning-Cleaved Spire",
+    "type": "landmark",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.86,
+      "offset": -24
+    },
+    "lineageId": "the-souled",
+    "population": "Uninhabited",
+    "climate": "Harsh storm winds",
+    "summary": "Jagged twin rock fangs split cleanly by ancient lightning—visible landmark across foggy passes.",
+    "description": "Storms strike the blackened notch fiercely each autumn, melting narrow glassy tracks down steep faces where birds refuse to nest.",
+    "tags": [
+      "third-arm",
+      "landmark",
+      "storms"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "cinder-spring-basin",
+    "name": "Cinder Spring Basin",
+    "subtitle": "Black Hot-Pool Hollow",
+    "type": "landmark",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.98,
+      "offset": 24
+    },
+    "lineageId": "the-ash-smiths",
+    "population": "~70",
+    "climate": "Warm sulfur mist",
+    "summary": "Steaming dark volcanic hollow feeding harsh quenching water to nearby rogue smiths.",
+    "description": "Dead ferns ring brittle pale salt-crusts smelling sharply of struck flint; weary hunters boil bitter rations quickly without unlacing heavy boots.",
+    "tags": [
+      "third-arm",
+      "volcanic",
+      "water"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "high-falcon-bluff",
+    "name": "High Falcon Bluff",
+    "subtitle": "Windy Lookout Promontory",
+    "type": "pass",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 18.34,
+      "offset": -24
+    },
+    "lineageId": "the-steppe-falconers",
+    "population": "Seasonal roost",
+    "climate": "Clear razor gales",
+    "summary": "Dizzying bare rock lip overlooking wide outer plains where nomad hawkers spot distant riders.",
+    "description": "Cold clean air throws clear sightlines twenty miles north whenever clouds lift—valued fiercely by quiet scouting clans trading rare leather hoods.",
+    "tags": [
+      "third-arm",
+      "lookout",
+      "hawks"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "iron-frost-hollow",
+    "name": "Iron-Frost Hollow",
+    "subtitle": "Shaded Rime Basin",
+    "type": "pass",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 18.58,
+      "offset": 0
+    },
+    "lineageId": "the-frost-oath-kin",
+    "population": "Uninhabited",
+    "climate": "Deep perpetual shade",
+    "summary": "Stubborn narrow trough holding greasy ice patches past mid-June between overhanging basalt ribs.",
+    "description": "Draft horses hate the echoing drip beneath dull black overhangs; wise drivers keep dry salt bags handy before coaxing pack-teams through.",
+    "tags": [
+      "third-arm",
+      "hazard",
+      "ice"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "mist-weavers-shoal",
+    "name": "Mist-Weavers' Shoal",
+    "subtitle": "Ghost-Fog Reef Bank",
+    "type": "landmark",
+    "turn": "outer-beyond",
+    "x": 1480,
+    "y": 620,
+    "lineageId": "the-mist-weavers",
+    "population": "Uninhabited",
+    "climate": "Thick clammy sea-fog",
+    "summary": "Shifting sandbar trapped beneath perpetual grey veil muffling horn blasts and bending lamp-light.",
+    "description": "Even veteran captains double lead-casts approaching these rippling shallows, swearing lanterns glow sideways toward submerged ribs whenever night tide drops slack.",
+    "tags": [
+      "outer-beyond",
+      "sea",
+      "demons"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "spice-dhow-anchorage",
+    "name": "Spice Dhow Anchorage",
+    "subtitle": "Foreign Trade Bay",
+    "type": "town",
+    "turn": "outer-beyond",
+    "x": 1460,
+    "y": 340,
+    "lineageId": "the-khor-dhow-merchants",
+    "population": "~1,250",
+    "climate": "Humid coastal sun",
+    "summary": "Sheltered deep inlet south of Khor quays bustling with foreign clay jars, olive oil, and blue glaze.",
+    "description": "Warm clove scent cuts cleanly through wet rope tar as merchants trade silent chalk tallies beneath striped sun-cloths—far less brutal than chain-markets upriver.",
+    "tags": [
+      "outer-beyond",
+      "port",
+      "trade"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "falconers-ridge",
+    "name": "Falconers' Ridge",
+    "subtitle": "Pale-Grass Hawking Camp",
+    "type": "town",
+    "turn": "outer-beyond",
+    "x": 780,
+    "y": 85,
+    "lineageId": "the-steppe-falconers",
+    "population": "~410",
+    "climate": "Endless prairie wind",
+    "summary": "Felt-tent bluff ringing wide northern skies where hooded falcons launch across rolling grass seas.",
+    "description": "Leather gauntlets hang oiled beside willow poles; clans trade swift courier notes and smoked mutton calmly with wandering travelers respecting dry pasture peace.",
+    "tags": [
+      "outer-beyond",
+      "steppe",
+      "hawks"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "dry-salt-sink",
+    "name": "Dry Salt Sink",
+    "subtitle": "Blinding Alkali Pan",
+    "type": "landmark",
+    "turn": "outer-beyond",
+    "x": 95,
+    "y": 420,
+    "lineageId": "the-amber-court",
+    "population": "Uninhabited",
+    "climate": "Cracking midday glare",
+    "summary": "Sunken flat crust of pure bitter alkali burning leather heels across miles of dead silence.",
+    "description": "Even tough desert mules step gingerly around hollow white pockets hiding knee-deep brine mud beneath brittle noon crust.",
+    "tags": [
+      "outer-beyond",
+      "hazard",
+      "desert"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "pale-glass-arch",
+    "name": "Pale Glass Arch",
+    "subtitle": "Ancient Fused Rib",
+    "type": "ruin",
+    "turn": "outer-beyond",
+    "x": 480,
+    "y": 1115,
+    "lineageId": "forgotten-kingdom",
+    "population": "Uninhabited",
+    "climate": "Warm coastal dust",
+    "summary": "Slender milky-white fused stone bow standing miraculously upright above drifting dunes.",
+    "description": "Evening sun turns the translucent stone dull peach while wind whistles thinly beneath its hollow foot—mystery puzzling outer glass-scavengers and ancient travelers alike.",
+    "tags": [
+      "outer-beyond",
+      "ruin",
+      "glass"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
   }
 ]

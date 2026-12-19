@@ -1361,5 +1361,320 @@
     ],
     "status": "expanded",
     "spoilerArc": 0
+  },
+  {
+    "id": "house-rowan",
+    "name": "House Rowan",
+    "type": "Noble House",
+    "motto": "Root Deep, Press Sweet",
+    "seatId": "rowan-orchards",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "fess",
+      "primary": "#495c34",
+      "secondary": "#e3c67d",
+      "emblem": "wheat-coil"
+    },
+    "summary": "Warm Heartland orchard lords supplying winter cider, dried apple rings, and sturdy grafted rootstock across the inner ring.",
+    "description": "Older than half the marble townhouses inside [[location:the-eye]], [[lineage:house-rowan]] built quiet goodwill by keeping dry apple barrels stocked during sour winters. Their terraced groves perfume autumn winds down valley lanes for miles.",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-mercer",
+    "name": "House Mercer",
+    "type": "Noble House",
+    "motto": "Measure Fair, Roll Wide",
+    "seatId": "mercer-cloth-hall",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "party-per-pale",
+      "primary": "#2d4761",
+      "secondary": "#d8b775",
+      "emblem": "scales-sword"
+    },
+    "summary": "Wealthy First Arm cloth-hall stewards linking highland fleece shearers with capital tailors and caravan packers.",
+    "description": "No wool bale clears the inner passes without passing Mercer folding benches. Balancing royal duty fees against stubborn guild weavers earned [[lineage:house-mercer]] brisk respect—and sharp knives tucked quietly beneath velvet ledgers.",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-brennan",
+    "name": "House Brennan",
+    "type": "Noble House",
+    "motto": "Split Slate Clean",
+    "seatId": "brennan-slate-keep",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "chevron",
+      "primary": "#3d4147",
+      "secondary": "#c9a66b",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Grim Second Arm slate barons quarrying rain-shedding roof plates and reinforcing hillside tunnel arches.",
+    "description": "Tough quarry blood raised directly into stone duty, [[lineage:house-brennan]] prefers dry cisterns and square wedge work over noisy tournaments. Their sharp blue roofing slates protect watchtowers from freezing sleet across three counties.",
+    "territoryTurns": [
+      "second-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-wax-chandlers",
+    "name": "Guild of Wax Chandlers",
+    "type": "Guild",
+    "motto": "Pure Tallow, Honest Seal",
+    "seatId": "chandlers-hollow",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "bend",
+      "primary": "#6b4728",
+      "secondary": "#f0df9e",
+      "emblem": "flame-chalice"
+    },
+    "summary": "Secretive beeswax boilers and dye-mixers supplying graded royal sealing pigments and smokeless altar candles.",
+    "description": "Every authentic royal grant smells subtly of cedar cellars and clean hive-wax blended inside [[location:chandlers-hollow]]. Forgers who tamper with crimson or bone-white pigments answer both guild expulsion and cold bailiff knocks.",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-bell-founders",
+    "name": "The Bell-Founders’ Guild",
+    "type": "Guild",
+    "motto": "Cast Deep, Ring Far",
+    "seatId": "bell-foundry-pit",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "spiral-field",
+      "primary": "#5c4128",
+      "secondary": "#d6a44e",
+      "emblem": "sun-spiral"
+    },
+    "summary": "Master bronze-casters pouring heavy ridge warning bells tuned to pierce thick valley rain and mountain fog.",
+    "description": "One tiny air bubble splits a costly bell silent in January frost. Masters at [[location:bell-foundry-pit]] melt tin and copper strictly by roaring flame color, keeping close partnership with [[lineage:the-bell-wardens]].",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-apothecary-circle",
+    "name": "The Apothecary Circle",
+    "type": "Scholarly Order",
+    "motto": "Wash Clean Before Stitching",
+    "seatId": "apothecary-cloister",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "quarter",
+      "primary": "#2d5748",
+      "secondary": "#ddd3b8",
+      "emblem": "thorn-rose"
+    },
+    "summary": "Disciplined healers standardizing fever tinctures, lye washes, and anti-Soulrot cautery kits beyond swamp remedies.",
+    "description": "Working calmly inside vaulted herbal courtyards at [[location:apothecary-cloister]], Circle physicians share bitter empirical recipes with reluctant country midwives while locking toxic sleeping roots strictly behind brass keys.",
+    "territoryTurns": [
+      "second-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-timber-floaters",
+    "name": "Brotherhood of Timber Floaters",
+    "type": "Guild",
+    "motto": "Watch the Jam, Keep Your Boots",
+    "seatId": "pine-float-boom",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "saltire",
+      "primary": "#473624",
+      "secondary": "#a8b895",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Daredevil spring river drivers riding slick pine logs through whitewater bends down toward lowland sawmills.",
+    "description": "Balancing nailed iron boots across spinning bark takes steadier nerves than tavern brawls. Crews stationed at [[location:pine-float-boom]] clear deadly driftwood jams with hooked ash poles before foaming water splits bridge piers.",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-bridge-masons",
+    "name": "Company of Bridge Masons",
+    "type": "Guild",
+    "motto": "Keystone Holds All",
+    "seatId": "bridge-masons-yard",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "chevron",
+      "primary": "#525252",
+      "secondary": "#d4c19c",
+      "emblem": "compass-quill"
+    },
+    "summary": "Arch-cutting engineers replacing rotting wooden trestles with permanent dry-jointed limestone spans.",
+    "description": "Trained in wooden centering frames and flood-pier scouring, masters of [[lineage:the-bridge-masons]] stay perpetually booked—knowing one washed-out stone arch cuts an entire grain valley off from capital buyers.",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-mule-drovers-pact",
+    "name": "The Mule-Drovers’ Pact",
+    "type": "Guild",
+    "motto": "Steady Load Clears Frost",
+    "seatId": "drovers-rest-pass",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "fess",
+      "primary": "#5e4c36",
+      "secondary": "#cfbfa3",
+      "emblem": "stag-antler"
+    },
+    "summary": "Stubborn pack-train drivers moving heavy barrels and cloth bales across narrow ledges too steep for wheeled wagons.",
+    "description": "No noble horse outclimbs a sure-footed mule carrying double salt boxes through slush. Drovers trading tall tales around [[location:drovers-rest-pass]] guard clean spring rights fiercely against greedy toll-men.",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-road-wardens-oath",
+    "name": "The Road-Wardens’ Oath",
+    "type": "Independent",
+    "motto": "Dry Ditches Save Axles",
+    "seatId": "road-warden-post",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "party-per-pale",
+      "primary": "#474238",
+      "secondary": "#b5aa91",
+      "emblem": "portcullis"
+    },
+    "summary": "Plain-coated rural patrols filling rutted wagon holes, clearing fallen pines, and watching boundary ditches between towns.",
+    "description": "Rarely honored inside ballroom songs yet vital to every traveling baker, [[lineage:the-road-wardens-oath]] keeps muddy tracks passable far beyond capital sightlines using shovel work, cold nerve, and sharp lantern discipline.",
+    "territoryTurns": [
+      "second-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-khor-dhow-merchants",
+    "name": "Dhow Factors of the Outer Sea",
+    "type": "Foreign Faction",
+    "motto": "Trade Before Tide Turns",
+    "seatId": "spice-dhow-anchorage",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "bend",
+      "primary": "#1e424d",
+      "secondary": "#d99e43",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Foreign sea-traders docking aromatic spice jars, olive oil, and blue glaze far outside royal toll registries.",
+    "description": "Steering shallow lateen sails cleanly along [[location:spice-dhow-anchorage]], these sharp olive-skinned captains haggle calmly in chalk notches and finger counts—despising pirates inside [[location:wreckers-cove]] while keeping quiet wary distance from inner chains.",
+    "territoryTurns": [
+      "outer-beyond"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-glass-blowers-guild",
+    "name": "The Glass-Blowers’ Guild",
+    "type": "Guild",
+    "motto": "Hot Breath, Clear Rim",
+    "seatId": "glass-kiln-ridge",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "spiral-field",
+      "primary": "#354f5e",
+      "secondary": "#cfe3eb",
+      "emblem": "lantern-eye"
+    },
+    "summary": "Artisans turning washed river sand and kelp ash into medicine vials, oil globes, and rare thick window bullseyes.",
+    "description": "Sweating fiercely beside glowing glory-holes atop [[location:glass-kiln-ridge]], guild blowers supply airtight stoppered bottles trusted equally by apothecaries and [[lineage:house-ashgar]] cellars.",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-ash-judges",
+    "name": "The Ash Judges",
+    "type": "Demonic Faction",
+    "motto": "Broken Oaths Burn Cold",
+    "seatId": "ash-judges-ledge",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "pattern": "saltire",
+      "primary": "#2b2422",
+      "secondary": "#b86839",
+      "emblem": "scales-sword"
+    },
+    "summary": "Severe ancient Souled arbiters weighing disputed Grievances strictly by exact spoken letter rather than loud rank.",
+    "description": "Feared quietly even by proud lesser demons, veiled figures roosting high on [[location:ash-judges-ledge]] care nothing for mortal thrones or human tears—only whether an oath signed in ash stayed kept down to its final breath.",
+    "territoryTurns": [
+      "third-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-mist-weavers",
+    "name": "The Mist-Weavers",
+    "type": "Demonic Faction",
+    "motto": "Every Lantern Lies Once",
+    "seatId": "mist-weavers-shoal",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "pattern": "fess",
+      "primary": "#243136",
+      "secondary": "#8aa2ab",
+      "emblem": "serpent-coil"
+    },
+    "summary": "Fog-haunting coastal Souled drifting across shallow reefs, warping distance perception and muffling urgent ship bells.",
+    "description": "Rarely stepping past high tide spray, entities aligned with [[lineage:the-mist-weavers]] delight in quiet disorientation—letting careless smugglers circle cold shoals for hours till dawn clears.",
+    "territoryTurns": [
+      "outer-beyond"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-steppe-falconers",
+    "name": "Clans of the Steppe Falconers",
+    "type": "Independent",
+    "motto": "Clean Wing Reads Far",
+    "seatId": "falconers-ridge",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "pattern": "chevron",
+      "primary": "#524432",
+      "secondary": "#dfd1af",
+      "emblem": "raven-wing"
+    },
+    "summary": "Nomadic hawking families training keen slate-backed falcons to spot distant riders across empty pale grass.",
+    "description": "Trading leather hoods, dried meat, and swift intelligence calmly across windswept ridges near [[location:falconers-ridge]], falconers scorn clumsy city walls while valuing sharp eye discipline above iron spears.",
+    "territoryTurns": [
+      "outer-beyond"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
   }
 ]
