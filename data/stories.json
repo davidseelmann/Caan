@@ -2025,5 +2025,407 @@
       "Footsteps echoed sharply down the upper stairs—routine patrol boots checking lantern oil. Aurelia pulled the key clear smoothly, re-wrapped it silent as silk, and climbed back into polite candlelight carrying a heavy secret no royal tutor ever dared write down."
     ],
     "wordCount": 177
+  },
+  {
+    "id": "chronicle-anselm-first-pyre",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XXXVI",
+    "title": "White Juniper Above the Mist",
+    "subtitle": "Brother Anselm Lights the First Hearth on Pyre Meadow",
+    "wordCount": 148,
+    "publishedDate": "Truce Year 4",
+    "status": "expanded",
+    "featuredLocations": [
+      "pyre-meadow"
+    ],
+    "featuredPeople": [
+      "pyre-founder-anselm"
+    ],
+    "featuredLore": [
+      "pyre-rites-and-ash-monks"
+    ],
+    "content": [
+      "Mud sucked heavy around ankle-wraps during that fourth damp spring after the Truce. Survivors stood hunched behind wet cedar shutters coughing through grey fever-haze while three unclaimed pine boxes waited beside flooded creek banks.",
+      "[[person:pyre-founder-anselm]] dragged split birch logs uphill bare-knuckled onto flat dry turf overlooking the bowl now named [[location:pyre-meadow]]. Nobody helped at first—too afraid sparks would call dark wings back over frightened roofs.",
+      "He stacked a clean knee-high stone ring, brushed wet bark dry with crushed juniper sprigs, and struck one sharp orange flint spark against iron heel. Clean pale smoke rose straight upward past dripping cloud, carrying sharp sweet cedar scent across silent pastures.",
+      "\"Earth holds rot; clear wind holds memory,\" Anselm said gently as two weeping sisters finally carried dry twigs uphill behind him. By dawn, fever fears broke cleanly—and the quiet monks of [[lineage:the-ash-monks-of-pyre]] never let that upland stone ring go cold again."
+    ]
+  },
+  {
+    "id": "chronicle-sylvane-midnight-seal",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XXXVII",
+    "title": "Three Knocks on Rose Tile",
+    "subtitle": "The Silent Erasure of House Sylvane at Sunken Granary",
+    "wordCount": 150,
+    "publishedDate": "Truce Year 74",
+    "status": "expanded",
+    "featuredLocations": [
+      "sunken-granary"
+    ],
+    "featuredPeople": [
+      "lord-elias-sylvane",
+      "lady-mirelle-sylvane",
+      "claire-sylvane"
+    ],
+    "featuredLore": [
+      "extinct-house-sylvane"
+    ],
+    "content": [
+      "Rain masked hooves completely until iron bridle rings clinked once outside the cellar garden wall. [[person:lord-elias-sylvane]] didn’t grab his hunting spear—he only looked steadily down at the neat blue ink maps spread beside cooling tallow.",
+      "Beside the stone grate, [[person:lady-mirelle-sylvane]] slid the fragile brass frame of [[item:sylvane-rose-compass]] smoothly into wool lining and pressed two crisp fingers softly against young [[person:claire-sylvane]]’s shoulder. \"Down the back drain,\" she whispered without trembling. \"Count forty paces south before lighting dry tinder.\"",
+      "Heavy plain cloaks waited silently beneath the awning bearing zero crests—only damp bone-white wax glistening beneath lantern glass. By morning no horse ruts scarred muddy wheel-lanes leading away from [[location:sunken-granary]], and neighbors woke quietly staring at heavy fresh iron padlocks across empty steps.",
+      "Decades later, whenever spring plows kick green glazed rose-tiles free beneath wild rye grass, old men drop voices low and wonder how far south Claire’s brass needle finally carried her."
+    ]
+  },
+  {
+    "id": "chronicle-torek-frost-run",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XXXVIII",
+    "title": "Three Mares Before Whiteout",
+    "subtitle": "Torek Ash-Mane Races Autumn Floodwater to Frost Wall Gate",
+    "wordCount": 136,
+    "publishedDate": "Crown Era · Year 21",
+    "status": "expanded",
+    "featuredLocations": [
+      "couriers-roost",
+      "frost-wall-gate"
+    ],
+    "featuredPeople": [
+      "rider-captain-torek"
+    ],
+    "featuredLore": [
+      "cinder-rider-relay-network"
+    ],
+    "content": [
+      "The first chestnut mare threw a shoe six miles short of the ravine switchbacks; [[person:rider-captain-torek]] barely slowed, sliding clean onto bruised knees beside foaming gravel while swinging saddle tubes neatly across a waiting stableboy’s grey gelding at [[location:couriers-roost]].",
+      "Rain slapped flat like wet rope across his ochre cuff-stripes. Every bridge groaned high with churning driftwood; every horn note rolled dull and flat against dropping fog walls climbing rapidly uphill toward [[location:frost-wall-gate]].",
+      "His leather cantle cracked loudly crossing icy boulder scree—preserved still overhead as [[item:toreks-split-saddle]]. He hammered chilled palms raw against frosted oak bars seconds before white sleet drowned the valley trail completely, sliding dry wax messages safely inward through brass slots.",
+      "Inside warm barracks steam he slept upright leaning beside oats until noon—leaving behind the fierce thirty-second swap rule still driving every rider wearing ochre today."
+    ]
+  },
+  {
+    "id": "chronicle-tobin-bushel-chain",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XXXIX",
+    "title": "Brass Rings on the Bridge",
+    "subtitle": "How Millers Halted Rigged Grain Weights at Millstone Crossing",
+    "wordCount": 129,
+    "publishedDate": "Truce Year 24",
+    "status": "expanded",
+    "featuredLocations": [
+      "millstone-crossing"
+    ],
+    "featuredPeople": [
+      "master-miller-tobin"
+    ],
+    "featuredLore": [
+      "mill-law-and-grain-assaying"
+    ],
+    "content": [
+      "Three winters of dented copper dippers had drained village flour sacks thin enough to read daylight through burlap. When factor clerks laughed off weeping widows beside the foaming wheel-race, [[person:master-miller-tobin]] quietly swung heavy iron links straight across the main oak sluice-beam.",
+      "Roaring green water stopped dead into silent pools. Half the valley’s flour stones quit turning in one breathless minute while burly millhands folded floury arms evenly across chest leather.",
+      "Tobin dropped a stout riveted brass cup cleanly onto damp cobbles—[[item:tobin-assay-scoop]]—too thick for any greedy thumb to bend inward. \"Fair measure or cold ovens inside the Eye,\" he told furious armed bailiffs squarely without raising tone.",
+      "By sunset royal clerks stamped reluctant lead agreement right across the bridge post, forging the tough honest backbone still held fierce by [[lineage:the-millers-syndicate]]."
+    ]
+  },
+  {
+    "id": "chronicle-vesper-blind-reef",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XL",
+    "title": "Tallow Lead & Green Bronze",
+    "subtitle": "Old Vesper Sounds the Submerged Highway After Midnight",
+    "wordCount": 130,
+    "publishedDate": "Truce Year 88",
+    "status": "expanded",
+    "featuredLocations": [
+      "sunken-bronze-causeway",
+      "khor-outer-lighthouse"
+    ],
+    "featuredPeople": [
+      "pilot-vesper-khor"
+    ],
+    "featuredLore": [
+      "coastal-salvage-law"
+    ],
+    "content": [
+      "Fog smeared the amber glare off [[location:khor-outer-lighthouse]] into a pale bruised smear while cold surf hissed hard across hidden fangs. Half-blind [[person:pilot-vesper-khor]] braced bare toes flat on wet cedar ribs, swinging [[item:vesper-sounding-lead]] smoothly over dark swells by ear alone.",
+      "First cast brought clean gritty sand. Second cast struck sharp metallic *tink* echoing faintly up wet hemp twine. Pulling the hollow brass bulb back beside shaded tallow, deckhands gasped softly at tiny green bronze crumbs stuck tight in cold sheep fat.",
+      "\"Straight edge,\" Vesper whispered smiling grimly through salt-bleached beard. \"Forgotten Kingdom road still sleeps beneath our keel. Ease starboard half a oar and watch kings lose sleep trying to catch us here.\"",
+      "His rhymed depth-counts still echo low around lateen rigging whenever smugglers slip unseen through black teeth off [[location:wreckers-cove]]."
+    ]
+  },
+  {
+    "id": "chronicle-sahar-spilled-cup",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLI",
+    "title": "Half a Pint Beneath Red Stone",
+    "subtitle": "A Desperate Raider Tests Amber Court Law at Red Dune Cistern",
+    "wordCount": 138,
+    "publishedDate": "Pre-Truce · Old Way",
+    "status": "expanded",
+    "featuredLocations": [
+      "red-dune-cistern"
+    ],
+    "featuredPeople": [
+      "jurist-sahar-amber",
+      "dune-scribe-khalid"
+    ],
+    "featuredLore": [
+      "amber-court-desert-law"
+    ],
+    "content": [
+      "Blistered lips cracked dry as old harness leather when the arrogant desert raider shouldered thirsty goats clear and shoved [[item:amber-court-bronze-cup]] contemptuously onto red sand—grabbing straight for his bronze belt-dagger.",
+      "Heat shimmered flat under shaded arches without a single puff of cooling breeze. Behind the dark well rim, [[person:jurist-sahar-amber]] didn’t unfold wings or shout threats; he simply waited calmly while [[person:dune-scribe-khalid]] tapped [[item:khalid-glass-stylus]] once against dry sandstone.",
+      "One crisp sizzling sound cut through silent noon. The raider’s knife hilt burned instantly pale red against naked palm skin before clattering loudly down dry dust. Not one drop spilled wasted beside the well lip.",
+      "\"Draw exact measure next,\" Sahar murmured evenly across cool echoing gloom. \"Or walk dry till moonset.\" Shaking, humbled, and pale beneath desert sun, the raider knelt silently and learned why ancient sands never bend for loud iron."
+    ]
+  },
+  {
+    "id": "chronicle-mal-fog-giggle",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLII",
+    "title": "Orange Hemp in Screaming Shale",
+    "subtitle": "Olaf Cord-Ankle Pulls Two Wool Buyers Back From Wind-Harp Ridge",
+    "wordCount": 125,
+    "publishedDate": "Recent Years · Autumn Gale",
+    "status": "expanded",
+    "featuredLocations": [
+      "wind-harp-ridge"
+    ],
+    "featuredPeople": [
+      "ridge-guide-olaf",
+      "choir-tenor-mal"
+    ],
+    "featuredLore": [
+      "hollow-choir-acoustics"
+    ],
+    "content": [
+      "Autumn cloud slammed sideways across perforated rock flutes, turning sharp drafts into uncanny low laughter rising clean behind left shoulders. The plump wool buyer froze mid-step, tilting his ear eagerly toward pale mist.",
+      "\"Hold up—sounds like warm tavern carts just past that bend!\" he shouted happily, loosening mittens toward dry drop-off scree where [[person:choir-tenor-mal]] perched silently enjoying the bait.",
+      "[[person:ridge-guide-olaf]] didn’t waste precious breath arguing acoustics against whistling basalt. He braced heels square against cracked gravel and hauled sharp on [[item:olaf-ankle-cord]]—dragging both pale stunned traders flat onto wet slate inches clear of empty air.",
+      "\"Cover your mouths and stare down at mule tails,\" Olaf barked evenly through wool mufflers. \"Wind sells warm beer cheap up here; I charge extra for hauling fools out of fog.\""
+    ]
+  },
+  {
+    "id": "chronicle-ida-cold-bucket",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLIII",
+    "title": "Sleet Test on Lantern Terrace",
+    "subtitle": "How Ida Horn-Grinder Won Every Watch Contract in One Splash",
+    "wordCount": 106,
+    "publishedDate": "Truce Year 39",
+    "status": "expanded",
+    "featuredLocations": [
+      "lantern-workshop-terrace"
+    ],
+    "featuredPeople": [
+      "lantern-master-ida"
+    ],
+    "featuredLore": [
+      "outer-glass-blowing-and-lenses"
+    ],
+    "content": [
+      "Grumbling captains stood bundled thick in damp cloaks around [[location:lantern-workshop-terrace]], mocking steamed cow-horn shutters as brittle peasant tricks doomed to crack black inside first mountain frost.",
+      "[[person:lantern-master-ida]] wiped soot briskly across apron denim, hung [[item:tessa-storm-lantern|her double-louvered prototype]] squarely from an oak rafter hook, and swung one icy tin pail straight through candle flame without blinking.",
+      "Steam hissed fierce against hot brass. Every skeptic smirked expecting pitch darkness—then blinked silent when yellow light steadied crisp and dry behind clear horn curves.",
+      "\"Make three hundred by November,\" the scarred guard captain grunted flatly, laying honest copper rings straight across her scarred workbench before stepping briskly downhill into rain."
+    ]
+  },
+  {
+    "id": "chronicle-elsa-wet-sand",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLIV",
+    "title": "One Stab Into Rye Flour",
+    "subtitle": "Elsa Exposes the Sand-Weighted Sacks of Millstone Crossing",
+    "wordCount": 122,
+    "publishedDate": "10 Years Ago",
+    "status": "expanded",
+    "featuredLocations": [
+      "millstone-crossing"
+    ],
+    "featuredPeople": [
+      "mill-warden-elsa"
+    ],
+    "featuredLore": [
+      "mill-law-and-grain-assaying"
+    ],
+    "content": [
+      "Smooth capital factors wore polished wool sleeves and smiled tightly while twenty sweating porters stacked bulging flour sacks beside the toll bridge at [[location:millstone-crossing]]. \"Fresh dry rye,\" the chief clerk claimed loudly. \"Not a drop of rain between here and silver scales.\"",
+      "[[person:mill-warden-elsa]] ignored his tidy wax bill utterly. Walking squarely around the lowest cart corner, she drove [[item:elsa-grain-probe]] fast up into the hidden bottom belly and twisted half a turn.",
+      "No fluffy white meal spilled free—only coarse grey gravel streaming noisily across damp bridge flagstones straight in front of furious local bakers.",
+      "Silence snapped sharp like breaking harness leather. Before dusk, both crooked factors sat red-faced behind wooden market stocks while Elsa wiped grit calmly off bright brass without smiling once."
+    ]
+  },
+  {
+    "id": "chronicle-jonah-ember-night",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLV",
+    "title": "Yellow Steam Over Slag",
+    "subtitle": "Jonah Calder Meets Korr Along Ember Vent Ledge",
+    "wordCount": 117,
+    "publishedDate": "8 Years Ago",
+    "status": "expanded",
+    "featuredLocations": [
+      "ember-vent-ledge",
+      "calder-smelt-yards"
+    ],
+    "featuredPeople": [
+      "jonah-calder",
+      "ash-smith-korr"
+    ],
+    "featuredLore": [
+      "blood-feuds-and-royal-writs"
+    ],
+    "content": [
+      "Down below inside [[location:calder-smelt-yards]], respectable hammers beat steady honest wagon-tire rhythm. High up inside orange sulfur mist along [[location:ember-vent-ledge]], [[person:ash-smith-korr]] dipped wicked notched steel straight into bubbling steam.",
+      "Young [[person:jonah-calder]] watched wide-eyed behind wool scarf rags, fingering cold silver hidden inside sleeve cuffs. \"Guild elders claim sulfur makes blades brittle,\" Jonah challenged over hiss and wind.",
+      "Korr shoved the dark serrated edge straight into scrap barrel oak, shearing damp staves clean with ugly tearing pop. \"Guild elders build polite nails,\" the outlaw smith spat flatly. \"Men climbing hard passes buy steel that bites ugly first.\"",
+      "Wrapping [[item:jonah-sulfur-blade]] tight beneath oiled horsehide before sliding downhill in fog, Jonah knew he’d traded quiet baronial patience for dangerous secret iron."
+    ]
+  },
+  {
+    "id": "chronicle-wren-broken-rail",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLVI",
+    "title": "Nettles Outside Rose Gate",
+    "subtitle": "How Briar Hollow Won Neutral Roof Law",
+    "wordCount": 130,
+    "publishedDate": "6 Years Ago",
+    "status": "expanded",
+    "featuredLocations": [
+      "briar-hollow-inn"
+    ],
+    "featuredPeople": [
+      "inn-host-wren"
+    ],
+    "featuredLore": [
+      "news-in-an-illiterate-realm"
+    ],
+    "content": [
+      "The loud courier smelled sour of raw barley brandy and swung his short road hanger straight through hanging dried onions—splitting the cedar rail right beside steaming stew pots at [[location:briar-hollow-inn]].",
+      "Customers scrambled back overturning wooden stools. Behind the thick oak plank stood [[person:inn-host-wren]], unbothered, drying wet knuckles calmly across clean linen rag.",
+      "One crisp wooden mallet dropped heavy across the brawling sergeant’s sword-wrist before his grin even faded; two silent regulars dragged him smoothly straight past thorny rose ditches outside into soaking mud.",
+      "Wren swept splinters neat inside fireplace coals, flipped [[item:wren-slate-ledger]] flat, and poured fresh hot soup evenly. \"Draw steel past the threshold again,\" she promised calmly, \"and eat cold gravel next time.\" Since that damp evening, even furious rival spies keep knives buckled tight beneath her warm rafters."
+    ]
+  },
+  {
+    "id": "chronicle-riven-bird-bell",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLVII",
+    "title": "Lanterns Over Black Teeth",
+    "subtitle": "The Autumn Wrecking of the Foreign Bird-Bell Dhow",
+    "wordCount": 116,
+    "publishedDate": "12 Years Ago",
+    "status": "expanded",
+    "featuredLocations": [
+      "wreckers-cove"
+    ],
+    "featuredPeople": [
+      "corsair-mate-riven"
+    ],
+    "featuredLore": [
+      "coastal-salvage-law"
+    ],
+    "content": [
+      "Brine stung eyes raw as gale winds bent stunted cliff-pines horizontal behind [[location:wreckers-cove]]. Down on black stone teeth, three shaded false lanterns danced steadily—mimicking safe harbor moorings to exhausted foreign eyes blind in storm rain.",
+      "Timber screamed louder than thunder when the high sweeping bow slammed flat across wet reef slate. Before surging dawn tide tore lower planks wide, [[person:corsair-mate-riven]] scrambled barefoot along tilted masts prying loose [[item:riven-captured-bell]].",
+      "Turning polished brass beneath dim firelight later inside dry cave warmth, rough sailors grew quiet staring at delicate etched sea-birds never spotted inside Spiral valleys.",
+      "Salt-soaked plunder lined iron pockets richly that winter—yet even bold corsairs fell silent occasionally wondering what distant ports waited patiently past cold fog."
+    ]
+  },
+  {
+    "id": "chronicle-corwin-quiet-coat",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLVIII",
+    "title": "No Clanking Metal Past Curfew",
+    "subtitle": "Master Corwin Grey Trains the First Silent Bailiffs",
+    "wordCount": 109,
+    "publishedDate": "18 Years Ago",
+    "status": "expanded",
+    "featuredLocations": [
+      "sunken-granary",
+      "the-eye"
+    ],
+    "featuredPeople": [
+      "bailiff-corwin-grey",
+      "bailiff-soren-pale"
+    ],
+    "featuredLore": [
+      "counterfeit-silver-and-forged-seals"
+    ],
+    "content": [
+      "Young watchmen laughed quietly when [[person:bailiff-corwin-grey]] dumped polished breastplates flat onto cellar crates and handed out drab grey wool raincloaks smelled faintly of damp tallow.",
+      "\"Noise warns liars before your horse even clears cobbles,\" Corwin said evenly, setting [[item:corwin-audit-satchel]] squarely beside cold iron tumblers. \"A bailiff carrying bright steel makes riots. A bailiff carrying quiet wax makes silence.\"",
+      "Beneath cold vault drafts, [[person:bailiff-soren-pale]] practiced tying double hemp knots cleanly with wet mittens in pitch darkness—learning to clamp contested granary doors shut smoothly before roosters stirred neighboring alleys.",
+      "Within two winters, every proud merchant in [[location:the-eye]] feared one dull white wax impression harder than fifty loud pikemen marching past midday."
+    ]
+  },
+  {
+    "id": "chronicle-hilda-iron-ladle",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XLIX",
+    "title": "Share the Pot or Walk Downhill",
+    "subtitle": "Elder Hilda Forges the Cold-Kettle Pact Above the Third Arm",
+    "wordCount": 122,
+    "publishedDate": "Crown Era · Year 121",
+    "status": "expanded",
+    "featuredLocations": [
+      "frost-oath-camp"
+    ],
+    "featuredPeople": [
+      "camp-elder-hilda"
+    ],
+    "featuredLore": [
+      "mountain-rescue-and-pass-lore"
+    ],
+    "content": [
+      "Freezing sleet rattled thin hide tents across [[location:frost-oath-camp]] while two angry new exiles—one run-off miner, one bruised sheep-thief—drew chipped skinning knives beside the bubbling iron stew kettle.",
+      "Before steel met flesh, [[person:camp-elder-hilda]] swung [[item:hilda-soup-ladle]] cleanly across hot bubbling broth and slammed wet iron hard across both wrists with zero hesitation.",
+      "Shocked silence fell sharp across steaming pine logs. \"Down below lords divide hunger by crest and paper,\" Hilda snapped evenly, spooning full elk portions cleanly onto cracked wooden bowls. \"Up here frost freezes proud fools equally. Share firewood honest, drop old flags outside the brook—or walk barefoot down dark shale tonight.\"",
+      "Both sheepish fighters tucked blades silently backward into boots, cementing tough fair-share peace still binding mountain exiles together across brittle ridges."
+    ]
+  },
+  {
+    "id": "chronicle-sahar-hears-mirror",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle L",
+    "title": "Ripples Crossing Red Sand",
+    "subtitle": "An Exhausted Messenger Brings Lakeshore News to the Amber Court",
+    "wordCount": 132,
+    "publishedDate": "Arc IV · Day 9",
+    "status": "expanded",
+    "featuredLocations": [
+      "red-dune-cistern",
+      "mirror-lake"
+    ],
+    "featuredPeople": [
+      "jurist-sahar-amber",
+      "well-keeper-amira"
+    ],
+    "featuredLore": [
+      "amber-court-desert-law"
+    ],
+    "content": [
+      "Dust clung white across cracked cheekbones when the outer rider stumbled clear off a trembling desert mare beneath the vaulted shade of [[location:red-dune-cistern]]. [[person:well-keeper-amira]] caught his elbow calmly, easing cool water silently across parched lips from [[item:amber-court-bronze-cup]].",
+      "Slowly, hoarsely, broken fragments slipped clear between trembling breaths: [[location:lakeshore]] burning black against moonlit mist, forbidden pale edges flashing white ash, and an ancient bronze lord kneeling quiet beside flat reeds before a stubborn mortal holding an impossible eighth sword.",
+      "Inside deep sandstone shadow, [[person:jurist-sahar-amber]] stayed utterly motionless for thirty heartbeats—ancient knuckles resting soft against warm bronze scale-bars worn smooth across four centuries of quiet Truce.",
+      "\"Fill his waterskin full,\" Sahar instructed softly without glancing backward. \"The mountains are waking early this century—and every road from reef to dune must measure true before storm hits.\""
+    ]
   }
 ]
