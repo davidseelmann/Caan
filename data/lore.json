@@ -20,6 +20,10 @@
       {
         "heading": "Beyond the Spiral",
         "body": "Past the jagged mouth of [[location:dreadthorn]] (where slavery endures at [[location:salt-tooth-crossing]] and [[location:chainmarket-of-khor]]) lie mythic outer horizons known from [[item:chronicles-forgotten-kingdom]]: the [[location:glass-wastes]], [[location:mirror-sea-dunes]], [[location:bone-cathedral]], [[location:whispering-steppe]], [[location:abyssal-rift]], [[location:celestial-falls]], and [[location:ashen-coast]]."
+      },
+      {
+        "heading": "Distances, Sightlines & Practical Travel",
+        "body": "On horseback along dry summer ruts, riding cleanly between [[location:the-eye]] and [[location:ashenburg]] takes roughly three brisk days—longer if mud turns wheel-tracks into axle soup or toll-stops bottleneck beside [[location:crownwatch-gate]]. Sightlines shift dramatically outward: inside the Heartland, farmsteads stay within earshot of a chapel bell or mill-wheel; across the outer arms, riders measure distance by dry springs, black basalt markers, and how sharply sulfur stings wet eyes after dusk."
       }
     ],
     "relatedIds": [
@@ -48,6 +52,10 @@
       {
         "heading": "The King's Hypocrisy",
         "body": "Worse still in Souled eyes is the court's supreme lie: [[person:the-iron-warden]] accuses [[person:the-king]] of ruling from the shadows and slipping *\"from one body to the next, living countless lives, but denies us the same freedom.\"* The Souled do not merely hunger for slaughter—they fight to shatter a centuries-old lock and reclaim their lost right to walk in daylight."
+      },
+      {
+        "heading": "Modern Survivors & Quiet Restraint",
+        "body": "Centuries after [[event:the-truce-event|the Truce]], surviving Souled elders rarely march down sunlit avenues shouting challenges. They watch patiently through intermediaries, test mortal nerve with cold legalism, and treat human dynastic quarrels like brief winter squalls. That restraint makes their rare physical interventions—such as [[person:the-iron-warden]] standing immovable beside [[location:lakeshore]]—feel seismically heavier than armies crossing borders."
       }
     ],
     "relatedIds": [
@@ -77,6 +85,10 @@
       {
         "heading": "Observed Forms & Practical Weaknesses",
         "body": "Across the chronicle, demons inhabit owls, ravens, crows, vultures, bears, shapeshifting humans, phasing shadow-pools, skeletal swordsmen, corpse-hosts, twenty-foot patchwork giants (stitched by horrors like [[person:grimjaw-the-stitcher]]), sky-tentacles, hounds, and living storms—commonly betrayed by **glowing crimson or yellow eyes** and the sour tang of rot and sulfur. Phasing shadow-pools collapse when **fire meets steel**; ordinary embodied hosts die to heart-piercing or skull-splitting wounds; only [[item:white-dagger-shard|a Shard]] unravels spirits cleanly into ash and smoke."
+      },
+      {
+        "heading": "Field Identification Under Poor Light",
+        "body": "Mortal hunters rarely enjoy museum lighting when deciding whether an intruder bleeds red or burns ash. Veterans scan three fast tells first: stride weight (subtle floorboard creak out of proportion to shoulder width), breath haze in cold air, and how draft horses pin ears flat upwind. Low-ranking prowlers rely on ambush speed and teeth; higher-ranked figures bend shadow, silence, and borrowed voice to dismantle courage before steel clears leather."
       }
     ],
     "relatedIds": [
@@ -101,6 +113,10 @@
       {
         "heading": "Manrock's Sentence & Anchor",
         "body": "Manrock was ordered to deliver proof of Sir Glenn's death, shadowed relentlessly by a talking raven handler—and secretly seeded with slow-acting [[lore:soulrot-and-shards|Soulrot]] so any Souled tracker can scent him across dozens of leagues. As Glenn bluntly warns in [[location:shadowcliff-castle]]'s bailey: *\"A Grievance never ends until it is repaired, and it is not repaired while I live.\"*"
+      },
+      {
+        "heading": "Why Words Outlive Steel",
+        "body": "Ordinary mortals dismiss formal [[lore:grievances-oaths-and-demonic-law|Grievance]] language as pompous theater—right up until a scarred hunter watches a furious demon pause mid-lunge because a boundary clause was named cleanly. In a world where physical violence escalates instantly toward mutual ruin, formal spoken debt functions like iron scaffolding holding precarious truces upright over open abysses."
       }
     ],
     "relatedIds": [
@@ -129,6 +145,10 @@
       {
         "heading": "Ancient Laws Around the Shard",
         "body": "Dandan speaks hushedly of *\"laws older than this world, binding as iron\"* that forbid disclosing everything a Shard truly is. Its discovery at Lakeshore galvanized the entire Souled realm as *\"our first real chance in centuries\"*—sparking whispers of a lost twin resting at [[location:bone-cathedral]]."
+      },
+      {
+        "heading": "Field Triage & Containment Habits",
+        "body": "No apothecary trusts bare linen bandages on a jagged shadow-cut. Standard roadside procedure begins with boiling vinegar, oak-ash lye, and crisp cautery before dark hairlines climb past the nearest joint. Splintered cursed artifacts—above all the terrifying shard of [[item:white-dagger-shard]]—stay wrapped inside oiled oxhide and iron tin, never left beside bare palms or drinking wells overnight."
       }
     ],
     "relatedIds": [
@@ -154,6 +174,10 @@
       {
         "heading": "The Eighth Anomaly: Revenge",
         "body": "[[item:revenge]] bewilders both [[person:sir-glenn]] and [[person:the-iron-warden]]. Commissioned from royal smith [[person:edric-ironhand]] with [[item:westford-treasure-bag]], it awakens progressively: arcing **red lightning** and flying back on wind in [[location:ashenburg]], cracking light through [[location:shadowcliff-castle]] in sync with Caan's pulse, and glowing **blinding gold** in [[location:lakeshore]] to shear stone and extinguish the Dragon Knight's flames. Worse: the Warden proves it is neither lost nor ancient—**it is brand new**, and deliberately sought out [[person:caan-salvas]]."
+      },
+      {
+        "heading": "Silhouette Discipline & Royal Ledger",
+        "body": "Every armorer apprenticed to crown workshops memorizes the exact profile distinguishing each of the original Seven so no forged copy passes royal gates. [[item:lightning-sword]] stands unmistakably alone as the sole true longsword in the ancient set—flanked by [[item:sir-glenns-sword|Sir Glenn’s arming blade]], [[item:pike-of-infinity]], [[item:whisperbough]], [[item:winterfang]], [[item:coiled-scythe]], and [[item:sunbreaker-maul]]. That iron clarity explains why [[item:revenge]] struck court watchers like lightning inside clear summer air."
       }
     ],
     "relatedIds": [
@@ -179,6 +203,10 @@
       {
         "heading": "Eliminate All Witnesses",
         "body": "Enacted centuries back after [[event:first-witness-protocol]], the ruthless mandate drives every action once helmets open and wings unfurl. As [[person:sir-glenn]] discloses plainly inside burning [[location:lakeshore]]: *\"When Royal Knights reveal their forms, we are bound to eliminate all witnesses. No one will escape. Neither demon nor man.\"* Only unconscious [[person:zaya]] walked out alive because she never laid eyes on the sky."
+      },
+      {
+        "heading": "The Weight on Mortal Allies",
+        "body": "Squires, drivers, and bailiffs swept into a knight’s road march rarely grasp how thin the floor beneath them stays. A single muttered question about winged shadows or healing speed turns ordinary gratitude into lethal liability under the Witness Protocol. Silence buys survival; curiosity ends graves unnamed along lonely ridge ditches."
       }
     ],
     "relatedIds": [
@@ -203,6 +231,10 @@
       {
         "heading": "Field Survival Rules",
         "body": "Embodied demons often die like mortals: *\"You stab it through the heart… Or you can split open its skull… or let it bleed out, I guess.\"* Yet [[person:annie]] stresses relentless vigilance—*\"with demons, attention is everything\"*—while [[person:manrock]] distills harder frontier wisdom: *\"You don't fight demons. You survive them.\"* Smart squads pack [[item:ashen-watch-lantern|pitch lanterns]], [[item:silver-salt-ward|Saltmere salt]], and [[item:cold-iron-manacles|cold-iron chains]]."
+      },
+      {
+        "heading": "Salt, Light, Patience & Exit Routes",
+        "body": "Novices ask which sword kills demons quickest; surviving veterans ask which doorway swings outward and where the spare horse stands saddled. Preparation beats bravado: dry flint boxes tucked beneath wool shirts, lime dust swept quietly along threshold boards, short silver-edged backup blades like [[item:annies-blades|Annie’s side-steel]], and iron discipline never to chase voices off steep paths alone."
       }
     ],
     "relatedIds": [
@@ -231,6 +263,10 @@
       {
         "heading": "Currency & Drought Pressure",
         "body": "Coin runs from **coppers** (1 copper buys a filthy mattress and meager supper at The Laughing Bear) through **silver coins** to **gold rings and uncut jewels**. [[event:onset-heartland-drought]] has cracked fields around [[location:grainford]], driving up bread prices and flooding tourney grounds with hungry drifters."
+      },
+      {
+        "heading": "Crowd Mood & Wagering Undercurrent",
+        "body": "Beyond polished pennants and formal trumpet blasts, the Ashenburg lists pulse like a roaring market fair. Pickpockets work jammed wooden bleachers while noble stewards settle quiet marriage grudges through hired champions. Beneath every cheer sits sharp arithmetic: one lucky melee upset lifts an unknown fighter from muddy stables straight into royal scrutiny."
       }
     ],
     "relatedIds": [
@@ -255,6 +291,10 @@
       {
         "heading": "The Elder Wood Anomaly",
         "body": "By stark contrast, **[[lineage:the-souled]] avoid the [[location:elder-wood]]** completely. Even so, its silence bites back: water shimmers unnaturally beside [[location:whispering-weir]], trunks lean subtly away from [[location:mount-umbra]], and vivid dream-bleeds pierce sleeping flesh—leaving [[item:dark-curved-thorn]] buried bleeding inside Caan's palm without marking his throat."
+      },
+      {
+        "heading": "The Unspoken Borderline",
+        "body": "Maps draw clean ink margins around the [[location:elder-wood]], yet locals read the real border by ear. Within half a mile of the moss ditch, ordinary forest chatter—jays, dry twigs, rushing creek gravel—fades abruptly into flat listening hush. Even regular [[lore:the-souled-and-the-old-way|Souled]] pause cleanly at the edge, unwilling to risk sleep-bleeds or silent wounds like [[item:dark-curved-thorn]]."
       }
     ],
     "relatedIds": [
@@ -283,6 +323,10 @@
       {
         "heading": "Wonders Beyond the King's Road",
         "body": "Frayed pages of [[item:chronicles-forgotten-kingdom]] preserve awe-inspiring landmarks past ordinary travel: the [[location:glass-wastes]], [[location:mirror-sea-dunes]], [[location:bone-cathedral]], [[location:celestial-falls]], [[location:whispering-steppe]], [[location:abyssal-rift]], and [[location:ashen-coast]]."
+      },
+      {
+        "heading": "Why Travelers Keep Rumors Alive",
+        "body": "In villages where news travels at mule pace and few citizens read scrolls, wonder stories double as survival maps. Tall tales about [[location:chainmarket-of-khor]] keep youths cautious near sea-debt; warnings about still dark water keep children off marsh banks after sunset; and ballads around ancient peaks remind proud bailiffs that kings are smaller than the stone coiled beneath their boots."
       }
     ],
     "relatedIds": [
@@ -1353,5 +1397,773 @@
     ],
     "status": "expanded",
     "spoilerArc": 4
+  },
+  {
+    "id": "ancient-souled-civilization",
+    "name": "Cities & Courts of the Ancient Souled",
+    "category": "Cosmology & History",
+    "summary": "Before the Truce locked borders behind stone and parchment, elder Souled lineages maintained ash-lit galleries, bronze foundries, and austere legal courts across the outer crags.",
+    "sections": [
+      {
+        "heading": "Architecture of Heat & Height",
+        "body": "Unlike mortal settlements clustered around wells, mills, and flat wheat bottoms, ancient [[lore:the-souled-and-the-old-way|Souled]] halls clung to sheer basalt ribs where rising updrafts spared wings and carried sulfur away from sleeping alcoves. Archways stood narrow across the shoulders yet impossibly tall overhead, allowing armored flyers to drop cleanly onto interior ledges without touching staircases. Surviving galleries above [[location:shadowcliff-castle]] and broken lintels near [[location:obsidian-arch]] confirm their builders valued wind-angle and acoustic echo over decorative frescoes."
+      },
+      {
+        "heading": "Bronze, Ash & Slow Memory",
+        "body": "Because elder Souled measure grudges across centuries rather than harvests, their records shunned brittle paper for stamped bronze strips, scored basalt tiles, and salt-hardened clay plaques. [[person:archon-drakus-the-bound]] and the founders of [[lineage:the-cinder-choir]] governed through formal precedent rather than sudden royal whim: once an oath cooled into metal, bending its wording cost tremendous face among rival perches. Human captives who survived servitude near [[location:sulfur-steps]] recalled courts quieter than monasteries—broken only by iron clinks and dry murmured verdicts."
+      },
+      {
+        "heading": "Relations with the Forgotten Kingdom",
+        "body": "Evidence preserved inside [[item:codex-of-kan-and-shah]] indicates mortals and Souled did not merely slaughter one another throughout the [[event:the-old-way|Old Way]]. Certain passes served as neutral toll-ledges where human smiths swapped cured timber and woven flax for durable volcanic alloys and rare storm-quartz. That fragile interdependence cracked catastrophically before the [[event:the-truce-event|Truce]], leaving both sides guarding half-remembered ruins neither completely understands."
+      },
+      {
+        "heading": "Surviving Traces for Chroniclers",
+        "body": "Modern expedition teams hunting relics around [[location:brimstone-basin]] or [[location:starfall-crater]] still mistake Souled lintels for fortress shrines. A reliable test lies in soot depth and doorway width: ancient Souled chambers omit hearth-chimneys entirely, relying on geothermal cracks sealed beneath slotted bronze grates, and almost every lintel bears twin claw-polished rests worn smooth by generations of folding wings."
+      }
+    ],
+    "relatedIds": [
+      "lore:the-souled-and-the-old-way",
+      "lore:forgotten-kingdom-architecture",
+      "location:shadowcliff-castle",
+      "person:archon-drakus-the-bound"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "psychology-of-body-hopping",
+    "name": "Memory, Drift & The Price of Borrowed Lives",
+    "category": "Supernatural",
+    "summary": "Whispered inquiries by renegade archivists and demons alike speculate on how identity frays if a single consciousness endures across multiple mortal vessels.",
+    "sections": [
+      {
+        "heading": "The Iron Warden’s Accusation",
+        "body": "Beneath the smoke of [[location:lakeshore]], few threats shook observers more deeply than [[person:the-iron-warden]] speaking past the velvet crown of [[person:the-king]] as though addressing an old rival wearing fresh skin. While the realm officially honors King Aldrin III as a natural descendant of [[lineage:the-crown]], sealed queries held by [[lineage:the-crown-archivists]] note unsettling habits—identical ink-slant, unlearned archaic phrases, and unexplained nostalgia for rooms demolished decades before the king’s recorded birth."
+      },
+      {
+        "heading": "Fraying Habits & Phantom Reflexes",
+        "body": "Philosophers of [[lineage:order-of-the-sun-dial]] theorize—purely as forbidden abstraction—that a mind transplanted across dying bodies risks accumulating contradictory muscle memories. Hands reach unconsciously for hilts sized differently than the current belt; tea leaves preferred in one century trigger revulsion in the next; grief over long-dead kin strikes flat and hollow, replaced by clinical impatience toward fragile mortal lifespans. Publicly, priests condemn such speculation as seditious madness."
+      },
+      {
+        "heading": "Succession Theatrics & Sealed Mirrors",
+        "body": "If a ruler truly outlived heirs behind shifting masks, court rituals would transform from inheritance safeguards into elaborate choreography. Cold coronations, veiled sickrooms, and abrupt purges of childhood servants suddenly read less like paranoia and more like hygiene—erasing anyone who could spot a wrong laugh or forgotten childhood scar. Notice how [[event:cold-coronation-aldrin-iii]] barred ordinary midwives and distant cousins from inspecting the inner dais closely."
+      },
+      {
+        "heading": "Dramatic Tension in Story & Campaign",
+        "body": "Whether the accusation proves literal truth or cruel demonic calumny meant to shatter mortal faith, the rumor itself poisons governance. Lords watch [[person:the-king]]’s eyes instead of his seals; loyal archivists like [[person:crown-archivist-theron]] quietly hide birth ledgers twice over; and heroes must weigh whether saving a kingdom means protecting its crown or exposing the hand wearing it."
+      }
+    ],
+    "relatedIds": [
+      "lore:royal-dynasty-and-vessel-secret",
+      "person:the-king",
+      "person:the-iron-warden",
+      "lineage:the-crown"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "royal-knight-doctrine-and-patrols",
+    "name": "Field Doctrine of the Seven Royal Knights",
+    "category": "Factions & Law",
+    "summary": "How the seven crown-sworn knights divide the Spiral, maintain absolute secrecy over their winged nature, and execute the dreaded Witness Protocol.",
+    "sections": [
+      {
+        "heading": "Why They Rarely Enter the Heartland",
+        "body": "Common folk assume the Seven guard royal parades inside [[location:the-eye]] simply out of arrogance. In truth, strict crown doctrine keeps [[person:sir-glenn]], [[person:the-dragon-knight]], [[person:the-bull-knight]], and their four peers posted largely near outer choke-passes, royal keeps, and lonely highways. Dense markets multiply eyes—and too many living witnesses seeing a knight unfurl true form would shatter centuries of carefully engineered mortal calm."
+      },
+      {
+        "heading": "The Witness Protocol",
+        "body": "Every squire initiated beneath [[lineage:the-royal-guard]] eventually learns the realm’s coldest unwritten clause: if an engagement forces a Royal Knight to drop human restraint and reveal winged or inhuman power before unauthorized onlookers, none of those witnesses may walk home intact. Even loyal innkeepers, conscripted cart-drivers, and allied mercenaries fall under review once blades cool. This grim reality fuels the relentless dread trailing behind every rumor of a knight sighting."
+      },
+      {
+        "heading": "Pairing & Solo Deployment",
+        "body": "The Seven almost never ride in full formation; concentrating multiple legendary weapons along one ridge invites catastrophic ambush and leaves three Spiral Arms naked. Instead, solo knights answer crises matched subtly to temperament: [[item:lightning-sword]] draws public awe during tourneys; [[item:pike-of-infinity]] breaks stubborn road blockades; [[item:whisperbough]] and [[item:winterfang]] silence border threats long before town criers hear rumors."
+      },
+      {
+        "heading": "Arms, Maintenance & Accountability",
+        "body": "Each knight bears direct stewardship for both armor and original enchanted weapon, oiling leathers personally and rotating trusted silent armorers who spend decades under oath behind locked smithy doors. The sudden emergence of [[item:revenge]] broke every standing doctrine manual overnight—forcing the crown to account for an eighth blade nobody ordered and a mortal wielder no knight could quietly swallow into protocol."
+      }
+    ],
+    "relatedIds": [
+      "lore:royal-knights-and-secrecy",
+      "lore:seven-knights-compendium",
+      "item:revenge",
+      "event:first-witness-protocol"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "heraldry-banners-and-seals",
+    "name": "Heraldry, Wax Seals & Road Banners of the Spiral",
+    "category": "Society & Custom",
+    "summary": "Because most commoners and even celebrated mercenaries remain illiterate, color, animal silhouettes, and wax-tint govern law, taxes, and survival across every road.",
+    "sections": [
+      {
+        "heading": "Sight-First Governance",
+        "body": "In a realm where heroes like [[person:caan-salvas]] and [[person:annie]] cannot read a posted decree, heraldry serves as the true public alphabet. A farmer squinting through drizzle at [[location:crownwatch-gate]] immediately knows whether oncoming riders carry olive-green timber charters of [[lineage:house-verne]], stark slate bells of [[lineage:the-bell-wardens]], or horned black-and-ember pennons demanding instant road clearance."
+      },
+      {
+        "heading": "Grades of Wax & Cord",
+        "body": "Royal chanceries grade urgency strictly by wax pigment and silk tie: raw beeswax seals ordinary grain tallies; dark forest-green signals licensed spycraft or river toll exemptions; thick crimson dipped twice marks troop levy orders; and cold bone-white wax stamped beneath triple knots travels only when the crown authorizes lethal secrecy or silent arrests."
+      },
+      {
+        "heading": "Guild Marks & Outlaw Brands",
+        "body": "Beyond noble shields, honest labor claims its own crisp geometry: notched wagon-wheels for wheelwrights, twin oar-hooks for [[lineage:the-barge-masters]], chisel-triangles for [[lineage:the-quarry-brotherhood]], and brass bell-cuts for certified tower watchmen. By contrast, [[lineage:the-red-road-outlaws]] burn crooked iron rings directly onto stolen livestock flanks—turning ordinary pasture fencing into silent territory maps."
+      },
+      {
+        "heading": "Forgery & The Cost of False Colors",
+        "body": "Wearing unauthorized knightly colors carries hanging penalties inside [[location:ashenburg]] and [[location:the-eye]], yet shrewd [[lineage:the-whisper-brokers]] routinely forge dull tavern badges to smuggle couriers past tired gatekeepers. Smart travelers check stitching quality and leather patina rather than paint alone: real house standards carry mud-darkened hems from years of saddle rain, whereas impostor silk gleams suspiciously fresh."
+      }
+    ],
+    "relatedIds": [
+      "lore:language-script-and-literacy",
+      "lore:governance-and-feudal-realm",
+      "lineage:the-crown",
+      "lineage:the-crown-archivists"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "marriage-inheritance-and-bloodlines",
+    "name": "Marriage Pacts, Cadet Branches & Land Inheritance",
+    "category": "Society & Custom",
+    "summary": "How noble houses stitch alliances between fertile valleys, quarries, and toll passes—and why distant cadet daughters like Lady Elara carry unexpected diplomatic weight.",
+    "sections": [
+      {
+        "heading": "Partible Lands & Keyed Passes",
+        "body": "Spiral inheritance law favors indivisible strongholds paired with generous cash annuities for younger siblings. A single eldest heir keeps the stone tower, water rights, and gate-chain ledger; second and third children inherit vineyard plots like [[location:ashgar-vineyards]], trade charters, or commissioned officer posts inside [[lineage:the-royal-guard]]. This keeps fortresses solvent while breeding restless younger cousins hungry for titles or foreign marriages."
+      },
+      {
+        "heading": "Cadet Branches & Royal Proximity",
+        "body": "Distant offshoots of [[lineage:the-crown]] scatter quietly across minor estates, binding outer lords like [[lineage:house-paxis]] or [[lineage:house-westford]] to the throne without risking immediate succession riots. When [[person:lady-elara]] wed beneath her distant royal connection in [[event:elara-marries-paxis]], cynics dismissed it as quiet regional tidying—yet her eventual loss to [[item:white-dagger-shard]] proved cadet blood still casts heavy shadows across high politics."
+      },
+      {
+        "heading": "Dowry Chests & Living Collateral",
+        "body": "Wealthy weddings trade far more than silver bracelets. Brides routinely bring lumber easements, guaranteed spring cistern quotas, or sworn foster-knights who live inside the groom’s hall for five winters to guarantee truce honesty. Should drought starve one partner’s harvests, defaulting on wedding grain-loans provides legal cover for lawful boundary seizures."
+      },
+      {
+        "heading": "Peasant & Guild Custom",
+        "body": "Below the stone halls, marriages remain earthy and practical: tied wrist-ribbons over a shared bowl of warm barley beer, witnessed by neighbors who swear the hearth-roof belongs jointly if hard years strike. Widows among [[lineage:the-quarry-brotherhood]] and river guilds hold protected pension shares—rare cushions keeping mining families alive after cave-ins like [[event:iron-grave-pit-collapse]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:royal-dynasty-and-vessel-secret",
+      "person:lady-elara",
+      "lineage:house-paxis",
+      "lineage:house-ashgar"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "mining-quarrying-and-deep-shafts",
+    "name": "Deep Shafts, Quarrying & Ironworks of the Spiral",
+    "category": "Tradecraft",
+    "summary": "Beneath the timbered valleys run damp granite adits, limestone wells, and dangerous sulfur fissures mined by tough guilds feeding royal smithies.",
+    "sections": [
+      {
+        "heading": "Timber Shoring & Canary Lanterns",
+        "body": "Every deep drift descending from [[location:ironhearth]] or [[location:iron-quarry-camp]] depends on seasoned oak cribbing replaced whenever green sap-mold softens the wedge joints. Crew bosses hang open-wick grease lamps inside wire baskets near shaft bottoms; when a flame shrinks pale blue or pops sharply downward, every cutter drops chisel and sprints toward the winch ropes before black-damp suffocates the drift."
+      },
+      {
+        "heading": "The Strike of Deep Anomalies",
+        "body": "Most shafts haul honest gray ironstone, lime blocks for [[location:the-eye]], or wet shale slate. Occasionally, however, chisels break through into smoothed chambers unaligned with natural bedding planes—like the silent dark cut behind [[event:whitequarry-black-shaft]]. [[lineage:the-quarry-brotherhood]] enforces strict plank-sealing laws whenever ancient masonry or hot sulfur drafts emerge unexpectedly."
+      },
+      {
+        "heading": "Charcoal Economics & Mountain Fuel",
+        "body": "Ore means nothing without heat. Smelters drain vast cordwood tonnage supplied continuously from [[location:charcoal-hollow]] and managed stands near [[location:oakhaven]]. When autumn sleet ruins mule tracks or drought raises fodder prices, pig-iron doubles overnight—stalling armor repairs across border posts and encouraging outlaw raids on supply carts."
+      },
+      {
+        "heading": "The Brotherhood’s Quiet Power",
+        "body": "Few noblemen dare insult quarry foremen directly. A coordinated wedge-drop halts castle masonry, bridge bolts, and sword-forging in a single fortnight. Guild healers like [[person:quarry-healer-ruth]] and fierce smiths like [[person:iron-smith-petra]] keep the old pact alive: honest water, fair weight, sealed bad shafts, and decent coffins for anyone the mountain keeps."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-quarry-brotherhood",
+      "location:iron-quarry-camp",
+      "location:iron-grave-pit",
+      "lore:forging-and-metallurgy"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "rivers-lakes-and-waterborne-trade",
+    "name": "Rivers, Barges & Still-Water Hazards",
+    "category": "World & Cartography",
+    "summary": "Heavy flour, iron ore, and cut pine move far cheaper by keel than cart—binding river towns tightly under Barge Master signal rules until travelers near the eerie stillness of the Elder Wood.",
+    "sections": [
+      {
+        "heading": "Current Lanes & Pole-Ferry Culture",
+        "body": "From rocky upland races outside [[location:silverbrook-mill]] down to broad quay basins around [[location:oakhaven]], shallow-draft barges carry four wagons’ worth of flour or logs behind two sweating mules walking tow-paths. Skippers under [[lineage:the-barge-masters]] earn lifetime rights to certain bends, reading gravel ripples like parchment and trading dry news faster than dusty road messengers."
+      },
+      {
+        "heading": "Lantern Codes After Dusk",
+        "body": "Because drifting timber logs shatter hulls cleanly in black fog, the [[event:first-barge-masters-guild-pact|River Compact]] enforces unmistakable lighting: hooded yellow bow-lamps yield right-of-way descending; bright red lanterns claim center channel ascending against current; and double shuttered lamps warn of low ferry chains stretched bank to bank across crossings like [[location:tanners-crossing]]."
+      },
+      {
+        "heading": "Drought Drawdowns & Mud-Stuck Cargoes",
+        "body": "During dry summers, shallow sandbars expose submerged stumps and halt heavy ore boats mid-voyage. Rival villages sometimes clash over illegal mill-weirs diverting trickle water—forcing constables to measure sluice-boards by calibrated bronze sticks dipped under watchful crowds."
+      },
+      {
+        "heading": "Mirror Stillness & Forbidden Banks",
+        "body": "Every experienced riverman knows the rule once channels turn dark toward the [[location:elder-wood]]: natural rivers always hiss, swirl, or pull softly at an oar-blade. Water that hangs utterly glassy with zero floating pine needles—even on windy nights near [[location:mirror-lake]]—belongs to older forces than guild tolls. Smart skippers drop anchor upstream and wait for clear morning."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-barge-masters",
+      "location:tanners-crossing",
+      "location:silverbrook-mill",
+      "lore:thresholds-and-elder-wood"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "winter-survival-and-longfrost",
+    "name": "Longfrost, Ash-Winters & High Pass Survival",
+    "category": "Society & Custom",
+    "summary": "Every few decades, wind currents sweep volcanic grit and freezing cloud inward from the outer rim—testing grain reserves, wolf-fences, and watchtower discipline to the breaking point.",
+    "sections": [
+      {
+        "heading": "Reading the First Warning Signs",
+        "body": "Experienced shepherds on [[location:pale-flock-downs]] and abbesses studying [[item:solene-brass-astrolabe|star-dials]] notice Longfrost months before heavy sleet hits: ash-colored sunsets linger late, migratory crows fly lower than roof-ridge smoke, and sheep grow dense oily underwool twice earlier than usual. Smart bailiffs buy dried salt-beef and tallow candles immediately while prices still fit copper budgets."
+      },
+      {
+        "heading": "Cellar Rationing & Civic Ovens",
+        "body": "Inside towns like [[location:ashenburg]] and [[location:ironhearth]], bad winters turn wood-smoke scarce. Neighborhoods consolidate fires into shared stone bakehouses, burning dry peat blocks and charcoal bricks rationed by brass tokens. Barley porridge stretched with dried turnip peel keeps laborers swinging hammers; salt pork becomes strictly ceremonial Sunday fare until March winds break the ice."
+      },
+      {
+        "heading": "Pass Closures & Frost Wall Doctrine",
+        "body": "Once snow crests axle-deep beyond [[location:frost-wall-gate]], courier rides cease entirely for weeks. Isolated watch-posts like [[location:rimewatch-beacon]] and [[location:bleak-cairn]] survive on salted lard, smoked oats, and dry flint boxes kept tucked inside wool shirts. Rule one of winter watch: never open the inner latch to a familiar voice calling through howling sleet without demanding the day’s notched tally-stick first."
+      },
+      {
+        "heading": "Thaw Fevers & Mud-Season Brigands",
+        "body": "Ironically, the deadliest week arrives after the freeze snaps. Melting drifts flood rutted roads into knee-deep soup, rotting damp leather and breeding swamp fevers fought by [[lineage:the-leech-wardens]]. Starving outlaws from passes like [[location:wolf-fang-gorge]] grow boldest right before green grass returns—forcing early caravans to ride tightly bunched behind iron spears."
+      }
+    ],
+    "relatedIds": [
+      "lore:calendar-seasons-and-weather",
+      "location:frost-wall-gate",
+      "location:rimewatch-beacon",
+      "event:salt-caravan-freeze"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "horses-hounds-and-working-beasts",
+    "name": "Mounts, Draft Teams & Watch-Hounds",
+    "category": "Society & Custom",
+    "summary": "Steel wins brawls, yet stubborn pack-mules, ridge ponies, salt-bred warhorses, and shivering hounds decide every march across the Spiral.",
+    "sections": [
+      {
+        "heading": "Regional Breeds of the Realm",
+        "body": "Plump Heartland plow-horses pull grain sledges cleanly over mud but stumble badly on volcanic shale. High passes prefer compact hairy ridge ponies bred near [[location:pale-flock-downs]] that subsist on dry gorse and keep calm in fog. True war-destriers belong almost exclusively to noble stables or [[lineage:the-royal-guard]], towering heavy-boned beasts trained not to bolt when oil-torches flare or armored riders clash."
+      },
+      {
+        "heading": "The Unspoken Demonic Instinct",
+        "body": "Stablehands trust animal nerves faster than tavern gossip. Draft horses throw whites of the eye, stamp wildly, and refuse oats whenever high-rank [[lore:the-souled-and-the-old-way|Souled]] pass within thirty paces upwind—or when cursed gear rests unwrapped inside saddlebags. Even stubborn stolen road-mares like the mount [[person:caan-salvas]] rode into [[location:ashenburg]] pin their ears flat long before mortal nostrils catch faint ozone or sulfur."
+      },
+      {
+        "heading": "Hounds & The Elder Wood Line",
+        "body": "Mastiffs and scent-hounds track brigands efficiently through mist and pine bramble, yet veteran hunters note an eerie limit: not one bred line will cross willingly past the silent wet margin of the [[location:elder-wood]]. Pressed forward on a leash, even battle-scarred boar hounds tuck tails flat, whine silently, and drag hind claws backward through the moss."
+      },
+      {
+        "heading": "Steppe Herds & Foreign Saddle-Craft",
+        "body": "Out across the pale grass, [[lineage:steppe-riders-of-the-pale]] treat mares as family and treasury combined—fermenting tangy mare-milk poured into [[item:steppe-milk-bowl|wooden bowls]], changing fresh mounts twice an hour, and crossing waterless stretches that would break heavy southern cavalry before dusk."
+      }
+    ],
+    "relatedIds": [
+      "lore:roads-caravans-and-travel-hazards",
+      "lineage:steppe-riders-of-the-pale",
+      "item:caans-stolen-mare-bridle",
+      "location:elder-wood"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "demonic-illusions-and-mind-tricks",
+    "name": "Illusions, Acoustic Mimicry & Demonic Deception",
+    "category": "Demonic Law",
+    "summary": "Raw strength rarely makes a hunter dead—mistaken footsteps, false bells, bent shadows, and polite borrowed faces claim far more mortals than claws alone.",
+    "sections": [
+      {
+        "heading": "Why Deception Beats Slaughter",
+        "body": "Slaughtering an entire patrol loudly drags Royal Knights downhill inside days. By contrast, subtle craft—an imitated wagon-bell rung from [[location:sulfur-steps]], a gentle lamp drifting over marsh mud, or a vanished cousin’s voice whispering behind cellar slats—splits mortal defenses cleanly without triggering alarm bells. Entities like [[person:the-bell-mimic]] and [[person:cloaked-shapeshifter]] prove patience kills far more quietly than rage."
+      },
+      {
+        "heading": "Sensory Tells of Borrowed Form",
+        "body": "Seasoned [[lore:demon-hunters-and-methods|demon hunters]] rarely stare solely at a stranger’s face. They watch breath-plumes on cold nights (often absent or delayed), count blinks during flat silences, check shadow edges near open candle-flames, and listen for iron-sharp weight whenever footsteps cross hollow floorboards. Fine quartz optics patterned after [[item:nyxs-visor-lens]] catch faint double-rims along shifting disguises."
+      },
+      {
+        "heading": "Mirages & Emotional Leverage",
+        "body": "Illusion fails unless the target wants to believe it. A grieving widow hears her lost boy laughing near the [[location:dead-spruce-hollow]] creek; a thirsty caravan scout spots wet reeds glittering across dry gypsum near [[location:salt-glass-flats]]. Discipline means naming your own hunger aloud before walking toward any unexpected comfort after dark."
+      },
+      {
+        "heading": "Counters & Field Discipline",
+        "body": "Simple low-tech safeguards ruin clever tricks: pre-arranged brass knock-patterns changed every week, wet lime dust scattered across threshold steps, tied ankle-cords linking sentries inside blinding fog, and cold salt circles guarding bedrolls. Never chase a solitary voice shouting for help off a ridge path until a second watchman matches the sound’s echo against the cliff wall."
+      }
+    ],
+    "relatedIds": [
+      "lore:demon-taxonomy-and-abilities",
+      "person:the-bell-mimic",
+      "person:cloaked-shapeshifter",
+      "item:nyxs-visor-lens"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "apothecary-herbarium-of-the-spiral",
+    "name": "Herbarium & Field Remedies of the Spiral",
+    "category": "Tradecraft",
+    "summary": "From pine-resin lung salves boiled in Charcoal Hollow to red-flecked marsh leeches, practical healing bridges folk midwifery and desperate anti-Soulrot triage.",
+    "sections": [
+      {
+        "heading": "Highland Roots & Mountain Salves",
+        "body": "Clean cold slopes yield bitter silver-yarrow, resinous juniper needles, and tough lungwort steeped in rendered mutton grease to pack cracked boots, coughs, and frost-blistered heels. Woodcutters sell raw resin directly to makers of [[item:pine-steam-salve]], keeping small tins sealed inside linen pouches to open frost-stiff airways above high watchfires."
+      },
+      {
+        "heading": "Marsh Remedies & The Leech Trade",
+        "body": "Damp lowland basins like [[location:sunken-mill-basin]] supply the prized crimson-spotted leeches guarded jealously by [[lineage:the-leech-wardens]]. Packed in wet sphagnum clay inside stoppered jars like [[item:red-flecked-leech-jar]], they calm swollen fevers and draw spoiled blood from poisoned puncture wounds—provided healers burn every bloated specimen inside sealed clay kilns afterward rather than tossing them back into drinking creeks."
+      },
+      {
+        "heading": "Sulfur-Bane & Demon-Burn Triage",
+        "body": "Wounds left by claws, soot-blades, or faint [[lore:soulrot-and-shards|Soulrot]] dust resist ordinary honey dressings. Field apothecaries wash cuts immediately with boiled vinegar and wood-ash lye before sealing edges under [[item:sulfur-bane-salve]]. Black veins climbing past the wrist leave grim choices: swift cautery, aggressive bitter purges, or calling an abbess familiar with [[item:treatise-on-soulrot]]."
+      },
+      {
+        "heading": "Poisons, Sedatives & Tavern Ethics",
+        "body": "Every honest herbalist keeps dried poppy-head dust, belladonna root, and crushed copper-salt behind a separate brass lock. Urban brokers pay handsomely for odorless sleep-drops that silence caravan guards without drawing city watch attention—making reputable apothecaries guarded, wary, and deeply protective of their apprenticeship keys."
+      }
+    ],
+    "relatedIds": [
+      "lore:medicine-and-soulrot-protocols",
+      "lineage:the-leech-wardens",
+      "item:sulfur-bane-salve",
+      "item:pine-steam-salve"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "tavern-games-wagers-and-pastimes",
+    "name": "Dice, Road Songs & Evening Pastimes",
+    "category": "Society & Custom",
+    "summary": "Between droughts, wolf-scares, and royal rumors, ordinary people stay sane through notched bone dice, rhymed bragging matches, and fierce village wrestling rings.",
+    "sections": [
+      {
+        "heading": "Seven-Stone & Bone Dice",
+        "body": "Nearly every alehouse bench from [[location:harrowgate]] to [[location:ashenburg]] bears carved knife-scars from **Seven-Stone**, a swift wager game played with carved ash pebbles tossed into greased wooden bowls. Winning means landing three stones inside the ring without spilling copper pennies off the rim. Because no literacy is required, muleskinners, off-duty watchmen, and sharp-eyed pickpockets meet on equal noisy footing."
+      },
+      {
+        "heading": "Shadow-Rhyme & Bards’ Wagers",
+        "body": "Traveling players earn free broth and corner blankets by challenging locals to improvised four-line insults that stop just shy of drawing stools. Wise innkeepers ban mocking [[lineage:the-royal-guard]] or naming living bailiffs directly—though clever singers safely roast ancient kings and greedy merchants using barnyard animal stand-ins everyone immediately recognizes."
+      },
+      {
+        "heading": "Belt-Wrestling & Tourney Side-Pits",
+        "body": "While noble houses sponsor steel lances at the [[location:ashenburg]] lists, laborers pack dusty hay-rings outside town gates for raw leather-belt wrestling. No biting, no iron boots, no holding past three slapped palms—winners take salted hams, woolen cloaks, and modest silver purses often watched keenly by recruiters from [[lineage:the-tourney-brotherhood]]."
+      },
+      {
+        "heading": "Quiet Rituals of the Road",
+        "body": "Out beside solitary campfires where dice feel too loud, older scouts carve toothpicks, mend strap-eyelets, or trade quiet superstitions about stars and dead towns. Sharing salt directly from the thumb seals temporary campfire honesty—a small human kindness standing sharply against the cold bargains shaping higher politics."
+      }
+    ],
+    "relatedIds": [
+      "lore:taverns-inns-and-hospitality",
+      "lore:everyday-life-in-the-spiral",
+      "lore:music-ballads-and-oral-history",
+      "location:ashenburg"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "architecture-across-the-rings",
+    "name": "Architecture Across the Concentric Rings",
+    "category": "World & Cartography",
+    "summary": "From whitewashed slate gables in the Heartland to mortise-less basalt arches near the Rift, building craft maps both wealth and ancient dread across the Spiral.",
+    "sections": [
+      {
+        "heading": "The Eye & Heartland Masonry",
+        "body": "Inside [[location:the-eye]], layered limestone retaining walls climb the central crown in tight concentric rings engineered to deflect crossbow fire and pool rainwater cleanly into [[location:copper-cisterns]]. Wealthy residences favor tall narrow windows fitted with horn panes, steep slate roofs that shed ash and sleet alike, and sunken root-cellars kept cool year-round beneath cobbled courtyards. Down in [[location:ashenburg]], timber half-framing returns heavily over stone ground floors—cheaper to repair after fires yet stout enough to support wide hanging gallery signs."
+      },
+      {
+        "heading": "Timber Towns & Industrial Iron",
+        "body": "Along forested valleys around [[location:oakhaven]], buildings smell permanently of damp cedar shakes and pitch-caulked joists. Docks sit high on oak pilings against spring runoff, while warehouse doors swing outward on oversized iron strap-hinges to keep timber wagons clear. By contrast, [[location:ironhearth]] squats low and blunt in dark slag-stone mortar, sacrificing decorative eaves for thick fireproof parapets and wide forge-chimneys vented away from prevailing winds."
+      },
+      {
+        "heading": "Frontier Keeps & Signal Architecture",
+        "body": "Passes defended by [[lineage:house-thorne]] or [[lineage:the-royal-guard]] strip vanity down to thick sloped plinths, narrow murder-slots, and wind-shielded roof braziers like [[location:rimewatch-beacon]] and [[location:bleak-cairn]]. Doors swing flush inside recessed stone throats at [[location:frost-wall-gate]] so rams can never gain square purchase."
+      },
+      {
+        "heading": "Forgotten & Souled Ruins",
+        "body": "Step past the living frontier toward [[location:obsidian-arch]] or [[location:sunken-lighthouse]], and every familiar carpenter rule vanishes. Blocks interlock with lead pins invisible from the outside, vaulted spans carry zero flying buttresses, and doorways tower overhead far beyond human height—silent reminders that earlier builders solved gravity and wind differently than modern guilds."
+      }
+    ],
+    "relatedIds": [
+      "lore:forgotten-kingdom-architecture",
+      "location:the-eye",
+      "location:copper-cisterns",
+      "location:obsidian-arch"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "siege-tactics-and-barricade-doctrine",
+    "name": "Siege Craft, Pass Defense & Barricade Doctrine",
+    "category": "Factions & Law",
+    "summary": "How mortal armies slow armored horsemen, desperate mobs, and flying Souled raiders across narrow mountain roads without relying on Royal Knights.",
+    "sections": [
+      {
+        "heading": "Fighting Horizontal & Vertical Threats",
+        "body": "Conventional Spiral wars revolve around controlling bridges, toll-houses, and dry water cisterns. Against human brigands or rival houses, deep ditches, abatis logs, and hooked pikes win days cheaply. Against winged [[lore:the-souled-and-the-old-way|Souled]], however, stone battlements alone turn into open killing boxes: seasoned captains string taut grease-dipped ropes diagonally across narrow courtyards and hang wet wool awnings over archery slots to spoil swoop angles."
+      },
+      {
+        "heading": "Choke-Point Engineering",
+        "body": "The realm’s most respected strongholds exploit funnel geology. [[location:wolf-fang-gorge]] squeezes wagons three abreast; [[location:frost-wall-gate]] denies flanking slopes behind sheer scree; and [[location:ironhearth]] backs its smelting yards with iron-spiked oak wagons known as [[item:ironhearth-barricade-spikes|barricade spikes]] that turn cobbled streets into instant thorn-hedges against charging beasts."
+      },
+      {
+        "heading": "Water, Fuel & Attrition",
+        "body": "Nine sieges out of ten end from thirst, dysentery, or firewood shortages rather than shattered gates. Any lord sealing shutters before autumn knows every ox hauled inside steals winter hay from watch-horses, and every locked cellar risks panic riots once barley thins. Cities blessed with covered tanks like [[location:copper-cisterns]] outlast unwary border keeps by three months."
+      },
+      {
+        "heading": "Warning Chains & Relief Rides",
+        "body": "Mortal garrisons rarely expect to annihilate an elder demon alone—their job is holding until [[lineage:the-bell-wardens]] chime warnings down the ridge line toward [[location:ashenburg]] or a roving knight answers. Even holding a wooden toll-bar ten extra minutes buys enough darkness for villagers to scatter past the treeline."
+      }
+    ],
+    "relatedIds": [
+      "lore:military-and-fortifications",
+      "location:frost-wall-gate",
+      "location:ironhearth",
+      "item:ironhearth-barricade-spikes"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "foreign-realms-beyond-khor",
+    "name": "Shores & Caravans Beyond Khor",
+    "category": "World & Cartography",
+    "summary": "Fragments gathered from sailors, runaway gladiators, and salt-stained charts hinting at harsh ports, chained markets, and wide grasslands outside the Spiral’s coiled spine.",
+    "sections": [
+      {
+        "heading": "Chainmarket of Khor as Hinge",
+        "body": "For most inland peasants, the world ends where salt spray hits black slate along [[location:ashen-coast]]. Beyond the glare of [[location:khor-outer-lighthouse]] stands [[location:chainmarket-of-khor]] (~16,000 souls)—a sprawling foreign entrepôt smaller than [[location:ironhearth]] yet far louder, ruled by [[lineage:the-chain-lords-of-khor]] where debt, ore, indigo, and human liberty share the exact same iron scales."
+      },
+      {
+        "heading": "The Pale Grass & Endless Sky",
+        "body": "North and outward across barren flats, [[lineage:steppe-riders-of-the-pale]] herd lean mares past ancient [[location:steppe-burial-mounds]] and lonely brackish cisterns like [[location:nomads-well]]. They owe no crown tithe, fear neither castle walls nor royal writs, and carry oral songs describing red-sand saltpans far beyond any map held inside [[location:sunspire-abbey]]."
+      },
+      {
+        "heading": "Uncharted Sea Lanes & Salt-Glass Ships",
+        "body": "Old harbor hands under [[person:khor-harbor-captain-voss]] speak quietly of low lateen dhows blown inland after autumn gales, crewed by olive-skinned navigators who refuse to drop anchor within sight of the [[location:abyssal-rift]]. They trade amber resin, bitter dried figs, and hammered copper bracelets stamped with birds unseen in the Heartland—proof distant empires thrive well outside Spiral quarrels."
+      },
+      {
+        "heading": "Why Inlanders Stay Put",
+        "body": "Rumors of outer bondage, sudden squalls, and uncharted monsters keep Spiral commoners fiercely suspicious of distant harbors. Yet fugitives escaping [[event:khor-gladiator-riot|arena revolts]]—like [[person:khor-gladiator-nyra]]—bring sharp new fighting styles, forged maps, and uncomfortable questions into sleepy taverns along every inner arm."
+      }
+    ],
+    "relatedIds": [
+      "lore:outer-lands-and-slavery",
+      "location:chainmarket-of-khor",
+      "location:khor-outer-lighthouse",
+      "lineage:steppe-riders-of-the-pale"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "physics-and-geology-of-the-spiral",
+    "name": "Geology, Ash-Strata & the Foulness Gradient",
+    "category": "Geography & Magic",
+    "summary": "How the coiled mountain spine traps wind, concentrates volcanic vents along the outer rim, and shifts both soil fertility and subtle dread as travelers move away from The Eye.",
+    "sections": [
+      {
+        "heading": "The Coiled Spine & Soil Bands",
+        "body": "Geologists among [[lineage:order-of-the-sun-dial]] note that rock faces inside the Heartland show gentle folded limestone ideal for sweet wells and barley terraces, whereas the Second and Third Arms climb sharply into dark fractured shale, sulfur veins, and raw ironstone. Whether wrought by ancient cataclysm during [[event:shaping-of-the-spiral]] or slow tectonic compression, the coiled walls act like a gigantic wind-funnel."
+      },
+      {
+        "heading": "Volcanic Vents & Mineral Dust",
+        "body": "Along outer zones like [[location:brimstone-basin]] and [[location:sulfur-steps]], yellow steam seeps constantly from deep vertical fractures. Fine alkaline grit carried inward on autumn gusts dries crops, pits iron door-hinges, and turns sunsets bruised orange—the mundane backbone behind folk warnings about the outer foulness."
+      },
+      {
+        "heading": "The Unexplained Gradient",
+        "body": "Yet stone chemistry alone fails to explain why brass tarnishes faster beyond [[location:ochre-spire]], why [[location:starfall-crater]] nodules refuse ordinary rust, or why compass needles shiver wildly beside [[location:obsidian-arch]]. Scholars argue quietly whether the Spiral’s rim lies thin against older supernatural currents—or whether ancient [[lineage:forgotten-kingdom]] works deliberately bent local forces around [[location:the-eye]]."
+      },
+      {
+        "heading": "Practical Rules for Wayfarers",
+        "body": "Moving inward means sweeter water, softer air, dense fields, and tight royal law. Moving outward means sharper shale, rarer springs, stranger silence, and bolder predators—until even seasoned scouts carry extra oil, leather masks, and doubled iron rivets on every pack saddle."
+      }
+    ],
+    "relatedIds": [
+      "lore:geography-of-the-spiral",
+      "location:starfall-crater",
+      "location:salt-glass-flats",
+      "event:shaping-of-the-spiral"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "forgotten-kingdom-astronomy-and-time",
+    "name": "Star-Dials, Ash-Years & Forgotten Timekeeping",
+    "category": "Cosmology & History",
+    "summary": "Comparing the ancient brass astronomy preserved at Sunspire Abbey against carved notch-stones suggesting the Forgotten Kingdom tracked cycles spanning centuries.",
+    "sections": [
+      {
+        "heading": "Abbess Solene’s Solar Wheel",
+        "body": "Modern civil planting schedules trace straight back to [[event:solene-maps-the-spiral-sky|Abbess Solene’s nine-winter records]] and her intricate [[item:solene-brass-astrolabe]]. By sighting shadow-tips over the notched rim of [[location:the-eye]] at true noon, clerics split the year cleanly into thaw, high sun, ash-fall, and frost—preventing panicked farmers from wasting seed during deceptive warm spells."
+      },
+      {
+        "heading": "The Missing Thirteenth Alignment",
+        "body": "Deep within [[item:chronicles-forgotten-kingdom]] and scratched faintly onto old doorway plates near [[location:sunken-lighthouse]], astronomers spot recurring references to a long drift cycle lasting nearly eighty-four winters—a number ignored by ordinary tax calendars. [[person:archivist-novice-jude]] noted identical notch-patterns hidden beside marginal notes inside [[location:sunspire-abbey]], hinting someone kept silent count across generations."
+      },
+      {
+        "heading": "Steppe Sky-Burial Orientation",
+        "body": "Far from city dials, [[lineage:the-steppe-seers]] judge seasons by dry frost-stars rising directly behind [[location:steppe-burial-mounds]]. They claim royal courts measure time like debt-collectors—counting coins owed yesterday—whereas the sky measures slow turns between drought, wolf-years, and returning fire."
+      },
+      {
+        "heading": "Omens & Calendrical Panic",
+        "body": "Whenever bright meteors streak past like [[event:starfall-above-glass-wastes]], or dry lightning blinds [[location:bleak-cairn]], priests scramble to cross-check dusty tables. Whether the alignment holds literal magic or simply triggers human superstition, markets tighten instantly and rumors of returning Old Way storms flood every tavern corner."
+      }
+    ],
+    "relatedIds": [
+      "lore:calendar-seasons-and-weather",
+      "item:solene-brass-astrolabe",
+      "event:solene-maps-the-spiral-sky",
+      "location:sunspire-abbey"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "education-apprenticeships-and-guilds",
+    "name": "Apprenticeships, Craft Secrets & Oral Learning",
+    "category": "Tradecraft",
+    "summary": "In a realm where few commoners read parchment, mastery passes through blistered palms, seven-year indenture boards, and closely guarded workshop rhymes.",
+    "sections": [
+      {
+        "heading": "Seven Years Beside the Bench",
+        "body": "Every respected Spiral trade—blacksmithing under [[lineage:the-ironwright-conclave]], woad-boiling in [[location:kettleford]], stone-cutting with [[lineage:the-quarry-brotherhood]]—binds youths at twelve or thirteen under notched wooden tallies rather than written essays. Years one and two mean hauling coal, sweeping iron scale, and fetching cool beer. Only after demonstrating steady hands and tight lips does a master explain temper-colors or dye ratios."
+      },
+      {
+        "heading": "Chant, Rhythm & Memory Rules",
+        "body": "Because apprentices rarely read manuals, workshops encode proportions inside short rhythmic work-songs. Smiths time blade-draws by slow verse beats; [[lineage:the-bell-wardens]] whistle warning cadences while oiling tower gears; and barge pilots recite gravel-bar bends as rhyming couplets passed from grandfather to nephew across [[location:silverbrook-mill]] and [[location:oakhaven]]."
+      },
+      {
+        "heading": "Rare Schools of Ink & Law",
+        "body": "Formal literacy concentrates fiercely inside three tight pools: clerical scriptoriums at [[location:sunspire-abbey]], royal ledger offices under [[lineage:the-crown-archivists]], and wealthy merchant houses like [[lineage:the-gilded-ledger]] employing sharp young scribes to track silver tolls. That sharp divide leaves fierce capable warriors like [[person:caan-salvas]] and [[person:annie]] brilliant at reading tracks, eyes, and posture—yet vulnerable to forged seals or doctored contracts."
+      },
+      {
+        "heading": "Secret Crafts & Runaway Masters",
+        "body": "Breaking a guild oath carries harsh fines or blacklisting across every market stall—yet rebels like [[lineage:the-ash-smiths]] prove stolen metallurgy still thrives along outer vents where masters trade safety for speed and ruthless edge."
+      }
+    ],
+    "relatedIds": [
+      "lore:language-script-and-literacy",
+      "lineage:the-quarry-brotherhood",
+      "lineage:the-ironwright-conclave",
+      "location:sunspire-abbey"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "refugees-beggars-and-drought-unrest",
+    "name": "Drought Roads, Beggar Terraces & Quiet Unrest",
+    "category": "Society & Custom",
+    "summary": "As soil dries and iron prices climb, displaced millhands and shuttered tenant farmers swell the muddy outer lanes of Ashenburg and The Eye.",
+    "sections": [
+      {
+        "heading": "Anatomy of a Dry-Year Migration",
+        "body": "Trouble starts quietly: a missed spring drizzle, wells dropping three ropes deeper by midsummer, hay doubling in silver before harvest fair. Young sons drift inward first hunting dock-work; by autumn entire carts creak toward [[location:ashenburg]] and [[location:the-eye]], trading milk-goats for thin barley vouchers issued beside gatehouse steps."
+      },
+      {
+        "heading": "Brass Tokens & Alms-Queue Politics",
+        "body": "Civic stewards distribute clipped [[item:beggar-terrace-brass-token|brass tokens]] regulating single-bowl porridge rations so desperate families cannot double-dip before sundown. Sharp-eyed watchmen like those of [[lineage:the-night-lanterns]] patrol wet alleys nightly, keeping hungry anger from igniting grain wagons—while [[lineage:the-whisper-brokers]] quietly buy rumor-gold off overlooked beggars nobody bothers censoring."
+      },
+      {
+        "heading": "Outlaw Recruitment Along the Passes",
+        "body": "When honest timber work dries up and bailiffs impound mules for overdue tax, border gangs rarely need dramatic speeches. [[lineage:the-red-road-outlaws]] and fiercer riders in [[lineage:the-howling-pack]] scoop up bitter archers and dispossessed stableboys by promising hot pork, dry boots, and sharp revenge on smooth-handed tax factors."
+      },
+      {
+        "heading": "The Spark Behind Bigger Storms",
+        "body": "Nobles inside heated parlors often treat unrest as background drizzle—until news like [[event:fall-of-lakeshore]] or [[event:silverbrook-refugee-crossing]] proves a terrified crowd moves far faster than royal decrees. Every packed ditch camp outside town gates quietly stores tinder for the realm’s next upheaval."
+      }
+    ],
+    "relatedIds": [
+      "lore:economy-trade-and-drought",
+      "item:beggar-terrace-brass-token",
+      "event:onset-heartland-drought",
+      "event:second-arm-refugee-trickle"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "omens-of-the-eighth-blade",
+    "name": "Omens, Songs & Legal Panic of the Eighth Blade",
+    "category": "Myth & Legend",
+    "summary": "For centuries every scholar swore seven enchanted blades closed the ancient count—making Revenge’s emergence both a metallurgical miracle and a political tremor.",
+    "sections": [
+      {
+        "heading": "The Closed Count of Seven",
+        "body": "Children’s rhymes, temple frescoes, and armor inventories agree unanimously: [[event:forging-of-seven-weapons]] produced exactly seven enchanted arms—among which [[item:lightning-sword]] stands alone as the sole true longsword. Seven matched the seven sworn knights, the seven council braziers, and the fragile arithmetic balancing royal fear against [[lore:the-souled-and-the-old-way|Souled]] restraint."
+      },
+      {
+        "heading": "Why Revenge Breaks Every Chart",
+        "body": "When [[item:revenge]] emerged into [[person:caan-salvas]]’s hands amidst the chaos of [[location:ashenburg]], scholars initially shrugged off tavern talk as drunk exaggeration. Once chipped steel, cold witnesses, and flying rumors reached [[location:the-eye]] via [[event:whisper-of-the-eighth-blade]], panic turned clinical: if an impossible eighth blade exists outside crown locks, can an eighth chair, an eighth oath, or an eighth catastrophe follow?"
+      },
+      {
+        "heading": "Popular Superstition & Street Omens",
+        "body": "Balladeers quickly welded unrelated disasters onto the blade’s name—blaming ruined [[location:ashgar-vineyards]] grapes during [[event:cinder-moth-omen-over-ashgar]], failing lanterns at [[location:bleak-cairn]], and cold ash-crows gathering above [[location:shadowcliff-castle]]. In dim alehouses, patrons tap iron knives three times against table edges whenever whispering its name."
+      },
+      {
+        "heading": "Strategic Consequences",
+        "body": "Every faction now reads the eighth blade through private dread: royal spies seek quiet recovery; skeptical lords weigh whether to court or crush its bearer; and elder demons wonder aloud whether ancient hands behind the veil started forging anew."
+      }
+    ],
+    "relatedIds": [
+      "item:revenge",
+      "lore:seven-enchanted-weapons",
+      "event:whisper-of-the-eighth-blade",
+      "person:caan-salvas"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "the-council-ring-protocol",
+    "name": "The Seven-Brazier Council Ring Protocol",
+    "category": "Factions & Law",
+    "summary": "Rarely convened in a single century, the sealed ring gathering above The Eye binds crown, nobles, and silent knights behind cold etiquette where empty chairs speak loudest.",
+    "sections": [
+      {
+        "heading": "Summons & Wax Precedence",
+        "body": "Calling a full Council Ring requires stamped impressions matching [[item:seven-brazier-council-seal]] carried simultaneously by sworn riders in plain dark cloaks. Houses granted standing—[[lineage:the-crown]], [[lineage:house-ashgar]], [[lineage:house-verne]], [[lineage:house-marlowe]], and their peers—must answer inside ten days regardless of thaw mud or harvest crises. Missing a brazier-lighting invites suspicion of treason or hidden collapse."
+      },
+      {
+        "heading": "Seating Order & Unarmed Thresholds",
+        "body": "Steel stops cleanly at the outer oak arch—even ordinary ceremonial daggers drop into velvet-lined cedar trays watched by [[lineage:the-royal-guard]]. Only the monarch wears [[item:crown-of-the-eye]], while attending Royal Knights stand quietly behind curved stone pillars half-masked in shadow so nervous burgesses rarely catch sustained eye contact."
+      },
+      {
+        "heading": "The Rule of Unrecorded Speech",
+        "body": "No scribe dips pen during closed-ring debate; [[lineage:the-crown-archivists]] enter strictly after lanterns lower to record only final sealed verdicts. That calculated silence encourages brutal honesty—accusations of smuggling, missing knights, or suspected [[lore:psychology-of-body-hopping|royal secrets]] can flare viciously without leaving hangable ink behind."
+      },
+      {
+        "heading": "Seven Flames & Empty Seats",
+        "body": "When [[event:seven-braziers-lit]] cast shaking orange light up the vaults ahead of the Lakeshore crisis, watchers measured doom not by speeches spoken but by which braziers hissed low in cold drafts and which ancient chairs stood empty beside iron ashes."
+      }
+    ],
+    "relatedIds": [
+      "event:seven-braziers-lit",
+      "event:council-ring-sealed-watches",
+      "item:seven-brazier-council-seal",
+      "lineage:the-crown"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "guide-to-running-campaigns",
+    "name": "Chronicler’s Guide: Running Stories & Campaigns",
+    "category": "World & Cartography",
+    "summary": "Practical pacing guidance, tone anchors, mystery dials, and faction-pressure levers for authors and game-masters building new tales inside the Spiral Kingdom.",
+    "sections": [
+      {
+        "heading": "Tone: Muddy Earth Meets Winged Dread",
+        "body": "Keep day-to-day scenes deeply tactile—damp horse blankets, boiling woad-vats in [[location:kettleford]], copper toll tokens, and crooked iron spikes on [[item:manrocks-spiked-club]]. When supernatural power finally cracks daylight open—whether a winged silhouette uncoiling past [[location:shadowcliff-castle]] or silent still water beside the [[location:elder-wood]]—contrast makes the terror land twice as hard."
+      },
+      {
+        "heading": "Respecting Core Invariants",
+        "body": "Any new tale fits seamlessly so long as four pillars stay intact: [[location:the-eye]] dwarfs every rival city and [[location:ashenburg]] always ranks second; [[location:mount-umbra]] tops the First Arm; [[item:lightning-sword]] stays the sole original longsword among the Seven; and regular [[lore:the-souled-and-the-old-way|Souled]] never casually stroll deep inside the Elder Wood."
+      },
+      {
+        "heading": "Three Engines of Conflict",
+        "body": "Great Spiral arcs braid three pressures together: (1) **Scarcity** (drought, bad shafts like [[event:iron-grave-pit-collapse]], stalled river barges), (2) **Secrecy** (the Witness Protocol, erased archives under [[lineage:the-crown-archivists]], chalk-slate whispers), and (3) **Oath vs. Pride** ([[lore:the-grievance|Grievances]], noble marriage debt, and desperate hunters forced onto grey roads)."
+      },
+      {
+        "heading": "Scaling Up from Village to Crown",
+        "body": "Start players small—protecting a [[location:silverbrook-mill]] ferry run or tracking a stolen [[item:whisper-broker-chalk-slate|cipher slate]] through rainy alleys. Let rumors of the Seven, [[location:chainmarket-of-khor]] fugitives, or [[item:white-dagger-shard]] leak slowly through burnt tavern songs until survival drags them right up to the glowing braziers of [[location:the-eye]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:campaign-and-story-hooks",
+      "lore:chronology-and-unsolved-mysteries",
+      "lore:geography-of-the-spiral",
+      "lore:the-grievance"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "character-creation-backgrounds",
+    "name": "Origins & Callings Across the Spiral",
+    "category": "Society & Custom",
+    "summary": "Eight grounded mortal backgrounds—from Quarry cutters to Barge skippers and runaway Khor gladiators—ready to anchor new protagonists inside the realm.",
+    "sections": [
+      {
+        "heading": "Working-Class Roots & Guild Ties",
+        "body": "A **Quarry Cutter** from [[location:iron-quarry-camp]] brings iron stamina, cave-ear instincts, and fierce brotherhood debts. A **River Skipper** apprenticed under [[lineage:the-barge-masters]] knows fog navigation, smuggling nooks along [[location:tanners-crossing]], and silent night signals. A **Charcoal Burner** out of [[location:charcoal-hollow]] reads wind-smoke cleanly and brews harsh [[item:pine-steam-salve|lung salves]] over green twigs."
+      },
+      {
+        "heading": "Urban Shadows & Watch Service",
+        "body": "A **Night-Lantern Runner** walking muddy alleys beneath [[location:soot-bridges]] starts with city roofs mapped inside memory and zero trust for smooth noble coats. A **Whisper Broker’s Scribe** knows coded chalk ticks and owes dangerous favors across [[lineage:the-whisper-brokers]]. A **Leech Warden’s Novice** packs stoppered jars, iron courage around fever pits, and uncanny stomach against black veins."
+      },
+      {
+        "heading": "Frontier & Foreign Survivors",
+        "body": "A **Steppe Outrider** raised near [[location:nomads-well]] rides tirelessly through scrub waste with contempt for soft stone beds. A **Fugitive Gladiator** escaped from [[location:chainmarket-of-khor]]—scars matching [[event:khor-gladiator-riot]]—carries pit-tested blade speed alongside constant paranoia over iron collars and bounty hunters."
+      },
+      {
+        "heading": "Illiteracy & Real Strengths",
+        "body": "Remember most vivid Spiral heroes—like [[person:caan-salvas]] and [[person:annie]]—cannot decipher formal scrolls. Playing a sharp-eyed illiterate scout or blacksmith forces creative problem-solving, tense dependence on allies, and richly human storytelling."
+      }
+    ],
+    "relatedIds": [
+      "lore:everyday-life-in-the-spiral",
+      "lore:education-apprenticeships-and-guilds",
+      "lineage:the-night-lanterns",
+      "lineage:the-khor-gladiators"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "atlas-of-lost-expeditions",
+    "name": "Atlas of Lost & Unreturned Expeditions",
+    "category": "Myth & Legend",
+    "summary": "Partial journals, empty supply mules, and cracked astrolabes left behind by five infamous journeys that crossed beyond royal mile-markers and never marched home cleanly.",
+    "sections": [
+      {
+        "heading": "The Three Shadowcliff Runs",
+        "body": "Officially memorialized in [[event:three-shadowcliff-expeditions]], three separate columns climbed toward the high black basalt beneath royal banners searching for reliable ore and flank routes. Only fractured stories, scorched shields, and half-burned pack-lists ever rolled back downhill—turning the approaches into taboo ground guarded by wary [[lineage:the-obsidian-sentinels]]."
+      },
+      {
+        "heading": "Survey of the Starfall Basin",
+        "body": "Decades ago, a scholar-led caravan backed by early [[lineage:the-vault-seekers]] packed iron pincers and glass flasks beyond [[location:salt-glass-flats]] hunting heavy cold-iron nodules beside [[location:starfall-crater]]. Two blistered mules drifted home alone seven weeks later carrying intact water skins—yet every leather map-case had been cleanly unlaced and emptied from inside."
+      },
+      {
+        "heading": "The Still-Water Sounding Crew",
+        "body": "Ignoring village pleas, four royal hydrographers lugged knotted hemp plumb-lines toward the quiet reeds linking [[location:mirror-lake]] and the [[location:elder-wood]] margins to measure spring depths. Camp lanterns stayed neatly stacked beside dry boots the following morning; the plumb-line hung vertically down forty yards without touching silt or swinging in wind."
+      },
+      {
+        "heading": "Whitequarry’s Sealed Lower Level",
+        "body": "When miners struck the smooth foreign wall behind [[event:whitequarry-black-shaft]], a daring pair lowered themselves by rope with twin grease lamps. Only one iron hook rose back toward the daylight winch—scraped clean by claws wider than any pit-beam—prompting [[lineage:the-quarry-brotherhood]] to nail thick planks across the shaft mouth forever."
+      }
+    ],
+    "relatedIds": [
+      "event:three-shadowcliff-expeditions",
+      "location:starfall-crater",
+      "event:whitequarry-black-shaft",
+      "lore:chronology-and-unsolved-mysteries"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
   }
 ]
