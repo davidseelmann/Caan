@@ -439,9 +439,154 @@
     "order": 17
   },
   {
+    "id": "orion-sets-outer-monoliths",
+    "name": "Orion Aligns the Outer Monolith Arc",
+    "yearDisplay": "Pre-Truce · Old Way",
+    "eraId": "old-way",
+    "locationIds": [
+      "broken-monolith-field",
+      "the-eye"
+    ],
+    "personIds": [
+      "surveyor-orion-first"
+    ],
+    "lineageIds": [
+      "the-stone-surveyors",
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "orion-bronze-rod"
+    ],
+    "summary": "Master surveyor Orion raises massive basalt markers facing directly back toward the central crown.",
+    "description": "Working across parched outer grit with bronze plumb-lines, [[person:surveyor-orion-first]] sited dozens of stone ribs in clean concentric geometry spanning [[location:broken-monolith-field]]. When storm lightning shattered half the stones centuries later, surviving alignments still pointed dead-true toward [[location:the-eye]].",
+    "impact": "Created the oldest verifiable land-survey benchmark outside the coiled mountain walls.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 18
+  },
+  {
+    "id": "amber-court-red-well-compact",
+    "name": "The First Water-Oath at Red Dune Cistern",
+    "yearDisplay": "Pre-Truce · Old Way",
+    "eraId": "old-way",
+    "locationIds": [
+      "red-dune-cistern"
+    ],
+    "personIds": [
+      "jurist-sahar-amber",
+      "dune-scribe-khalid"
+    ],
+    "lineageIds": [
+      "the-amber-court"
+    ],
+    "itemIds": [
+      "amber-court-bronze-cup",
+      "khalid-glass-stylus"
+    ],
+    "summary": "Arid Souled jurists declare the shaded well neutral oasis ground governed solely by bronze cup measure.",
+    "description": "After three desert blood-feuds poisoned neighboring springs, [[person:jurist-sahar-amber]] set down [[item:amber-court-bronze-cup]] beneath red sandstone vaults and dared rival clans to spill ash near sweet water. Nobody dared break the silence—birthing desert parley rules respected even today.",
+    "impact": "Preserved rare oasis peace across outer caravan dust lanes for centuries.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 19
+  },
+  {
+    "id": "laying-of-bronze-causeway",
+    "name": "Raising of the Bronze-Cleat Causeway",
+    "yearDisplay": "Pre-Truce · Old Way",
+    "eraId": "old-way",
+    "locationIds": [
+      "sunken-bronze-causeway",
+      "ashen-coast"
+    ],
+    "personIds": [],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "vesper-sounding-lead"
+    ],
+    "summary": "Forgotten Kingdom masons bind flat coastal highway slabs with massive green bronze cleats.",
+    "description": "Stretching straight out past fogbanks where modern sailors tremble, these monumental slabs bore iron wagon wheels long before coastal storms dropped the shoreline shelf beneath freezing tidewater.",
+    "impact": "Left haunting submarine proof of expansive pre-Truce maritime empires.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 20
+  },
+  {
+    "id": "hollow-choir-claims-wind-harp",
+    "name": "The First Screaming Gales of Wind-Harp Ridge",
+    "yearDisplay": "Pre-Truce · Old Way",
+    "eraId": "old-way",
+    "locationIds": [
+      "wind-harp-ridge"
+    ],
+    "personIds": [
+      "choir-tenor-mal",
+      "choir-alto-sera"
+    ],
+    "lineageIds": [
+      "the-hollow-choir"
+    ],
+    "itemIds": [
+      "choir-bone-whistle"
+    ],
+    "summary": "Acoustic Souled settle perforated basalt flutes high above Third Arm trails.",
+    "description": "Caravan bells first began ringing double-echoes uphill before any human belfry existed near those crags—seeding grim tales of laughing wind voices nudging tired climbers off brittle scree.",
+    "impact": "Turned a vital ridge shortcut into eerie cord-tied territory feared by passing scouts.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 21
+  },
+  {
+    "id": "monolith-whisper-first-account",
+    "name": "First Recorded Speech Beneath the Toppled Slabs",
+    "yearDisplay": "Pre-Truce · Late Old Way",
+    "eraId": "old-way",
+    "locationIds": [
+      "broken-monolith-field"
+    ],
+    "personIds": [
+      "monolith-whisper-oru"
+    ],
+    "lineageIds": [
+      "the-souled"
+    ],
+    "itemIds": [],
+    "summary": "Shaken herdsmen report polite archaic questions rising calmly from dry monolith shadows at dusk.",
+    "description": "Before royal maps erased the outer rim, travelers crossing [[location:broken-monolith-field]] swore [[person:monolith-whisper-oru]] inquired calmly about southern dikes and vanished orchards—rewarding plain honesty with safe cold nights.",
+    "impact": "Anchored enduring outer folklore about ancient Souled remembering mortal towns longer than mortals do.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 22
+  },
+  {
+    "id": "old-quarry-great-cut",
+    "name": "Cutting of the Pre-Truce Steps",
+    "yearDisplay": "Pre-Truce · Late Old Way",
+    "eraId": "old-way",
+    "locationIds": [
+      "old-quarry-steps"
+    ],
+    "personIds": [
+      "surveyor-orion-first"
+    ],
+    "lineageIds": [
+      "forgotten-kingdom",
+      "the-stone-surveyors"
+    ],
+    "itemIds": [],
+    "summary": "Unknown builders carve giant square pry-benches into sheer granite before vanishing abruptly.",
+    "description": "Chisel marks twice wider than modern guild iron slice cleanly down [[location:old-quarry-steps]], stopping mid-block as though teams laid tools neatly down before a storm that never cleared.",
+    "impact": "Puzzles modern surveyors searching for lost lifting engines behind monumental walls.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 23
+  },
+  {
     "id": "blood-signing-at-shah",
     "name": "Blood-Signing at the Citadel of Shah",
-    "order": 18,
+    "order": 24,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
     "locationIds": [
@@ -467,7 +612,7 @@
   {
     "id": "the-truce-event",
     "name": "The Truce & Cursing of the Souled",
-    "order": 19,
+    "order": 25,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
     "locationIds": [
@@ -494,7 +639,7 @@
   {
     "id": "fall-silvervein-citadels",
     "name": "Seizure of the Silver-Vein Ridges",
-    "order": 20,
+    "order": 26,
     "eraId": "the-truce",
     "yearDisplay": "Centuries Ago",
     "locationIds": [
@@ -520,7 +665,7 @@
   {
     "id": "coronation-aldrin-seven-oaths",
     "name": "Coronation of Aldrin I & The Seven Oaths",
-    "order": 21,
+    "order": 27,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
     "locationIds": [
@@ -551,7 +696,7 @@
   {
     "id": "burning-old-libraries",
     "name": "The Great Purge of Old-Way Scrolls",
-    "order": 22,
+    "order": 28,
     "eraId": "the-truce",
     "yearDisplay": "Centuries Ago",
     "locationIds": [
@@ -580,7 +725,7 @@
   {
     "id": "first-flight-dragon-knight",
     "name": "First Blazing Flight of the Dragon Knight",
-    "order": 23,
+    "order": 29,
     "eraId": "the-truce",
     "yearDisplay": "Centuries Ago",
     "locationIds": [
@@ -607,7 +752,7 @@
   {
     "id": "great-hunting-banners",
     "name": "The Great Hunting & Stand at the Banners",
-    "order": 24,
+    "order": 30,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
     "locationIds": [
@@ -634,7 +779,7 @@
   {
     "id": "steppe-riders-flight",
     "name": "Flight of the Steppe Riders Beyond the Rim",
-    "order": 25,
+    "order": 31,
     "eraId": "the-truce",
     "yearDisplay": "Centuries Ago",
     "locationIds": [
@@ -661,7 +806,7 @@
   {
     "id": "first-witness-protocol",
     "name": "First Invocation of the Witness Protocol",
-    "order": 26,
+    "order": 32,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
     "locationIds": [
@@ -685,7 +830,7 @@
   {
     "id": "founding-library-and-sundial",
     "name": "Founding of the Royal Library & Sunspire Abbey",
-    "order": 27,
+    "order": 33,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
     "locationIds": [
@@ -733,7 +878,7 @@
     "impact": "Ensured contradictory histories could survive behind locked iron doors—making modern archivists like [[person:crown-archivist-theron]] perilous allies.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 28
+    "order": 34
   },
   {
     "id": "bell-wardens-oath-sworn",
@@ -758,7 +903,7 @@
     "impact": "Gave common villagers seconds of life-saving warning across misty ridges without needing literate runners.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 29
+    "order": 35
   },
   {
     "id": "founding-of-the-quarry-brotherhood",
@@ -783,7 +928,7 @@
     "impact": "Created the Spiral’s toughest industrial guild, capable of halting fort repairs nationwide if wronged.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 30
+    "order": 36
   },
   {
     "id": "opening-of-copper-cisterns",
@@ -808,7 +953,7 @@
     "impact": "Enabled [[location:the-eye]] to grow far larger than surrounding towns and survive droughts that crush outer hamlets.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 31
+    "order": 37
   },
   {
     "id": "first-barge-masters-guild-pact",
@@ -834,7 +979,7 @@
     "impact": "Turned unpredictable rivers into reliable freight arteries feeding inland timber and flour economies.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 32
+    "order": 38
   },
   {
     "id": "leech-wardens-first-quarantine",
@@ -859,7 +1004,7 @@
     "impact": "Laid empirical roots for Spiral Kingdom wound care and forged uneasy respect for swamp healers.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 33
+    "order": 39
   },
   {
     "id": "khor-outer-lighthouse-relit",
@@ -885,12 +1030,163 @@
     "impact": "Cemented [[location:chainmarket-of-khor]] as the dominant foreign maritime market along the ruined outer rim.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 34
+    "order": 40
+  },
+  {
+    "id": "first-pyre-at-pyre-meadow",
+    "name": "Brother Anselm Lights the First Pyre Hearth",
+    "yearDisplay": "Truce Year 4",
+    "eraId": "the-truce",
+    "locationIds": [
+      "pyre-meadow"
+    ],
+    "personIds": [
+      "pyre-founder-anselm"
+    ],
+    "lineageIds": [
+      "the-ash-monks-of-pyre"
+    ],
+    "itemIds": [
+      "anselms-iron-poker",
+      "pyre-juniper-censer"
+    ],
+    "summary": "War-weary healers burn winter dead safely above marsh fog on dry upland turf.",
+    "description": "Fear of lingering fever kept survivors huddled beside barred doors until [[person:pyre-founder-anselm]] hoisted wet birch onto dry stone circles across [[location:pyre-meadow]], chanting plain gratitude while juniper haze drifted toward quiet stars.",
+    "impact": "Founded Heartland funeral custom protecting sweet drinking wells from spring flood taint.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 41
+  },
+  {
+    "id": "varin-sluice-charter",
+    "name": "Water Charter of Varin’s Weir",
+    "yearDisplay": "Truce Year 16",
+    "eraId": "the-truce",
+    "locationIds": [
+      "varins-weir"
+    ],
+    "personIds": [
+      "lord-aldous-varin"
+    ],
+    "lineageIds": [
+      "house-varin",
+      "the-crown"
+    ],
+    "itemIds": [
+      "varin-sluice-gauge"
+    ],
+    "summary": "Crown grants House Varin bronze-rod authority settling canal irrigation quarrels across the inner basin.",
+    "description": "Following two bloody ditch-fights during early dry summers, royal stewards blessed notched dip-rods holding fair grain-mill schedules at [[location:varins-weir]]—birthing a quiet pragmatic dynasty.",
+    "impact": "Stabilized Heartland barley output supporting rapid growth inside [[location:the-eye]].",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 42
+  },
+  {
+    "id": "tobin-bushel-compact",
+    "name": "Chaining of Tobin’s Standard Bushel",
+    "yearDisplay": "Truce Year 24",
+    "eraId": "the-truce",
+    "locationIds": [
+      "millstone-crossing"
+    ],
+    "personIds": [
+      "master-miller-tobin"
+    ],
+    "lineageIds": [
+      "the-millers-syndicate"
+    ],
+    "itemIds": [
+      "tobin-assay-scoop"
+    ],
+    "summary": "Water-millers lock sluice-chains till fair iron flour weights stop rigged market levies.",
+    "description": "Angered by dented royal measuring cups skimming peasant sacks dry, [[person:master-miller-tobin]] hammered a thick riveted scoop and chained it publicly at [[location:millstone-crossing]] beside roaring bridge paddles.",
+    "impact": "Protected working grain sellers and forged the sturdy backbone of [[lineage:the-millers-syndicate]].",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 43
+  },
+  {
+    "id": "ida-lantern-guild-founding",
+    "name": "Founding of Lantern Terrace Workshops",
+    "yearDisplay": "Truce Year 39",
+    "eraId": "the-truce",
+    "locationIds": [
+      "lantern-workshop-terrace"
+    ],
+    "personIds": [
+      "lantern-master-ida"
+    ],
+    "lineageIds": [
+      "the-lantern-smiths"
+    ],
+    "itemIds": [
+      "idas-brass-shears"
+    ],
+    "summary": "Steamed horn-benders settle windy slopes shaping windproof shutters for watchmen and barges.",
+    "description": "[[person:lantern-master-ida]] silenced skeptical captains by dunking her brass prototype straight under ice-cold slosh—watch flames barely shrank before flaring amber clear.",
+    "impact": "Improved night road security and bridge signaling across rainy First Arm passes.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 44
+  },
+  {
+    "id": "fall-of-house-sylvane",
+    "name": "The Silent Erasure of House Sylvane",
+    "yearDisplay": "Truce Year 74",
+    "eraId": "the-truce",
+    "locationIds": [
+      "sunken-granary"
+    ],
+    "personIds": [
+      "lord-elias-sylvane",
+      "lady-mirelle-sylvane",
+      "claire-sylvane"
+    ],
+    "lineageIds": [
+      "house-sylvane",
+      "the-crown-archivists"
+    ],
+    "itemIds": [
+      "sylvane-rose-compass",
+      "sylvane-boundary-tile"
+    ],
+    "summary": "After refusing quiet archive seizures, House Sylvane vanishes beneath bone-wax seals overnight.",
+    "description": "Neighboring farmers woke to chained cellar grates and zero carriage ruts leaving [[location:sunken-granary]]. [[person:lord-elias-sylvane]]’s rose-stamped tiles became whispered curios kicked free behind spring plows.",
+    "impact": "Set a chilling precedent warning proud Heartland families not to question sealed royal surveys.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 45
+  },
+  {
+    "id": "vesper-maps-bronze-reef",
+    "name": "Old Vesper Sounds the Sunken Causeway",
+    "yearDisplay": "Truce Year 88",
+    "eraId": "the-truce",
+    "locationIds": [
+      "sunken-bronze-causeway",
+      "khor-outer-lighthouse"
+    ],
+    "personIds": [
+      "pilot-vesper-khor"
+    ],
+    "lineageIds": [
+      "the-khor-corsairs"
+    ],
+    "itemIds": [
+      "vesper-sounding-lead"
+    ],
+    "summary": "Half-blind navigator charts deadly submerged cleats by oar-thud and tallow lead.",
+    "description": "Dragging brass leads over grinding white spray, [[person:pilot-vesper-khor]] gave outer captains narrow night paths past ripping basalt fangs—helping coastal raiders outwit heavy royal galleys.",
+    "impact": "Shaped dangerous smuggling and pirate legends haunting outer shores beyond Ashen Coast.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 46
   },
   {
     "id": "kings-road-construction",
     "name": "Paving of the King's Road & Crownwatch Gate",
-    "order": 35,
+    "order": 47,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -916,7 +1212,7 @@
   {
     "id": "grainford-flood-charter",
     "name": "The Great Grainford Flood & Dike Charter",
-    "order": 36,
+    "order": 48,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -940,7 +1236,7 @@
   {
     "id": "charter-of-ashenburg-walls",
     "name": "Charter of Ashenburg's White Walls & Bell Tower",
-    "order": 37,
+    "order": 49,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -967,7 +1263,7 @@
   {
     "id": "first-ashenburg-tourney",
     "name": "First Annual Tourney of Ashenburg",
-    "order": 38,
+    "order": 50,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -992,7 +1288,7 @@
   {
     "id": "founding-tourney-brotherhood",
     "name": "Chartering of the Tourney Brotherhood",
-    "order": 39,
+    "order": 51,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1016,7 +1312,7 @@
   {
     "id": "princess-lyra-mystery",
     "name": "Princess Lyra's Suspicious Death (First Silent Succession)",
-    "order": 40,
+    "order": 52,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1043,7 +1339,7 @@
   {
     "id": "founding-of-ironhearth",
     "name": "Founding of Ironhearth & The Ironwright Conclave",
-    "order": 41,
+    "order": 53,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1072,7 +1368,7 @@
   {
     "id": "redstone-foundry-explosion",
     "name": "The Great Redstone Blast & Soot Bridges",
-    "order": 42,
+    "order": 54,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1098,7 +1394,7 @@
   {
     "id": "treaty-of-oakhaven",
     "name": "Treaty of Oakhaven & The Forestry Charter",
-    "order": 43,
+    "order": 55,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1124,7 +1420,7 @@
   {
     "id": "timber-riot-oakhaven",
     "name": "The Timber Riot of Oakhaven",
-    "order": 44,
+    "order": 56,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1149,7 +1445,7 @@
   {
     "id": "night-of-the-winged-night",
     "name": "The Winged Night Over Oakhaven",
-    "order": 45,
+    "order": 57,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1176,7 +1472,7 @@
   {
     "id": "weeping-orchards-purge",
     "name": "The Weeping Orchards Purge",
-    "order": 46,
+    "order": 58,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1203,7 +1499,7 @@
   {
     "id": "salt-caravan-freeze",
     "name": "The Great Salt-Caravan Freeze",
-    "order": 47,
+    "order": 59,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1231,7 +1527,7 @@
   {
     "id": "charter-of-harrowgate",
     "name": "Charter of Harrowgate & The Ashen Watch",
-    "order": 48,
+    "order": 60,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1260,7 +1556,7 @@
   {
     "id": "frostfen-corpse-law",
     "name": "The Frostfen Corpse-Rising & Pyre Law",
-    "order": 49,
+    "order": 61,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1283,7 +1579,7 @@
   {
     "id": "founding-lantern-guild",
     "name": "Founding of the Lantern Guild & Soulrot Laws",
-    "order": 50,
+    "order": 62,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1311,7 +1607,7 @@
   {
     "id": "three-shadowcliff-expeditions",
     "name": "Loss of Three Shadowcliff Expeditions",
-    "order": 51,
+    "order": 63,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1337,7 +1633,7 @@
   {
     "id": "charter-gilded-ledger",
     "name": "Founding Charter of the Gilded Ledger",
-    "order": 52,
+    "order": 64,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1364,7 +1660,7 @@
   {
     "id": "first-bell-bellwether",
     "name": "Casting of Bellwether's Watch-Bell",
-    "order": 53,
+    "order": 65,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1388,7 +1684,7 @@
   {
     "id": "exile-of-prince-gareth",
     "name": "The Vault Door & Exile of Prince Gareth",
-    "order": 54,
+    "order": 66,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1415,7 +1711,7 @@
   {
     "id": "birth-of-vault-seekers",
     "name": "Birth of the Vault-Seekers After Gareth's Exile",
-    "order": 55,
+    "order": 67,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1441,7 +1737,7 @@
   {
     "id": "sewer-imp-scandals",
     "name": "The Sewer-Imp Scandals of Wooltown & Ashenburg",
-    "order": 56,
+    "order": 68,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1467,7 +1763,7 @@
   {
     "id": "sixty-year-quiet-reign",
     "name": "The Sixty-Year Quiet Reign of Aldrin II",
-    "order": 57,
+    "order": 69,
     "yearDisplay": "Generations Past",
     "eraId": "age-of-crowns",
     "locationIds": [
@@ -1495,7 +1791,7 @@
   {
     "id": "founding-night-lanterns",
     "name": "Founding of the Night-Lanterns Brotherhood",
-    "order": 58,
+    "order": 70,
     "eraId": "age-of-crowns",
     "yearDisplay": "Generations Past",
     "locationIds": [
@@ -1541,7 +1837,7 @@
     "impact": "Multiplied House Ashgar’s soft wealth and cemented their political seat as second city hosts.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 59
+    "order": 71
   },
   {
     "id": "weeping-bluff-landslide",
@@ -1566,7 +1862,7 @@
     "impact": "Altered regional trade lanes for a century and sparked endless treasure-hunter rumors about buried tax bars.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 60
+    "order": 72
   },
   {
     "id": "raven-roost-watch-founded",
@@ -1591,7 +1887,7 @@
     "impact": "Turned windswept crags into a living semaphore network protecting the inner Heartlands.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 61
+    "order": 73
   },
   {
     "id": "pale-flock-downs-tithe-war",
@@ -1618,7 +1914,7 @@
     "impact": "Strengthened rural textile rights and birthed the fiercely guarded guild traditions around woad dyeing.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 62
+    "order": 74
   },
   {
     "id": "thorne-wall-charter",
@@ -1643,7 +1939,7 @@
     "impact": "Cemented House Thorne as iron-knuckled gatekeepers of the western pass approaches.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 63
+    "order": 75
   },
   {
     "id": "charcoal-hollow-timber-pact",
@@ -1668,7 +1964,7 @@
     "impact": "Created sustainable fuel rhythms supporting blacksmiths without ruining the valley watershed.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 64
+    "order": 76
   },
   {
     "id": "frost-wall-gate-completion",
@@ -1693,7 +1989,7 @@
     "impact": "Established the northernmost staffed gatehouse anchoring winter patrol doctrines.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 65
+    "order": 77
   },
   {
     "id": "ash-smiths-schism",
@@ -1719,7 +2015,7 @@
     "impact": "Injected dangerous underground steel into black markets across the Second and Third Arms.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 66
+    "order": 78
   },
   {
     "id": "dead-spruce-hollow-disappearances",
@@ -1744,7 +2040,7 @@
     "impact": "Deepened peasant dread of silent wooded hollows and fueled enduring folklore about non-demonic shadows.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 67
+    "order": 79
   },
   {
     "id": "whisper-brokers-first-cipher",
@@ -1771,12 +2067,205 @@
     "impact": "Professionalized urban espionage and gave rival houses a shadow currency as potent as silver.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 68
+    "order": 80
+  },
+  {
+    "id": "torek-frost-wall-run",
+    "name": "Torek’s Flood-Run to Frost Wall Gate",
+    "yearDisplay": "Crown Era · Year 21",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "couriers-roost",
+      "frost-wall-gate"
+    ],
+    "personIds": [
+      "rider-captain-torek"
+    ],
+    "lineageIds": [
+      "the-cinder-riders"
+    ],
+    "itemIds": [
+      "toreks-split-saddle",
+      "cinder-rider-horn"
+    ],
+    "summary": "First Cinder Rider breaks three exhausted horses reaching a snowbound pass ahead of storm surge.",
+    "description": "Swapping lathered mounts down to raw bruised palms out of [[location:couriers-roost]], [[person:rider-captain-torek]] smashed dry seal-pouches through iced gate-slits hours ahead of whiteout sleet.",
+    "impact": "Institutionalized thirty-second relay horse swaps defining [[lineage:the-cinder-riders]].",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 81
+  },
+  {
+    "id": "dorn-winch-completion",
+    "name": "Raising of the Drop-Gate Winch at Dorn Cliff",
+    "yearDisplay": "Crown Era · Year 47",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "dorn-cliff-tower"
+    ],
+    "personIds": [
+      "baron-torin-dorn"
+    ],
+    "lineageIds": [
+      "house-dorn"
+    ],
+    "itemIds": [
+      "dorn-winch-shackle"
+    ],
+    "summary": "House Dorn bolts massive iron cargo cranes directly into vertical cliff limestone.",
+    "description": "Freezing pack-trains out of outlaw bypass tracks, [[lineage:house-dorn]] hauled entire winter grain barrels sixty vertical feet skyward behind thick sliding iron leaves.",
+    "impact": "Secured key Second Arm trade revenues and proud grim baronial independence.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 82
+  },
+  {
+    "id": "calder-foundry-charter",
+    "name": "The Second Arm Iron-Nail Charter of House Calder",
+    "yearDisplay": "Crown Era · Year 66",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "calder-smelt-yards"
+    ],
+    "personIds": [
+      "lord-rufus-calder"
+    ],
+    "lineageIds": [
+      "house-calder"
+    ],
+    "itemIds": [
+      "calder-slag-tongs"
+    ],
+    "summary": "Calder yards capture crown wagon-tire and gate-strap contracts away from rival valley guilds.",
+    "description": "Promising faster bulk iron at blunt fair pricing, [[lineage:house-calder]] stacked blast-ovens cheek by jowl down sooty ridges—spurring lasting cool rivalry with proud smiths inside [[location:ironhearth]].",
+    "impact": "Built a grim industrial powerhouse anchoring middle Spiral freight.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 83
+  },
+  {
+    "id": "salt-smoke-tax-boycott",
+    "name": "The Brine-Pan Boycott of Salt-Smoke Hamlet",
+    "yearDisplay": "Crown Era · Year 82",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "salt-smoke-hamlet"
+    ],
+    "personIds": [
+      "smuggler-boss-fen"
+    ],
+    "lineageIds": [
+      "the-salt-smugglers-ring"
+    ],
+    "itemIds": [
+      "fen-muffled-oarlock"
+    ],
+    "summary": "Heavy salt duties spark organized night rowing runs smuggling dry barrels beneath fog.",
+    "description": "When excise riders doubled winter curing tax, village skiffs oiled oarlocks silent in tallow and slipped untaxed salt straight down misty reeds—winning quiet rural applause.",
+    "impact": "Embedded night-smuggling routes permanently along wet Second Arm coves.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 84
+  },
+  {
+    "id": "red-clay-roof-mandate",
+    "name": "Capital Fire-Tile Mandate of Red Clay Kilns",
+    "yearDisplay": "Crown Era · Year 94",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "red-clay-kilns",
+      "the-eye"
+    ],
+    "personIds": [
+      "kiln-master-bram"
+    ],
+    "lineageIds": [
+      "the-quarry-brotherhood"
+    ],
+    "itemIds": [
+      "kiln-heat-poker"
+    ],
+    "summary": "After summer sparks torch three wooden roofs, crown law mandates baked clay tiles near inner gates.",
+    "description": "Oven fires glowed crimson straight through winter along [[location:red-clay-kilns]], feeding hundreds of padded brick-carts uphill toward dense terraces of [[location:the-eye]].",
+    "impact": "Cut capital fire panics sharply and swelled kiln crew wages.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 85
+  },
+  {
+    "id": "frost-oath-exile-pact",
+    "name": "Swearing of the Cold-Kettle Pact",
+    "yearDisplay": "Crown Era · Year 121",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "frost-oath-camp"
+    ],
+    "personIds": [
+      "camp-elder-hilda"
+    ],
+    "lineageIds": [
+      "the-frost-oath-kin"
+    ],
+    "itemIds": [
+      "hilda-soup-ladle"
+    ],
+    "summary": "Starving hunters and fined miners share one iron stew pot forging neutral mountain refuge.",
+    "description": "Tired of tax warrants chasing empty larders, [[person:camp-elder-hilda]] slammed an iron ladle flat on frozen cedar—laying down plain fair-share law binding Third Arm exiles together.",
+    "impact": "Created a resilient independent shelter respected warily by border scouts.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 86
+  },
+  {
+    "id": "iron-hook-chain-upgrade",
+    "name": "Forging of the Heavy Iron Hook Capstans",
+    "yearDisplay": "Crown Era · Year 143",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "iron-hook-landing"
+    ],
+    "personIds": [
+      "winch-boss-gord"
+    ],
+    "lineageIds": [
+      "the-barge-masters"
+    ],
+    "itemIds": [
+      "gord-capstan-wedge"
+    ],
+    "summary": "Thick forged ratchet-brakes halt deadly runaway ore-barges crashing whitewater shelves.",
+    "description": "Following spring flood deaths, [[lineage:the-barge-masters]] pooled silver pennies to replace rotting wooden pawls with bolted iron-strapped braking wedges.",
+    "impact": "Doubled safe freight tonnage moving downriver past spring rapids.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 87
+  },
+  {
+    "id": "charred-watch-burning",
+    "name": "The Unexplained Fire at Charred Watch",
+    "yearDisplay": "Crown Era · Year 162",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "charred-watch-ruin"
+    ],
+    "personIds": [
+      "cinder-watch-nyra"
+    ],
+    "lineageIds": [
+      "the-royal-knights"
+    ],
+    "itemIds": [],
+    "summary": "A stone lookout tower blazes white-hot inside rain without any dry firewood logged nearby.",
+    "description": "Relief horsemen climbing wet gravel found roof-beams collapsed inward and sills glazed smooth as green glass. Officials stamped the incident an oil-barrel accident; veterans quietly avoid lighting tall lamps there.",
+    "impact": "Left a brooding dark landmark still monitored silently by [[person:charred-scout-val]].",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 88
   },
   {
     "id": "dragon-knight-ashenburg",
     "name": "The Dragon Knight's Last Visit to Ashenburg",
-    "order": 69,
+    "order": 89,
     "yearDisplay": "50+ Years Ago",
     "eraId": "recent-years",
     "locationIds": [
@@ -1800,7 +2289,7 @@
   {
     "id": "cold-coronation-aldrin-iii",
     "name": "Death of King Valen & The Cold Coronation",
-    "order": 70,
+    "order": 90,
     "yearDisplay": "~30 Years Ago",
     "eraId": "recent-years",
     "locationIds": [
@@ -1829,7 +2318,7 @@
   {
     "id": "count-ashgar-accession",
     "name": "Count Ashgar's Accession to Ashenburg",
-    "order": 71,
+    "order": 91,
     "eraId": "recent-years",
     "yearDisplay": "~30 Years Ago",
     "locationIds": [
@@ -1855,7 +2344,7 @@
   {
     "id": "bull-knight-bell",
     "name": "The Bull Knight Rings Ashenburg's Bell",
-    "order": 72,
+    "order": 92,
     "yearDisplay": "During Ashgar's Reign",
     "eraId": "recent-years",
     "locationIds": [
@@ -1883,7 +2372,7 @@
   {
     "id": "murder-of-caans-parents",
     "name": "Burning of Caan's Childhood Home",
-    "order": 73,
+    "order": 93,
     "yearDisplay": "Caan's Childhood",
     "eraId": "recent-years",
     "locationIds": [
@@ -1912,7 +2401,7 @@
   {
     "id": "prince-marcus-vanishes",
     "name": "Disappearance of Prince Marcus in the Second Arm",
-    "order": 74,
+    "order": 94,
     "yearDisplay": "~12 Years Ago",
     "eraId": "recent-years",
     "locationIds": [
@@ -1935,7 +2424,7 @@
   {
     "id": "edric-inherits-forge",
     "name": "Edric Ironhand Assumes the Royal Forge",
-    "order": 75,
+    "order": 95,
     "yearDisplay": "~10 Years Ago",
     "eraId": "recent-years",
     "locationIds": [
@@ -1961,7 +2450,7 @@
   {
     "id": "first-wife-paxis-dies",
     "name": "Death of Lady Isabel of Lakeshore",
-    "order": 76,
+    "order": 96,
     "eraId": "recent-years",
     "yearDisplay": "~6 Years Prior",
     "locationIds": [
@@ -1985,7 +2474,7 @@
   {
     "id": "sir-ecco-first-crown",
     "name": "Sir Ecco's First Melee Crown (Year 24)",
-    "order": 77,
+    "order": 97,
     "eraId": "recent-years",
     "yearDisplay": "5 Years Prior",
     "locationIds": [
@@ -2010,7 +2499,7 @@
   {
     "id": "elara-marries-paxis",
     "name": "Lady Elara Comes to Lakeshore",
-    "order": 78,
+    "order": 98,
     "yearDisplay": "5 Years Prior",
     "eraId": "recent-years",
     "locationIds": [
@@ -2039,7 +2528,7 @@
   {
     "id": "annies-rescue",
     "name": "Annie Freed Beyond the Dreadthorn",
-    "order": 79,
+    "order": 99,
     "yearDisplay": "3–5 Years Prior",
     "eraId": "recent-years",
     "locationIds": [
@@ -2068,7 +2557,7 @@
   {
     "id": "red-kaleb-desertion",
     "name": "Red Kaleb's Desertion & Rise of the Red-Road Outlaws",
-    "order": 80,
+    "order": 100,
     "eraId": "recent-years",
     "yearDisplay": "~4 Years Prior",
     "locationIds": [
@@ -2091,7 +2580,7 @@
   {
     "id": "westford-convoy-ambush",
     "name": "The Westford Ambush & Forging of Revenge",
-    "order": 81,
+    "order": 101,
     "yearDisplay": "A Few Years Prior (Caan at 16)",
     "eraId": "recent-years",
     "locationIds": [
@@ -2121,7 +2610,7 @@
   {
     "id": "finn-midnight-forge",
     "name": "Apprentice Finn's Strange Midnight at the Royal Forge",
-    "order": 82,
+    "order": 102,
     "eraId": "recent-years",
     "yearDisplay": "A Few Years Prior",
     "locationIds": [
@@ -2147,7 +2636,7 @@
   {
     "id": "whitequarry-black-shaft",
     "name": "Sealing of the Hexagonal Shaft at Whitequarry",
-    "order": 83,
+    "order": 103,
     "yearDisplay": "3 Years Ago",
     "eraId": "recent-years",
     "locationIds": [
@@ -2170,7 +2659,7 @@
   {
     "id": "onset-heartland-drought",
     "name": "Onset of the Three-Year Heartland Drought",
-    "order": 84,
+    "order": 104,
     "yearDisplay": "~3 Years Ago – Present",
     "eraId": "recent-years",
     "locationIds": [
@@ -2197,7 +2686,7 @@
   {
     "id": "bramblekeep-stand",
     "name": "The Night-Lanterns' Stand at Bramblekeep",
-    "order": 85,
+    "order": 105,
     "eraId": "recent-years",
     "yearDisplay": "~2 Years Prior",
     "locationIds": [
@@ -2225,7 +2714,7 @@
   {
     "id": "second-arm-refugee-trickle",
     "name": "Refugee Trickle Into Ashenburg & The Eye",
-    "order": 86,
+    "order": 106,
     "eraId": "recent-years",
     "yearDisplay": "Recent Months",
     "locationIds": [
@@ -2253,7 +2742,7 @@
   {
     "id": "third-arm-banners-stir",
     "name": "Banners Stirring in the Third Arm",
-    "order": 87,
+    "order": 107,
     "yearDisplay": "Recent Months",
     "eraId": "recent-years",
     "locationIds": [
@@ -2281,7 +2770,7 @@
   {
     "id": "nyssa-informant-dispatch",
     "name": "The Serpent Knight's Dispatch on an Eighth Blade",
-    "order": 88,
+    "order": 108,
     "yearDisplay": "Weeks Before Tourney",
     "eraId": "recent-years",
     "locationIds": [
@@ -2307,7 +2796,7 @@
   {
     "id": "sir-leonard-death",
     "name": "Death of Sir Leonard & Recruitment of Aris",
-    "order": 89,
+    "order": 109,
     "yearDisplay": "Recent Year / 1 Week Prior",
     "eraId": "recent-years",
     "locationIds": [
@@ -2335,7 +2824,7 @@
   {
     "id": "seven-braziers-lit",
     "name": "Seven Braziers Lit: Eve of the Council",
-    "order": 90,
+    "order": 110,
     "eraId": "recent-years",
     "yearDisplay": "1 Week After Lakeshore",
     "locationIds": [
@@ -2385,7 +2874,7 @@
     "impact": "Left a bitter scar on [[location:ironhearth]] families and drove iron prices steadily upward across inner markets.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 91
+    "order": 111
   },
   {
     "id": "bleak-cairn-signal-failure",
@@ -2411,7 +2900,7 @@
     "impact": "Triggered double-watch mandates and sharpened nerves along the cold outer watch line.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 92
+    "order": 112
   },
   {
     "id": "salt-glass-caravan-mutiny",
@@ -2438,7 +2927,7 @@
     "impact": "Raised caravan escort fees sharply and forced guilds to hire seasoned wasteland guides before clearing the outer flats.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 93
+    "order": 113
   },
   {
     "id": "khor-gladiator-riot",
@@ -2466,7 +2955,7 @@
     "impact": "Spread dangerous tales of defiance along foreign docks and fed fresh fugitives onto inner Spiral roads.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 94
+    "order": 114
   },
   {
     "id": "howling-pack-winter-raid",
@@ -2493,7 +2982,7 @@
     "impact": "Hardened border skepticism toward royal protection and bolstered informal road-gangs like [[lineage:the-red-road-outlaws]].",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 95
+    "order": 115
   },
   {
     "id": "jude-secret-translation",
@@ -2520,7 +3009,7 @@
     "impact": "Planted quiet doubt inside the clergy’s younger scribes about how cleanly history remembers the Truce.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 96
+    "order": 116
   },
   {
     "id": "ashenburg-tourney-herald-dispute",
@@ -2547,7 +3036,7 @@
     "impact": "Set the unforgiving courtroom mood and strict weapon-check atmosphere surrounding the later [[event:ashenburg-melee]].",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 97
+    "order": 117
   },
   {
     "id": "caan-steals-the-sluggish-mare",
@@ -2572,7 +3061,7 @@
     "impact": "Provides the wry, unruly starting Spark directly launching Caan into the opening chapters of *The Demon Hunters*.",
     "status": "expanded",
     "spoilerArc": 1,
-    "order": 98
+    "order": 118
   },
   {
     "id": "night-lantern-rookie-patrol",
@@ -2598,7 +3087,7 @@
     "impact": "Exposed porous night-defenses beneath [[location:ashenburg]]’s trade bridges.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 99
+    "order": 119
   },
   {
     "id": "cinder-moth-omen-over-ashgar",
@@ -2624,12 +3113,214 @@
     "impact": "Destroyed a third of the season’s reserve harvest and seeded dread months before the Dragon Knight arrived.",
     "status": "expanded",
     "spoilerArc": 0,
-    "order": 100
+    "order": 120
+  },
+  {
+    "id": "corwin-silent-bailiff-edict",
+    "name": "Creation of the Silent Bailiffs",
+    "yearDisplay": "18 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "sunken-granary",
+      "the-eye"
+    ],
+    "personIds": [
+      "bailiff-corwin-grey",
+      "bailiff-soren-pale"
+    ],
+    "lineageIds": [
+      "the-silent-bailiffs",
+      "the-crown"
+    ],
+    "itemIds": [
+      "white-wax-seal-press",
+      "corwin-audit-satchel"
+    ],
+    "summary": "Crown authorizes plain-cloaked inquisitors closing sensitive storehouses under bone-white wax.",
+    "description": "Tired of loud city watch rumors ruining delicate seizures, [[person:bailiff-corwin-grey]] recruited dry discreet riders operating silently before dawn—leaving frightened clerks staring at fresh white seals.",
+    "impact": "Tightened royal secrecy over awkward debts and sealed historical ruins.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 121
+  },
+  {
+    "id": "wreckers-cove-dhow-loss",
+    "name": "Wrecking of the Foreign Bird-Bell Dhow",
+    "yearDisplay": "12 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "wreckers-cove",
+      "khor-outer-lighthouse"
+    ],
+    "personIds": [
+      "corsair-mate-riven"
+    ],
+    "lineageIds": [
+      "the-khor-corsairs"
+    ],
+    "itemIds": [
+      "riven-captured-bell"
+    ],
+    "summary": "False shore lamps lure a wealthy foreign vessel hard onto black fangs inside autumn fog.",
+    "description": "Corsairs hauled exotic silk chests and a cracked bird-etched ship-bell onto dry stone slips before morning tide shifted, proving rich distant shores prosper beyond Spiral reefs.",
+    "impact": "Emboldened outer piracy and darkened merchant insurance prices near [[location:khor-salt-wharves]].",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 122
+  },
+  {
+    "id": "millstone-sand-scandal",
+    "name": "The Sand-Weighted Sack Trial at Millstone Crossing",
+    "yearDisplay": "10 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "millstone-crossing"
+    ],
+    "personIds": [
+      "mill-warden-elsa"
+    ],
+    "lineageIds": [
+      "the-millers-syndicate"
+    ],
+    "itemIds": [
+      "elsa-grain-probe"
+    ],
+    "summary": "Elsa’s brass probe exposes river factors stuffing wet gravel inside royal winter flour loads.",
+    "description": "Tumbling gritty grey dust straight across market cobbles before furious bakers, [[person:mill-warden-elsa]] dragged two crooked factors before wooden stocks—locking guild prestige tight.",
+    "impact": "Reaffirmed ruthless honest weight standards ahead of approaching drought years.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 123
+  },
+  {
+    "id": "ember-vent-sulfur-feud",
+    "name": "The Broken Anvil Clash at Ember Vent Ledge",
+    "yearDisplay": "8 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "ember-vent-ledge"
+    ],
+    "personIds": [
+      "ash-smith-korr",
+      "jonah-calder"
+    ],
+    "lineageIds": [
+      "the-ash-smiths",
+      "house-calder"
+    ],
+    "itemIds": [
+      "korr-jagged-cleaver",
+      "jonah-sulfur-blade"
+    ],
+    "summary": "Guild spies clash briefly with rogue sulfur-smiths smuggling serrated steel toward Second Arm yards.",
+    "description": "No banners waved—only hot slag tossed inside drizzle and bruised shoulders vanishing downhill toward [[location:calder-smelt-yards]], leaving sharp questions about who buys forbidden metal.",
+    "impact": "Tied ambitious young noble heirs quietly into dangerous outlaw weapon traffic.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 124
+  },
+  {
+    "id": "briar-hollow-shutter-pact",
+    "name": "Wren’s Neutral Roof Rule at Briar Hollow",
+    "yearDisplay": "6 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "briar-hollow-inn"
+    ],
+    "personIds": [
+      "inn-host-wren"
+    ],
+    "lineageIds": [
+      "the-whisper-brokers"
+    ],
+    "itemIds": [
+      "wren-slate-ledger"
+    ],
+    "summary": "After brawling couriers snap porch rails, Briar Hollow bars drawn steel beneath its rose ditches.",
+    "description": "[[person:inn-host-wren]] tossed a drunken bailiff straight beside wet nettles without blinking—establishing clean neutral sanctuary prized equally by scouts and shadow brokers.",
+    "impact": "Turned the muddy crossroad house into the Spiral’s cleanest rumor exchange.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 125
+  },
+  {
+    "id": "wind-harp-lost-mule",
+    "name": "The Echo Rescue on Wind-Harp Ridge",
+    "yearDisplay": "4 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "wind-harp-ridge"
+    ],
+    "personIds": [
+      "ridge-guide-olaf",
+      "choir-tenor-mal"
+    ],
+    "lineageIds": [
+      "the-frost-oath-kin",
+      "the-hollow-choir"
+    ],
+    "itemIds": [
+      "olaf-ankle-cord"
+    ],
+    "summary": "Tied ankle-cords save two coughing wool-buyers lured sideways by whistling rock laughs.",
+    "description": "When bright giggling echoed through wet cloud, [[person:ridge-guide-olaf]] yanked rope hard enough to crack ribs—dragging both pale merchants squarely back onto dry trail gravel.",
+    "impact": "Made bright orange hemp waist-ties mandatory across foggy Third Arm crossings.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 126
+  },
+  {
+    "id": "khor-wharf-stamp-forgery",
+    "name": "The Great Wax-Stamp Theft on Khor Wharves",
+    "yearDisplay": "3 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "khor-salt-wharves"
+    ],
+    "personIds": [
+      "wharf-clerk-zain"
+    ],
+    "lineageIds": [
+      "the-chain-lords-of-khor"
+    ],
+    "itemIds": [
+      "zain-harbor-stamp"
+    ],
+    "summary": "Missing brass harbor stamps let three unlogged smuggling skiffs drop anchors out toward open reef.",
+    "description": "[[person:wharf-clerk-zain]] claimed drunk sailors bumped his desk; quiet dockhands whisper silver purses padded his mattress sharply inside humid twilight.",
+    "impact": "Weakened Chain-Lord grip briefly along outer salt docks ahead of rising prisoner revolts.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 127
+  },
+  {
+    "id": "eamon-copies-broken-slab",
+    "name": "Eamon’s Chalk Copy of the Broken Monolith Arc",
+    "yearDisplay": "1 Year Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "broken-monolith-field"
+    ],
+    "personIds": [
+      "stone-hermit-eamon"
+    ],
+    "lineageIds": [
+      "the-stone-surveyors"
+    ],
+    "itemIds": [
+      "orion-bronze-rod"
+    ],
+    "summary": "Aging antiquarian sketches forgotten notch-patterns matching deep foundations inside capital cisterns.",
+    "description": "Passed quietly south beneath steppe horse-blankets, Eamon’s charcoal rubbings unsettled sharp engineers inside [[location:the-eye]] who recognized identical ancient measuring spans.",
+    "impact": "Reignited quiet scholar curiosity connecting distant outer ruins to hidden vaults beneath the crown.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 128
   },
   {
     "id": "ashenburg-melee",
     "name": "The 29th Ashenburg Melee",
-    "order": 101,
+    "order": 129,
     "yearDisplay": "Arc I · Day 2 Morning",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2662,7 +3353,7 @@
   {
     "id": "trial-and-squirehood",
     "name": "Dungeon Interrogation & Caan's Squirehood",
-    "order": 102,
+    "order": 130,
     "yearDisplay": "Arc I · Day 2 Afternoon–Dusk",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2692,7 +3383,7 @@
   {
     "id": "manrocks-grievance",
     "name": "City Hall Heist, Blinding of Ecco & Manrock's Grievance",
-    "order": 103,
+    "order": 131,
     "yearDisplay": "Arc I–II · Night & Departure",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2722,7 +3413,7 @@
   {
     "id": "march-elder-wood",
     "name": "March Through the Elder Wood",
-    "order": 104,
+    "order": 132,
     "yearDisplay": "Arc II · Days 1–4",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2753,7 +3444,7 @@
   {
     "id": "shadowcliff-ambush",
     "name": "Shadowcliff Ambush & The Iron Warden's Awakening",
-    "order": 105,
+    "order": 133,
     "yearDisplay": "Arc II · Day 4",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2785,7 +3476,7 @@
   {
     "id": "aerial-duel-shadowcliff",
     "name": "Aerial Duel of Sir Glenn & The Iron Warden",
-    "order": 106,
+    "order": 134,
     "yearDisplay": "Arc II · Day 4 Afternoon",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2817,7 +3508,7 @@
   {
     "id": "escape-shadowcliff",
     "name": "Summoning of Revenge & Escape from Shadowcliff",
-    "order": 107,
+    "order": 135,
     "yearDisplay": "Arc II · Autumn Sunset",
     "eraId": "ashenburg-shadowcliff",
     "locationIds": [
@@ -2875,7 +3566,7 @@
     "impact": "Lit political alarm bells across noble salons even before riders arrived to confirm the melee aftermath.",
     "status": "expanded",
     "spoilerArc": 1,
-    "order": 108
+    "order": 136
   },
   {
     "id": "manrock-tavern-standoff",
@@ -2901,7 +3592,7 @@
     "impact": "Illustrates the uneasy respect common frontier folk grant powerful independent hunters and outlaws alike.",
     "status": "expanded",
     "spoilerArc": 2,
-    "order": 109
+    "order": 137
   },
   {
     "id": "shadowcliff-supply-cache-raid",
@@ -2928,7 +3619,7 @@
     "impact": "Tightened morale and supply margins directly ahead of the Shadowcliff ambush.",
     "status": "expanded",
     "spoilerArc": 2,
-    "order": 110
+    "order": 138
   },
   {
     "id": "bell-mimic-tricks-patrol",
@@ -2954,7 +3645,7 @@
     "impact": "Demonstrated how subtle acoustic mimicry outwits mortal vigilance more cleanly than brute slaughter.",
     "status": "expanded",
     "spoilerArc": 2,
-    "order": 111
+    "order": 139
   },
   {
     "id": "ash-crow-flock-over-shadowcliff",
@@ -2980,12 +3671,159 @@
     "impact": "Broadcast news of the Shadowcliff duel faster than any human courier riding south.",
     "status": "expanded",
     "spoilerArc": 3,
-    "order": 112
+    "order": 140
+  },
+  {
+    "id": "cinder-riders-ashenburg-relay",
+    "name": "The Triple-Horn Ride Out of Ashenburg",
+    "yearDisplay": "Arc I · Day 4",
+    "eraId": "ashenburg-shadowcliff",
+    "locationIds": [
+      "couriers-roost",
+      "ashenburg",
+      "the-eye"
+    ],
+    "personIds": [
+      "rider-sergeant-kale"
+    ],
+    "lineageIds": [
+      "the-cinder-riders"
+    ],
+    "itemIds": [
+      "cinder-rider-horn"
+    ],
+    "summary": "Ochre-cuffed horsemen tear through mud swapping lathered mounts three times before dawn.",
+    "description": "Long before formal scroll copies cooled, frantic horn-blasts woke [[location:couriers-roost]] carrying stunned rumors of royal steel and an impossible eighth blade leaving smoke across [[location:ashenburg]].",
+    "impact": "Shattered peacetime lag between second city riots and capital alertness.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 141
+  },
+  {
+    "id": "amber-spring-wounded-stop",
+    "name": "Midnight Stop Beside Amber Spring",
+    "yearDisplay": "Arc II · Early Trek",
+    "eraId": "ashenburg-shadowcliff",
+    "locationIds": [
+      "amber-spring-creek"
+    ],
+    "personIds": [
+      "spring-tender-maya"
+    ],
+    "lineageIds": [
+      "the-leech-wardens"
+    ],
+    "itemIds": [
+      "amber-mineral-mud-jar"
+    ],
+    "summary": "Strained scouts pause quietly beside steam-warm rocks packing bruised knees inside iron clay.",
+    "description": "[[person:spring-tender-maya]] handed hot bandages calmly without asking traveler names—saving crippled footing ahead of steeper muddy climbs toward the passes.",
+    "impact": "Highlighted neutral quiet compassion sustaining road survival far from noble banners.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 142
+  },
+  {
+    "id": "spruce-bridge-rumor-surge",
+    "name": "Silence Falls Over Spruce Bridge Taproom",
+    "yearDisplay": "Arc II · Mid-Journey",
+    "eraId": "ashenburg-shadowcliff",
+    "locationIds": [
+      "spruce-bridge-hamlet"
+    ],
+    "personIds": [
+      "innkeeper-dora-spruce"
+    ],
+    "lineageIds": [
+      "the-timberwrights-guild"
+    ],
+    "itemIds": [
+      "spruce-tap-spigot"
+    ],
+    "summary": "Loggers drop loud dice mid-roll as riders splash past carrying wet ash-stained cloaks.",
+    "description": "[[person:innkeeper-dora-spruce]] slid shutter-bars flat early that night, recognizing grim road tension far older than tavern brawls.",
+    "impact": "Spread uneasy foreboding across First Arm timber settlements ahead of Shadowcliff.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 143
+  },
+  {
+    "id": "black-shale-hoof-delay",
+    "name": "Night Sleet Stalls Pack Train at Black Shale Pass",
+    "yearDisplay": "Arc II · Week 3",
+    "eraId": "ashenburg-shadowcliff",
+    "locationIds": [
+      "black-shale-pass"
+    ],
+    "personIds": [
+      "shale-runner-pip",
+      "shale-spinner-vek"
+    ],
+    "lineageIds": [
+      "the-frost-oath-kin"
+    ],
+    "itemIds": [
+      "burlap-hoof-pads"
+    ],
+    "summary": "Slippery plate-rock and lurking pass stalkers chew precious daylight off mountain schedules.",
+    "description": "Wrapped burlap muffled hoof-clicks cleanly while loose pebbles hissed silently into fog below—reminding travelers how brittle footing gets once storm clouds drop.",
+    "impact": "Heightened exhaustion directly across ridge routes connecting inner valleys to Shadowcliff.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 144
+  },
+  {
+    "id": "lantern-terrace-surge-order",
+    "name": "Emergency Brass Order at Lantern Terrace",
+    "yearDisplay": "Arc III · Post-Duel",
+    "eraId": "ashenburg-shadowcliff",
+    "locationIds": [
+      "lantern-workshop-terrace"
+    ],
+    "personIds": [
+      "lantern-smith-tessa"
+    ],
+    "lineageIds": [
+      "the-lantern-smiths"
+    ],
+    "itemIds": [
+      "tessa-storm-lantern"
+    ],
+    "summary": "Royal watchmen buy every stormproof lantern off workshop racks in one wet afternoon.",
+    "description": "Paying full silver without haggling, silent sergeants swept racks clean at [[location:lantern-workshop-terrace]]—proof frightened officers expected heavy night marches ahead.",
+    "impact": "Tipped shrewd workshop masters off that something vast had cracked open uphill.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 145
+  },
+  {
+    "id": "soren-audits-sunken-granary",
+    "name": "White-Wax Re-Sealing of Sunken Granary",
+    "yearDisplay": "Arc III · Final Week",
+    "eraId": "ashenburg-shadowcliff",
+    "locationIds": [
+      "sunken-granary"
+    ],
+    "personIds": [
+      "bailiff-soren-pale"
+    ],
+    "lineageIds": [
+      "the-silent-bailiffs"
+    ],
+    "itemIds": [
+      "white-wax-seal-press"
+    ],
+    "summary": "Fresh bone-wax clamps down hard across forgotten cellar hinges during rising realm nerves.",
+    "description": "Checking damp moss footprints before daylight, [[person:bailiff-soren-pale]] doubled rusted chain links—preventing panicked fortune-hunters from prying into sealed House Sylvane history.",
+    "impact": "Confirmed the crown feared buried truth nearly as sharply as active blade threats.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 146
   },
   {
     "id": "elaras-disintegration",
     "name": "Annie's Soulrot & Lady Elara's Disintegration",
-    "order": 113,
+    "order": 147,
     "yearDisplay": "Arc III · Days 1–4",
     "eraId": "lakeshore-council",
     "locationIds": [
@@ -3022,7 +3860,7 @@
   {
     "id": "fall-of-lakeshore",
     "name": "Siege & Annihilation of Lakeshore",
-    "order": 114,
+    "order": 148,
     "yearDisplay": "Arc III · Day 7 Night",
     "eraId": "lakeshore-council",
     "locationIds": [
@@ -3065,7 +3903,7 @@
   {
     "id": "warden-kneels-to-caan",
     "name": "The Iron Warden Kneels to the Forbidden Child",
-    "order": 115,
+    "order": 149,
     "yearDisplay": "Arc IV · Day 8 Night",
     "eraId": "lakeshore-council",
     "locationIds": [
@@ -3119,7 +3957,7 @@
     "impact": "Showed common folk solidarity quietly absorbing the human shockwave around Lakeshore.",
     "status": "expanded",
     "spoilerArc": 4,
-    "order": 116
+    "order": 150
   },
   {
     "id": "council-ring-sealed-watches",
@@ -3148,7 +3986,7 @@
     "impact": "Froze trade approvals inside the capital and pushed aristocratic paranoia to boiling point.",
     "status": "expanded",
     "spoilerArc": 4,
-    "order": 117
+    "order": 151
   },
   {
     "id": "elder-wood-edge-hush",
@@ -3174,7 +4012,7 @@
     "impact": "Framed the haunting stillness separating mortal survival from the waking threat behind the treeline.",
     "status": "expanded",
     "spoilerArc": 4,
-    "order": 118
+    "order": 152
   },
   {
     "id": "whisper-network-lakeshore-panic",
@@ -3201,7 +4039,7 @@
     "impact": "Demonstrated how underground rumor routes outpace official royal couriers during national crisis.",
     "status": "expanded",
     "spoilerArc": 4,
-    "order": 119
+    "order": 153
   },
   {
     "id": "salt-wraith-shoreline-omen",
@@ -3227,6 +4065,154 @@
     "impact": "Marks the chilling twilight calm before the realm’s balance bent permanently beside Mirror Lake.",
     "status": "expanded",
     "spoilerArc": 4,
-    "order": 120
+    "order": 154
+  },
+  {
+    "id": "varin-weir-emergency-lock",
+    "name": "Emergency Locking of Varin’s Weir",
+    "yearDisplay": "Arc IV · Day 3",
+    "eraId": "lakeshore-council",
+    "locationIds": [
+      "varins-weir"
+    ],
+    "personIds": [
+      "lord-aldous-varin",
+      "ser-corin-varin"
+    ],
+    "lineageIds": [
+      "house-varin"
+    ],
+    "itemIds": [
+      "corin-bridge-halberd"
+    ],
+    "summary": "House Varin drops iron sluice-pins early fearing ash-fall or sabotage along canal intakes.",
+    "description": "Keeping dry grain dry and drinking ponds steady, [[person:ser-corin-varin]] walked narrow walkways beneath cold drizzle holding [[item:corin-bridge-halberd]] ready against panicked rumors sweeping downstream.",
+    "impact": "Protected central Heartland food supplies as Lakeshore smoke darkened horizons.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 155
+  },
+  {
+    "id": "pyre-meadow-vigil",
+    "name": "Long Juniper Vigil Over Pyre Meadow",
+    "yearDisplay": "Arc IV · Day 5",
+    "eraId": "lakeshore-council",
+    "locationIds": [
+      "pyre-meadow"
+    ],
+    "personIds": [
+      "pyre-keeper-jorem"
+    ],
+    "lineageIds": [
+      "the-ash-monks-of-pyre"
+    ],
+    "itemIds": [
+      "pyre-juniper-censer"
+    ],
+    "summary": "Monks keep stone hearths burning continuously as anxious rumors name dead far from home.",
+    "description": "Families unsure whether kin survived coastal smoke laid quiet birch twigs silently across flat turf—turning grief into steady pale smoke visible clear up to capital walls.",
+    "impact": "Held common Heartland morale calm amid swirling panic and missing riders.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 156
+  },
+  {
+    "id": "millstone-flour-rationing",
+    "name": "Syndicate Ration-Lock at Millstone Crossing",
+    "yearDisplay": "Arc IV · Day 6",
+    "eraId": "lakeshore-council",
+    "locationIds": [
+      "millstone-crossing"
+    ],
+    "personIds": [
+      "mill-warden-elsa"
+    ],
+    "lineageIds": [
+      "the-millers-syndicate"
+    ],
+    "itemIds": [
+      "tobin-assay-scoop"
+    ],
+    "summary": "Millers freeze hoarding speculators cold beneath iron bushel rings when panic doubles bread cost.",
+    "description": "Standing square beside bridge scales, [[person:mill-warden-elsa]] enforced single-sack family limits preventing violent stampedes before capital bailiffs even arrived.",
+    "impact": "Avoided bread riots inside crowded outer quarters during the Council watch.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 157
+  },
+  {
+    "id": "dorn-cliff-signal-fire",
+    "name": "Red Signal Braziers Lit Atop Dorn Cliff-Tower",
+    "yearDisplay": "Arc IV · Day 7",
+    "eraId": "lakeshore-council",
+    "locationIds": [
+      "dorn-cliff-tower"
+    ],
+    "personIds": [
+      "baron-torin-dorn",
+      "brenna-dorn"
+    ],
+    "lineageIds": [
+      "house-dorn"
+    ],
+    "itemIds": [
+      "brenna-cliff-line"
+    ],
+    "summary": "Second Arm drop-gates halt unverified freight wagons indefinitely beneath howling night winds.",
+    "description": "Winches stayed chained straight up overhead while [[person:brenna-dorn]] checked dark ridge-lines below for drifting wings or frantic runaway lanterns.",
+    "impact": "Sealed the Second Arm spine cleanly until calm word rolled out of The Eye.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 158
+  },
+  {
+    "id": "calder-bars-the-yards",
+    "name": "Slag-Iron Barricades Drawn Around Calder Yards",
+    "yearDisplay": "Arc IV · Day 7 Night",
+    "eraId": "lakeshore-council",
+    "locationIds": [
+      "calder-smelt-yards"
+    ],
+    "personIds": [
+      "lord-rufus-calder",
+      "yard-smith-derek"
+    ],
+    "lineageIds": [
+      "house-calder"
+    ],
+    "itemIds": [
+      "derek-iron-apron"
+    ],
+    "summary": "Furnaces bank low behind rolled iron tires as foundry crews stand silent hammer-watch till dawn.",
+    "description": "No smith trusted glib messengers riding fast out of dark valley fog; orange slag-heaps painted grim watchful glare across iron gates facing north.",
+    "impact": "Showed regional industrial lords bracing hard against imminent realm upheaval.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 159
+  },
+  {
+    "id": "amber-court-hears-lakeshore",
+    "name": "Desert Riders Carry Ash-News to Red Dune Cistern",
+    "yearDisplay": "Arc IV · Day 9",
+    "eraId": "lakeshore-council",
+    "locationIds": [
+      "red-dune-cistern"
+    ],
+    "personIds": [
+      "jurist-sahar-amber",
+      "well-keeper-amira"
+    ],
+    "lineageIds": [
+      "the-amber-court"
+    ],
+    "itemIds": [
+      "amber-court-bronze-cup"
+    ],
+    "summary": "Exhausted outer messengers murmur stunned words of an iron lord bowing beside calm lake water.",
+    "description": "Under cool sandstone arches miles outside royal maps, [[person:jurist-sahar-amber]] lifted the bronze cup slowly—listening without blink as centuries of cold equilibrium cracked wide across the Spiral.",
+    "impact": "Proved echoes from Mirror Lake crossed deserts and reefs well beyond the kingdom walls.",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "order": 160
   }
 ]
