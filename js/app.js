@@ -45,7 +45,6 @@ async function init() {
   applyTheme(savedTheme);
 
   const main = document.getElementById('app-main');
-  const footer = document.getElementById('site-footer');
   const nav = document.getElementById('primary-nav');
   const mobileBtn = document.getElementById('mobile-menu-btn');
   const spoilerBtn = document.getElementById('spoiler-toggle-btn');
@@ -104,7 +103,6 @@ async function init() {
     const isMap = section === 'map';
     document.body.classList.toggle('is-map-page', isMap);
     main.classList.toggle('is-map', isMap);
-    footer.hidden = isMap;
 
     if (isMap) {
       activeMapHandle = mountMapView(main, store, {

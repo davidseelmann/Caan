@@ -240,11 +240,6 @@ export function mountMapView(container, store, options = {}) {
   container.innerHTML = `
     <div class="map-workspace" id="map-workspace">
       <div class="map-hud-topleft" id="map-hud-topleft">
-        <div class="map-title-plaque" id="map-title-plaque">
-          <h1>${escapeHtml(config.title)}</h1>
-          <p>${escapeHtml(config.subtitle)}</p>
-        </div>
-
         <div class="map-turn-strip" role="group" aria-label="Filter by Spiral Turn">
           <button type="button" class="turn-chip active" data-turn-filter="all">All Coils</button>
           ${config.turns
@@ -269,7 +264,7 @@ export function mountMapView(container, store, options = {}) {
         </div>
 
         <div class="tool-group">
-          <button type="button" class="map-tool-btn" id="map-layers-btn" title="Toggle Map Layers">
+          <button type="button" class="map-tool-btn" id="map-layers-btn" title="Toggle Map Layers & Legend">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
           </button>
           <button type="button" class="map-tool-btn" id="map-measure-btn" title="Measure Distance Tool">
@@ -289,6 +284,16 @@ export function mountMapView(container, store, options = {}) {
         <label class="layer-toggle"><input type="checkbox" data-layer="biomes" checked /> Elder Wood &amp; Contours</label>
         <label class="layer-toggle"><input type="checkbox" data-layer="territories" /> Faction Territories</label>
         <label class="layer-toggle"><input type="checkbox" data-layer="labels" checked /> Arm &amp; Region Labels</label>
+        <h3 class="layers-legend-heading">Marker Legend</h3>
+        <div class="popover-legend" aria-label="Map Legend">
+          <span class="legend-item"><i class="legend-dot capital"></i>Capital</span>
+          <span class="legend-item"><i class="legend-dot city"></i>City</span>
+          <span class="legend-item"><i class="legend-dot town"></i>Town</span>
+          <span class="legend-item"><i class="legend-dot fortress"></i>Fortress</span>
+          <span class="legend-item"><i class="legend-dot pass"></i>High Pass</span>
+          <span class="legend-item"><i class="legend-dot ruin"></i>Ruin</span>
+          <span class="legend-item"><i class="legend-dot landmark"></i>Landmark</span>
+        </div>
       </div>
 
       <svg class="map-svg" id="map-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive atlas map of The Spiral">
@@ -382,16 +387,6 @@ export function mountMapView(container, store, options = {}) {
         <!-- Layer 9: Tool Overlay (Measure / Pin Inspector) -->
         <g id="layer-tools" pointer-events="none"></g>
       </svg>
-
-      <div class="map-legend" aria-label="Map Legend">
-        <span class="legend-item"><i class="legend-dot capital"></i>Capital</span>
-        <span class="legend-item"><i class="legend-dot city"></i>City</span>
-        <span class="legend-item"><i class="legend-dot town"></i>Town</span>
-        <span class="legend-item"><i class="legend-dot fortress"></i>Fortress</span>
-        <span class="legend-item"><i class="legend-dot pass"></i>High Pass</span>
-        <span class="legend-item"><i class="legend-dot ruin"></i>Ruin</span>
-        <span class="legend-item"><i class="legend-dot landmark"></i>Landmark</span>
-      </div>
 
       <div class="tool-readout" id="tool-readout"></div>
       <div class="map-tooltip" id="map-tooltip" role="tooltip"></div>
@@ -610,11 +605,17 @@ export function mountMapView(container, store, options = {}) {
             <label>Coordinates</label>
             <strong>${loc.spiral?.mode === 'eye' ? 'The Eye' : `θ ${loc.spiral?.theta ?? '—'} · ${loc.spiral?.mode || ''}`}</strong>
           </div>
-          <div class="dossier-meta-item" style="grid-column:1 / -1">
+          <div class="dossier-meta-item">
             <label>Climate</label>
             <strong>${escapeHtml(loc.climate || 'Temperate')}</strong>
           </div>
         </div>
+
+        ${
+          loc.description
+            ? `<div class="dossier-description">${store.renderParagraphs(loc.description)}</div>`
+            : ''
+        }
 
         ${
           lineage
