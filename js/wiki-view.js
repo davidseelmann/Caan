@@ -106,13 +106,13 @@ function renderGenealogyTree(lineageId, store, maxArc) {
 
   const nodes = included.map((p) => {
     const pos = coords.get(p.id);
-    const dates = p.deathYear ? `${p.birthYear}–${p.deathYear} SC` : p.birthYear ? `b. ${p.birthYear} SC` : '';
+    const sub = p.eraLabel || p.role;
     return `
       <a href="#/wiki/person/${p.id}">
         <g class="tree-node" transform="translate(${pos.x}, ${pos.y})">
           <rect width="${nodeW}" height="${nodeH}" rx="5"/>
-          <text x="${nodeW / 2}" y="22" text-anchor="middle" font-family="var(--font-display)" font-size="11.2" font-weight="700" fill="var(--ink)">${escapeHtml(p.name.length > 22 ? p.name.replace(/^(King|Queen Consort|Queen|Prince|Princess|Lord Warden|Lord|Warden|Captain|Chartermaster|Archivist)\s+/i, '') : p.name)}</text>
-          <text x="${nodeW / 2}" y="38" text-anchor="middle" font-family="var(--font-mono)" font-size="8.6" fill="var(--ink-muted)">${escapeHtml(p.role)}${dates ? ' · ' + escapeHtml(dates) : ''}</text>
+          <text x="${nodeW / 2}" y="22" text-anchor="middle" font-family="var(--font-display)" font-size="11.2" font-weight="700" fill="var(--ink)">${escapeHtml(p.name.length > 22 ? p.name.replace(/^(Count|Sir|Captain|Judge|Innkeeper of)\s+/i, '') : p.name)}</text>
+          <text x="${nodeW / 2}" y="38" text-anchor="middle" font-family="var(--font-mono)" font-size="8.6" fill="var(--ink-muted)">${escapeHtml(sub)}</text>
         </g>
       </a>`;
   });
@@ -343,7 +343,26 @@ export function renderWikiArticle(container, store, type, id, options = {}) {
       ['Motto', `<em>“${escapeHtml(rec.motto)}”</em>`],
     ];
     if (seat) extraActions = `<a class="btn btn-primary" href="#/map?focus=${seat.id}">Show Seat on Map</a>`;
-    extraSection = renderGenealogyTree(rec.id, store, maxArc);
+    const members = store.people.filter(
+      (p) => p.lineageId === rec.id && (p.spoilerArc ?? 0) <= maxArc,
+    );
+    const membersHtml = members.length
+      ? `<section class="related-panel">
+          <h2>Notable Members (${members.length})</h2>
+          <div class="chip-list">
+            ${members
+              .map(
+                (p) =>
+                  `<a class="entity-chip" href="#/wiki/person/${p.id}">
+                    <span>${escapeHtml(p.name)}</span>
+                    <small>${escapeHtml(p.role)} · ${escapeHtml(p.vitalStatus)}</small>
+                  </a>`,
+              )
+              .join('')}
+          </div>
+        </section>`
+      : '';
+    extraSection = renderGenealogyTree(rec.id, store, maxArc) + membersHtml;
   } else if (type === 'person') {
     const lineage = store.getEntity('lineage', rec.lineageId);
     const loc = store.getEntity('location', rec.locationId);
@@ -360,8 +379,8 @@ export function renderWikiArticle(container, store, type, id, options = {}) {
     infoboxRows = [
       ['Role', escapeHtml(rec.role)],
       ['Status', escapeHtml(rec.vitalStatus)],
-      ['Lifespan', rec.birthYear ? `${rec.birthYear}–${rec.deathYear || 'present'} SC` : '—'],
-      ['Lineage', lineage ? `<a class="wiki-link" data-type="lineage" href="#/wiki/lineage/${lineage.id}">${escapeHtml(lineage.name)}</a>` : '—'],
+      ['Age / Span', escapeHtml(rec.lifespan || '—')],
+      ['Lineage / Faction', lineage ? `<a class="wiki-link" data-type="lineage" href="#/wiki/lineage/${lineage.id}">${escapeHtml(lineage.name)}</a>` : '—'],
       ['Location', loc ? `<a class="wiki-link" data-type="location" href="#/wiki/location/${loc.id}">${escapeHtml(loc.name)}</a>` : '—'],
     ];
     if ((rec.parents || []).length) infoboxRows.push(['Parents', linkList(rec.parents)]);

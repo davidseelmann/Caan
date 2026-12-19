@@ -81,9 +81,9 @@ export function renderTimelineView(container, store, options = {}) {
       <div class="page-shell">
         <header class="page-header">
           <div>
-            <div class="page-kicker">Chronicles of the Turning</div>
+            <div class="page-kicker">Chronicles of The Spiral</div>
             <h1 class="page-title">Historical Timeline</h1>
-            <p class="page-subtitle">Seven centuries of sluices, charters, wars, and quiet compacts measured in Solar Turnings (SC).</p>
+            <p class="page-subtitle">From Before Kan and Shah and The Truce through Ashenburg, Shadowcliff Castle, Lakeshore, and the looming Council at The Eye.</p>
           </div>
           <a class="btn" href="#/map">View on Atlas</a>
         </header>

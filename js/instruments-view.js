@@ -1,6 +1,6 @@
 /**
  * Author's Instruments Workbench
- * 1. Spiral Travel & Route Calculator (Direct vs Coilway vs High Pass shortcuts)
+ * 1. Spiral Travel & Route Calculator (Crow-flies vs King's Road vs Mountain Cut)
  * 2. World Ledger & Live Link Integrity Auditor
  * 3. Schema-Exact Lore Entry JSON Builder
  */
@@ -12,8 +12,8 @@ export function renderInstrumentsView(container, store, options = {}) {
     ? Math.round((audit.canonCount / audit.total) * 100)
     : 0;
 
-  let originId = 'aurelia';
-  let destId = 'helixgate';
+  let originId = 'ashenburg';
+  let destId = 'shadowcliff-castle';
   let builderType = 'location';
 
   const locOptions = (selected) =>
@@ -30,7 +30,7 @@ export function renderInstrumentsView(container, store, options = {}) {
         <div>
           <div class="page-kicker">Cartographer's &amp; Author's Workbench</div>
           <h1 class="page-title">Author's Instruments</h1>
-          <p class="page-subtitle">Practical tools for calculating spiral travel times, auditing canon completion and links, and generating ready-to-paste JSON records.</p>
+          <p class="page-subtitle">Practical tools for estimating Spiral travel times, auditing canon status and link health, and generating ready-to-paste JSON records.</p>
         </div>
         <a class="btn" href="#/map">Open Pin Inspector on Map</a>
       </header>
@@ -39,7 +39,7 @@ export function renderInstrumentsView(container, store, options = {}) {
         <!-- Instrument 1: Spiral Travel & Route Calculator -->
         <section class="instrument-card" id="route-calculator">
           <h2>1. Spiral Travel &amp; Route Calculator</h2>
-          <p class="instrument-desc">Compare straight-line distance against the winding valley Coilway road and mountain pass shortcuts.</p>
+          <p class="instrument-desc">Compare straight-line distance against the winding King's Road, mountain cuts, and Royal Knight flight speed.</p>
           <div class="field-grid">
             <div class="field">
               <label for="calc-origin">Origin</label>
@@ -56,10 +56,10 @@ export function renderInstrumentsView(container, store, options = {}) {
         <!-- Instrument 2: World Ledger & Integrity Auditor -->
         <section class="instrument-card" id="world-ledger">
           <h2>2. World Ledger &amp; Integrity Auditor</h2>
-          <p class="instrument-desc">Live summary of your repository data, Canon vs. Placeholder progress, and cross-reference link health.</p>
+          <p class="instrument-desc">Live summary of canonical data extracted from <em>Demon_Hunters_4.docx</em> and cross-reference link health.</p>
 
           <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:0.72rem;color:var(--ink-muted)">
-            <span>Canon Progress</span>
+            <span>Canon Coverage</span>
             <span>${audit.canonCount} / ${audit.total} entries (${completionPct}%)</span>
           </div>
           <div class="progress-bar"><div class="progress-fill" style="width:${completionPct}%"></div></div>
@@ -67,13 +67,14 @@ export function renderInstrumentsView(container, store, options = {}) {
           <div class="stat-row-grid">
             <div class="stat-tile"><strong>${audit.counts.locations}</strong><span>Places</span></div>
             <div class="stat-tile"><strong>${audit.counts.people}</strong><span>People</span></div>
-            <div class="stat-tile"><strong>${audit.counts.lineages}</strong><span>Lineages</span></div>
+            <div class="stat-tile"><strong>${audit.counts.lineages}</strong><span>Factions</span></div>
             <div class="stat-tile"><strong>${audit.counts.events}</strong><span>Events</span></div>
             <div class="stat-tile"><strong>${audit.counts.lore}</strong><span>Lore</span></div>
             <div class="stat-tile"><strong>${audit.counts.items}</strong><span>Items</span></div>
+            <div class="stat-tile"><strong>${audit.counts.stories}</strong><span>Chapters</span></div>
           </div>
 
-          <div style="margin-top:0.8rem;font-family:var(--font-mono);font-size:0.7rem;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.06em">Locations per Spiral Coil</div>
+          <div style="margin-top:0.8rem;font-family:var(--font-mono);font-size:0.7rem;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.06em">Locations per Spiral Ring</div>
           <div class="chip-list" style="margin-top:0.35rem">
             ${audit.byTurn
               .map(
@@ -102,15 +103,15 @@ export function renderInstrumentsView(container, store, options = {}) {
             <select class="field-select" id="builder-type" aria-label="Entry Type">
               <option value="location">Location (locations.json)</option>
               <option value="person">Person (people.json)</option>
-              <option value="lineage">Lineage (lineages.json)</option>
+              <option value="lineage">Lineage / Faction (lineages.json)</option>
               <option value="event">Event (events.json)</option>
               <option value="lore">Lore Article (lore.json)</option>
-              <option value="item">Item / Artifact (items.json)</option>
+              <option value="item">Item / Relic (items.json)</option>
             </select>
             <button type="button" class="btn btn-primary btn-sm" id="builder-copy-btn">Copy JSON</button>
           </div>
         </div>
-        <p class="instrument-desc">Fill in the fields below to generate a valid JSON record ready to paste into the corresponding <code>data/*.json</code> file. Tip: use the Map's Pin Inspector to pick exact <code>theta</code> angles inside a valley.</p>
+        <p class="instrument-desc">Fill in the fields below to generate a valid canonical JSON record ready to paste into <code>data/*.json</code>. Tip: use the Map's Pin Inspector to pick exact <code>theta</code> angles inside any Arm.</p>
 
         <div class="field-grid" id="builder-fields"></div>
         <pre class="json-output" id="builder-json"></pre>
@@ -127,7 +128,7 @@ export function renderInstrumentsView(container, store, options = {}) {
     const a = store.getEntity('location', originSel.value);
     const b = store.getEntity('location', destSel.value);
     if (!a || !b || a.id === b.id) {
-      routeOut.innerHTML = `<p style="color:var(--ink-muted);font-style:italic;margin:0.5rem 0">Choose two different locations to calculate spiral travel times.</p>`;
+      routeOut.innerHTML = `<p style="color:var(--ink-muted);font-style:italic;margin:0.5rem 0">Choose two different locations to calculate Spiral travel times.</p>`;
       return;
     }
     const res = store.spiral.computeRouteDistance(a, b);
@@ -135,15 +136,15 @@ export function renderInstrumentsView(container, store, options = {}) {
       <div class="route-result-grid">
         <div class="route-box">
           <strong>${res.directLeagues} lg</strong>
-          <span>Crow-Flies (Cliff Wall)</span>
+          <span>Crow-Flies (Direct)</span>
         </div>
         <div class="route-box highlight">
-          <strong>${res.coilLeagues} lg</strong>
-          <span>Valley Coilway Road</span>
+          <strong>${res.roadLeagues} lg</strong>
+          <span>King's Road (Spiral)</span>
         </div>
         <div class="route-box">
-          <strong>${res.passLeagues} lg</strong>
-          <span>${res.usesPass ? 'High Pass Shortcut' : 'Same Valley'}</span>
+          <strong>${res.shortcutLeagues} lg</strong>
+          <span>${res.usesShortcut ? 'Mountain Cut' : 'Same Ring'}</span>
         </div>
       </div>
       <div style="font-size:0.86rem;color:var(--ink-soft);display:flex;flex-direction:column;gap:0.28rem">
@@ -152,7 +153,7 @@ export function renderInstrumentsView(container, store, options = {}) {
             (m) =>
               `<div style="display:flex;justify-content:space-between;border-bottom:1px dashed var(--border);padding-bottom:0.22rem">
                 <span><strong>${escapeHtml(m.label)}</strong> <small style="color:var(--ink-muted)">(${m.leaguesPerDay} lg/day)</small></span>
-                <span style="font-family:var(--font-mono);font-size:0.78rem">${m.coilDays}d Coilway${res.usesPass ? ` · ${m.passDays}d Pass` : ''}</span>
+                <span style="font-family:var(--font-mono);font-size:0.78rem">${m.id === 'flight' ? `${m.directDays}d Direct` : `${m.roadDays}d Road${res.usesShortcut ? ` · ${m.shortcutDays}d Cut` : ''}`}</span>
               </div>`,
           )
           .join('')}
@@ -178,11 +179,10 @@ export function renderInstrumentsView(container, store, options = {}) {
   function renderBuilderFields() {
     builderType = typeSel.value;
     let html = `
-      <div class="field"><label for="b-name">Name</label><input class="field-input" id="b-name" placeholder="e.g. Hearthspire" value="Hearthspire"/></div>
-      <div class="field"><label for="b-status">Canon Status</label>
+      <div class="field"><label for="b-name">Name</label><input class="field-input" id="b-name" placeholder="e.g. Council Hall" value="Council Hall"/></div>
+      <div class="field"><label for="b-status">Status</label>
         <select class="field-select" id="b-status">
-          <option value="canon">canon</option>
-          <option value="placeholder" selected>placeholder</option>
+          <option value="canon" selected>canon</option>
         </select>
       </div>`;
 
@@ -195,59 +195,59 @@ export function renderInstrumentsView(container, store, options = {}) {
               .join('')}
           </select>
         </div>
-        <div class="field"><label for="b-turn">Spiral Turn</label>
+        <div class="field"><label for="b-turn">Spiral Ring</label>
           <select class="field-select" id="b-turn">
             ${store.config.turns
-              .map((t) => `<option value="${t.id}" ${t.id === 'second-coil' ? 'selected' : ''}>${escapeHtml(t.name)}</option>`)
+              .map((t) => `<option value="${t.id}" ${t.id === 'first-arm' ? 'selected' : ''}>${escapeHtml(t.name)}</option>`)
               .join('')}
           </select>
         </div>
-        <div class="field"><label for="b-theta">Spiral Angle (θ)</label><input class="field-input" id="b-theta" type="number" step="0.1" value="9.4"/></div>
-        <div class="field"><label for="b-lineage">Ruling Lineage</label>
+        <div class="field"><label for="b-theta">Spiral Angle (θ)</label><input class="field-input" id="b-theta" type="number" step="0.1" value="6.2"/></div>
+        <div class="field"><label for="b-lineage">Faction / House</label>
           <select class="field-select" id="b-lineage">
             ${store.lineages.map((l) => `<option value="${l.id}">${escapeHtml(l.name)}</option>`).join('')}
           </select>
         </div>`;
     } else if (builderType === 'person') {
       html += `
-        <div class="field"><label for="b-role">Role</label><input class="field-input" id="b-role" value="Courier"/></div>
-        <div class="field"><label for="b-lineage">Lineage</label>
+        <div class="field"><label for="b-role">Role</label><input class="field-input" id="b-role" value="Royal Knight"/></div>
+        <div class="field"><label for="b-lineage">Lineage / Faction</label>
           <select class="field-select" id="b-lineage">
             ${store.lineages.map((l) => `<option value="${l.id}">${escapeHtml(l.name)}</option>`).join('')}
           </select>
         </div>
-        <div class="field"><label for="b-loc">Current Location</label>
-          <select class="field-select" id="b-loc">${locOptions('aurelia')}</select>
+        <div class="field"><label for="b-loc">Location</label>
+          <select class="field-select" id="b-loc">${locOptions('the-eye')}</select>
         </div>
-        <div class="field"><label for="b-birth">Birth Year (SC)</label><input class="field-input" id="b-birth" type="number" value="718"/></div>`;
+        <div class="field"><label for="b-lifespan">Age / Span</label><input class="field-input" id="b-lifespan" value="Active"/></div>`;
     } else if (builderType === 'event') {
       html += `
-        <div class="field"><label for="b-year">Year (SC)</label><input class="field-input" id="b-year" type="number" value="743"/></div>
+        <div class="field"><label for="b-order">Sequence Order</label><input class="field-input" id="b-order" type="number" value="21"/></div>
         <div class="field"><label for="b-era">Era</label>
           <select class="field-select" id="b-era">
-            ${store.config.eras.map((e) => `<option value="${e.id}" ${e.id === 'present-turning' ? 'selected' : ''}>${escapeHtml(e.name)}</option>`).join('')}
+            ${store.config.eras.map((e) => `<option value="${e.id}" ${e.id === 'lakeshore-council' ? 'selected' : ''}>${escapeHtml(e.name)}</option>`).join('')}
           </select>
         </div>`;
     } else if (builderType === 'lineage') {
       html += `
-        <div class="field"><label for="b-motto">Motto</label><input class="field-input" id="b-motto" value="Hold the Line"/></div>
-        <div class="field"><label for="b-loc">Ancestral Seat</label>
-          <select class="field-select" id="b-loc">${locOptions('veridale')}</select>
+        <div class="field"><label for="b-motto">Motto</label><input class="field-input" id="b-motto" value="Watch the Arms"/></div>
+        <div class="field"><label for="b-loc">Seat</label>
+          <select class="field-select" id="b-loc">${locOptions('the-eye')}</select>
         </div>`;
     } else if (builderType === 'item') {
       html += `
-        <div class="field"><label for="b-cat">Category</label><input class="field-input" id="b-cat" value="Instrument"/></div>
+        <div class="field"><label for="b-cat">Category</label><input class="field-input" id="b-cat" value="Relic"/></div>
         <div class="field"><label for="b-loc">Location</label>
-          <select class="field-select" id="b-loc">${locOptions('aurelia')}</select>
+          <select class="field-select" id="b-loc">${locOptions('the-eye')}</select>
         </div>`;
     } else {
       html += `
-        <div class="field"><label for="b-cat">Category</label><input class="field-input" id="b-cat" value="Custom & Law"/></div>`;
+        <div class="field"><label for="b-cat">Category</label><input class="field-input" id="b-cat" value="World & Lore"/></div>`;
     }
 
     html += `
-      <div class="field full"><label for="b-summary">Summary</label><input class="field-input" id="b-summary" value="One-sentence summary of this entry."/></div>
-      <div class="field full"><label for="b-desc">Description (supports [[type:id]] links)</label><textarea class="field-textarea" id="b-desc" rows="2">Connected to [[location:aurelia]] and [[lineage:house-solvane]].</textarea></div>`;
+      <div class="field full"><label for="b-summary">Summary</label><input class="field-input" id="b-summary" value="One-sentence summary from the chronicle."/></div>
+      <div class="field full"><label for="b-desc">Description (supports [[type:id]] links)</label><textarea class="field-textarea" id="b-desc" rows="2">Connected to [[location:the-eye]] and [[lineage:the-royal-knights]].</textarea></div>`;
 
     fieldsBox.innerHTML = html;
     fieldsBox.querySelectorAll('input, select, textarea').forEach((el) => {
@@ -261,7 +261,7 @@ export function renderInstrumentsView(container, store, options = {}) {
     const val = (id) => fieldsBox.querySelector(`#${id}`)?.value ?? '';
     const name = val('b-name') || 'New Entry';
     const id = slugify(name);
-    const status = val('b-status') || 'placeholder';
+    const status = val('b-status') || 'canon';
     const summary = val('b-summary');
     const desc = val('b-desc');
 
@@ -276,16 +276,16 @@ export function renderInstrumentsView(container, store, options = {}) {
         turn,
         spiral:
           turn === 'eye'
-            ? { mode: 'eye', xOffset: 0, yOffset: 24 }
-            : { mode: 'valley', theta: Number(val('b-theta')) || 9.0, offset: 0 },
+            ? { mode: 'eye', xOffset: 0, yOffset: 0 }
+            : { mode: 'valley', theta: Number(val('b-theta')) || 6.2, offset: 0 },
         lineageId: val('b-lineage'),
-        population: '~1,500',
-        climate: 'Temperate valley air',
+        population: 'Unstated',
+        climate: 'Temperate',
         summary,
         description: desc,
         tags: [],
         status,
-        spoilerArc: 0,
+        spoilerArc: 4,
       };
     } else if (builderType === 'person') {
       obj = {
@@ -294,8 +294,8 @@ export function renderInstrumentsView(container, store, options = {}) {
         title: '',
         role: val('b-role'),
         vitalStatus: 'living',
-        birthYear: Number(val('b-birth')) || 715,
-        deathYear: null,
+        lifespan: val('b-lifespan'),
+        eraLabel: 'Council',
         lineageId: val('b-lineage'),
         locationId: val('b-loc'),
         parents: [],
@@ -306,17 +306,17 @@ export function renderInstrumentsView(container, store, options = {}) {
         quote: '',
         traits: [],
         status,
-        spoilerArc: 0,
+        spoilerArc: 4,
       };
     } else if (builderType === 'event') {
-      const y = Number(val('b-year')) || 743;
+      const order = Number(val('b-order')) || 21;
       obj = {
         id,
         name,
-        year: y,
-        yearDisplay: `${y} SC`,
+        order,
+        yearDisplay: `Arc IV · Event ${order}`,
         eraId: val('b-era'),
-        locationIds: ['aurelia'],
+        locationIds: ['the-eye'],
         personIds: [],
         lineageIds: [],
         itemIds: [],
@@ -324,37 +324,37 @@ export function renderInstrumentsView(container, store, options = {}) {
         description: desc,
         impact: '',
         status,
-        spoilerArc: 0,
+        spoilerArc: 4,
       };
     } else if (builderType === 'lineage') {
       obj = {
         id,
         name,
-        type: 'noble-house',
+        type: 'order',
         motto: val('b-motto'),
         seatId: val('b-loc'),
-        foundedEra: 'first-crown',
-        heraldry: { primary: '#496244', secondary: '#e6dbc1', accent: '#9c6f23', pattern: 'chevron', emblem: 'wheat-coil' },
+        foundedEra: 'the-truce',
+        heraldry: { primary: '#2d4c73', secondary: '#f0ead9', accent: '#c89b3c', pattern: 'chevron', emblem: 'sun-spiral' },
         summary,
         description: desc,
         territoryTurns: [],
         status,
-        spoilerArc: 0,
+        spoilerArc: 4,
       };
     } else if (builderType === 'item') {
       obj = {
         id,
         name,
         category: val('b-cat'),
-        rarity: 'Uncommon',
-        originEra: 'present-turning',
+        rarity: 'Notable',
+        originEra: 'old-way',
         holderId: null,
         locationId: val('b-loc'),
-        lineageId: 'house-solvane',
+        lineageId: 'the-royal-knights',
         summary,
         description: desc,
         status,
-        spoilerArc: 0,
+        spoilerArc: 4,
       };
     } else {
       obj = {
@@ -365,7 +365,7 @@ export function renderInstrumentsView(container, store, options = {}) {
         sections: [{ heading: 'Overview', body: desc }],
         relatedIds: [],
         status,
-        spoilerArc: 0,
+        spoilerArc: 4,
       };
     }
 

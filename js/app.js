@@ -1,5 +1,5 @@
 /**
- * Spiral Kingdom of Caan — Application Bootstrap & Hash Router
+ * The Spiral — Demon Hunters Atlas & Lore Hub Bootstrap & Hash Router
  */
 import { loadDataStore } from './data-store.js';
 import { mountMapView } from './map-view.js';
@@ -69,8 +69,8 @@ async function init() {
   document.getElementById('brand-title').textContent = store.config.shortTitle;
   document.getElementById('brand-subtitle').textContent = store.config.subtitle;
 
-  // Spoiler shield cycle: 99 (All) -> 0 (Core) -> 1 (Arc I) -> 2 (Arc II) -> 99
-  const arcLevels = [99, 0, 1, 2];
+  // Spoiler shield cycle: 99 (All) -> 0 (Core) -> 1..4 (Arcs I-IV) -> 99
+  const arcLevels = [99, 0, 1, 2, 3, 4];
   const rawSpoiler = localStorage.getItem(SPOILER_KEY);
   let maxArc = rawSpoiler === null ? 99 : Number(rawSpoiler);
   if (!Number.isFinite(maxArc)) maxArc = 99;
@@ -102,6 +102,7 @@ async function init() {
     });
 
     const isMap = section === 'map';
+    document.body.classList.toggle('is-map-page', isMap);
     main.classList.toggle('is-map', isMap);
     footer.hidden = isMap;
 

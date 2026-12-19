@@ -121,7 +121,7 @@ export function mountMapView(container, store, options = {}) {
   const locsById = new Map(locations.map((l) => [l.id, l]));
   const peaks = spiral.generateMountains();
   const forests = spiral.generateForests();
-  const river = spiral.generateRiverPath();
+  const river = spiral.generateRiverPath(locsById);
   const roads = spiral.generateRoadPaths(locsById);
 
   // Build mountain peaks SVG markup
@@ -176,9 +176,22 @@ export function mountMapView(container, store, options = {}) {
     })
     .join('');
 
-  // Curved valley region labels along <textPath>
+  // Curved valley region labels along <textPath> — keep bottom-half arcs upright
   const valleyDefs = config.valleyLabels
-    .map((vl) => `<path id="${vl.id}" d="${spiral.buildSpiralPath(vl.thetaStart, vl.thetaEnd, () => vl.offset)}" fill="none"/>`)
+    .map((vl) => {
+      const midTheta = (vl.thetaStart + vl.thetaEnd) / 2;
+      const flip = Math.sin(midTheta) > 0.15;
+      const pts = [];
+      const start = flip ? vl.thetaEnd : vl.thetaStart;
+      const end = flip ? vl.thetaStart : vl.thetaEnd;
+      const step = flip ? -0.06 : 0.06;
+      for (let t = start; flip ? t >= end : t <= end; t += step) {
+        pts.push(spiral.getSpiralPoint(t, vl.offset));
+      }
+      pts.push(spiral.getSpiralPoint(end, vl.offset));
+      const d = pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+      return `<path id="${vl.id}" d="${d}" fill="none"/>`;
+    })
     .join('');
   const valleyText = config.valleyLabels
     .map(
@@ -187,25 +200,24 @@ export function mountMapView(container, store, options = {}) {
     )
     .join('');
 
-  // Label offsets tuned so no two labels crowd each other or nearby river bends
+  // Label offsets tuned for all 16 canonical locations with zero overlap
   const labelOffsets = {
-    aurelia: { dx: 0, dy: -22, anchor: 'middle' },
-    'mirror-tarn': { dx: 0, dy: -16, anchor: 'middle' },
-    veridale: { dx: -16, dy: 14, anchor: 'end' },
-    bellspire: { dx: -16, dy: -10, anchor: 'end' },
-    'saffron-terraces': { dx: -14, dy: 18, anchor: 'end' },
-    'mount-solis': { dx: -14, dy: -14, anchor: 'end' },
-    cinderstep: { dx: 15, dy: 5, anchor: 'start' },
-    ochrehold: { dx: 15, dy: 16, anchor: 'start' },
-    lanternford: { dx: -16, dy: -12, anchor: 'end' },
-    'mistmere-abbey': { dx: 15, dy: -12, anchor: 'start' },
-    'whispering-bore': { dx: 16, dy: 5, anchor: 'start' },
-    siltport: { dx: 15, dy: -12, anchor: 'start' },
-    saltbend: { dx: 14, dy: 18, anchor: 'start' },
-    'ashcrown-ruins': { dx: -14, dy: -12, anchor: 'end' },
-    'drowned-steps': { dx: 0, dy: -16, anchor: 'middle' },
-    helixgate: { dx: 16, dy: -12, anchor: 'start' },
-    galewatch: { dx: 16, dy: 4, anchor: 'start' },
+    'the-eye': { dx: 0, dy: -22, anchor: 'middle' },
+    ashenburg: { dx: -16, dy: 16, anchor: 'end' },
+    'watchtower-outcrop': { dx: -16, dy: -10, anchor: 'end' },
+    'elder-wood': { dx: -14, dy: -14, anchor: 'end' },
+    'mount-umbra': { dx: 14, dy: -14, anchor: 'start' },
+    'shadowcliff-castle': { dx: 16, dy: 4, anchor: 'start' },
+    lakeshore: { dx: 16, dy: 16, anchor: 'start' },
+    'mirror-lake': { dx: -18, dy: 20, anchor: 'end' },
+    wooltown: { dx: -16, dy: 15, anchor: 'end' },
+    'second-arm-wilds': { dx: 16, dy: -12, anchor: 'start' },
+    lodgetown: { dx: 16, dy: 15, anchor: 'start' },
+    'third-arm-frontier': { dx: -16, dy: -12, anchor: 'end' },
+    dreadthorn: { dx: 16, dy: -10, anchor: 'start' },
+    'glass-wastes': { dx: 0, dy: -15, anchor: 'middle' },
+    'bone-cathedral': { dx: 0, dy: -15, anchor: 'middle' },
+    'celestial-falls': { dx: 0, dy: -15, anchor: 'middle' },
   };
 
   // Location markers
@@ -221,8 +233,8 @@ export function mountMapView(container, store, options = {}) {
     })
     .join('');
 
-  // Mirror Tarn caldera water polygon inside the Eye
-  const tarnPt = locsById.get('mirror-tarn')?.pos || { x: sp.cx + 34, y: sp.cy + 24 };
+  // Mirror Lake polygon positioned beside Lakeshore
+  const lakePt = locsById.get('mirror-lake')?.pos || { x: sp.cx, y: sp.cy + 260 };
 
   // Build HTML shell
   container.innerHTML = `
@@ -251,7 +263,7 @@ export function mountMapView(container, store, options = {}) {
           <button type="button" class="map-tool-btn" id="map-reset" title="Reset View">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
           </button>
-          <button type="button" class="map-tool-btn" id="map-focus-eye" title="Center on Aurelia (The Eye)">
+          <button type="button" class="map-tool-btn" id="map-focus-eye" title="Center on The Eye">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
           </button>
         </div>
@@ -272,14 +284,14 @@ export function mountMapView(container, store, options = {}) {
       <div class="layers-popover" id="layers-popover">
         <h3>Cartographic Layers</h3>
         <label class="layer-toggle"><input type="checkbox" data-layer="mountains" checked /> Coiled Mountain Spine</label>
-        <label class="layer-toggle"><input type="checkbox" data-layer="rivers" checked /> Winding Silver River</label>
-        <label class="layer-toggle"><input type="checkbox" data-layer="roads" checked /> Coilway &amp; High Passes</label>
-        <label class="layer-toggle"><input type="checkbox" data-layer="biomes" checked /> Forests &amp; Contours</label>
-        <label class="layer-toggle"><input type="checkbox" data-layer="territories" /> House Territories</label>
-        <label class="layer-toggle"><input type="checkbox" data-layer="labels" checked /> Valley Region Labels</label>
+        <label class="layer-toggle"><input type="checkbox" data-layer="rivers" checked /> Rivers &amp; Mirror Lake</label>
+        <label class="layer-toggle"><input type="checkbox" data-layer="roads" checked /> King's Road &amp; Mountain Paths</label>
+        <label class="layer-toggle"><input type="checkbox" data-layer="biomes" checked /> Elder Wood &amp; Contours</label>
+        <label class="layer-toggle"><input type="checkbox" data-layer="territories" /> Faction Territories</label>
+        <label class="layer-toggle"><input type="checkbox" data-layer="labels" checked /> Arm &amp; Region Labels</label>
       </div>
 
-      <svg class="map-svg" id="map-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive atlas map of the Spiral Kingdom of Caan">
+      <svg class="map-svg" id="map-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive atlas map of The Spiral">
         <defs>
           <radialGradient id="parchment-glow" cx="50%" cy="50%" r="62%">
             <stop offset="0%" stop-color="var(--map-eye-glow)" stop-opacity="0.96"/>
@@ -315,7 +327,7 @@ export function mountMapView(container, store, options = {}) {
           <line x1="30" y1="${sp.cy}" x2="${W - 30}" y2="${sp.cy}"/>
         </g>
 
-        <!-- Layer 2: Valley Biomes & Elevation Contours -->
+        <!-- Layer 2: Elder Wood Biomes & Elevation Contours -->
         <g id="layer-biomes">
           <ellipse cx="${sp.cx}" cy="${sp.cy}" rx="${(sp.eyeRadius * sp.scaleX).toFixed(1)}" ry="${(sp.eyeRadius * sp.scaleY).toFixed(1)}" fill="var(--map-eye-glow)" opacity="0.85"/>
           <path d="${contourInner}" fill="none" stroke="var(--map-contour)" stroke-width="1.1" stroke-dasharray="4 5"/>
@@ -323,23 +335,23 @@ export function mountMapView(container, store, options = {}) {
           ${forestSvg}
         </g>
 
-        <!-- Layer 3: House & Guild Territory Influence (toggleable) -->
+        <!-- Layer 3: Faction Territory Influence (toggleable) -->
         <g id="layer-territories" style="display:none">${territorySvg}</g>
 
-        <!-- Layer 4: Winding Silver River & Mirror Tarn -->
+        <!-- Layer 4: Streams & Mirror Lake -->
         <g id="layer-rivers">
           <path d="${river.main}" fill="none" stroke="var(--map-river-bank)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.34"/>
           <path d="${river.main}" fill="none" stroke="var(--map-river)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="${river.branchA}" fill="none" stroke="var(--map-river)" stroke-width="2.6" stroke-linecap="round" opacity="0.82"/>
           <path d="${river.branchB}" fill="none" stroke="var(--map-river)" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
-          <!-- Mirror Tarn caldera lake -->
-          <path d="M ${(tarnPt.x - 19).toFixed(1)},${(tarnPt.y - 3).toFixed(1)} C ${(tarnPt.x - 16).toFixed(1)},${(tarnPt.y - 16).toFixed(1)} ${(tarnPt.x + 12).toFixed(1)},${(tarnPt.y - 17).toFixed(1)} ${(tarnPt.x + 21).toFixed(1)},${(tarnPt.y - 2).toFixed(1)} C ${(tarnPt.x + 24).toFixed(1)},${(tarnPt.y + 11).toFixed(1)} ${(tarnPt.x + 5).toFixed(1)},${(tarnPt.y + 16).toFixed(1)} ${(tarnPt.x - 10).toFixed(1)},${(tarnPt.y + 12).toFixed(1)} Z"
-            fill="var(--map-river)" stroke="var(--map-river-bank)" stroke-width="1.4" opacity="0.92"/>
+          <!-- Mirror Lake beside Lakeshore -->
+          <path d="M ${(lakePt.x - 28).toFixed(1)},${(lakePt.y - 4).toFixed(1)} C ${(lakePt.x - 24).toFixed(1)},${(lakePt.y - 22).toFixed(1)} ${(lakePt.x + 18).toFixed(1)},${(lakePt.y - 24).toFixed(1)} ${(lakePt.x + 30).toFixed(1)},${(lakePt.y - 2).toFixed(1)} C ${(lakePt.x + 34).toFixed(1)},${(lakePt.y + 15).toFixed(1)} ${(lakePt.x + 8).toFixed(1)},${(lakePt.y + 22).toFixed(1)} ${(lakePt.x - 16).toFixed(1)},${(lakePt.y + 17).toFixed(1)} Z"
+            fill="var(--map-river)" stroke="var(--map-river-bank)" stroke-width="1.6" opacity="0.92"/>
         </g>
 
-        <!-- Layer 5: Grand Coilway Trade Road & High Pass Shortcuts -->
+        <!-- Layer 5: King's Road & Mountain Approaches -->
         <g id="layer-roads">
-          <path d="${roads.coilway}" fill="none" stroke="var(--map-road)" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" opacity="0.84"/>
+          <path d="${roads.kingsRoad}" fill="none" stroke="var(--map-road)" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" opacity="0.84"/>
           ${roads.passes
             .map(
               (p) =>
@@ -357,8 +369,8 @@ export function mountMapView(container, store, options = {}) {
         <!-- Layer 7: Curved Valley Labels, Compass Rose & Scale -->
         <g id="layer-labels">
           ${valleyText}
-          <text x="${sp.cx + 662}" y="${sp.cy - 2}" font-family="var(--font-display)" font-size="12" letter-spacing="0.18em" fill="var(--map-valley-label)" text-anchor="middle" pointer-events="none">THE OUTER</text>
-          <text x="${sp.cx + 662}" y="${sp.cy + 14}" font-family="var(--font-display)" font-size="12" letter-spacing="0.18em" fill="var(--map-valley-label)" text-anchor="middle" pointer-events="none">EAST &amp; SEA</text>
+          <text x="${sp.cx + 662}" y="${sp.cy - 2}" font-family="var(--font-display)" font-size="12" letter-spacing="0.18em" fill="var(--map-valley-label)" text-anchor="middle" pointer-events="none">BEYOND</text>
+          <text x="${sp.cx + 662}" y="${sp.cy + 14}" font-family="var(--font-display)" font-size="12" letter-spacing="0.18em" fill="var(--map-valley-label)" text-anchor="middle" pointer-events="none">THE SPIRAL</text>
         </g>
 
         ${buildCompassRose(1450, 1045)}
@@ -815,7 +827,7 @@ export function mountMapView(container, store, options = {}) {
   container.querySelector('#map-zoom-in').addEventListener('click', () => zoomAt(0.8));
   container.querySelector('#map-zoom-out').addEventListener('click', () => zoomAt(1.25));
   container.querySelector('#map-reset').addEventListener('click', () => animateViewBox({ x: 0, y: 0, w: W, h: H }));
-  container.querySelector('#map-focus-eye').addEventListener('click', () => flyToLocation('aurelia', false));
+  container.querySelector('#map-focus-eye').addEventListener('click', () => flyToLocation('the-eye', false));
 
   const layersBtn = container.querySelector('#map-layers-btn');
   const measureBtn = container.querySelector('#map-measure-btn');

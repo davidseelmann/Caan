@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Spiral Kingdom of Caan — Base Layout, Navigation, Shell & Omnisearch
+   The Spiral — Base Layout, Navigation, Shell & Omnisearch
    ========================================================================== */
 
 *, *::before, *::after {
@@ -247,6 +247,11 @@ button {
 /* Main App Stage */
 .app-main {
   min-height: calc(100vh - var(--header-h));
+}
+
+body.is-map-page {
+  overflow: hidden;
+  height: 100dvh;
 }
 
 .app-main.is-map {

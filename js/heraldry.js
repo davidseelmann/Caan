@@ -6,6 +6,11 @@ let shieldUid = 0;
 
 function renderEmblem(emblem, color, stroke) {
   switch (emblem) {
+    case 'spiral-field':
+      return `
+        <path d="M50,50 m-2,0 a3.5,3.5 0 1,1 7,0 a9,9 0 1,1 -18,0 a15,15 0 1,1 30,0 a21,21 0 1,1 -42,0"
+          fill="none" stroke="${color}" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="50" cy="50" r="3" fill="${color}"/>`;
     case 'sun-spiral':
       return `
         <circle cx="50" cy="48" r="16" fill="none" stroke="${color}" stroke-width="3.2"/>

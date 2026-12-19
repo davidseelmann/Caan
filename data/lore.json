@@ -1,139 +1,235 @@
 [
   {
     "id": "geography-of-the-spiral",
-    "name": "Geography of the Spiral",
-    "category": "Nature & Cartography",
-    "summary": "How the coiled mountain spine shapes weather, travel times, river flow, and politics across Caan.",
+    "name": "Geography of The Spiral",
+    "category": "World & Cartography",
+    "summary": "The concentric spiral layout of the realm—The Eye, the Heartland, the Three Arms, and the foulness gradient leading outward.",
     "sections": [
       {
-        "heading": "The Coiled Spine",
-        "body": "Unlike kingdoms spread across open plains, Caan curls inward within a continuous rampart of folded slate and granite nearly three and three-quarter turns long. At the quiet center lies the Eye—home to [[location:aurelia]] and [[location:mirror-tarn]]—shielded from coastal storms by three concentric ridges of stone."
+        "heading": "Center, Heartland & Three Arms",
+        "body": "[[person:annie]] draws the realm in the grass as a coil: [[location:the-eye]] sits at the center as the King's capital, encircled by **the Heartland** (home to [[location:ashenburg]]), and spiraling outward through **the First Arm** (containing [[location:elder-wood]], [[location:mount-umbra]], [[location:shadowcliff-castle]], [[location:lakeshore]], and [[location:mirror-lake]]), **the Second Arm** ([[location:wooltown]] and [[location:second-arm-wilds]]), and **the Third Arm** ([[location:lodgetown]] and [[location:third-arm-frontier]])."
       },
       {
-        "heading": "Microclimates of the Valleys",
-        "body": "Each coil traps a distinct sky. The First Valley around [[location:veridale]] catches warm mountain meltwater and sunlit terrace air; the Second Valley at [[location:ochrehold]] stays drier and wind-scoured; the Third Valley around [[location:siltport]] and [[location:saltbend]] feels heavy lowland fog spilling inland through [[location:helixgate]]."
+        "heading": "The Gradient of Corruption",
+        "body": "As Annie warns [[person:caan-salvas]]: *\"The farther you stray from the center, the fouler the land becomes.\"* [[lineage:the-royal-knights]] spend most of their time fighting monsters and curses out in the Arms, rarely appearing in the Heartland—yet lately, something has been drawing demons inward from the outer rings."
       },
       {
-        "heading": "The Long Road vs. The Steep Pass",
-        "body": "Travelers always choose between comfort and speed. Following the valley Coilway keeps grades gentle enough for freight wagons, but spirals for weeks. Cutting across a ridge via [[location:cinderstep]] or [[location:whispering-bore]] saves days—at the price of steep climbs, snows, and House Vaelor's tolls."
+        "heading": "Beyond the Spiral",
+        "body": "Past the comfort of the King's Road lie remote borders and legends: [[location:dreadthorn]] (beyond which slavery persists), the [[location:glass-wastes]], the [[location:bone-cathedral]], and the [[location:celestial-falls]]."
       }
     ],
-    "relatedIds": ["lore:law-of-the-winding-road", "lore:river-economy", "location:mount-solis"],
-    "status": "placeholder",
+    "relatedIds": ["location:the-eye", "location:ashenburg", "location:dreadthorn", "lore:thresholds-and-elder-wood"],
+    "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "spiral-calendar",
-    "name": "The Spiral Calendar",
-    "category": "Time & Custom",
-    "summary": "Reckoning years in Solar Turnings (SC) measured from the Eye's solstice alignments.",
+    "id": "the-souled-and-the-old-way",
+    "name": "The Souled, the Unsouled & the Old Way",
+    "category": "Cosmology & History",
+    "summary": "The Iron Warden's revelation of how demons once lived in balance with humans before Kan and Shah, the Offspring, and the King's betrayal.",
     "sections": [
       {
-        "heading": "Count of the Turnings",
-        "body": "Dates in the realm bear the suffix SC—meaning Since the Coiling, anchored to the mythic settlement of the caldera. Each year divides into four arcs named for the mountain winds: Melt, High Sun, Ochre Fall, and Rime."
+        "heading": "Before Kan and Shah",
+        "body": "In the ruins of [[location:lakeshore]], [[person:the-iron-warden]] explains that demons call themselves **[[lineage:the-souled|the Souled]]** and ordinary humans **the Unsouled**. Under the **Old Way** (the Old Rules), both lived in balance: the Souled relinquished unions among themselves to halt **the Offspring**, and in return could slip into new forms whenever their old bodies withered."
       },
       {
-        "heading": "The Solstice Proclamation",
-        "body": "Every midwinter noon, astronomers atop [[location:aurelia]] align the [[item:astrolabe-of-the-eye]] with a narrow sun-notch along [[location:mount-solis]]. Once the golden beam touches the central bronze plate, [[location:bellspire]] rings twelve long notes that echo valley by valley down to the sea."
+        "heading": "The Truce & Degradation",
+        "body": "According to [[person:dandan]] and [[person:curran]], humans and the [[lineage:the-royal-knights]] turned against them after [[event:the-truce-event|The Truce]], stealing their lands, names, and souls. Forbidden from taking human form, all save a few lost the art and degraded continually—first from lordly humans, then to beasts, and finally to reanimated corpses."
+      },
+      {
+        "heading": "The King's Hypocrisy",
+        "body": "The Iron Warden accuses [[person:the-king]] of ruling from the shadows and slipping *\"from one body to the next, living countless lives, but denies us the same freedom.\"* The Souled fight to restore the Old Way and shed their wretched forms."
       }
     ],
-    "relatedIds": ["item:astrolabe-of-the-eye", "location:mount-solis", "event:founding-of-the-first-crown"],
-    "status": "placeholder",
+    "relatedIds": ["lineage:the-souled", "person:the-iron-warden", "person:dandan", "person:curran"],
+    "status": "canon",
+    "spoilerArc": 4
+  },
+  {
+    "id": "demon-taxonomy-and-abilities",
+    "name": "Demon Taxonomy, Illusions & Forms",
+    "category": "Supernatural",
+    "summary": "How demons exist as spirits inhabiting bodies, manipulate human senses, shed broken forms, and manifest across beast, shadow, and corpse hosts.",
+    "sections": [
+      {
+        "heading": "Spirits in Borrowed Bodies",
+        "body": "At their core, demons are spirits that inhabit other bodies. **Wild Demons** only possess plants and animals and are usually the easiest to kill. Higher demons retain intelligence, speech, ancient tongues, and hierarchical loyalty to masters such as [[person:the-iron-warden]] and [[person:zyx]]."
+      },
+      {
+        "heading": "Sensory Manipulation & Shedding Forms",
+        "body": "Inside a host, demons cannot truly enter a victim's mind, yet they bend senses—making illusions of fire or flight indistinguishable from real power. Severely wounding a demon's physical body rarely destroys its spirit: [[person:curran]] *\"shed his form\"* after being battered by [[person:manrock]], and the raven handler would have taken shape again had it not been destroyed outright."
+      },
+      {
+        "heading": "Observed Forms & Weaknesses",
+        "body": "Across the chronicle, demons appear as owls, ravens, crows, vultures, bears, shapeshifting humans, shadow-pools, skeletal swordsmen, corpse-hosts, patchwork giants, sky-tentacles, hounds, and living storms—frequently betrayed by glowing **crimson/red eyes** and the stench of rot and sulfur. Shadow-pool demons die when **fire** (a burning torch) meets steel, while the [[item:white-dagger-shard|white dagger / shard]] unravels demons directly into ash and smoke."
+      }
+    ],
+    "relatedIds": ["person:curran", "person:dandan", "person:cloaked-shapeshifter", "lore:demon-hunters-and-methods"],
+    "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "echo-craft",
-    "name": "Echo-Craft & Heliograph Relays",
-    "category": "Arts & Signaling",
-    "summary": "How bronze bells and brass mirrors carry news across the coiled walls faster than any horse.",
+    "id": "the-grievance",
+    "name": "The Grievance",
+    "category": "Demonic Law",
+    "summary": "A binding curse/debt broadcast across the entire demon race that hunts the debtor relentlessly until the demanded restitution is delivered.",
     "sections": [
       {
-        "heading": "Bell-Codes of the First Valley",
-        "body": "Scholars at [[location:bellspire]] discovered that specific harmonic intervals bounce cleanly off curved granite faces rather than dissolving into wind. A trained listener can distinguish a landslide warning from a grain-rate update five miles down-valley."
+        "heading": "Nature of the Debt",
+        "body": "When [[person:manrock]] lied to [[person:sir-glenn]] about the route of the thieves who stole [[item:revenge]] from [[location:ashenburg]], the [[person:cloaked-shapeshifter]] imposed a **Grievance** upon him. Once cast, word spreads across the entire demon race: no place stays safe while the debt remains unpaid."
       },
       {
-        "heading": "Sun-Glass Lines",
-        "body": "On clear days, the [[lineage:order-unwound-scroll]] flashes shuttered sunlight from [[location:galewatch]] up to [[location:mount-solis]], where mirrors bend the code straight down into [[location:aurelia]]. Fog banks remain the relay's chief enemy."
+        "heading": "Manrock's Sentence",
+        "body": "Manrock was ordered to deliver proof of Sir Glenn's death, trailed closely by a talking raven handler. As Sir Glenn later confirms in [[location:shadowcliff-castle]]'s bailey: *\"A Grievance never ends until it is repaired, and it is not repaired while I live.\"*"
       }
     ],
-    "relatedIds": ["location:bellspire", "location:mount-solis", "item:sun-glass-lens", "item:chime-hammer"],
-    "status": "placeholder",
+    "relatedIds": ["person:manrock", "person:cloaked-shapeshifter", "event:manrocks-grievance"],
+    "status": "canon",
+    "spoilerArc": 1
+  },
+  {
+    "id": "soulrot-and-shards",
+    "name": "Soulrot & Shards",
+    "category": "Curses & Relics",
+    "summary": "The tracking corruption of demonic essence, and the rare, forbidden white blades called Shards that sever it—and disintegrate demons on contact.",
+    "sections": [
+      {
+        "heading": "Soulrot",
+        "body": "Soulrot is not ordinary poison, but a corruption of the very essence caused when a demon implants a piece of its essence inside a living host. It acts as a **tracking anchor** across any distance (used slowly on [[person:manrock]] so the Grievance can always find him), or recklessly as a rapid lethal plague (inflicted on [[person:annie]] by [[person:the-iron-warden]]). Symptoms include black crawling veins, radiating fever, convulsions, and coughing blood. **Bloodletting and leeches** slow its spread to buy time."
+      },
+      {
+        "heading": "The Forbidden Cure: Shards",
+        "body": "[[person:dandan]] reveals Soulrot can only be severed by weapons deadly to demons—such as a **[[item:white-dagger-shard|shard]]**. [[person:lady-elara]] secretly kept a white dagger shard in [[location:lakeshore]] despite terrifying risks if discovered. When pressed into Annie's chest, it cured her Soulrot overnight; when it accidentally bounced into Elara's neck, Elara blackened and disintegrated into ash and smoke—confirming her secret nature."
+      },
+      {
+        "heading": "Old Laws Around the Shard",
+        "body": "Dandan states *\"laws older than this world, binding as iron\"* forbid explaining everything the shard truly is. Its discovery at Lakeshore galvanizes the Souled as *\"our first real chance in centuries.\"*"
+      }
+    ],
+    "relatedIds": ["item:white-dagger-shard", "person:lady-elara", "person:annie", "event:elaras-disintegration"],
+    "status": "canon",
+    "spoilerArc": 3
+  },
+  {
+    "id": "seven-enchanted-weapons",
+    "name": "The Seven Enchanted Weapons (& The Eighth)",
+    "category": "Artifacts & Magic",
+    "summary": "Relics of the Forgotten Kingdom held by the seven Royal Knights—and the impossible emergence of Caan's brand-new sword, Revenge.",
+    "sections": [
+      {
+        "heading": "Lost Art of the Forgotten Kingdom",
+        "body": "Only **seven Enchanted Weapons** are known to exist across the realm, each wielded by one of the seven [[lineage:the-royal-knights]]. Forged using methods and materials lost with the [[lineage:forgotten-kingdom]], even royal smith [[person:edric-ironhand]] is believed incapable of making one, and trading one is considered treason. Known blades include the [[item:lightning-sword]], the [[item:pike-of-infinity]], and [[item:sir-glenns-sword]]."
+      },
+      {
+        "heading": "The Eighth Anomaly: Revenge",
+        "body": "[[item:revenge]] shocks both [[person:sir-glenn]] and [[person:the-iron-warden]]. At [[location:ashenburg]], it arcs **red lightning** and flies back into Caan's grip on wind. Inside [[location:shadowcliff-castle]], it summons itself through a blinding crack of light in sync with Caan's heartbeat. At [[location:lakeshore]], it awakens glowing gold and hurls invisible cutting forces that shear stone and snuff out [[person:the-dragon-knight]]'s fire. Worse, the Iron Warden discovers Revenge is neither lost nor forgotten—**it is brand new**, and deliberately sought out [[person:caan-salvas]]."
+      }
+    ],
+    "relatedIds": ["item:revenge", "item:lightning-sword", "item:pike-of-infinity", "item:sir-glenns-sword"],
+    "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "law-of-the-winding-road",
-    "name": "Law of the Winding Road",
-    "category": "Law & Governance",
-    "summary": "The founding compact guaranteeing safe passage, water-sharing, and toll limits along the coiled valleys.",
+    "id": "royal-knights-and-secrecy",
+    "name": "Royal Knights & The Witness Protocol",
+    "category": "Factions & Law",
+    "summary": "The terrifying truth behind the King's seven winged champions and their mandate to leave no living witnesses when revealed.",
     "sections": [
       {
-        "heading": "Right of the Unstopped Oar",
-        "body": "Drafted during the [[event:founding-of-the-first-crown]], the Law declares the Winding Silver and primary Coilway royal neutral strips. No noble house may dam the river or refuse drink to a passing courier carrying a stamped brass disc."
+        "heading": "Angels of Fire and Lightning",
+        "body": "Though public legend treats [[lineage:the-royal-knights]] as peerless mortal champions, both [[person:sir-glenn]] and [[person:the-dragon-knight]] possess inhuman powers: winged flight, lightning/fire manipulation, apparent immortality, and irresistible commanding voices. [[person:caan-salvas]] erupts in horror at realizing they may be demons slaying rival demons."
       },
       {
-        "heading": "Pass Tolls & Disputes",
-        "body": "Shortcut passes such as [[location:cinderstep]] and [[location:whispering-bore]] remain exempt from the free-road clause, allowing [[lineage:house-vaelor]] to levy repair tolls capped by the [[event:cinderstep-accord]]."
+        "heading": "Eliminate All Witnesses",
+        "body": "As Sir Glenn reveals bluntly during [[event:fall-of-lakeshore]]: *\"When Royal Knights reveal their forms, we are bound to eliminate all witnesses. No one will escape. Neither demon nor man.\"* This ruthless edict drove the Dragon Knight to seal Lakeshore inside a living dome of fire, and explains why [[person:zaya]] was spared only because she remained unconscious throughout."
       }
     ],
-    "relatedIds": ["lineage:house-solvane", "event:cinderstep-accord", "event:toll-strike-of-728"],
-    "status": "placeholder",
+    "relatedIds": ["lineage:the-royal-knights", "person:sir-glenn", "person:the-dragon-knight"],
+    "status": "canon",
+    "spoilerArc": 3
+  },
+  {
+    "id": "demon-hunters-and-methods",
+    "name": "Demon Hunters & Field Methods",
+    "category": "Tradecraft",
+    "summary": "How Sir Glenn's company tracks, studies, and fights demons using folklore analysis, attention, and cold steel.",
+    "sections": [
+      {
+        "heading": "Reading Folklore Against Reality",
+        "body": "As [[person:aris]] explains in [[location:ashenburg]], demon hunters gather dusty folk tales from local archives and cross-reference traits across towns (comparing Ashenburg's **Black Imp** with [[location:wooltown]]'s **dark imp of the sewers**) to separate real demons from superstition."
+      },
+      {
+        "heading": "Killing Demons",
+        "body": "Per Aris, killing an embodied demon often mirrors killing a man: *\"You stab it through the heart... Or you can split open its skull... or let it bleed out, I guess.\"* Yet [[person:annie]] stresses vigilance—*\"with demons, attention is everything\"*—while veteran [[person:manrock]] offers the bleak counter-rule: *\"You don't fight demons. You survive them.\"*"
+      }
+    ],
+    "relatedIds": ["lineage:glenn-company", "person:aris", "person:annie", "person:manrock"],
+    "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "cartographers-guild",
-    "name": "The True Survey",
-    "category": "Scholarship",
-    "summary": "The cartographic standards maintained by the Order of the Unwound Scroll to keep spiral maps legible.",
+    "id": "ashenburg-tourney-and-law",
+    "name": "Tourney Rules, Law & Currency",
+    "category": "Society & Custom",
+    "summary": "The written and unwritten laws of the Ashenburg melee, two sources of justice, currency tiers, and the drought squeezing the Heartland.",
     "sections": [
       {
-        "heading": "Why Straight Maps Deceive",
-        "body": "Foreigners arriving at [[location:helixgate]] often try to chart Caan as a grid of roads and north-south miles. Such sheets break quickly: a cliff two hundred yards thick can separate neighbors by ten days of walking. The [[lineage:order-unwound-scroll]] therefore plots every place by both compass bearing and Coil-Turn."
+        "heading": "The Annual Tourney",
+        "body": "Hosted by [[person:count-ashgar]] outside [[location:ashenburg]], the tourney features **the melee** (50 combatants, round of four, final round; **20 silver coins** prize), **the joust**, and **the archery contest**. Official melee rules forbid lethal force or threatening a man's life; disarming ends a match. Unwritten rules taught to Caan by an old knight: avoid fighting early, keep blades sheathed until needed, and play the underdog."
       },
       {
-        "heading": "Red-Seal Copies",
-        "body": "Only maps stamped at [[location:mistmere-abbey]] may be cited in border hearings or tax suits. Rumors persist that [[person:matthias-reed]] left unsealed leaves omitting sensitive hidden vents along the outer rim."
+        "heading": "Law & Justice",
+        "body": "[[person:judge-jason]] defines two fountains of justice: **written law** and **the King's authority** (*\"When the law is silent, it is the king's power that speaks\"*). Horse theft carries at least a year in prison or losing a hand; harming royal blood carries the gallows or beheading."
+      },
+      {
+        "heading": "Currency & Drought",
+        "body": "Coins run from **coppers** (1 copper buys a filthy room and supper at The Laughing Bear) to **silver coins** and **gold/jewels**. Prolonged drought has withered Heartland harvests, frayed trade routes, and left mercenary work scarce."
       }
     ],
-    "relatedIds": ["lineage:order-unwound-scroll", "person:matthias-reed", "item:unwound-atlas"],
-    "status": "placeholder",
-    "spoilerArc": 0
+    "relatedIds": ["location:ashenburg", "person:judge-jason", "person:count-ashgar", "event:ashenburg-melee"],
+    "status": "canon",
+    "spoilerArc": 1
   },
   {
-    "id": "coiled-mythology",
-    "name": "Myth of the Sleeping Coil",
-    "category": "Religion & Myth",
-    "summary": "Folk legends explaining why the mountains wind inward around a mirror lake.",
+    "id": "thresholds-and-elder-wood",
+    "name": "Thresholds & The Elder Wood",
+    "category": "Geography & Magic",
+    "summary": "Thin-veiled sites like Shadowcliff Castle that draw demonic activity, contrasted with the eerie silence of the Elder Wood that demons avoid.",
     "sections": [
       {
-        "heading": "The First Shell",
-        "body": "Old ballads sung in [[location:veridale]] tell of a vast stone leviathan that curled itself asleep to shelter a fallen ember of sky—the glowing waters of [[location:mirror-tarn]]. So long as the kingdom honors harmony on the turns, the mountain sleeps."
+        "heading": "Thresholds",
+        "body": "[[person:sir-glenn]] describes [[location:shadowcliff-castle]] as *\"a place of high spiritual activity... not just a ruin—it's a threshold. The veil between worlds is thinner there.\"* Demons naturally cluster around Forgotten Kingdom ruins steeped in death, history, and lingering magic."
       },
       {
-        "heading": "Superstitions of the Miners",
-        "body": "Smelters in [[location:ochrehold]] never whistle inside deep tunnels lest they mimic the breath drafting through [[location:whispering-bore]] and wake whatever lies beneath the slate roots."
+        "heading": "The Elder Wood Anomaly",
+        "body": "Demons inexplicably avoid the [[location:elder-wood]] stretching between [[location:ashenburg]], [[location:mount-umbra]], and [[location:lakeshore]]. Even so, its stillness is dangerous: water shimmers unnaturally, trees lean away from Mount Umbra, and dreams can spill into waking flesh—leaving [[item:dark-curved-thorn]] embedded in Caan's palm without a single mark on his throat."
       }
     ],
-    "relatedIds": ["location:mirror-tarn", "location:whispering-bore"],
-    "status": "placeholder",
-    "spoilerArc": 0
+    "relatedIds": ["location:shadowcliff-castle", "location:elder-wood", "item:dark-curved-thorn"],
+    "status": "canon",
+    "spoilerArc": 2
   },
   {
-    "id": "river-economy",
-    "name": "Trade & the River Economy",
-    "category": "Economy",
-    "summary": "The circular flow of ore, saffron, grain, salt, and imported goods along the Winding Silver.",
+    "id": "folklore-and-distant-wonders",
+    "name": "Folklore, Runes & Distant Wonders",
+    "category": "Myth & Legend",
+    "summary": "Regional tales catalogued by Aris—the Black Imp, the Winged Night, ancient runes, witchcraft rumors, and mythic lands beyond the King's Road.",
     "sections": [
       {
-        "heading": "Downstream Heavy, Upstream Light",
-        "body": "Heavy timber, barrels of amber wine from [[location:saffron-terraces]], and ingots from [[location:ochrehold]] glide smoothly downstream toward [[location:siltport]]. Hauling imported glass, sea-salt, and spices upstream demands mule-teams on towpaths and counterweight lifts at [[location:drowned-steps]]."
+        "heading": "Regional Demon Tales",
+        "body": "In [[location:ashenburg]]'s City Archives, [[person:aris]] documents the **Black Imp** (matching **[[location:wooltown]]'s dark imp of the sewers**—small, subterranean, manipulating important people) and begins discussing **the Winged Night** before being interrupted."
       },
       {
-        "heading": "Guild Credit Tallies",
-        "body": "Rather than hauling chests of silver coins along mountain passes, trusted factors settle accounts using notched cedar tallies stamped by the [[lineage:riverwright-guild]] in [[location:lanternford]] and [[location:siltport]]."
+        "heading": "Witchcraft & Ancient Runes",
+        "body": "Roadside stone markers outside [[location:lakeshore]] bear ancient runes worn smooth by time. Townsfolk whispered that [[person:lady-elara]] was a witch able to heal, talk to animals, grow plants by touch, and know hidden things. Common folk throughout the Spiral swear by plural **Gods** and wear protective **amulets**."
+      },
+      {
+        "heading": "Beyond the King's Road",
+        "body": "Far past the known valleys lie wonders recorded in the [[item:chronicles-forgotten-kingdom]]: the [[location:glass-wastes]], the [[location:bone-cathedral]], and the [[location:celestial-falls]], as well as the distant lands beyond [[location:dreadthorn]]."
       }
     ],
-    "relatedIds": ["lineage:riverwright-guild", "location:siltport", "location:lanternford", "location:drowned-steps"],
-    "status": "placeholder",
+    "relatedIds": ["location:wooltown", "location:glass-wastes", "location:bone-cathedral", "location:celestial-falls"],
+    "status": "canon",
     "spoilerArc": 0
   }
 ]

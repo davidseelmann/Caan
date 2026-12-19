@@ -1,6 +1,7 @@
 /**
- * Spiral Kingdom Cartographic Geometry Engine
- * Deterministic Archimedean spiral math, terrain generation, and route estimation.
+ * The Spiral — Cartographic Geometry Engine
+ * Deterministic Archimedean spiral math, Elder Wood biomes, Mirror Lake river,
+ * King's Road & mountain approaches, and travel distance estimation.
  */
 
 export function mulberry32(seed) {
@@ -54,7 +55,7 @@ export function createSpiralEngine(config) {
   }
 
   /**
-   * Invert an SVG (x, y) coordinate back to approximate spiral parameters for the Author's Tool.
+   * Invert an SVG (x, y) coordinate back to approximate spiral parameters for the Author's Pin Tool.
    */
   function inverseSpiral(x, y) {
     const dx = (x - sp.cx) / sp.scaleX;
@@ -75,7 +76,6 @@ export function createSpiralEngine(config) {
     let baseAngle = Math.atan2(dy, dx);
     if (baseAngle < 0) baseAngle += 2 * Math.PI;
 
-    // Pick turn integer k whose ridge radius is closest (below or at) r
     let bestTheta = sp.thetaStart;
     let bestDiff = Infinity;
     for (let k = 0; k <= 4; k++) {
@@ -96,10 +96,11 @@ export function createSpiralEngine(config) {
     const isRidge = Math.abs(radialFromRidge) < 20 || Math.abs(radialFromRidge - sp.turnSpacing) < 20;
     const mode = bestTheta > 19.1 ? 'mouth' : isRidge ? 'ridge' : 'valley';
 
-    let turn = 'first-coil';
-    if (bestTheta >= 19.1) turn = 'outer-rim';
-    else if (bestTheta >= 13.4) turn = 'third-coil';
-    else if (bestTheta >= 7.1) turn = 'second-coil';
+    let turn = 'heartland';
+    if (bestTheta >= 19.1) turn = 'outer-beyond';
+    else if (bestTheta >= 13.4) turn = 'third-arm';
+    else if (bestTheta >= 8.9) turn = 'second-arm';
+    else if (bestTheta >= 3.0) turn = 'first-arm';
 
     const offset = mode === 'valley' ? Math.round(radialFromRidge - sp.turnSpacing / 2) : radialFromRidge;
 
@@ -113,7 +114,7 @@ export function createSpiralEngine(config) {
   }
 
   /**
-   * Build an SVG path string along the spiral between two angles with optional wobble.
+   * Build an SVG path string along the spiral between two angles.
    */
   function buildSpiralPath(thetaA, thetaB, radialDeltaFn = () => 0, step = 0.08) {
     const pts = [];
@@ -141,26 +142,24 @@ export function createSpiralEngine(config) {
   }
 
   /**
-   * Generate deterministic mountain peaks along the coiled spine, avoiding narrow pass gaps visually.
+   * Generate deterministic mountain peaks along the coiled spine, dipping slightly near Shadowcliff's approach.
    */
   function generateMountains() {
     const rng = mulberry32(421973);
     const peaks = [];
-    // Approximate gaps where passes carve through the ridge (slightly smaller foothills there)
-    const passAngles = [7.15, 13.45];
+    const approachAngles = [5.95, 7.35];
 
     const stepBase = 0.24;
     for (let t = sp.thetaStart; t <= sp.thetaEnd; t += stepBase) {
       const jitterT = t + (rng() - 0.5) * 0.06;
-      const distToPass = Math.min(...passAngles.map((pa) => Math.abs(jitterT - pa)));
-      const passFactor = distToPass < 0.22 ? 0.42 : distToPass < 0.42 ? 0.72 : 1.0;
+      const distToPass = Math.min(...approachAngles.map((pa) => Math.abs(jitterT - pa)));
+      const passFactor = distToPass < 0.2 ? 0.58 : distToPass < 0.36 ? 0.8 : 1.0;
 
-      // Primary ridge peak
       const centerJitter = (rng() - 0.5) * 14;
       const p = getSpiralPoint(jitterT, centerJitter);
       const tNorm = (jitterT - sp.thetaStart) / (sp.thetaEnd - sp.thetaStart);
       const height = (20 + rng() * 17 + (1 - tNorm) * 8) * passFactor;
-      const halfW = (17 + rng() * 13) * (0.7 + 0.3 * passFactor);
+      const halfW = (17 + rng() * 13) * (0.72 + 0.28 * passFactor);
 
       peaks.push({
         x: p.x,
@@ -171,8 +170,7 @@ export function createSpiralEngine(config) {
         skew: (rng() - 0.5) * 6,
       });
 
-      // Occasional secondary shoulder peak flanking the ridge
-      if (rng() > 0.38 && distToPass > 0.26) {
+      if (rng() > 0.38 && distToPass > 0.24) {
         const side = rng() > 0.5 ? 1 : -1;
         const shoulder = getSpiralPoint(jitterT + (rng() - 0.5) * 0.08, side * (16 + rng() * 12));
         peaks.push({
@@ -186,111 +184,110 @@ export function createSpiralEngine(config) {
       }
     }
 
-    // Sort back-to-front by Y so southern mountains cleanly overlap northern bases
     peaks.sort((a, bPeak) => a.y - bPeak.y);
     return peaks;
   }
 
   /**
-   * Generate subtle valley forest clusters nestled safely away from the mountain ridges.
+   * Generate lush forest canopies representing the Elder Wood across the First Arm plus light Heartland groves.
    */
   function generateForests() {
     const rng = mulberry32(99123);
     const trees = [];
     const zones = [
-      { t0: 1.5, t1: 3.1, off: 44, count: 18 },
-      { t0: 3.3, t1: 4.9, off: 64, count: 15 },
-      { t0: 5.3, t1: 6.4, off: 50, count: 11 },
-      { t0: 9.0, t1: 10.0, off: 52, count: 14 },
-      { t0: 11.1, t1: 12.7, off: 42, count: 16 },
-      { t0: 14.9, t1: 15.7, off: 64, count: 10 },
-      { t0: 17.8, t1: 18.9, off: 72, count: 10 },
+      // Light Heartland woods between the Eye road and Ashenburg
+      { t0: 1.5, t1: 2.05, off: 48, count: 10 },
+      // Dense Elder Wood stretching from north of Ashenburg past Mount Umbra to Lakeshore
+      { t0: 2.7, t1: 3.35, off: 54, count: 14 },
+      { t0: 3.9, t1: 6.2, off: 52, count: 38 },
+      { t0: 6.9, t1: 7.9, off: 62, count: 18 },
+      // Scattered Second & Third Arm wilderness groves
+      { t0: 10.6, t1: 11.7, off: 50, count: 12 },
+      { t0: 15.2, t1: 16.4, off: 52, count: 12 },
     ];
     for (const z of zones) {
       for (let i = 0; i < z.count; i++) {
         const t = z.t0 + rng() * (z.t1 - z.t0);
-        const off = z.off + (rng() - 0.5) * 20;
+        const off = z.off + (rng() - 0.5) * 24;
         const p = getSpiralPoint(t, off);
-        trees.push({ x: p.x, y: p.y, r: 4.2 + rng() * 3.8 });
+        trees.push({ x: p.x, y: p.y, r: 4.2 + rng() * 4.2 });
       }
     }
     return trees;
   }
 
   /**
-   * Generate the Winding Silver river path from Mirror Tarn out through the Mouth into a delta.
+   * Generate streams winding through the Elder Wood into Mirror Lake and onward through the outer Arms.
    */
-  function generateRiverPath() {
-    const eyeStart = `M ${(sp.cx + 34).toFixed(1)},${(sp.cy + 24).toFixed(1)}`;
-    // Slip through the inner gap south-east of the Eye (thetaStart = 0.9) into First Valley
-    const p1 = getSpiralPoint(1.12, 16);
-    const p2 = getSpiralPoint(1.32, 34);
-    const spiralPts = [];
-    for (let t = 1.48; t <= 19.6; t += 0.14) {
-      const meander = Math.sin(t * 2.9) * 8 + Math.cos(t * 1.4) * 5;
-      spiralPts.push(getSpiralPoint(t, sp.turnSpacing / 2 + meander));
+  function generateRiverPath(locationsById) {
+    const lakePt = locationsById?.get('mirror-lake')?.pos || getSpiralPoint(8.15, sp.turnSpacing / 2 + 8);
+    const upperPts = [];
+    for (let t = 4.6; t <= 8.15; t += 0.14) {
+      const meander = Math.sin(t * 3.1) * 7 + 8;
+      upperPts.push(getSpiralPoint(t, sp.turnSpacing / 2 + meander));
     }
-    const endPt = spiralPts[spiralPts.length - 1];
-    // Delta flare out east beyond Helixgate
-    const out1 = { x: endPt.x + 88, y: endPt.y - 12 };
-    const out2 = { x: endPt.x + 210, y: endPt.y - 38 };
+    const lowerPts = [];
+    for (let t = 8.2; t <= 19.65; t += 0.14) {
+      const meander = Math.sin(t * 2.8) * 8 + Math.cos(t * 1.3) * 5;
+      lowerPts.push(getSpiralPoint(t, sp.turnSpacing / 2 + meander));
+    }
+    const endPt = lowerPts[lowerPts.length - 1];
     const main = [
-      eyeStart,
-      `Q ${(p1.x - 16).toFixed(1)},${(p1.y - 6).toFixed(1)} ${p1.x.toFixed(1)},${p1.y.toFixed(1)}`,
-      `L ${p2.x.toFixed(1)},${p2.y.toFixed(1)}`,
-      ...spiralPts.map((p) => `L ${p.x.toFixed(1)},${p.y.toFixed(1)}`),
-      `Q ${out1.x.toFixed(1)},${out1.y.toFixed(1)} ${out2.x.toFixed(1)},${out2.y.toFixed(1)}`,
+      upperPts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' '),
+      `L ${lakePt.x.toFixed(1)},${lakePt.y.toFixed(1)}`,
+      ...lowerPts.map((p) => `L ${p.x.toFixed(1)},${p.y.toFixed(1)}`),
+      `Q ${(endPt.x + 88).toFixed(1)},${(endPt.y - 12).toFixed(1)} ${(endPt.x + 195).toFixed(1)},${(endPt.y - 34).toFixed(1)}`,
     ].join(' ');
 
-    const branchA = `M ${(endPt.x + 76).toFixed(1)},${(endPt.y - 10).toFixed(1)} Q ${(endPt.x + 145).toFixed(1)},${(endPt.y + 18).toFixed(1)} ${(endPt.x + 230).toFixed(1)},${(endPt.y + 42).toFixed(1)}`;
-    const branchB = `M ${(endPt.x + 110).toFixed(1)},${(endPt.y - 18).toFixed(1)} Q ${(endPt.x + 168).toFixed(1)},${(endPt.y - 54).toFixed(1)} ${(endPt.x + 212).toFixed(1)},${(endPt.y - 98).toFixed(1)}`;
+    const branchA = `M ${(endPt.x + 76).toFixed(1)},${(endPt.y - 10).toFixed(1)} Q ${(endPt.x + 140).toFixed(1)},${(endPt.y + 18).toFixed(1)} ${(endPt.x + 218).toFixed(1)},${(endPt.y + 40).toFixed(1)}`;
+    const branchB = `M ${(endPt.x + 105).toFixed(1)},${(endPt.y - 16).toFixed(1)} Q ${(endPt.x + 162).toFixed(1)},${(endPt.y - 50).toFixed(1)} ${(endPt.x + 206).toFixed(1)},${(endPt.y - 90).toFixed(1)}`;
 
     return { main, branchA, branchB };
   }
 
   /**
-   * Generate the Grand Coilway Road tracing gently along the valleys, plus High Pass cross-cuts.
+   * Generate the King's Road running from The Eye through Ashenburg and the Arms,
+   * plus the mountain trail climbing from the Elder Wood up to Shadowcliff Castle on Mount Umbra.
    */
   function generateRoadPaths(locationsById) {
-    const eyePt = locationsById.get('aurelia')?.pos || { x: sp.cx - 20, y: sp.cy - 10 };
+    const eyePt = locationsById.get('the-eye')?.pos || { x: sp.cx, y: sp.cy };
     const pStart = getSpiralPoint(1.18, 28);
     const roadPts = [];
-    for (let t = 1.45; t <= 19.8; t += 0.16) {
-      const meander = Math.sin(t * 2.9 + 0.9) * 10 - 9;
+    for (let t = 1.45; t <= 19.7; t += 0.16) {
+      const meander = Math.sin(t * 2.7 + 0.8) * 8 - 8;
       roadPts.push(getSpiralPoint(t, sp.turnSpacing / 2 + meander));
     }
     const endPt = roadPts[roadPts.length - 1];
-    const coilway = [
+    const kingsRoad = [
       `M ${eyePt.x.toFixed(1)},${eyePt.y.toFixed(1)}`,
-      `Q ${(sp.cx + 10).toFixed(1)},${(sp.cy + 46).toFixed(1)} ${pStart.x.toFixed(1)},${pStart.y.toFixed(1)}`,
+      `Q ${(sp.cx + 12).toFixed(1)},${(sp.cy + 42).toFixed(1)} ${pStart.x.toFixed(1)},${pStart.y.toFixed(1)}`,
       ...roadPts.map((p) => `L ${p.x.toFixed(1)},${p.y.toFixed(1)}`),
-      `L ${(endPt.x + 95).toFixed(1)},${(endPt.y + 24).toFixed(1)}`,
+      `L ${(endPt.x + 88).toFixed(1)},${(endPt.y + 22).toFixed(1)}`,
     ].join(' ');
 
-    // Cross-ridge High Pass shortcuts
-    const makePassLine = (idA, idPass, idB) => {
+    const makeTrail = (idA, idB, idC) => {
       const a = locationsById.get(idA)?.pos;
-      const mid = locationsById.get(idPass)?.pos;
-      const bLoc = locationsById.get(idB)?.pos;
-      if (!a || !mid || !bLoc) return null;
-      return `M ${a.x.toFixed(1)},${a.y.toFixed(1)} Q ${mid.x.toFixed(1)},${mid.y.toFixed(1)} ${bLoc.x.toFixed(1)},${bLoc.y.toFixed(1)}`;
+      const mid = locationsById.get(idB)?.pos;
+      const c = idC ? locationsById.get(idC)?.pos : null;
+      if (!a || !mid) return null;
+      return c
+        ? `M ${a.x.toFixed(1)},${a.y.toFixed(1)} Q ${mid.x.toFixed(1)},${mid.y.toFixed(1)} ${c.x.toFixed(1)},${c.y.toFixed(1)}`
+        : `M ${a.x.toFixed(1)},${a.y.toFixed(1)} L ${mid.x.toFixed(1)},${mid.y.toFixed(1)}`;
     };
 
     const passes = [
-      { id: 'pass-cinderstep', d: makePassLine('saffron-terraces', 'cinderstep', 'ochrehold'), label: 'Cinderstep Pass' },
-      { id: 'pass-bore', d: makePassLine('mistmere-abbey', 'whispering-bore', 'siltport'), label: 'Whispering Bore' },
+      { id: 'trail-shadowcliff', d: makeTrail('elder-wood', 'mount-umbra', 'shadowcliff-castle'), label: 'Mount Umbra Ascent' },
+      { id: 'trail-lakeshore', d: makeTrail('shadowcliff-castle', 'lakeshore'), label: 'Downhill Path' },
     ].filter((p) => p.d);
 
-    return { coilway, passes };
+    return { kingsRoad, passes };
   }
 
-  /**
-   * Approximate arc length along the spiral valley between two effective angles.
-   */
   function getEffectiveTheta(loc) {
     if (loc.spiral?.mode === 'eye') return 0.9;
     if (loc.spiral?.mode === 'ridge') return loc.spiral.theta;
-    return loc.spiral?.theta ?? 1.0;
+    if (typeof loc.spiral?.theta === 'number') return loc.spiral.theta;
+    return 19.8;
   }
 
   function computeSpiralArcPx(thetaA, thetaB) {
@@ -310,7 +307,7 @@ export function createSpiralEngine(config) {
   }
 
   /**
-   * Compute realistic distance comparison between two locations (Crow-flies vs Coilway vs Pass Shortcut).
+   * Compute distance comparison between two locations (Crow-flies vs King's Road vs Mountain Cut).
    */
   function computeRouteDistance(locA, locB) {
     const lpp = sp.leaguesPerPx;
@@ -321,37 +318,32 @@ export function createSpiralEngine(config) {
     const tB = getEffectiveTheta(locB);
     const turnDelta = Math.abs(tB - tA);
 
-    // Following the winding Coilway valley
-    let coilPx = directPx;
+    let roadPx = directPx;
     if (turnDelta > 0.7 && !(locA.turn === 'eye' && locB.turn === 'eye')) {
-      coilPx = computeSpiralArcPx(tA, tB) * 1.06;
+      roadPx = computeSpiralArcPx(tA, tB) * 1.06;
     }
-    const coilLeagues = Math.max(directLeagues, Math.round(coilPx * lpp));
+    const roadLeagues = Math.max(directLeagues, Math.round(roadPx * lpp));
 
-    // Shortcut using mountain passes (if crossing between coils, cut ~36–48% of distance)
-    const sameCoil = locA.turn === locB.turn;
-    const passLeagues = sameCoil
-      ? coilLeagues
-      : Math.max(directLeagues + 4, Math.round(coilLeagues * 0.58));
+    const sameRing = locA.turn === locB.turn;
+    const shortcutLeagues = sameRing
+      ? roadLeagues
+      : Math.max(directLeagues + 4, Math.round(roadLeagues * 0.58));
 
     return {
       directLeagues,
-      coilLeagues,
-      passLeagues,
-      coilPx,
-      sameCoil,
-      usesPass: !sameCoil && coilLeagues - passLeagues >= 6,
+      roadLeagues,
+      shortcutLeagues,
+      sameRing,
+      usesShortcut: !sameRing && roadLeagues - shortcutLeagues >= 6,
       travelTimes: config.travelModes.map((m) => ({
         ...m,
-        coilDays: (coilLeagues / m.leaguesPerDay).toFixed(1),
-        passDays: (passLeagues / m.leaguesPerDay).toFixed(1),
+        roadDays: (roadLeagues / m.leaguesPerDay).toFixed(1),
+        shortcutDays: (shortcutLeagues / m.leaguesPerDay).toFixed(1),
+        directDays: (directLeagues / m.leaguesPerDay).toFixed(1),
       })),
     };
   }
 
-  /**
-   * Compute straight-line distance in Leagues between two raw SVG points (for interactive Measure tool).
-   */
   function measureSegment(pA, pB) {
     const px = Math.hypot(pB.x - pA.x, pB.y - pA.y);
     const leagues = px * sp.leaguesPerPx;

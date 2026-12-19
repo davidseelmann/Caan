@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Spiral Kingdom of Caan — Interactive Atlas Viewport, Toolbar & Dossier
+   The Spiral — Interactive Atlas Viewport, Toolbar & Dossier
    ========================================================================== */
 
 .map-workspace {
@@ -481,6 +481,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem;
+  padding-right: 2.35rem;
   margin-bottom: 0.3rem;
 }
 

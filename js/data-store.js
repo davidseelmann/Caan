@@ -54,8 +54,8 @@ export async function loadDataStore() {
     loc.pos = spiral.resolveLocationPoint(loc);
   }
 
-  // Sort events chronologically
-  events.sort((a, b) => a.year - b.year);
+  // Sort events chronologically by canonical order
+  events.sort((a, b) => (a.order ?? a.year ?? 0) - (b.order ?? b.year ?? 0));
 
   const maps = {
     era: new Map(config.eras.map((e) => [e.id, e])),
@@ -161,6 +161,13 @@ export async function loadDataStore() {
     return [...map.values()].sort((a, b) => a.type.localeCompare(b.type) || a.name.localeCompare(b.name));
   }
 
+  function formatInlineMarkdown(escaped) {
+    return escaped
+      .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
+      .replace(/`([^`\n]+)`/g, '<code>$1</code>');
+  }
+
   function renderRichText(rawText) {
     if (!rawText) return '';
     let result = '';
@@ -168,7 +175,7 @@ export async function loadDataStore() {
     WIKI_LINK_RE.lastIndex = 0;
     let match;
     while ((match = WIKI_LINK_RE.exec(rawText)) !== null) {
-      result += escapeHtml(rawText.slice(lastIdx, match.index));
+      result += formatInlineMarkdown(escapeHtml(rawText.slice(lastIdx, match.index)));
       const type = match[1];
       const id = match[2];
       const customLabel = match[3];
@@ -183,7 +190,7 @@ export async function loadDataStore() {
       }
       lastIdx = match.index + match[0].length;
     }
-    result += escapeHtml(rawText.slice(lastIdx));
+    result += formatInlineMarkdown(escapeHtml(rawText.slice(lastIdx)));
     return result;
   }
 

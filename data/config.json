@@ -1,8 +1,8 @@
 {
-  "title": "The Spiral Kingdom of Caan",
-  "shortTitle": "Spiral Kingdom",
-  "subtitle": "An Atlas & Living Codex of the Coiled Realm",
-  "statusNote": "Placeholder lore canon — prepared for future story authoring.",
+  "title": "The Spiral",
+  "shortTitle": "The Spiral",
+  "subtitle": "Atlas & Living Codex of the Demon Hunters Chronicle",
+  "statusNote": "Canonical lore extracted from Demon_Hunters_4.docx.",
   "viewBox": {
     "width": 1600,
     "height": 1200
@@ -26,102 +26,116 @@
       "shortName": "The Eye",
       "order": 0,
       "color": "#9c6f23",
-      "description": "The sunlit inner caldera sheltered by the first ring of mountains, seat of the Crown and Mirror Tarn."
+      "description": "The center of the Spiral—seat of the King, the Royal Council, the Royal Library, Edric Ironhand's Royal Forge, and lower terraces lined with beggars."
     },
     {
-      "id": "first-coil",
-      "name": "First Valley",
-      "shortName": "1st Coil",
+      "id": "heartland",
+      "name": "The Heartland",
+      "shortName": "Heartland",
       "order": 1,
-      "color": "#496244",
-      "description": "The high terraced garden valley coiled between the Inner Spine and Second Rampart, famed for orchards and bell-cloisters."
+      "color": "#8c5a2b",
+      "description": "The central inner region of the realm surrounding the Eye. Royal Knights are seldom seen here; home to white-walled Ashenburg."
     },
     {
-      "id": "second-coil",
-      "name": "Second Valley",
-      "shortName": "2nd Coil",
+      "id": "first-arm",
+      "name": "The First Arm",
+      "shortName": "1st Arm",
       "order": 2,
-      "color": "#8c4a2b",
-      "description": "The middle basin of foundries, river crossings, and mist-veiled abbeys where ore meets ink."
+      "color": "#496244",
+      "description": "The innermost outer ring beyond the Heartland—containing the ancient Elder Wood, Mount Umbra, Shadowcliff Castle, Lakeshore, and Mirror Lake."
     },
     {
-      "id": "third-coil",
-      "name": "Third Valley",
-      "shortName": "3rd Coil",
+      "id": "second-arm",
+      "name": "The Second Arm",
+      "shortName": "2nd Arm",
       "order": 3,
-      "color": "#2a5c62",
-      "description": "The broad outer basin of barges, salt caravans, scarred battlegrounds, and ancient river locks."
+      "color": "#7d3d28",
+      "description": "A harsher middle ring of monsters, curses, and strange rumors—homeland of Sir Gyldon and Wooltown, and one source of the surging demon hosts."
     },
     {
-      "id": "outer-rim",
-      "name": "Outer Rampart & Mouth",
-      "shortName": "Outer Rim",
+      "id": "third-arm",
+      "name": "The Third Arm",
+      "shortName": "3rd Arm",
       "order": 4,
+      "color": "#2a5c62",
+      "description": "The outermost arm of the Spiral where the land grows fouler and demons traditionally dwell before being drawn inward toward the Eye."
+    },
+    {
+      "id": "outer-beyond",
+      "name": "Beyond the Spiral",
+      "shortName": "The Beyond",
+      "order": 5,
       "color": "#5c4d3e",
-      "description": "The great eastern opening of the spiral and the sheer wall overlooking the misty lands beyond Caan."
+      "description": "Distant borderlands and legendary wonders far beyond the King's Road—the Dreadthorn, the Glass Wastes, the Bone Cathedral, and the Celestial Falls."
     }
   ],
   "eras": [
     {
-      "id": "age-of-coiling",
-      "name": "Age of Coiling",
-      "span": "1–240 SC",
-      "startYear": 1,
-      "endYear": 240,
+      "id": "old-way",
+      "name": "Before Kan and Shah — The Old Way",
+      "span": "Ancient Past",
+      "order": 1,
       "color": "#6e5a44",
-      "summary": "The mythic settling of the caldera, raising of the first sluices, and charting of the winding river."
+      "summary": "The lost age when the Souled and Unsouled lived in balance, the Forgotten Kingdom stood, and the seven Enchanted Weapons were forged."
     },
     {
-      "id": "first-crown",
-      "name": "Era of the First Crown",
-      "span": "241–510 SC",
-      "startYear": 241,
-      "endYear": 510,
+      "id": "the-truce",
+      "name": "The Truce & The Cursing",
+      "span": "Centuries Ago",
+      "order": 2,
+      "color": "#7d2d24",
+      "summary": "The Souled were forbidden human form, hunted across the mountains, and degraded into beasts and corpses while the King retained body-hopping immortality."
+    },
+    {
+      "id": "recent-years",
+      "name": "Recent Decades & Scars",
+      "span": "~50 Years Ago – Present",
+      "order": 3,
       "color": "#9c6f23",
-      "summary": "House Solvane unites the three valleys under the Law of the Winding Road and raises Aurelia."
+      "summary": "Royal Knights leave rare marks across the Heartland, drought drains coin, Caan's parents die, Revenge is forged, and demons grow restless."
     },
     {
-      "id": "fracture-wars",
-      "name": "The Fracture Wars",
-      "span": "511–698 SC",
-      "startYear": 511,
-      "endYear": 698,
-      "color": "#8c2d23",
-      "summary": "Three generations of border siege over the High Passes, leaving Ashcrown in ruin and forging new charters."
+      "id": "ashenburg-shadowcliff",
+      "name": "Ashenburg & Shadowcliff",
+      "span": "Arcs I–II",
+      "order": 4,
+      "color": "#496244",
+      "summary": "Caan Salvas enters the 29th Ashenburg melee, exposes Revenge, becomes Sir Glenn's squire, and escapes the Iron Warden's fortress inside Mount Umbra."
     },
     {
-      "id": "present-turning",
-      "name": "The Present Turning",
-      "span": "699–742 SC",
-      "startYear": 699,
-      "endYear": 742,
+      "id": "lakeshore-council",
+      "name": "Lakeshore & The Council",
+      "span": "Arcs III–IV",
+      "order": 5,
       "color": "#2a5c62",
-      "summary": "A fragile peace of toll-barges, guild debt, and whispered rumors from beyond Helixgate."
+      "summary": "Soulrot strikes Annie, Lady Elara's shard disintegrates her, the Dragon Knight seals Lakeshore in fire, and the Iron Warden kneels to the Forbidden Child."
     }
   ],
   "locationTypes": {
-    "capital": { "label": "Capital Citadel", "plural": "Capitals", "size": 12 },
+    "capital": { "label": "Capital Seat", "plural": "Capitals", "size": 12 },
     "city": { "label": "Walled City", "plural": "Cities", "size": 9 },
-    "town": { "label": "Valley Town", "plural": "Towns", "size": 7 },
-    "fortress": { "label": "Fortress", "plural": "Fortresses", "size": 8.5 },
-    "pass": { "label": "High Pass / Tunnel", "plural": "Passes", "size": 8 },
+    "town": { "label": "Town", "plural": "Towns", "size": 7 },
+    "fortress": { "label": "Fortress / Castle", "plural": "Fortresses", "size": 8.5 },
+    "pass": { "label": "Border Region", "plural": "Borders", "size": 8 },
     "ruin": { "label": "Ruin", "plural": "Ruins", "size": 7.5 },
-    "landmark": { "label": "Landmark", "plural": "Landmarks", "size": 7 }
+    "landmark": { "label": "Landmark / Region", "plural": "Landmarks", "size": 7 }
   },
   "spoilerArcs": [
     { "id": 0, "label": "Core Lore (No Spoilers)", "short": "Core" },
-    { "id": 1, "label": "Arc I — The Outer Mouth", "short": "Arc I" },
-    { "id": 2, "label": "Arc II — The Iron Coil", "short": "Arc II" },
-    { "id": 3, "label": "Arc III — Inside the Eye", "short": "Arc III" }
+    { "id": 1, "label": "Arc I — Ashenburg", "short": "Arc I" },
+    { "id": 2, "label": "Arc II — Shadowcliff Castle", "short": "Arc II" },
+    { "id": 3, "label": "Arc III — Lakeshore", "short": "Arc III" },
+    { "id": 4, "label": "Arc IV — The Council", "short": "Arc IV" }
   ],
   "travelModes": [
-    { "id": "foot", "label": "On Foot", "leaguesPerDay": 7, "note": "Caravan pace along graded valley roads" },
-    { "id": "horse", "label": "Post Horse", "leaguesPerDay": 15, "note": "Crown courier with relay stables" },
-    { "id": "barge", "label": "River Barge", "leaguesPerDay": 11, "note": "Downstream Winding Silver (slower upstream)" }
+    { "id": "foot", "label": "On Foot", "leaguesPerDay": 7, "note": "On foot along the King's Road or forest tracks" },
+    { "id": "horse", "label": "Horse / Carriage", "leaguesPerDay": 15, "note": "Steady travel along the King's Road" },
+    { "id": "flight", "label": "Royal Knight Flight", "leaguesPerDay": 85, "note": "Dragon Knight crosses from Lakeshore to the Eye in ~1 day" }
   ],
   "valleyLabels": [
-    { "id": "lbl-first-valley", "text": "FIRST VALLEY", "thetaStart": 2.35, "thetaEnd": 3.7, "offset": 62 },
-    { "id": "lbl-second-valley", "text": "SECOND VALLEY", "thetaStart": 8.85, "thetaEnd": 10.05, "offset": 64 },
-    { "id": "lbl-third-valley", "text": "THIRD VALLEY", "thetaStart": 14.8, "thetaEnd": 15.85, "offset": 64 }
+    { "id": "lbl-heartland", "text": "HEARTLAND", "thetaStart": 1.15, "thetaEnd": 2.05, "offset": 56 },
+    { "id": "lbl-first-arm", "text": "FIRST ARM", "thetaStart": 3.9, "thetaEnd": 4.75, "offset": 64 },
+    { "id": "lbl-second-arm", "text": "SECOND ARM", "thetaStart": 10.35, "thetaEnd": 11.4, "offset": 64 },
+    { "id": "lbl-third-arm", "text": "THIRD ARM", "thetaStart": 15.2, "thetaEnd": 16.5, "offset": 64 }
   ]
 }

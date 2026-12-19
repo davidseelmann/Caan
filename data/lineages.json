@@ -1,137 +1,210 @@
 [
   {
-    "id": "house-solvane",
-    "name": "House Solvane",
-    "type": "royal-house",
-    "motto": "Still at the Center, Sure on the Turn",
-    "seatId": "aurelia",
-    "foundedEra": "first-crown",
+    "id": "the-royal-knights",
+    "name": "The Royal Knights",
+    "type": "order",
+    "motto": "Eliminate All Witnesses When the Form Is Revealed",
+    "seatId": "the-eye",
+    "foundedEra": "the-truce",
     "heraldry": {
       "primary": "#9c6f23",
-      "secondary": "#2a2018",
-      "accent": "#f1dfb4",
-      "pattern": "spiral-field",
+      "secondary": "#1e3a5f",
+      "accent": "#f5ecd7",
+      "pattern": "quarter",
       "emblem": "sun-spiral"
     },
-    "summary": "The solar dynasty ruling from Aurelia inside the Eye, keepers of the Spiral Calendar and supreme arbiters of the Winding Road.",
-    "description": "House Solvane rose to primacy during the [[event:founding-of-the-first-crown]] by mediating the bitter water disputes between the upper orchards and lower foundries. Rather than conquering by iron alone, they codified the [[lore:law-of-the-winding-road]] and bound the three valleys together with shared tolls and astronomical reckoning.\n\nTheir legitimacy rests visibly upon custody of the [[item:astrolabe-of-the-eye]] and the quiet support of the [[lineage:order-unwound-scroll]].",
-    "territoryTurns": [
-      { "type": "eye" }
-    ],
-    "status": "placeholder",
+    "summary": "Elite order of seven winged, elemental-blade-wielding knights—each carrying one of the seven Enchanted Weapons—who enforce the King's order across the Arms.",
+    "description": "Known to commoners as feared emissaries of [[lineage:the-crown]], the seven Royal Knights operate independently, spending most of their time in the outer Arms rather than the Heartland. Known members are **[[person:sir-glenn|Sir Glenn (the Griffin Knight)]]**, **[[person:the-dragon-knight|the Dragon Knight]]**, and **[[person:the-bull-knight|the Bull Knight]]**.\n\nThey maintain an informant network to track anomalous relics like [[item:revenge]]. In truth, they possess supernatural forms—white-and-gold feathered wings and blue lightning for Glenn; fiery wings and flame for the Dragon Knight—and are bound by a ruthless mandate ([[lore:royal-knights-and-secrecy]]): whenever their forms are revealed, they must **eliminate every witness, demon or man**.",
+    "territoryTurns": [],
+    "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "house-vaelor",
-    "name": "House Vaelor",
-    "type": "noble-house",
-    "motto": "Cut True Through Stone",
-    "seatId": "ochrehold",
-    "foundedEra": "first-crown",
+    "id": "glenn-company",
+    "name": "Sir Glenn's Demon Hunters",
+    "type": "order",
+    "motto": "Attention Is Everything",
+    "seatId": "ashenburg",
+    "foundedEra": "recent-years",
     "heraldry": {
-      "primary": "#7d2d24",
-      "secondary": "#2e2824",
-      "accent": "#d8a85c",
+      "primary": "#2d4c73",
+      "secondary": "#f0ead9",
+      "accent": "#c89b3c",
+      "pattern": "bend",
+      "emblem": "compass-quill"
+    },
+    "summary": "The small demon-hunting retinue led by Sir Glenn, traveling across the Spiral with Annie, Aris, the old driver, and newly recruited squire Caan Salvas.",
+    "description": "Led by **[[person:sir-glenn]]**, this company tracks demons pushing inward from the Second and Third Arms toward the Heartland. Members include **[[person:annie]]** (three to five years with Glenn; fighter and planner), **[[person:aris]]** (one year; scholar recruited from the Royal Library), the enigmatic **[[person:the-old-driver]]**, and **[[person:caan-salvas]]** (unexpectedly appointed squire despite Glenn's habit of refusing squires).\n\nThey cross-reference regional folklore ([[lore:folklore-and-distant-wonders]]) against real supernatural events and investigate lost or anomalous relics like [[item:revenge]].",
+    "territoryTurns": [],
+    "status": "canon",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-souled",
+    "name": "The Souled (Demons)",
+    "type": "order",
+    "motto": "We Would Have the Old Way Back",
+    "seatId": "shadowcliff-castle",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#6e3f23",
+      "secondary": "#1d1815",
+      "accent": "#c24436",
       "pattern": "chevron",
       "emblem": "anvil-peak"
     },
-    "summary": "Industrious iron-lords of the Second Valley who control the realm's deepest mines, High Passes, and bridge-works.",
-    "description": "Hard-edged and pragmatic, House Vaelor carved wealth directly out of the slate spines separating the coils. Both [[location:cinderstep]] and [[location:whispering-bore]] remain under their sworn wardenship, granting them unmatched strategic leverage whenever royal decrees displease the foundry masters.\n\nTheir charter—embodied in the [[item:vaelor-iron-charter]]—was reaffirmed in blood and ink at the [[event:cinderstep-accord]].",
+    "summary": "What 'demons' call themselves—ancient beings, some once proud human lords, cursed after the Truce into beasts, shadows, and corpses.",
+    "description": "Known to humans as **demons**, the Souled call ordinary mortals *the Unsouled*. According to [[person:the-iron-warden]] and [[person:dandan]], before **Kan and Shah** they lived in balance under the [[lore:the-souled-and-the-old-way|Old Way]]—relinquishing unions among themselves to halt *the Offspring* while keeping the power to slip into new forms when bodies withered.\n\nHunted and cursed since [[event:the-truce-event|The Truce]], most have lost the art of human form and degraded into beasts, ravens, owls, shadow-pools, or corpses. Organized around masters like the Iron Warden, [[person:zyx]], and the [[person:cloaked-shapeshifter]], they bind human debtors via [[lore:the-grievance|a Grievance]] and seek a [[item:white-dagger-shard|shard]] to break their curse and topple [[person:the-king]].",
     "territoryTurns": [
-      { "type": "band", "thetaStart": 7.2, "thetaEnd": 10.0, "offset": 56 }
+      { "type": "band", "thetaStart": 11.2, "thetaEnd": 18.6, "offset": 56 }
     ],
-    "status": "placeholder",
+    "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "house-oakhaven",
-    "name": "House Oakhaven",
+    "id": "the-crown",
+    "name": "The Crown & Royal Guard",
+    "type": "royal-house",
+    "motto": "When Law Is Silent, the King's Power Speaks",
+    "seatId": "the-eye",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#8c2d23",
+      "secondary": "#241914",
+      "accent": "#d9b059",
+      "pattern": "spiral-field",
+      "emblem": "sun-spiral"
+    },
+    "summary": "The ruling monarchy seated at the Eye, protected by the Royal Guard and accused by the Iron Warden of slipping from body to body across countless lives.",
+    "description": "Ruling from [[location:the-eye]], **[[person:the-king]]** commands both [[lineage:the-royal-knights]] and the **Royal Guard** (which recently lost the frail veteran [[person:sir-leonard]] to fever—the seat [[person:manrock]] hopes to win). [[person:lady-elara]] was a distant relation of royal blood, making harm to her a capital crime.\n\nIn the ruins of [[location:lakeshore]], [[person:the-iron-warden]] reveals a darker claim: the King *\"slips from one body to the next, living countless lives, but denies us the same freedom.\"*",
+    "territoryTurns": [
+      { "type": "eye" }
+    ],
+    "status": "canon",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-salvas",
+    "name": "House Salvas",
     "type": "noble-house",
-    "motto": "Every Root Remembers Rain",
-    "seatId": "veridale",
-    "foundedEra": "age-of-coiling",
+    "motto": "Nowhere. I Come From Nowhere.",
+    "seatId": "ashenburg",
+    "foundedEra": "recent-years",
+    "heraldry": {
+      "primary": "#4a433d",
+      "secondary": "#7d2d24",
+      "accent": "#d4a84f",
+      "pattern": "party-per-pale",
+      "emblem": "anvil-peak"
+    },
+    "summary": "The family of Caan Salvas—whose mother and father were slain before his eyes by the Dragon Knight, leaving him the 'Forbidden Child.'",
+    "description": "Remembered only in flashes of green hills, a valley river, a thatched house, and a father's forge smelling of hot iron, Caan's family was wiped out in his childhood when [[person:the-dragon-knight]] burned their home and murdered [[person:caan-mother]] and [[person:caan-father]] while young [[person:caan-salvas]] hid beneath the kitchen table.\n\nOnly in [[location:lakeshore]]'s ruins does [[person:the-iron-warden]] speak Caan's full name aloud—**Caan Salvas**—and kneel before him as the **Forbidden Child**.",
+    "territoryTurns": [],
+    "status": "canon",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-ashgar",
+    "name": "House Ashgar",
+    "type": "noble-house",
+    "motto": "White Walls & The Bell",
+    "seatId": "ashenburg",
+    "foundedEra": "recent-years",
+    "heraldry": {
+      "primary": "#6e553b",
+      "secondary": "#ede2c9",
+      "accent": "#c09341",
+      "pattern": "party-per-pale",
+      "emblem": "portcullis"
+    },
+    "summary": "Ruling house of white-walled Ashenburg for thirty years, headed by Count Ashgar alongside his distant cousin Sir Ecco and Judge Jason.",
+    "description": "For three decades, **[[person:count-ashgar]]** has governed [[location:ashenburg]] and hosted its annual tourney (currently his 29th). His distant cousin **[[person:sir-ecco]]** captains the city guard, whose dark leather vests bear Ashenburg's official insignia: the city's white-and-gold bell tower.\n\nThe house is plunged into crisis after the [[event:ashenburg-melee]] when [[person:caan-salvas]] summons [[item:revenge]] in front of the crowd, drawing both [[person:sir-glenn]] and the [[person:cloaked-shapeshifter]] who blinds Sir Ecco.",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 1.4, "thetaEnd": 3.0, "offset": 56 }
+    ],
+    "status": "canon",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-paxis",
+    "name": "House Paxis",
+    "type": "noble-house",
+    "motto": "Lord of Mirror Lake",
+    "seatId": "lakeshore",
+    "foundedEra": "recent-years",
+    "heraldry": {
+      "primary": "#2a5c62",
+      "secondary": "#dce3e0",
+      "accent": "#b58536",
+      "pattern": "chevron",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Wealthy countship of Lakeshore held by Count Paxis and his royal-blooded wife Lady Elara until the town's destruction.",
+    "description": "Ruled from a town manor along [[location:lakeshore]]'s winding streets, House Paxis became tied to [[lineage:the-crown]] five years earlier when **[[person:count-paxis]]** married the distant royal relation **[[person:lady-elara]]** after his first wife's death.\n\nServed by the flustered retainer **[[person:edgar]]**, the house fell into terror and grief following Lady Elara's sudden disappearance and the subsequent [[event:fall-of-lakeshore]].",
+    "territoryTurns": [
+      { "type": "band", "thetaStart": 6.1, "thetaEnd": 8.6, "offset": 56 }
+    ],
+    "status": "canon",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-westford",
+    "name": "The Westfords",
+    "type": "guild",
+    "motto": "Wealth Along the Forest Road",
+    "seatId": "the-eye",
+    "foundedEra": "recent-years",
     "heraldry": {
       "primary": "#496244",
-      "secondary": "#e6dbc1",
+      "secondary": "#ede2c7",
       "accent": "#a47a2d",
       "pattern": "party-per-pale",
       "emblem": "wheat-coil"
     },
-    "summary": "Custodians of the terraced orchards, granaries, and saffron estates winding through the sheltered First Valley.",
-    "description": "Claiming descent from the earliest terrace-builders who turned [[location:veridale]] into a year-round garden, House Oakhaven rarely shouts in council—yet no siege or winter lasts long without their consent. Their marriage ties to [[lineage:house-solvane]] date back over three centuries.\n\nDuring the [[event:blight-of-the-silver-frost]], Oakhaven opened its private seed-vaults freely, winning fierce devotion from commoners across the inner realm.",
-    "territoryTurns": [
-      { "type": "band", "thetaStart": 1.3, "thetaEnd": 3.5, "offset": 56 },
-      { "type": "band", "thetaStart": 5.2, "thetaEnd": 6.8, "offset": 56 }
-    ],
-    "status": "placeholder",
-    "spoilerArc": 0
+    "summary": "Wealthy merchant family known by reputation even to Sir Glenn; funded Revenge unknowingly through Lynoleus Westford's final reward.",
+    "description": "Known even to [[person:sir-glenn]], the Westford merchant house lost **[[person:lynoleus-westford]]** and his daughter **[[person:lya-westford]]** in a bandit ambush on the forest road to [[location:the-eye]] a few years prior. Their bag of jewels—given to sixteen-year-old [[person:caan-salvas]] for rescuing them—paid [[person:edric-ironhand]] in advance to forge [[item:revenge]].",
+    "territoryTurns": [],
+    "status": "canon",
+    "spoilerArc": 1
   },
   {
-    "id": "house-ferren",
-    "name": "House Ferren",
-    "type": "noble-house",
-    "motto": "First to See the Storm",
-    "seatId": "helixgate",
-    "foundedEra": "first-crown",
-    "heraldry": {
-      "primary": "#384654",
-      "secondary": "#d8ccb0",
-      "accent": "#b84435",
-      "pattern": "quarter",
-      "emblem": "portcullis"
-    },
-    "summary": "Warden lineage guarding the Spiral Mouth, outer ramparts, and cavalry flats of the Third Valley.",
-    "description": "Tasked with keeping the outer world at arm's length while letting silver flow inward, House Ferren governs [[location:helixgate]], [[location:galewatch]], and the salt flats around [[location:saltbend]]. Generations of border skirmishes shaped a blunt, watchful culture suspicious of inner-coil court etiquette.\n\nThe devastation of the [[event:burning-of-ashcrown]] still haunts their hall; a broken banner hangs above every table in remembrance.",
-    "territoryTurns": [
-      { "type": "band", "thetaStart": 15.5, "thetaEnd": 20.5, "offset": 54 }
-    ],
-    "status": "placeholder",
-    "spoilerArc": 0
-  },
-  {
-    "id": "order-unwound-scroll",
-    "name": "Order of the Unwound Scroll",
-    "type": "order",
-    "motto": "Straight Lines Lie; Read the Curve",
-    "seatId": "mistmere-abbey",
-    "foundedEra": "age-of-coiling",
-    "heraldry": {
-      "primary": "#2e3c43",
-      "secondary": "#eadec2",
-      "accent": "#c09341",
-      "pattern": "bend",
-      "emblem": "compass-quill"
-    },
-    "summary": "Scholarly brotherhood of cartographers, archivists, bell-tuners, and heliograph observers tending the kingdom's memory.",
-    "description": "Holding neutrality above house banners, the Order maintains the libraries of [[location:mistmere-abbey]], the acoustic relays of [[location:bellspire]], and the high lenses atop [[location:mount-solis]]. Their oath forbids taking arms or altering a verified map at a lord's whim.\n\nEvery cartographer carries a brass divider and swears fidelity to the [[lore:cartographers-guild|True Survey]]—though rumors persist that the senior wardens conceal missing charts inside the locked vaults.",
-    "territoryTurns": [
-      { "type": "band", "thetaStart": 3.6, "thetaEnd": 5.1, "offset": 56 },
-      { "type": "band", "thetaStart": 11.4, "thetaEnd": 13.0, "offset": 56 }
-    ],
-    "status": "placeholder",
-    "spoilerArc": 0
-  },
-  {
-    "id": "riverwright-guild",
-    "name": "The Riverwright Guild",
+    "id": "mirrors-fancy-family",
+    "name": "Keepers of The Mirror's Fancy",
     "type": "guild",
-    "motto": "Current Pays No Tribute",
-    "seatId": "siltport",
-    "foundedEra": "first-crown",
+    "motto": "Best Meat Pies in Lakeshore",
+    "seatId": "lakeshore",
+    "foundedEra": "recent-years",
     "heraldry": {
-      "primary": "#2a5c62",
-      "secondary": "#ede2c7",
-      "accent": "#b58536",
-      "pattern": "party-per-pale",
+      "primary": "#8c5a2b",
+      "secondary": "#384654",
+      "accent": "#f1dfb4",
+      "pattern": "quarter",
       "emblem": "oar-wheel"
     },
-    "summary": "Mighty mercantile syndicate operating the barges, flood-locks, bridges, and wharves along the Winding Silver.",
-    "description": "If the royal houses own the cliffs, the Riverwright Guild owns the artery between them. Centered at [[location:siltport]], the Guild maintains the arched span at [[location:lanternford]] and the massive counterweight basins of the [[location:drowned-steps]].\n\nWithout their pilots and lock-keys, heavy iron from [[location:ochrehold]] would never reach [[location:helixgate]], and grain from [[location:veridale]] would spoil on the piers.",
-    "territoryTurns": [
-      { "type": "band", "thetaStart": 10.0, "thetaEnd": 11.3, "offset": 56 },
-      { "type": "band", "thetaStart": 13.7, "thetaEnd": 15.4, "offset": 56 }
-    ],
-    "status": "placeholder",
+    "summary": "The innkeeping family of Lakeshore's largest inn—the widowed father, daughters Nadya and Zaya, and their blacksmith uncle.",
+    "description": "Operating the large timber-framed thatched inn beside [[location:mirror-lake]], the family stood at the emotional heart of the Lakeshore arc. The [[person:lakeshore-innkeeper]] died bravely swinging a chair against the demonic bird swarm to protect his daughters; **[[person:nadya]]** died when Caan's wild sword-slash collapsed a roof onto her; only younger sister **[[person:zaya]]** survived, pulled unconscious from the flames by [[person:annie]].",
+    "territoryTurns": [],
+    "status": "canon",
+    "spoilerArc": 0
+  },
+  {
+    "id": "forgotten-kingdom",
+    "name": "The Forgotten Kingdom",
+    "type": "royal-house",
+    "motto": "Ancient Already to the Ancients",
+    "seatId": "shadowcliff-castle",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#3a322c",
+      "secondary": "#c8b28d",
+      "accent": "#9c6f23",
+      "pattern": "spiral-field",
+      "emblem": "spiral-field"
+    },
+    "summary": "Vanished ancient empire whose lost arts created the seven Enchanted Weapons and the Fortress of Veils inside Mount Umbra.",
+    "description": "Recorded only in crumbling texts like the [[item:chronicles-forgotten-kingdom]], this extinct civilization raised the **Fortress of Veils** ([[location:shadowcliff-castle]]) and may have used [[location:ashenburg]] as its capital. Its lost forging methods produced the [[lore:seven-enchanted-weapons]]. Demons remain irresistibly drawn to its ruins wherever lingering magic, history, and death endure.",
+    "territoryTurns": [],
+    "status": "canon",
     "spoilerArc": 0
   }
 ]

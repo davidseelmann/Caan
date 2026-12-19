@@ -1,19 +1,37 @@
 /**
  * Web Serial Stories Reader View
- * Displays chapter list and literary reading layout with inline [[wiki-links]],
- * featured entity sidebar, and Spoiler Shield integration.
+ * Organizes all 25 canonical chapters across Arcs I–IV with arc tabs, chapter pills,
+ * Prev/Next navigation, inline [[wiki-links]], companion sidebar, and Spoiler Shield.
  */
 import { escapeHtml } from './data-store.js';
 
 export function renderStoriesView(container, store, options = {}) {
   const maxArc = options.maxArc ?? 99;
-  const activeId = options.storyId || store.stories[0]?.id;
-  const activeStory = store.getEntity('story', activeId) || store.stories[0];
+  const stories = store.stories;
+  const activeIdx = Math.max(
+    0,
+    stories.findIndex((s) => s.id === (options.storyId || stories[0]?.id)),
+  );
+  const activeStory = stories[activeIdx];
 
   if (!activeStory) {
-    container.innerHTML = `<div class="page-shell"><p>No chapters yet.</p></div>`;
+    container.innerHTML = `<div class="page-shell"><p>No chapters found.</p></div>`;
     return;
   }
+
+  // Group chapters by Arc
+  const arcGroups = new Map();
+  for (const st of stories) {
+    const a = st.arc ?? 1;
+    if (!arcGroups.has(a)) {
+      arcGroups.set(a, { arc: a, name: st.arcName || `Arc ${a}`, chapters: [] });
+    }
+    arcGroups.get(a).chapters.push(st);
+  }
+  const activeArc = activeStory.arc ?? 1;
+  const currentArcGroup = arcGroups.get(activeArc);
+  const prevStory = activeIdx > 0 ? stories[activeIdx - 1] : null;
+  const nextStory = activeIdx < stories.length - 1 ? stories[activeIdx + 1] : null;
 
   const isLocked = (activeStory.spoilerArc ?? activeStory.arc ?? 0) > maxArc;
   const featLocs = (activeStory.featuredLocations || [])
@@ -30,18 +48,27 @@ export function renderStoriesView(container, store, options = {}) {
     <div class="page-shell">
       <header class="page-header">
         <div>
-          <div class="page-kicker">Web Serial Folio</div>
+          <div class="page-kicker">Chronicle of Demon Hunters · ${stories.length} Chapters</div>
           <h1 class="page-title">Stories &amp; Chapters</h1>
-          <p class="page-subtitle">Placeholder prelude and chapter outline wired straight into the Atlas and Living Codex.</p>
+          <p class="page-subtitle">Beat-by-beat canonical chapter summaries across Ashenburg, Shadowcliff Castle, Lakeshore, and The Council—cross-linked straight to the Atlas and Codex.</p>
         </div>
         <span class="badge badge-teal">Spoiler Shield: ${maxArc >= 99 ? 'All Arcs' : `Up to Arc ${maxArc}`}</span>
       </header>
 
-      <div class="tab-bar" aria-label="Chapter List">
-        ${store.stories
+      <nav class="tab-bar" aria-label="Story Arcs">
+        ${[...arcGroups.values()]
           .map(
-            (st) =>
-              `<a class="tab-btn ${st.id === activeStory.id ? 'active' : ''}" href="#/stories/${st.id}">${escapeHtml(st.number)} · ${escapeHtml(st.title)}</a>`,
+            (g) =>
+              `<a class="tab-btn ${g.arc === activeArc ? 'active' : ''}" href="#/stories/${g.chapters[0].id}">Arc ${g.arc} · ${escapeHtml(g.name)} <span class="tab-count">${g.chapters.length}</span></a>`,
+          )
+          .join('')}
+      </nav>
+
+      <div class="filter-row" style="margin-bottom:1.5rem">
+        ${(currentArcGroup?.chapters || [])
+          .map(
+            (ch) =>
+              `<a class="btn btn-sm ${ch.id === activeStory.id ? 'btn-primary' : ''}" href="#/stories/${ch.id}">${escapeHtml(ch.number)}: ${escapeHtml(ch.title)}</a>`,
           )
           .join('')}
       </div>
@@ -49,12 +76,13 @@ export function renderStoriesView(container, store, options = {}) {
       <div class="story-layout">
         <article class="story-paper">
           <header class="story-header">
-            <div class="story-number">${escapeHtml(activeStory.number)} · Arc ${activeStory.arc ?? 0}</div>
+            <div class="story-number">Arc ${activeArc} · ${escapeHtml(activeStory.arcName || '')} · ${escapeHtml(activeStory.number)}</div>
             <h2 class="story-title">${escapeHtml(activeStory.title)}</h2>
             ${activeStory.subtitle ? `<p class="story-subtitle">${escapeHtml(activeStory.subtitle)}</p>` : ''}
-            <div style="margin-top:0.65rem;display:flex;justify-content:center;gap:0.45rem">
-              <span class="badge badge-placeholder">${escapeHtml(activeStory.publishedDate)}</span>
-              <span class="badge">${activeStory.wordCount} words</span>
+            <div style="margin-top:0.65rem;display:flex;justify-content:center;gap:0.45rem;flex-wrap:wrap">
+              <span class="badge badge-canon">Canon</span>
+              <span class="badge">${escapeHtml(activeStory.publishedDate)}</span>
+              <span class="badge">~${activeStory.wordCount.toLocaleString()} words in manuscript</span>
             </div>
           </header>
 
@@ -70,51 +98,69 @@ export function renderStoriesView(container, store, options = {}) {
                     .join('')}
                 </div>`
           }
+
+          <div style="display:flex;justify-content:space-between;gap:0.75rem;margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--border-strong);flex-wrap:wrap">
+            ${
+              prevStory
+                ? `<a class="btn" href="#/stories/${prevStory.id}">← ${escapeHtml(prevStory.number)}: ${escapeHtml(prevStory.title)}</a>`
+                : '<span></span>'
+            }
+            ${
+              nextStory
+                ? `<a class="btn btn-primary" href="#/stories/${nextStory.id}">${escapeHtml(nextStory.number)}: ${escapeHtml(nextStory.title)} →</a>`
+                : '<span></span>'
+            }
+          </div>
         </article>
 
         <aside class="story-sidebar" aria-label="Chapter Companion Notes">
-          <div class="side-card">
-            <h3>Featured Locations</h3>
-            <div class="dossier-list">
-              ${featLocs
-                .map(
-                  (l) =>
-                    `<a class="dossier-list-link" href="#/map?focus=${l.id}"><span>${escapeHtml(l.name)}</span><small>Map</small></a>`,
-                )
-                .join('')}
-            </div>
-          </div>
+          ${
+            featLocs.length
+              ? `<div class="side-card">
+                  <h3>Featured Locations</h3>
+                  <div class="dossier-list">
+                    ${featLocs
+                      .map(
+                        (l) =>
+                          `<a class="dossier-list-link" href="#/map?focus=${l.id}"><span>${escapeHtml(l.name)}</span><small>Map</small></a>`,
+                      )
+                      .join('')}
+                  </div>
+                </div>`
+              : ''
+          }
 
-          <div class="side-card">
-            <h3>Featured Characters</h3>
-            <div class="dossier-list">
-              ${featPeople
-                .map(
-                  (p) =>
-                    `<a class="dossier-list-link" href="#/wiki/person/${p.id}"><span>${escapeHtml(p.name)}</span><small>${escapeHtml(p.role)}</small></a>`,
-                )
-                .join('')}
-            </div>
-          </div>
+          ${
+            featPeople.length
+              ? `<div class="side-card">
+                  <h3>Featured Characters</h3>
+                  <div class="dossier-list">
+                    ${featPeople
+                      .map(
+                        (p) =>
+                          `<a class="dossier-list-link" href="#/wiki/person/${p.id}"><span>${escapeHtml(p.name)}</span><small>${escapeHtml(p.role)}</small></a>`,
+                      )
+                      .join('')}
+                  </div>
+                </div>`
+              : ''
+          }
 
-          <div class="side-card">
-            <h3>Background Lore</h3>
-            <div class="dossier-list">
-              ${featLore
-                .map(
-                  (lr) =>
-                    `<a class="dossier-list-link" href="#/wiki/lore/${lr.id}"><span>${escapeHtml(lr.name)}</span><small>Codex</small></a>`,
-                )
-                .join('')}
-            </div>
-          </div>
-
-          <div class="side-card">
-            <h3>Ready for Your Story</h3>
-            <p style="margin:0;font-size:0.86rem;color:var(--ink-muted)">
-              Click any underlined link inside a chapter to jump directly to its codex entry. In your next prompt, supply your plot and we can replace these placeholder chapters and lore live.
-            </p>
-          </div>
+          ${
+            featLore.length
+              ? `<div class="side-card">
+                  <h3>Related Codex Lore</h3>
+                  <div class="dossier-list">
+                    ${featLore
+                      .map(
+                        (lr) =>
+                          `<a class="dossier-list-link" href="#/wiki/lore/${lr.id}"><span>${escapeHtml(lr.name)}</span><small>Codex</small></a>`,
+                      )
+                      .join('')}
+                  </div>
+                </div>`
+              : ''
+          }
         </aside>
       </div>
     </div>
