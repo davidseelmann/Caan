@@ -1416,6 +1416,14 @@
       {
         "heading": "Working Hands & Everyday Field Gear",
         "body": "Quiet local figures anchoring day-to-day trade include [[person:canal-boy-toby]] greasing sluice wedges and [[person:oven-wife-marta]] baking dense kiln-side loaves. Essential working relics and notebooks include [[item:mabel-seed-tally-book]], [[item:nico-slate-case]], [[item:amira-sand-rope]], and [[item:brin-salvage-hook]]."
+      },
+      {
+        "heading": "Phase V Regional Cross-Index",
+        "body": "Further ancient and regional entries anchor the outer map and quiet inland valleys: [[event:mist-weavers-fog-claim]], [[event:pale-glass-arch-fusion]], [[event:split-tooth-sundering]], [[event:alkali-sink-formation]], [[event:steppe-falcon-compact]], [[event:rowan-orchard-grant]], [[event:cinder-spring-tinker-truce]], [[event:green-spring-wayside-gift]], [[event:copper-creek-rush]], [[event:iron-frost-salt-convoy]], [[event:apothecary-fever-manual]], [[event:pine-float-emergency-clear]], [[event:mercer-wool-escort]], [[event:brennan-slate-gate-watch]], and [[event:chapel-quiet-refuge]]."
+      },
+      {
+        "heading": "Phase V Cadet Kin & Workshop Relics",
+        "body": "Quiet cadet voices supporting major houses include [[person:lady-celine-ashgar]], [[person:ser-tobias-ashgar]], and historical shore builder [[person:lord-henrik-paxis]], alongside workshop guides like [[item:maeve-bud-notebook]] and [[item:giles-clay-pattern]]."
       }
     ],
     "relatedIds": [
@@ -2128,6 +2136,10 @@
       {
         "heading": "Further Deep-Dive Treatises",
         "body": "Expand coastal, urban, and everyday scenes further with [[lore:reef-smuggling-and-salt-runs]], [[lore:khor-prison-ships-and-debt]], [[lore:salt-curing-and-winter-larders]], [[lore:chimney-sweeps-and-roof-runners]], [[lore:bridge-tolls-and-ferry-charters]], [[lore:orphan-wards-and-hearth-fostering]], [[lore:tavern-poisons-and-sleeping-draughts]], and [[lore:ancient-road-markers-and-monoliths]]."
+      },
+      {
+        "heading": "Phase V Worldbuilding Treatises",
+        "body": "Round out everyday atmosphere, craft economies, and capital intrigue with [[lore:cloth-trade-and-dyehouses]], [[lore:slate-quarrying-and-roofing]], [[lore:childhood-songs-and-warning-rhymes]], [[lore:wedding-feasts-and-dowry-customs]], [[lore:horse-fairs-and-breeding-lines]], [[lore:prisoners-ransoms-and-parley]], and [[lore:hidden-cellars-of-the-eye]]."
       }
     ],
     "relatedIds": [
@@ -2842,6 +2854,646 @@
       "location:lantern-workshop-terrace",
       "person:lantern-smith-tessa",
       "event:lantern-terrace-surge-order"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "orchards-cider-and-autumn-harvest",
+    "name": "Orchards, Cider Presses & Autumn Harvests",
+    "category": "Society & Custom",
+    "summary": "How sloped Heartland apple terraces fight winter hunger with tangy casks and hay-lined drying lofts.",
+    "sections": [
+      {
+        "heading": "Grafted Roots & Frost Survival",
+        "body": "Ordinary lowland trees split badly under sudden wet sleet. Inside [[location:rowan-orchards]], [[person:lord-garrin-rowan]] keeps frost-tough heritage boughs grafted cleanly with [[item:rowan-grafting-knife]], ensuring blossoms rebound even after harsh cold snaps."
+      },
+      {
+        "heading": "Screw-Press Rhythms",
+        "body": "Autumn turns [[location:old-cider-mill]] loud with creaking oak levers manned by cellar teams like [[person:cider-hand-danny]]. Sweet amber juice drops straight into clean oak casks guarded sharply by [[person:lady-sylvie-rowan]] using [[item:sylvie-oak-spigot]]."
+      },
+      {
+        "heading": "Dried Rings & Capital Scurvy",
+        "body": "Thinly sliced rings drying across sunlit benches logged inside [[item:cedric-drying-ledger]] keep poor tenement toddlers healthy straight past muddy February when fresh greens vanish."
+      },
+      {
+        "heading": "Crisis Generosity",
+        "body": "When rumors shook coastal peace in [[event:rowan-cider-charity]], unlocked orchard gates quieted terrified inland crowds faster than armored spears ever managed."
+      }
+    ],
+    "relatedIds": [
+      "location:rowan-orchards",
+      "location:old-cider-mill",
+      "lineage:house-rowan",
+      "event:rowan-cider-charity"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "wax-seals-and-chandler-secrets",
+    "name": "Wax Seals, Cedar Cellars & Chandler Secrets",
+    "category": "Tradecraft",
+    "summary": "Why pure hive-wax scent, secret mineral dyes, and locked pigment boxes stop forged royal grants cleaner than town guards.",
+    "sections": [
+      {
+        "heading": "Pure Hive vs. Cheap Tallow",
+        "body": "Tavern candles sputter greasy soot and reek of mutton fat. By contrast, true sealing blends boiled inside [[location:chandlers-hollow]] smell subtly dry of wild clover and cedar vaults—a distinction apprentices like [[person:wax-boy-peter]] learn blindfolded."
+      },
+      {
+        "heading": "Color-Graded Authority",
+        "body": "From raw yellow tax receipts up to double-dipped crimson troop levies and cold bone-white decrees locked inside [[item:royal-pigment-box]], dye shade immediately tells illiterate sentries which gates drop iron bars fastest."
+      },
+      {
+        "heading": "Hugh’s Monopoly Charter",
+        "body": "After early Truce fakes nearly split valley granaries, [[event:chandlers-hollow-charter]] granted [[lineage:the-wax-chandlers]] iron oversight guarded loyally by masters like [[person:chandler-boss-owen]]."
+      },
+      {
+        "heading": "Wartime Signals",
+        "body": "When sudden midnight requests triggered [[event:chandlers-white-wax-run]], every wary baker downwind smelled sealed capital panic brewing hours before proclamations nailed posts."
+      }
+    ],
+    "relatedIds": [
+      "location:chandlers-hollow",
+      "lineage:the-wax-chandlers",
+      "item:royal-pigment-box",
+      "event:chandlers-white-wax-run"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "bronze-bell-founding-acoustics",
+    "name": "Bronze Bell-Founding & Fog Acoustics",
+    "category": "Tradecraft",
+    "summary": "Silent clay-pour yards, tin ratios, and deep resonance tuning keeping misty passes warned ahead of silent night flights.",
+    "sections": [
+      {
+        "heading": "One Bubble Ruins Everything",
+        "body": "Inside [[location:bell-foundry-pit]], masters like [[person:bell-master-giles]] halt hammers and whisper orders strictly when molten metal pours. Trapped moisture puffs fatal pinholes that crack heavy rims clean apart on first frosty warning strike."
+      },
+      {
+        "heading": "Pitch, Alloy & Mist Carry",
+        "body": "Higher tin sharpens brightness yet weakens winter toughness; bronze tuned carefully against [[item:anselm-tuning-fork]] punches low resonant waves straight through thick rain valleys for three unbroken miles."
+      },
+      {
+        "heading": "Founders & Belfry Keepers",
+        "body": "Ever since [[event:bell-foundry-first-pour]], [[lineage:the-bell-founders]] and [[lineage:the-bell-wardens]] maintain strict testing oaths—replacing chipped clappers swiftly before storm seasons lock mountain passes."
+      },
+      {
+        "heading": "Pre-Crisis Warnings",
+        "body": "People shuddered quietly during [[event:bell-foundry-crack-test]], realizing heavier replacement rims meant anxious officers expected dark storms ahead."
+      }
+    ],
+    "relatedIds": [
+      "location:bell-foundry-pit",
+      "lineage:the-bell-founders",
+      "item:anselm-tuning-fork",
+      "event:bell-foundry-first-pour"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "river-log-driving-and-booms",
+    "name": "River Log-Driving, Booms & Whitewater Timber",
+    "category": "Tradecraft",
+    "summary": "Iron-calked boots, hooked peaveys, and chained timber collars guiding pine trunks cleanly down swollen spring rapids.",
+    "sections": [
+      {
+        "heading": "Riding Rotating Bark",
+        "body": "Spring thaw floats whole slopes of felled spruce down faster than twenty wagons haul dry. Foremen like [[person:floater-boss-jed]] sprint slick turning trunks in [[item:jed-spiked-boots]], twisting jammed noses loose before booming jams flatten wooden piers."
+      },
+      {
+        "heading": "Chained Boom Engineering",
+        "body": "Linked heavy oak logs anchored since [[event:pine-float-boom-linking]] corral wild floating piles safely inside calm catch basins at [[location:pine-float-boom]]—protecting mill paddles downstream."
+      },
+      {
+        "heading": "Deadly Jam Discipline",
+        "body": "When roaring foam pins a keystone trunk hard sideways, one wrong tug flings whole timber walls ten feet airborne. Drivers trust crisp hand-signals and stout ash handles like [[item:hal-iron-peavey]]."
+      },
+      {
+        "heading": "Economic Artery",
+        "body": "Every timber town from [[location:oakhaven]] to inner roof-trusses depends on clean April runs clearing smoothly ahead of summer drought."
+      }
+    ],
+    "relatedIds": [
+      "location:pine-float-boom",
+      "lineage:the-timber-floaters",
+      "item:hal-iron-peavey",
+      "event:pine-float-boom-linking"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "cloth-trade-and-dyehouses",
+    "name": "The Cloth Trade, Fleece Grading & Dyehouses",
+    "category": "Society & Custom",
+    "summary": "From sheep shearing on windy ridges through indigo tubs and Mercer brass yardsticks to warm winter cloaks.",
+    "sections": [
+      {
+        "heading": "Raw Fleece to Tight Weave",
+        "body": "Highland shearers haul oily burlap bales down from breezy hills toward inspection tables at [[location:mercer-cloth-hall]]. Clerks like [[person:cloth-clerk-martin]] weigh grease moisture sharply—refusing soaked tricks disguised as thick winter yield."
+      },
+      {
+        "heading": "Mercer Folding Discipline",
+        "body": "[[lineage:house-mercer]] built lasting trust via [[item:mercer-brass-yardstick]] and sharp daughter checks using [[item:nora-weave-loupe]]. Honest tight weaves block icy sleet twice longer than sloppy loose cheap bolts."
+      },
+      {
+        "heading": "Foreign Dye Imports",
+        "body": "Vibrant indigo and saffron depend delicately on coastal routes tracked tightly inside [[item:cora-indigo-book]]—linking outer spice ships seamlessly to tailors stitching proud coats inside [[location:the-eye]]."
+      },
+      {
+        "heading": "Pass Escort Reality",
+        "body": "Autumn cloth convoys pay stern escorts like [[person:damon-mercer]] to keep dry woolen treasure clear of starving pass bandits."
+      }
+    ],
+    "relatedIds": [
+      "location:mercer-cloth-hall",
+      "lineage:house-mercer",
+      "item:mercer-brass-yardstick",
+      "event:mercer-cloth-hall-opening"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "high-pass-mule-droving",
+    "name": "High-Pass Mule Droving & Pack-Train Law",
+    "category": "Tradecraft",
+    "summary": "Why stubborn sure-footed mules outclimb shiny destriers and hold steep winter routes open across jagged Spiral bends.",
+    "sections": [
+      {
+        "heading": "Wheels Stop Where Shale Starts",
+        "body": "Past lower valley tollgates, wide axle-carts splinter instantly over tight rocky hairpins. Freight switches cleanly onto iron-tough mules wearing double-lashed panniers bound tight by [[item:tess-diamond-strap]]."
+      },
+      {
+        "heading": "Neutral Spring Rights",
+        "body": "Since [[event:drovers-rest-spring-pact]], [[location:drovers-rest-pass]] keeps clean stone water troughs protected strictly for thirsty pack strings—refusing greedy bailiffs who demand silver per bucket."
+      },
+      {
+        "heading": "Campfire Discipline",
+        "body": "Drivers like [[person:drover-boss-tess]] and [[person:drover-youth-luke]] feed mules before lifting stew spoons themselves, rubbing damp saddle-sores dry so stubborn hooves clear wet ice safely before dawn."
+      },
+      {
+        "heading": "Gossip Hubs on Saddles",
+        "body": "During storm-bound nights like [[event:drovers-rest-crowded-night]], muleteers spread news of shadows, rockfalls, and broken bridges faster than solemn royal clerks."
+      }
+    ],
+    "relatedIds": [
+      "location:drovers-rest-pass",
+      "lineage:the-mule-drovers-pact",
+      "item:molls-bell-collar",
+      "event:drovers-rest-spring-pact"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "stone-arches-and-bridge-engineering",
+    "name": "Stone Arches, Keystones & Flood Engineering",
+    "category": "Tradecraft",
+    "summary": "Dry-wedged limestone spans, wooden centering frames, and scouring checks preserving river crossings through roaring spring surges.",
+    "sections": [
+      {
+        "heading": "Keystone Over Timber",
+        "body": "Cheap oak trestles rot spongy within twelve wet autumns; limestone spans shaped carefully inside [[location:bridge-masons-yard]] lock tighter under heavy grain wagons, growing sturdier across decades."
+      },
+      {
+        "heading": "Cutwaters & Scour Checks",
+        "body": "Pointed triangular pier noses split rushing foam cleanly away from mortar seams—preventing gravel eddies from hollowing deep footings invisibly underfoot during dark spring floods."
+      },
+      {
+        "heading": "Garrick’s Standard",
+        "body": "Since [[event:bridge-masons-guild-oath]], master engineers like [[person:mason-boss-hugo]] refuse pulling wooden centering frames a single hour early regardless of impatient noble riders."
+      },
+      {
+        "heading": "Strategic Chokepoints",
+        "body": "Emergency reinforcement like [[event:mason-keystone-repair]] keeps armies and fleeing families crossing cleanly during major national upheaval."
+      }
+    ],
+    "relatedIds": [
+      "location:bridge-masons-yard",
+      "lineage:the-bridge-masons",
+      "item:garrick-brass-square",
+      "event:bridge-masons-guild-oath"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "foreign-spice-and-olive-trade",
+    "name": "Foreign Spices, Olive Oil & Outer Sea Routes",
+    "category": "World & Cartography",
+    "summary": "A calmer mercantile counter-current docking aromatic clay jars and cobalt glazes cleanly clear of Khor’s slave pens.",
+    "sections": [
+      {
+        "heading": "Beyond Chainmarket Grit",
+        "body": "While inland tales shudder loudly over iron collars inside [[location:chainmarket-of-khor]], merchant lateen captains at [[location:spice-dhow-anchorage]] deal cleanly in pepper oil, dried dates, and blue ceramics."
+      },
+      {
+        "heading": "Chalk Tallies & Mutual Trust",
+        "body": "Skippers like [[person:dhow-captain-tariq]] trade smoothly beneath striped dock shade using [[item:tariq-chalk-tally]]—refusing slave cargo outright since [[event:first-spice-dhow-arrival]]."
+      },
+      {
+        "heading": "Weather-Driven Capital Prices",
+        "body": "One late autumn squall like [[event:dhow-spice-shortage]] doubles clove prices straight across capital noble tables—exposing delicate reliance on distant unseen harbors."
+      },
+      {
+        "heading": "Harbor Caution",
+        "body": "When smoke rolled dark seaward during [[event:dhow-sail-freeze]], outer ships stayed reefed far offshore waiting patiently for inland storms to cool."
+      }
+    ],
+    "relatedIds": [
+      "location:spice-dhow-anchorage",
+      "lineage:the-khor-dhow-merchants",
+      "item:rashid-clove-jar",
+      "event:first-spice-dhow-arrival"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "glass-blowing-and-bottles",
+    "name": "Glass-Blowing, Glory-Holes & Stoppered Vials",
+    "category": "Tradecraft",
+    "summary": "Turning washed river sand and coastal kelp ash into clear apothecary vials and stout cellar wine bottles.",
+    "sections": [
+      {
+        "heading": "Fire, Sand & Careful Breath",
+        "body": "Glowing rock-ovens atop [[location:glass-kiln-ridge]] burn day and night so molten silica never cools stiff inside iron crucibles. Blowers spin steady cheeks down [[item:nina-iron-blowpipe]] until clear bulbs snap crisp off pontil rods."
+      },
+      {
+        "heading": "Straw Packing Saves Fortunes",
+        "body": "One careless wheel-rut bursts whole crates cleanly back to grit—forcing masters like [[person:glass-master-sylvie]] to pack thick damp oats inside [[item:sylvie-cooling-rack]] crates before wagons depart."
+      },
+      {
+        "heading": "Medical & Wine Synergy",
+        "body": "Airtight corked green glass doubled shelf life across [[location:apothecary-cloister]] tonics and dark [[location:ashgar-vineyards]] reserves alike."
+      },
+      {
+        "heading": "Crisis Barometer",
+        "body": "Sudden emergency orders like [[event:glass-ridge-vial-rush]] tell sharp villagers serious skirmishes occurred well before official couriers speak."
+      }
+    ],
+    "relatedIds": [
+      "location:glass-kiln-ridge",
+      "lineage:the-glass-blowers-guild",
+      "item:nina-iron-blowpipe",
+      "event:glass-kiln-vial-boom"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ash-judges-and-broken-oaths",
+    "name": "The Ash Judges & Ancient Oath Arbitration",
+    "category": "Demonic Law",
+    "summary": "High-altitude neutral stone benches where rival Souled silence shouting rage beneath swaying soot-blackened bronze scales.",
+    "sections": [
+      {
+        "heading": "Severity Over Rank",
+        "body": "Above whistling Third Arm gulfs at [[location:ash-judges-ledge]], [[person:judge-malakor-ash]] and [[person:ash-judge-voss]] strip ornate titles bare. Only exact spoken clauses—etched cold into stone by [[person:ash-clerk-sable]]—survive scrutiny."
+      },
+      {
+        "heading": "The Bronze Beam",
+        "body": "Witnesses swear [[item:malakor-gray-scales]] dips strictly beneath broken word rather than silver bribe or winged menace, cooling hot feuds cleanly as proved in [[event:ash-judges-oath-verdict]]."
+      },
+      {
+        "heading": "Rare Mortal Summons",
+        "body": "Mortals rarely walk those icy steps willingly—yet honest scouts citing [[lore:the-grievance|Grievances]] cleanly draw startling calm restraint from older demons."
+      },
+      {
+        "heading": "Mirror Lake’s Echo",
+        "body": "When [[event:ash-judges-register-kneel]] etched silence onto basalt without loud debate, outer watchers knew ancient balance had shifted permanently."
+      }
+    ],
+    "relatedIds": [
+      "location:ash-judges-ledge",
+      "lineage:the-ash-judges",
+      "item:malakor-gray-scales",
+      "event:ash-judges-first-bench"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "coastal-mist-weavers",
+    "name": "Coastal Mist-Weavers & Reef Illusions",
+    "category": "Demonic Law",
+    "summary": "How shallow fog banks swallow horn blasts, bend ship-lamps sideways, and punish impatient oarsmen across outer reefs.",
+    "sections": [
+      {
+        "heading": "Slack-Tide Tricks",
+        "body": "Where currents stall flat near [[location:mist-weavers-shoal]], [[person:mist-lady-nyra]] and [[person:mist-haze-kren]] thicken natural brine haze until bow-lamps double eerily into floating green ghosts."
+      },
+      {
+        "heading": "Patience Beats Bravado",
+        "body": "Loud cursing draws deeper veils; cautious reef skippers drop lead casts slowly, hush rowing chatter, and toss dull copper pennies overboard for folk luck."
+      },
+      {
+        "heading": "Vanished Boats",
+        "body": "Tales like [[event:mist-weaver-smuggler-loss]] remind young smugglers never to mock green quiet stretching flat across slack autumn surf."
+      },
+      {
+        "heading": "Strange Keepsakes",
+        "body": "Cold humming shells like [[item:nyra-fog-shell]] chill warm tavern rooms immediately even dried beside blazing hearth logs."
+      }
+    ],
+    "relatedIds": [
+      "location:mist-weavers-shoal",
+      "lineage:the-mist-weavers",
+      "item:nyra-fog-shell",
+      "event:mist-weaver-smuggler-loss"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "steppe-falconry-and-hawks",
+    "name": "Steppe Falconry & Sky-Scouting",
+    "category": "Society & Custom",
+    "summary": "Supple goat-leather hoods, goose-quill capsules, and razor eyesight turning endless northern plains into legible maps.",
+    "sections": [
+      {
+        "heading": "Wings Replace Watchtowers",
+        "body": "Across flat rolling turf around [[location:falconers-ridge]], wood stands scarce and stone quarries vanish entirely. Nomads like [[person:falconer-elder-altai]] train keen hawks capped calmly in [[item:altai-leather-hood]] to spot rising caravan dust leagues out."
+      },
+      {
+        "heading": "Fast Quill Dispatches",
+        "body": "Featherweight tubes like [[item:kiri-quill-capsule]] cross flooded gullies in minutes, relaying sharp warnings such as [[event:high-falcon-dust-alert]] cleanly past snowed-in pass riders."
+      },
+      {
+        "heading": "Unspoken Taboo",
+        "body": "Near [[location:high-falcon-bluff]], hawkers lower birds swiftly whenever the huge dark glide of [[person:falcon-wraith-sorn]] circles overhead."
+      },
+      {
+        "heading": "Plain Exchange",
+        "body": "Smoked mutton, stitched leather straps, and clear skies keep nomad scouts polite yet fiercely independent of southern crown taxes."
+      }
+    ],
+    "relatedIds": [
+      "location:falconers-ridge",
+      "location:high-falcon-bluff",
+      "lineage:the-steppe-falconers",
+      "item:altai-leather-hood"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "apothecary-cloisters-and-triage",
+    "name": "Apothecary Cloisters & Field Triage Protocols",
+    "category": "Tradecraft",
+    "summary": "Clean vinegar washes, distilled bark drops, and strict poison locks saving bruised garrisons beyond folk luck.",
+    "sections": [
+      {
+        "heading": "Beyond Superstition",
+        "body": "Founded during [[event:apothecary-cloister-founding]] by [[person:physician-clara-circle]], [[location:apothecary-cloister]] replaced dirty cobweb bandages with boiled lye wipes, dry linen, and disciplined observation logged inside [[item:clara-triage-scroll]]."
+      },
+      {
+        "heading": "Copper Stills & Bitter Relief",
+        "body": "Senior healers like [[person:apothecary-sister-eve]] tend [[item:eve-copper-still]] nightly drawing sharp fever tonics bottled safely for snowy pass outposts."
+      },
+      {
+        "heading": "Uneasy Respect for Marsh Wardens",
+        "body": "Though formal novices like [[person:cloister-novice-anna]] shudder slightly at swamp mud, both circles trade honest observations freely when black fevers climb rivers."
+      },
+      {
+        "heading": "Strict Key Discipline",
+        "body": "Sleeping poppy powders and copper toxins stay double-latched separately—preventing desperate murderers from turning healing courtyards into tavern poison shops."
+      }
+    ],
+    "relatedIds": [
+      "location:apothecary-cloister",
+      "lineage:the-apothecary-circle",
+      "item:clara-triage-scroll",
+      "event:apothecary-cloister-founding"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "slate-quarrying-and-roofing",
+    "name": "Slate Splitting & Stormproof Roofing",
+    "category": "Tradecraft",
+    "summary": "Cleaving blue mountain layers straight along hidden grain to shed sleet, ash sparks, and winter ice off steep fort gables.",
+    "sections": [
+      {
+        "heading": "Listening for Clean Grain",
+        "body": "Unlike brittle sandstone blocks, true roofing slate peels like thick cold bark when struck true with [[item:brennan-slate-hammer]] inside [[location:brennan-slate-keep]]."
+      },
+      {
+        "heading": "Fire & Frost Armor",
+        "body": "Ever since [[event:brennan-slate-patent]], overlapping blue plates protected watchtowers against flying ash sparks and heavy snow load across icy Second Arm crests."
+      },
+      {
+        "heading": "Tunnel Safety First",
+        "body": "[[person:kellan-brennan]] checks loose overhangs every evening carrying [[item:kellan-pit-lantern]]—watching dim flames turn pale before foul black-damp pools underground."
+      },
+      {
+        "heading": "Stewarded Villages",
+        "body": "Nearby mineral hamlets like [[location:copper-creek-hamlet]] trade steady creek grit and honest labor tightly under [[lineage:house-brennan]] stewardship."
+      }
+    ],
+    "relatedIds": [
+      "location:brennan-slate-keep",
+      "lineage:house-brennan",
+      "item:brennan-slate-hammer",
+      "event:brennan-slate-patent"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "rural-road-wardens-and-ditches",
+    "name": "Rural Road-Wardens & Mud-Season Survival",
+    "category": "Society & Custom",
+    "summary": "Squared spades, drainage sluices, and tireless unglamorous labor keeping Spiral grain wheels turning past winter thaw.",
+    "sections": [
+      {
+        "heading": "Shovels Before Trumpets",
+        "body": "No bard composes stirring ballads over clean stone culverts—yet without [[person:warden-boss-falk]] and [[lineage:the-road-wardens-oath]] clearing wet ditches out of [[location:road-warden-post]], spring mud swallows whole flour wagons axle-deep."
+      },
+      {
+        "heading": "Midnight Flood Holds",
+        "body": "During wild runoff crises like [[event:mud-lock-spring-hold]], lone crank hands like [[person:sluice-hand-ben]] wrestle wet timber gears safely all night so gravel banks hold straight."
+      },
+      {
+        "heading": "Small Mercies Along Tracks",
+        "body": "Simple stacked cairns mark dry sleeping shelves beneath overhangs and reliable springs free of salty runoff."
+      },
+      {
+        "heading": "Plain Authority",
+        "body": "Wardens tax zero passersby—earning blunt hot broth and dry hay lofts gratefully wherever tired boots pause."
+      }
+    ],
+    "relatedIds": [
+      "location:road-warden-post",
+      "location:mud-lock-sluice",
+      "lineage:the-road-wardens-oath",
+      "event:road-wardens-first-ditch"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "childhood-songs-and-warning-rhymes",
+    "name": "Childhood Songs & Folklore Warning Rhymes",
+    "category": "Society & Custom",
+    "summary": "How skipping chants preserve survival rules—quiet elder trees, seven blades, wet shale, and false bells—across illiterate villages.",
+    "sections": [
+      {
+        "heading": "Rules Hidden in Play",
+        "body": "Children hopping chalk squares down [[location:ashenburg]] lanes chant crisp rhymes warning against still dark puddles, unlit salt skiffs, and answering lonely calls off windy rock—embedding caution long before weapons enter small fists."
+      },
+      {
+        "heading": "The Closed Count Verse",
+        "body": "Old lullabies name seven bright forged shapes cleanly, ensuring even illiterate farmhands spot instantly why an impossible eighth edge like [[item:revenge]] sparks hushed panic."
+      },
+      {
+        "heading": "Passing Seasons & Ghosts",
+        "body": "Autumn songs remind young pickers inside [[location:rowan-orchards]] to stash dry rings early before grey ash clouds eat pale October moons."
+      },
+      {
+        "heading": "Oral Archive",
+        "body": "When scrolls burn inside stone vaults, half-remembered nursery rhymes quietly survive carrying old warnings centuries onward."
+      }
+    ],
+    "relatedIds": [
+      "lore:music-ballads-and-oral-history",
+      "lore:folklore-and-distant-wonders",
+      "item:revenge",
+      "location:elder-wood"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "wedding-feasts-and-dowry-customs",
+    "name": "Wedding Feasts, Ribbons & Household Pacts",
+    "category": "Society & Custom",
+    "summary": "Contrasting quiet cloth-tying vows over warm barley ale in farming hamlets against gilded land-easement contracts among great lords.",
+    "sections": [
+      {
+        "heading": "Village Practicality",
+        "body": "Working weddings pair cider barrels rolling out of [[location:old-cider-mill]] with loud belt-wrestling matches and tied blue wool wrist-ribbons witnessed cheerfully by entire streets—promising shared winter wood and straight roof repair."
+      },
+      {
+        "heading": "Noble Calculus",
+        "body": "High-hall unions fold vineyard easements, sluice quotas, or foster-knights cleanly into heavy beeswax scrolls verified inside [[location:chandlers-hollow]]."
+      },
+      {
+        "heading": "Distant Cadet Weight",
+        "body": "As [[event:elara-marries-paxis]] proved painfully, quiet regional matches tied to distant royal blood never stay invisible once national crises break open."
+      },
+      {
+        "heading": "Widows’ Safety Nets",
+        "body": "Guild charters among quarrymen and slate-cutters protect grieving families with fair firewood and apprentice seats long past mourning feasts."
+      }
+    ],
+    "relatedIds": [
+      "lore:marriage-inheritance-and-bloodlines",
+      "event:elara-marries-paxis",
+      "location:old-cider-mill",
+      "lineage:house-ashgar"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "horse-fairs-and-breeding-lines",
+    "name": "Horse Fairs, Ridge Ponies & Saddle Barter",
+    "category": "Society & Custom",
+    "summary": "Loud dust-choked autumn pastures where stubby ponies, stout draft mares, and sharp warhorses trade hands beneath skeptical hooves.",
+    "sections": [
+      {
+        "heading": "Testing Teeth & Knees",
+        "body": "Seasoned buyers ignore slick braided manes completely—lifting lips sharply for worn tooth-cups, tapping damp hooves with pocket nails, and walking mounts fast down stony ruts spotting hidden limp tremors."
+      },
+      {
+        "heading": "Relay Blood vs. Farm Muscle",
+        "body": "[[lineage:the-cinder-riders]] pay crisp silver solely for lean deep-chested runners handling steep cold switches out of [[location:couriers-roost]], while plowmen favor wide calm rumps pulling wet timber sledges."
+      },
+      {
+        "heading": "Steppe Traders & Brands",
+        "body": "Northern grass herds bring tireless stamina unmatched south—guarded sharply against crooked night brands left by [[lineage:the-red-road-outlaws]]."
+      },
+      {
+        "heading": "Roadside Spark",
+        "body": "Petty pride over bruised tempers and stubborn stolen mares sparked brawls launching heroes straight into history at [[location:ashenburg]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:horses-hounds-and-working-beasts",
+      "event:caan-steals-the-sluggish-mare",
+      "lineage:the-cinder-riders",
+      "location:couriers-roost"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "prisoners-ransoms-and-parley",
+    "name": "Parley Flags, Ransoms & Captured Steel",
+    "category": "Factions & Law",
+    "summary": "Unwritten truce etiquette separating bitter regional skirmishes from ruthless slaughter between watchful houses.",
+    "sections": [
+      {
+        "heading": "White Cloth & Unarmed Walks",
+        "body": "Echoing [[event:saelor-embassy-to-the-ash-courts]], lone messengers stepping forward bareheaded waving dry linen expect safe passage back down steep tracks—even enemies dislike poisoning parley wells."
+      },
+      {
+        "heading": "Ransom Economics",
+        "body": "Live knights buy salt barrels, gate-chains, or grain forgiveness far richer than bloody armor stripped off cold ditches; poor spearmen usually trade sworn parole promises to stay home till spring harvest."
+      },
+      {
+        "heading": "Where Protocol Breaks Cold",
+        "body": "Parley vanishes sharply beneath the merciless [[lore:royal-knight-doctrine-and-patrols|Witness Protocol]] whenever mortals accidentally glimpse hidden Royal Knight strength past curfew."
+      },
+      {
+        "heading": "Demonic Precision",
+        "body": "Ancient arbiters on [[location:ash-judges-ledge]] honor sworn parley down to syllable—punishing sneaky word-twisters mercilessly."
+      }
+    ],
+    "relatedIds": [
+      "event:saelor-embassy-to-the-ash-courts",
+      "location:ash-judges-ledge",
+      "lore:the-grievance",
+      "lore:royal-knight-doctrine-and-patrols"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "hidden-cellars-of-the-eye",
+    "name": "Under-Galleries, Drains & Forgotten Cellars of The Eye",
+    "category": "World & Cartography",
+    "summary": "Cool brick water-tanks, locked archival vaults, and mortise-less patches sleeping silently beneath the capital’s crowded markets.",
+    "sections": [
+      {
+        "heading": "Layered Stone History",
+        "body": "Every generation stacks fresh lime flagstones higher atop scorched older basements around [[location:the-eye]]—burying blocked sewer arches, abandoned mint rooms, and quiet bricked doors forgotten even by proud city aldermen."
+      },
+      {
+        "heading": "Copper Tanks & Dry Peace",
+        "body": "Engineered beneath [[location:copper-cisterns]], deep lined reservoirs shelter clean cold drinking water guarding against dry summers and siege fear."
+      },
+      {
+        "heading": "Sealed Archive Vaults",
+        "body": "Lower windowless stacks manned strictly by [[lineage:the-crown-archivists]] keep uncomfortable erased genealogies, missing charter copies, and dry hex sketches tucked safely out of daylight gossip."
+      },
+      {
+        "heading": "The Unexplained Seam",
+        "body": "Whispers linked to [[item:forgotten-hex-key]] and rose tiles uncovered near [[location:sunken-granary]] hint older pre-Truce stonework threads deeper underneath throne rooms than living charts dare draw."
+      }
+    ],
+    "relatedIds": [
+      "location:the-eye",
+      "location:copper-cisterns",
+      "item:forgotten-hex-key",
+      "lineage:the-crown-archivists"
     ],
     "status": "expanded",
     "spoilerArc": 0
