@@ -780,7 +780,7 @@
       "emblem": "thorn-rose"
     },
     "summary": "Stubborn banneret knight-house sworn to House Greymoor, defending rocky ravines and icy stream-fords across the Second Arm Wilds.",
-    "description": "Smaller and poorer than [[lineage:house-greymoor]] yet fierce beyond its modest hearth count, House Thorne holds stark stone watch-towers flanking rough mule trails down toward [[location:weeping-orchards]] and [[location:blackbriar-market]]. Generations of Thorne spears learned early never to camp beneath leafless orchards or leave horses untethered in sleet fog.\n\nBound tightly by blood and fosterage to [[person:lord-harlan-greymoor]] and [[person:lord-osric-greymoor]], Thorne riders act as the first horn-blowers warning [[location:bellwether-keep]] whenever beast-packs spill down off higher ridges.",
+    "description": "Smaller and poorer than [[lineage:house-greymoor]] yet fierce beyond its modest hearth count, House Thorne holds stark stone watch-towers flanking rough mule trails down toward [[location:weeping-orchards]] and [[location:blackbriar-market]]. Generations of Thorne spears learned early never to camp beneath leafless orchards or leave horses untethered in sleet fog.\n\nBound tightly by blood and fosterage to [[person:lord-harlan-greymoor]] and [[person:lord-osric-greymoor]], Thorne riders act as the first horn-blowers warning [[location:bellwether-keep]] whenever beast-packs spill down off higher ridges.\n\nHall hospitality runs plain and loud: boiled mutton, iron-ringed oak tables, and blunt questions asked squarely across grease-lamps. Sons who boast without calluses get sent straight uphill to inspect broken wagon axles in drizzle.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -800,7 +800,7 @@
       "emblem": "raven-wing"
     },
     "summary": "Fallen minor border lineage whose surviving sons and daughters serve perpetually as veteran officers of the Ashen Watch.",
-    "description": "Once holding modest wheat meadows along the outer Heartland generations ago, House Kestrel lost its estates during a bitter succession dispute—choosing proud penance outward at [[location:harrowgate]] over rotting in debtors' cells beneath [[location:crownwatch-gate]].\n\nFour generations later, the Kestrel hawk-and-iron pin gleams stubbornly upon soot-dark cloaks across [[lineage:the-ashen-watch]]—earning fierce respect from [[person:marshal-kane-ashen]] for steady nerves during freezing watch shifts.",
+    "description": "Once holding modest wheat meadows along the outer Heartland generations ago, House Kestrel lost its estates during a bitter succession dispute—choosing proud penance outward at [[location:harrowgate]] over rotting in debtors' cells beneath [[location:crownwatch-gate]].\n\nFour generations later, the Kestrel hawk-and-iron pin gleams stubbornly upon soot-dark cloaks across [[lineage:the-ashen-watch]]—earning fierce respect from [[person:marshal-kane-ashen]] for steady nerves during freezing watch shifts.\n\nScouts raised beneath Kestrel grey badges memorize wind-turn before writing letters, swapping wet saddlebags cleanly between mountain ledges so urgent news reaches gatehouses before horses drop.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -820,7 +820,7 @@
       "emblem": "sun-spiral"
     },
     "summary": "Sworn guild of tower-keepers, bell-founders, and watch-spotters tending Ashenburg's gleaming white-and-gold bell tower.",
-    "description": "Operating from narrow spiral timber landings directly beneath the colossal bronze [[item:bell-of-ashenburg]], the Bell-Wardens regulate civic time across the realm's second-largest city: dawn markets, noon water-pulls, dusk curfews, funeral tolls, and fire-alarms. Every rope-puller memorizes twelve distinct chime patterns distinguishing grain riots from armed invaders.\n\nThey guard the bright scuff mark chipped into the bell's southern lip during [[event:bull-knight-bell]] like a sacred relic—quietly refusing locksmith apprentices unauthorized entry near the upper lantern gallery after nightfall.",
+    "description": "Operating from narrow spiral timber landings directly beneath the colossal bronze [[item:bell-of-ashenburg]], the Bell-Wardens regulate civic time across the realm's second-largest city: dawn markets, noon water-pulls, dusk curfews, funeral tolls, and fire-alarms. Every rope-puller memorizes twelve distinct chime patterns distinguishing grain riots from armed invaders.\n\nThey guard the bright scuff mark chipped into the bell's southern lip during [[event:bull-knight-bell]] like a sacred relic—quietly refusing locksmith apprentices unauthorized entry near the upper lantern gallery after nightfall.\n\nEvery apprentice learns alloy ears first—tapping brass rims with horn mallets to spot hairline frost-cracks months before winter storms split a warning bell silent.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -860,7 +860,7 @@
       "emblem": "oar-wheel"
     },
     "summary": "River and lake boatmen poling smoked fish, thatch reeds, and timber rafts across Mirror Lake and lower First Arm channels.",
-    "description": "Tying tarred flat-bottomed skiffs along [[location:greywater-landing]]'s mossy piers—and formerly thriving along [[location:lakeshore]]'s lively shore before fire silenced its boats—the Barge-Masters hauled salted perch, reed-bundles, and [[location:oakhaven]] timber rafts cheaply down misty channels where wagon axles snapped.\n\nShaken badly since [[event:fall-of-lakeshore]] turned glassy [[location:mirror-lake]] glaring crimson across half the sky, surviving captains guided by [[person:old-boatman-fenn]] now anchor tight before twilight and double every pine-pitch lantern hung over their bows.",
+    "description": "Tying tarred flat-bottomed skiffs along [[location:greywater-landing]]'s mossy piers—and formerly thriving along [[location:lakeshore]]'s lively shore before fire silenced its boats—the Barge-Masters hauled salted perch, reed-bundles, and [[location:oakhaven]] timber rafts cheaply down misty channels where wagon axles snapped.\n\nShaken badly since [[event:fall-of-lakeshore]] turned glassy [[location:mirror-lake]] glaring crimson across half the sky, surviving captains guided by [[person:old-boatman-fenn]] now anchor tight before twilight and double every pine-pitch lantern hung over their bows.\n\nDisputes settle quickly over coiled hemp rope and river-stakes rather than city bailiffs; anyone caught running dark without bow-lamps gets tied upright to a dry willow piling till noon.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -880,7 +880,7 @@
       "emblem": "compass-quill"
     },
     "summary": "Hardy alkali-edge trackers venturing past Salt-Tooth Crossing to harvest fused desert glass shards and lost caravan iron.",
-    "description": "Wrapping raw linen tightly across faces to shield eyes from blinding glare bouncing off [[location:glass-wastes]], small scavenger bands trade chipped translucent green shards, salt-crust flasks, and antique bronze buckles back at [[location:salt-tooth-crossing]]. Unaligned with either [[lineage:the-crown]] or [[lineage:the-chain-lords-of-khor]], they navigate solely by [[location:ochre-spire]] and dry winter rain-pockets.\n\nOldest scavengers warn recruits starkly never to camp on pale singing slopes near [[location:mirror-sea-dunes]]—nor stare twice at a veiled silhouette glowing amber in the noon haze.",
+    "description": "Wrapping raw linen tightly across faces to shield eyes from blinding glare bouncing off [[location:glass-wastes]], small scavenger bands trade chipped translucent green shards, salt-crust flasks, and antique bronze buckles back at [[location:salt-tooth-crossing]]. Unaligned with either [[lineage:the-crown]] or [[lineage:the-chain-lords-of-khor]], they navigate solely by [[location:ochre-spire]] and dry winter rain-pockets.\n\nOldest scavengers warn recruits starkly never to camp on pale singing slopes near [[location:mirror-sea-dunes]]—nor stare twice at a veiled silhouette glowing amber in the noon haze.\n\nWrapped head-to-boot in scorched canvas against blown grit, crews test strange shards gently over water basins, selling clear amber lenses dear and tossing cracked humming splinters swiftly down dry wells.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -900,7 +900,7 @@
       "emblem": "sun-spiral"
     },
     "summary": "Nomadic elders and blind seers of the Whispering Steppe reading river amber, wind-hiss, and mists rising out of the Abyssal Rift.",
-    "description": "Led by blind matriarch [[person:steppe-shaman-sura]] alongside [[person:khan-tark]]'s painted yurts around [[location:nomads-well]], the Amber Hearth preserves oral astronomy, medicinal plains-herbs, and generations of memories spanning before [[event:the-truce-event|The Truce]]. Neither kings nor priests sit inside their smoke-ring—only wind-wise elders reading warm amber lenses.\n\nThey alone keep calm watch over thick pearly plumes rising out of [[location:abyssal-rift]], repeating an ancient warning older than [[location:the-eye]]: *When the center pulls iron too hard, ride north.*",
+    "description": "Led by blind matriarch [[person:steppe-shaman-sura]] alongside [[person:khan-tark]]'s painted yurts around [[location:nomads-well]], the Amber Hearth preserves oral astronomy, medicinal plains-herbs, and generations of memories spanning before [[event:the-truce-event|The Truce]]. Neither kings nor priests sit inside their smoke-ring—only wind-wise elders reading warm amber lenses.\n\nThey alone keep calm watch over thick pearly plumes rising out of [[location:abyssal-rift]], repeating an ancient warning older than [[location:the-eye]]: *When the center pulls iron too hard, ride north.*\n\nElders shun stone roofs entirely, judging royal embassies solely by whether envoys sit calmly through prairie silence without fidgeting at leather sword-straps.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -920,7 +920,7 @@
       "emblem": "flame-chalice"
     },
     "summary": "Specialized apothecary-harvesters tending Saltmere's clean spring pools to supply living bloodletting leeches across the Spiral.",
-    "description": "Operating quietly alongside [[lineage:the-lantern-guild]] under dry-humored [[person:leech-keeper-hester]], the Leech-Wardens wade through icy reed-pools clear of salt crust to net fat clean worms packed neatly into [[item:red-flecked-leech-jar|blown-glass jars]]. Every clinic between [[location:ironhearth]] and [[location:the-eye]] depends upon their monthly mule-train deliveries to slow raging fevers and buy vital hours against [[lore:soulrot-and-shards|Soulrot]].",
+    "description": "Operating quietly alongside [[lineage:the-lantern-guild]] under dry-humored [[person:leech-keeper-hester]], the Leech-Wardens wade through icy reed-pools clear of salt crust to net fat clean worms packed neatly into [[item:red-flecked-leech-jar|blown-glass jars]]. Every clinic between [[location:ironhearth]] and [[location:the-eye]] depends upon their monthly mule-train deliveries to slow raging fevers and buy vital hours against [[lore:soulrot-and-shards|Soulrot]].\n\nTowns curse their vinegar-stink and clay mud until summer fever hits; then frightened elders quietly unlock well-gates and pay double copper for sealed crimson jars.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -940,7 +940,7 @@
       "emblem": "compass-quill"
     },
     "summary": "Melancholy circle of ancient Souled poets, librarians, and scholars sheltered below Crowspire Ruins around Orenth the Pale Scribe.",
-    "description": "Rejecting both [[lineage:the-cinder-choir]]'s fiery fanaticism and reckless mortal slaughter, the Pale Court clings fiercely to fragments of lost human grace—gathering soot-stained diaries, pre-Truce ballads, and stolen royal histories deep underneath [[location:crowspire-ruins]] beside [[person:orenth-pale-scribe]].\n\nThough uneasily tolerated by [[person:zyx]] because their dusty archives occasionally turn up useful legal precedents and forgotten vault-maps, the Court dreams solely of reading under ordinary daylight once more.",
+    "description": "Rejecting both [[lineage:the-cinder-choir]]'s fiery fanaticism and reckless mortal slaughter, the Pale Court clings fiercely to fragments of lost human grace—gathering soot-stained diaries, pre-Truce ballads, and stolen royal histories deep underneath [[location:crowspire-ruins]] beside [[person:orenth-pale-scribe]].\n\nThough uneasily tolerated by [[person:zyx]] because their dusty archives occasionally turn up useful legal precedents and forgotten vault-maps, the Court dreams solely of reading under ordinary daylight once more.\n\nWhispers disagree whether its distant listeners wear flesh or fog, yet border woodsmen recognize pale silence immediately when crows abandon oak perches before wind shifts.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 2
@@ -960,7 +960,7 @@
       "emblem": "wolf-fang"
     },
     "summary": "Feral beast-form hunting packs roaming the Second and Third Arm ridges under Varg the Sulfur Hound and Vein-Drinker.",
-    "description": "Degraded past courtly memory into matted wolf-and-hound husks reeking of brimstone and wet char, the Howling Pack serves [[lineage:court-of-the-iron-warden]] strictly as relentless bloodhounds tracking essence anchors. Led across sleet-scoured shale by colossal [[person:varg-sulfur-hound]] and swift [[person:vein-drinker]], the Pack runs silently around [[location:second-arm-wilds]]—capable of locking onto slow [[lore:soulrot-and-shards|Soulrot]] trails forty leagues away.",
+    "description": "Degraded past courtly memory into matted wolf-and-hound husks reeking of brimstone and wet char, the Howling Pack serves [[lineage:court-of-the-iron-warden]] strictly as relentless bloodhounds tracking essence anchors. Led across sleet-scoured shale by colossal [[person:varg-sulfur-hound]] and swift [[person:vein-drinker]], the Pack runs silently around [[location:second-arm-wilds]]—capable of locking onto slow [[lore:soulrot-and-shards|Soulrot]] trails forty leagues away.\n\nTight knit through hard winters and bitter exile, riders leave notched bone whistles beside burned gates—less warning than ugly mockery aimed squarely at absentee landlords.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 2
@@ -980,7 +980,7 @@
       "emblem": "anvil-peak"
     },
     "summary": "Sulfur-crusted demonic armorers forging jagged scrap blades and ember-smeared shields out of volcanic pits feeding the Cinder Choir.",
-    "description": "Hammering cooled slag inside boiling fissures flanking [[location:brimstone-basin]] and the lower black vaults of [[location:citadel-of-shah]], the Ash-Smiths supply serrated spears, hooked blades, and sulfur-tar cauldrons to zealots following [[person:vespera-of-the-ash]]. Crude beside [[lineage:the-ironwright-conclave]] steel, their brittle black weapons still leave blistering ash-burns that resist ordinary salves.",
+    "description": "Hammering cooled slag inside boiling fissures flanking [[location:brimstone-basin]] and the lower black vaults of [[location:citadel-of-shah]], the Ash-Smiths supply serrated spears, hooked blades, and sulfur-tar cauldrons to zealots following [[person:vespera-of-the-ash]]. Crude beside [[lineage:the-ironwright-conclave]] steel, their brittle black weapons still leave blistering ash-burns that resist ordinary salves.\n\nRejected by respectable guilds inside [[location:ironhearth]], they quench steel fast over hot yellow sulfur vents—trading gentle long life for savage toothy edges favored by desperate sellswords.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 4
@@ -1000,7 +1000,7 @@
       "emblem": "raven-wing"
     },
     "summary": "Informal network of sharp-eared tavern keepers, coach boys, and ferrymen trading road rumors between Blackbriar and Hollow River.",
-    "description": "Neither spying for [[person:the-serpent-knight]] nor answering [[person:zyx]]'s crows, neutral Whisper-Brokers—anchored informally around [[person:broker-sable]] at [[location:blackbriar-market]] and sharp innkeepers like [[person:innkeeper-nora-briar]]—sell simple practical survival news: washed-out bridges, bandit camps, bloated river corpses, and fresh sightings of crimson eyes along foggy passes.",
+    "description": "Neither spying for [[person:the-serpent-knight]] nor answering [[person:zyx]]'s crows, neutral Whisper-Brokers—anchored informally around [[person:broker-sable]] at [[location:blackbriar-market]] and sharp innkeepers like [[person:innkeeper-nora-briar]]—sell simple practical survival news: washed-out bridges, bandit camps, bloated river corpses, and fresh sightings of crimson eyes along foggy passes.\n\nLoyalty ends strictly where silver stops ticking; yet brokers rarely fabricate crude lies, knowing one rotten tip destroys ten winters of quiet alley trust overnight.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 0
@@ -1020,7 +1020,7 @@
       "emblem": "scales-sword"
     },
     "summary": "Fraternity of captive and freed arena fighters enduring sand-pit duels beneath the copper awnings of Chainmarket of Khor.",
-    "description": "Bound loosely by quiet solidarity beneath [[person:magister-khor-voss]]'s shouting auction decks, fighters led in reputation by scarred [[person:khor-pit-champion-zarek]] share salt-bread, clean water cloths, and secret rumors of [[person:sir-glenn]]'s lightning raid. A quiet handful hide tiny thorn-gap maps smuggled inward from [[person:smuggler-pippa-salt]] hoping to guide runaways northward past [[location:dreadthorn]].",
+    "description": "Bound loosely by quiet solidarity beneath [[person:magister-khor-voss]]'s shouting auction decks, fighters led in reputation by scarred [[person:khor-pit-champion-zarek]] share salt-bread, clean water cloths, and secret rumors of [[person:sir-glenn]]'s lightning raid. A quiet handful hide tiny thorn-gap maps smuggled inward from [[person:smuggler-pippa-salt]] hoping to guide runaways northward past [[location:dreadthorn]].\n\nChained scars bind survivors closer than nation or tongue, turning pit veterans into dangerous comrades whenever smug factors try breaking fresh cargo with blunted iron.",
     "territoryTurns": [],
     "status": "expanded",
     "spoilerArc": 3
@@ -1040,8 +1040,325 @@
       "emblem": "compass-quill"
     },
     "summary": "Inner circle of senior Royal Library keepers preserving official royal annals—and quietly locking away politically inconvenient scrolls.",
-    "description": "Ranked strictly above junior clerks like cobweb-haired [[person:aris]], the Crown Archivists answer directly to [[person:master-archivist-corwin]] inside [[location:the-eye]]'s **Scholar's Tier**. They compile spotless genealogies for [[lineage:the-crown]], maintain drought records, and slide sensitive files bearing strange handwriting—or torn pre-Truce runes—quietly behind iron grilles out of public sight.",
+    "description": "Ranked strictly above junior clerks like cobweb-haired [[person:aris]], the Crown Archivists answer directly to [[person:master-archivist-corwin]] inside [[location:the-eye]]'s **Scholar's Tier**. They compile spotless genealogies for [[lineage:the-crown]], maintain drought records, and slide sensitive files bearing strange handwriting—or torn pre-Truce runes—quietly behind iron grilles out of public sight.\n\nDust tastes permanent inside their windowless vaults, where careful erasures and duplicate seals protect fragile realm myths far more ruthlessly than armored halberdiers upstairs.",
     "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-varin",
+    "name": "House Varin",
+    "type": "Noble House",
+    "motto": "Measure Twice, Pour Once",
+    "seatId": "varins-weir",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "fess",
+      "primary": "#2d5866",
+      "secondary": "#d8ceb2",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Heartland sluice-lords governing irrigation gates, grain weigh-bridges, and water-mill disputes along the fertile inner coil.",
+    "description": "Wealthier in brass measuring sticks than cavalry banners, [[lineage:house-varin]] grew indispensable during early Truce dry summers by turning tangled ditch rivalries into calm written—and notched—water schedules. Their stone weir-house arbitrates every millstone dispute feeding grain carts toward [[location:the-eye]].",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-dorn",
+    "name": "House Dorn",
+    "type": "Noble House",
+    "motto": "Granite Remembers",
+    "seatId": "dorn-cliff-tower",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "chevron",
+      "primary": "#4d4640",
+      "secondary": "#c29b54",
+      "emblem": "portcullis"
+    },
+    "summary": "Stubborn cliff-wardens commanding dizzy limestone drop-gates and pack-train levies along the Second Arm.",
+    "description": "Forged out of quarry veterans elevated during border raids, [[lineage:house-dorn]] distrusts silk messengers and measures nobility strictly by wall-thickness and dry winter cisterns. Every freight mule climbing past [[location:dorn-cliff-tower]] pays honest copper and keeps lanterns lowered.",
+    "territoryTurns": [
+      "second-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-calder",
+    "name": "House Calder",
+    "type": "Noble House",
+    "motto": "Slag Turns to Shield",
+    "seatId": "calder-smelt-yards",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "saltire",
+      "primary": "#6e2e24",
+      "secondary": "#2f2d2c",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Grim smelter barons turning rough shale ore and charcoal into wagon tires, chain links, and iron gate-straps.",
+    "description": "No house smells louder of coal-smoke and roasted barley than [[lineage:house-calder]]. Keeping quiet distance from [[location:ironhearth]] guild pride while bidding aggressively on royal nail contracts, they dominate hillside forge-yards across [[location:calder-smelt-yards]].",
+    "territoryTurns": [
+      "second-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-sylvane",
+    "name": "House Sylvane (Extinct)",
+    "type": "Noble House",
+    "motto": "Follow the Clear Creek",
+    "seatId": "sunken-granary",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "pattern": "bend",
+      "primary": "#39553d",
+      "secondary": "#b9aa78",
+      "emblem": "thorn-rose"
+    },
+    "summary": "A vanished Heartland surveying line erased during late Truce feuds, remembered mainly through tarnished brass compasses and dry cellars.",
+    "description": "Once trusted as royal boundary surveyors charting clean streams between inner farms and early wooded fringes, [[lineage:house-sylvane]] vanished abruptly after resisting silent archive seizures. Modern cellar diggers near [[location:sunken-granary]] still uncover chipped green boundary tiles bearing their faded rose stamp.",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-millers-syndicate",
+    "name": "The Millers’ Syndicate",
+    "type": "Guild",
+    "motto": "Clean Weight, Full Sack",
+    "seatId": "millstone-crossing",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "quarter",
+      "primary": "#8c6e46",
+      "secondary": "#ede2c8",
+      "emblem": "wheat-coil"
+    },
+    "summary": "A shrewd federation of water-millers and flour factors policing stone-dressing, toll sacks, and drought grain reserves.",
+    "description": "When bad rain spoils wheat or bailiffs cheat measure cups, [[lineage:the-millers-syndicate]] locks sluice-chains until fair brass weights return to the market post. Their busy yards around [[location:millstone-crossing]] anchor daily bread across both capital alleys and inland roads.",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-salt-smugglers-ring",
+    "name": "The Salt Smugglers’ Ring",
+    "type": "Underworld",
+    "motto": "Dry Boots, Quiet Oars",
+    "seatId": "salt-smoke-hamlet",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "party-per-pale",
+      "primary": "#32383d",
+      "secondary": "#b8c0c4",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Loose network of night-ferrymen, culvert runners, and salt-boilers dodging steep royal preservation taxes.",
+    "description": "Whenever crown bailiffs spike duty on winter curing salt, skiffs slip quietly ashore near [[location:salt-smoke-hamlet]] unloading dry linen packs beneath fog-shrouded reeds. Common villagers rarely report them—honest cured pork keeps children alive past Longfrost.",
+    "territoryTurns": [
+      "second-arm",
+      "outer-beyond"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-ash-monks-of-pyre",
+    "name": "Ash Monks of the Pyre",
+    "type": "Religious Order",
+    "motto": "Return Warmth to Sky",
+    "seatId": "pyre-meadow",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "spiral-field",
+      "primary": "#4a433d",
+      "secondary": "#c77a38",
+      "emblem": "flame-chalice"
+    },
+    "summary": "Austere linen-robed caretakers tending public stone funeral hearths so winter dead never linger near marsh water.",
+    "description": "Refusing silver ornaments or abbey politics, brothers of [[lineage:the-ash-monks-of-pyre]] split dry birch cleanly year-round across [[location:pyre-meadow]], washing corpses with bitter juniper tea and laying bone-ash neatly beneath flat moss stones.",
+    "territoryTurns": [
+      "heartland"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-stone-surveyors",
+    "name": "Order of Stone Surveyors",
+    "type": "Guild",
+    "motto": "Plumb True, Mark Deep",
+    "seatId": "old-quarry-steps",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "chevron",
+      "primary": "#565d63",
+      "secondary": "#d1be91",
+      "emblem": "compass-quill"
+    },
+    "summary": "Traveling engineers charting safe retaining walls, cistern cracks, and ancient mile-markers across all three Spiral Arms.",
+    "description": "Armed with copper plumb-bobs, oilskin notebooks, and grim respect for old mortise-less ruins, [[lineage:the-stone-surveyors]] warn lords quietly when rain softens shale shelves or ancient pillars shift hairlines above crowded towns.",
+    "territoryTurns": [
+      "first-arm",
+      "second-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-cinder-riders",
+    "name": "The Cinder Riders",
+    "type": "Military Order",
+    "motto": "No Rain Stops the Horn",
+    "seatId": "couriers-roost",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "bend",
+      "primary": "#7a3520",
+      "secondary": "#e3c78a",
+      "emblem": "raven-wing"
+    },
+    "summary": "Relay horsemen changing sweaty mounts every twelve miles along stony passes to outrun bad rumors and winter mud.",
+    "description": "Clad in oiled leather cloaks striped ochre across the cuffs so gatekeepers drop iron bars instantly without shouting, [[lineage:the-cinder-riders]] trade sleep for minutes—delivering sealed warnings out of [[location:couriers-roost]] at brutal cost to knees and horseflesh.",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-khor-corsairs",
+    "name": "Corsairs of the Outer Reef",
+    "type": "Foreign Faction",
+    "motto": "Iron Hook & Salt Tide",
+    "seatId": "wreckers-cove",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "saltire",
+      "primary": "#1d3645",
+      "secondary": "#c48f45",
+      "emblem": "scales-sword"
+    },
+    "summary": "Fast lateen raiders haunting fog-choked reefs beyond Ashen Coast, swapping captured brass, slaves, and glass near Khor.",
+    "description": "Operating cleanly outside royal gallows law, crews anchoring inside [[location:wreckers-cove]] know every submerged shelf down to two fathoms—striking slow merchant dhows during autumn gales before sliding effortlessly back past [[location:khor-outer-lighthouse]].",
+    "territoryTurns": [
+      "outer-beyond"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-lantern-smiths",
+    "name": "The Lantern Smiths",
+    "type": "Guild",
+    "motto": "Clear Glass Holds Night Back",
+    "seatId": "lantern-workshop-terrace",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "pattern": "fess",
+      "primary": "#383028",
+      "secondary": "#e6b84c",
+      "emblem": "lantern-eye"
+    },
+    "summary": "Specialist tinkers grinding thick horn panes, brass oil-shutters, and stormproof wicks prized by watchmen and river pilots.",
+    "description": "No patrol survives sleet without dry flame. Perched above smoky workshops along [[location:lantern-workshop-terrace]], masters of [[lineage:the-lantern-smiths]] guard tight soldering mixtures keeping brass hinges silent inside driving wind.",
+    "territoryTurns": [
+      "first-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-amber-court",
+    "name": "The Amber Court",
+    "type": "Demonic Faction",
+    "motto": "Heat Outlasts Iron",
+    "seatId": "red-dune-cistern",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "pattern": "spiral-field",
+      "primary": "#633716",
+      "secondary": "#e09d3d",
+      "emblem": "sun-spiral"
+    },
+    "summary": "An aloof desert clique of ancient Souled jurists weighing outer oasis bargains through arid patience and glass seals.",
+    "description": "Shunning wet valleys and crowded human intrigue, voices of [[lineage:the-amber-court]] negotiate coldly around rare dry wells like [[location:red-dune-cistern]]. Break a spoken water oath under their bronze scales and thirsty dunes remember for generations.",
+    "territoryTurns": [
+      "outer-beyond"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-hollow-choir",
+    "name": "The Hollow Choir",
+    "type": "Demonic Faction",
+    "motto": "Listen Before You Step",
+    "seatId": "wind-harp-ridge",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "pattern": "party-per-pale",
+      "primary": "#2b2d38",
+      "secondary": "#8fa0b3",
+      "emblem": "dragon-wing"
+    },
+    "summary": "Wind-haunting lesser Souled perched among whistling crags along the Third Arm, masters of echoed footsteps and false calls.",
+    "description": "More eerie nuisance than siege army, listeners tied to [[lineage:the-hollow-choir]] nest inside shale flutes at [[location:wind-harp-ridge]], trading echoed tavern songs and stolen bells to lure tired scouts carelessly off steep scree paths.",
+    "territoryTurns": [
+      "third-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-frost-oath-kin",
+    "name": "The Frost-Oath Kin",
+    "type": "Independent",
+    "motto": "Cold Shares One Blanket",
+    "seatId": "frost-oath-camp",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "pattern": "chevron",
+      "primary": "#394f59",
+      "secondary": "#dbe5eb",
+      "emblem": "wolf-fang"
+    },
+    "summary": "Rough highland hunters and displaced miners sworn to mutual winter survival far beyond royal bailiff reach.",
+    "description": "Exiled by bad timber years or harsh tax warrants, camps flying pale blue rags at [[location:frost-oath-camp]] share dried elk, mountain ropes, and sharp suspicion toward strangers riding uphill beneath silk crests.",
+    "territoryTurns": [
+      "third-arm"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-silent-bailiffs",
+    "name": "The Silent Bailiffs",
+    "type": "Crown Institution",
+    "motto": "Seal First, Speak Never",
+    "seatId": "sunken-granary",
+    "foundedEra": "recent-years",
+    "heraldry": {
+      "pattern": "fess",
+      "primary": "#222124",
+      "secondary": "#9e9788",
+      "emblem": "lion-crown"
+    },
+    "summary": "Plain-cloaked tax enforcers and discreet crown inquisitors dispatched whenever rumors threaten inner vault secrets.",
+    "description": "Never wearing loud plumes or ringing town bells, riders answering to [[lineage:the-silent-bailiffs]] arrive inside muddy rain, seal disputed storehouses under bone-white wax, and ride back toward [[location:the-eye]] before local gossips even finish naming who vanished.",
+    "territoryTurns": [
+      "heartland"
+    ],
     "status": "expanded",
     "spoilerArc": 0
   }

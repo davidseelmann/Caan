@@ -1504,7 +1504,7 @@
     "population": "~180 toll guards & maintenance smiths",
     "climate": "Smoky chasm winds; soot-speckled rain",
     "summary": "Twin blackened riveted iron truss bridges spanning a steep cinder gorge on the main wagon road entering Ironhearth.",
-    "description": "Built stubbornly by [[lineage:the-ironwright-conclave]] to haul pig-iron carts safely across a roaring narrow canyon east of [[location:ironhearth]], Soot Bridges look unlike anything inside the Heartland: heavy riveted black iron spans bolted straight into basalt cliff anchors, greased constantly with whale-fat and ash pitch against rust.\n\nGuard towers armed with crossbows and boiling slag buckets cap both abutments, checking merchant manifests while watchmen scrape oily soot-pools cautiously off the iron walkways every dawn—ever wary of [[person:hearth-eater|ember-drinking shadows]] slipping down from [[location:redstone-foundry]].",
+    "description": "Built stubbornly by [[lineage:the-ironwright-conclave]] to haul pig-iron carts safely across a roaring narrow canyon east of [[location:ironhearth]], Soot Bridges look unlike anything inside the Heartland: heavy riveted black iron spans bolted straight into basalt cliff anchors, greased constantly with whale-fat and ash pitch against rust.\n\nGuard towers armed with crossbows and boiling slag buckets cap both abutments, checking merchant manifests while watchmen scrape oily soot-pools cautiously off the iron walkways every dawn—ever wary of [[person:hearth-eater|ember-drinking shadows]] slipping down from [[location:redstone-foundry]].\n\nHeavy iron bolts drip greasy rust onto passing barges below while lantern runners scramble high beams listening carefully for loose timber creaks before fog thickens.",
     "tags": [
       "landmark",
       "second-arm",
@@ -1530,7 +1530,7 @@
     "population": "Uninhabited",
     "climate": "Frigid ridge winds; sheet-ice even in late Highsun",
     "summary": "A dark circular mountaintop basin above Saltmere whose waters shiver constantly with thin rhythmic ripples even inside dead calm.",
-    "description": "Cradled high inside a fractured gray granite bowl overlooking [[location:saltmere]]'s bright evaporation flats, Shivering Tarn holds snow-melt black as slate. Even on windless summer afternoons, hairline concentric ripples quiver continuously outward across its center—a freak acoustic hum locals blame on deep underground vents venting warm sulfuric gas out of [[location:redstone-foundry]] veins.\n\nHard-nosed hunters from [[location:ironhearth]] avoid drinking directly from its bank after two pack hounds refused the basin entirely and began howling uphill toward [[location:bellwether-keep]].",
+    "description": "Cradled high inside a fractured gray granite bowl overlooking [[location:saltmere]]'s bright evaporation flats, Shivering Tarn holds snow-melt black as slate. Even on windless summer afternoons, hairline concentric ripples quiver continuously outward across its center—a freak acoustic hum locals blame on deep underground vents venting warm sulfuric gas out of [[location:redstone-foundry]] veins.\n\nHard-nosed hunters from [[location:ironhearth]] avoid drinking directly from its bank after two pack hounds refused the basin entirely and began howling uphill toward [[location:bellwether-keep]].\n\nEven high August sun barely warms the black shingle shelf edging the water; hikers boil pine-needle tea briskly and leave no bread-crumbs beside wet reeds.",
     "tags": [
       "landmark",
       "second-arm",
@@ -1556,7 +1556,7 @@
     "population": "Uninhabited",
     "climate": "Howling highland gusts; brittle heather frost",
     "summary": "A stacked pyramid of wind-scoured boulders commemorating a forgotten pre-Truce highland defender above the Second Arm Wilds.",
-    "description": "Crowning a bald granite dome overlooking the harsh moors of [[location:second-arm-wilds]] and the pale blur of [[location:weeping-orchards]] below, Wulfgar's Cairn towers thirty feet tall out of tightly fitted flat slate blocks heaped without mortar. No modern banner remembers which lord fell here—only a faded Greymoor tale calling him the stout hill-king who refused to kneel until the Truce crushed his shield-wall.\n\nPatrolling riders under [[person:lord-osric-greymoor]] tie small strips of gray wool around the low wind-twisted juniper nearby to mark safe camp lines when sleet shuts down visibility across the ridges.",
+    "description": "Crowning a bald granite dome overlooking the harsh moors of [[location:second-arm-wilds]] and the pale blur of [[location:weeping-orchards]] below, Wulfgar's Cairn towers thirty feet tall out of tightly fitted flat slate blocks heaped without mortar. No modern banner remembers which lord fell here—only a faded Greymoor tale calling him the stout hill-king who refused to kneel until the Truce crushed his shield-wall.\n\nPatrolling riders under [[person:lord-osric-greymoor]] tie small strips of gray wool around the low wind-twisted juniper nearby to mark safe camp lines when sleet shuts down visibility across the ridges.\n\nTravelers drop a flat slate pebble onto the stacked stones silently before descending into switchbacks, half superstition and half blunt respect for men who died keeping roads open.",
     "tags": [
       "ruin",
       "second-arm",
@@ -1582,7 +1582,7 @@
     "population": "Semi-abandoned (seasonal hunter refuge)",
     "climate": "Raw biting ridge sleet; choking wild briars",
     "summary": "A scarred roofless watch-keep half-swallowed in iron-hard briars above Blackbriar Market—site of a bloody desperate stand by independent demon hunters.",
-    "description": "Built generations back as a forward watch-tower guarding the ridge approach from [[location:blackbriar-market]] toward [[location:ashveil-bastion]], Bramblekeep lost its timber roof and eastern gatehouse during a fierce winter pack siege remembered grimly in outer ballads. Thick stinging briar canes now coil through empty arrow-slits.\n\nDespite jagged blackened stonework, veteran hunters led by [[person:captain-varen-night]] and [[person:mira-cold-iron]] still shelter inside its dry cellar vault during snow-squalls—leaving dry flint caches, salt-pots, and chalk warning marks recording recent sightings of [[person:vein-drinker]] or [[person:varg-sulfur-hound]].",
+    "description": "Built generations back as a forward watch-tower guarding the ridge approach from [[location:blackbriar-market]] toward [[location:ashveil-bastion]], Bramblekeep lost its timber roof and eastern gatehouse during a fierce winter pack siege remembered grimly in outer ballads. Thick stinging briar canes now coil through empty arrow-slits.\n\nDespite jagged blackened stonework, veteran hunters led by [[person:captain-varen-night]] and [[person:mira-cold-iron]] still shelter inside its dry cellar vault during snow-squalls—leaving dry flint caches, salt-pots, and chalk warning marks recording recent sightings of [[person:vein-drinker]] or [[person:varg-sulfur-hound]].\n\nTough thorn hedges woven thick over sharpened oak stakes snag cavalry cloaks cleanly, turning sloppy ambush attempts into bloody tangles beneath defender roof-slits.",
     "tags": [
       "fortress",
       "second-arm",
@@ -1608,7 +1608,7 @@
     "population": "Uninhabited",
     "climate": "Shrieking cold ridge wind; circling ravens",
     "summary": "A stark notched pass lined with rusted iron gibbet-frames warning convicts and deserters crossing inward from Ashveil Bastion.",
-    "description": "Standing bleakly along the crest marking the final divide between the Second Arm and the penal realm of [[location:ashveil-bastion]], Gallows Ridge greets every shackled column marching outward with three stark oak frames capped in crow-pecked iron cages. No corpse hangs long here—[[lineage:the-ashen-watch]] burns executed deserters swiftly down at [[location:slag-hollow]] so [[lineage:the-souled]] claim zero fresh flesh—yet the empty swaying chains rattle ceaselessly in the wind as stark deterrence.\n\nTraveling caravans whip mules swiftly clear of the ridge shadow before sunset, nervous of sleek [[person:glass-bellied-crow|translucent-ribbed crows]] perched silently along the crossbeams.",
+    "description": "Standing bleakly along the crest marking the final divide between the Second Arm and the penal realm of [[location:ashveil-bastion]], Gallows Ridge greets every shackled column marching outward with three stark oak frames capped in crow-pecked iron cages. No corpse hangs long here—[[lineage:the-ashen-watch]] burns executed deserters swiftly down at [[location:slag-hollow]] so [[lineage:the-souled]] claim zero fresh flesh—yet the empty swaying chains rattle ceaselessly in the wind as stark deterrence.\n\nTraveling caravans whip mules swiftly clear of the ridge shadow before sunset, nervous of sleek [[person:glass-bellied-crow|translucent-ribbed crows]] perched silently along the crossbeams.\n\nExposed cross-winds hum sharply through rotting hemp loops overlooking the track—a bleak royal signpost reminding desperate carters how harshly highway theft gets paid.",
     "tags": [
       "landmark",
       "second-arm",
@@ -1634,7 +1634,7 @@
     "population": "~45 rotating watchmen & hound-handlers",
     "climate": "Howling subzero sleet; gleaming glare-ice",
     "summary": "A lonely circular stone tower clinging above Lodgetown, relaying fire-basket alarms across the Third Arm toward Harrowgate.",
-    "description": "Rising like a stubby blackened finger encased in thick winter rime high above the timber roofs of [[location:lodgetown]], Rimewatch Beacon exists for one relentless purpose: keeping three massive pitch-soaked pine cages ready to blaze orange at thirty seconds' notice. Inside, cramped watchmen huddled over turf stoves rotate four-hour shifts squinting across snow-choked valleys toward [[location:crowspire-ruins]].\n\nSupply mules hauled by [[person:hunter-draven]] climb the narrow icy steps twice a month hauling tallow, salted mutton, and dry firewood—never lingering past noon.",
+    "description": "Rising like a stubby blackened finger encased in thick winter rime high above the timber roofs of [[location:lodgetown]], Rimewatch Beacon exists for one relentless purpose: keeping three massive pitch-soaked pine cages ready to blaze orange at thirty seconds' notice. Inside, cramped watchmen huddled over turf stoves rotate four-hour shifts squinting across snow-choked valleys toward [[location:crowspire-ruins]].\n\nSupply mules hauled by [[person:hunter-draven]] climb the narrow icy steps twice a month hauling tallow, salted mutton, and dry firewood—never lingering past noon.\n\nOil barrels stay packed inside stone hollows beneath dry felt lids; watchmen trade two-week shifts here without fresh bread, measuring calm days solely by unbroken sky.",
     "tags": [
       "fortress",
       "third-arm",
@@ -1660,7 +1660,7 @@
     "population": "Uninhabited",
     "climate": "Damp gray fog; dead crackling bark",
     "summary": "A toppled stone altar coiled inside petrified pale tree roots—marking the farthest ancient attempt to mirror the Elder Wood.",
-    "description": "Half-sunk amid gray shale scrub along the outer bend between [[location:lodgetown]] and [[location:frostfen]], the Withered Shrine preserves a broken granite ring wrapped tight by dead bleached roots brittle as chalk. Unlike [[location:elder-wood]]'s living hush, whatever protective ward once hummed here fractured centuries back during [[event:the-truce-event|The Truce]]—leaving only eerie silence and ash-cold dew.\n\nTrappers shelter briefly behind its leeward stone wall only in desperate blizzards, always leaving boots buckled and blades laid bare across their knees.",
+    "description": "Half-sunk amid gray shale scrub along the outer bend between [[location:lodgetown]] and [[location:frostfen]], the Withered Shrine preserves a broken granite ring wrapped tight by dead bleached roots brittle as chalk. Unlike [[location:elder-wood]]'s living hush, whatever protective ward once hummed here fractured centuries back during [[event:the-truce-event|The Truce]]—leaving only eerie silence and ash-cold dew.\n\nTrappers shelter briefly behind its leeward stone wall only in desperate blizzards, always leaving boots buckled and blades laid bare across their knees.\n\nNobody remembers clearly which saint or old oath owned the cracked altar stone, yet dry lavender stems still appear quietly inside weathered finger-niches.",
     "tags": [
       "ruin",
       "third-arm",
@@ -1686,7 +1686,7 @@
     "population": "Uninhabited (haunted by raven swarms)",
     "climate": "Heavy stinging sleet; raw bitter sulfur breeze",
     "summary": "Bleak peat flats below Crowspire Ruins studded with crooked dead pines constantly black with watching ravens.",
-    "description": "Stretching desolate and flat between [[location:frostfen]] and [[location:harrowgate]] directly under the needle shadow of [[location:crowspire-ruins]], Crow-Gallows Moor earns its bitter name from twisted blackened pines weighted low with hundreds of silent unblinking ravens. Travelers crossing on muddy trackstones notice the birds never fight over carrion—turning their heads in chilling unison to track lanterns sliding past.\n\n[[person:scout-tamsin]] advises every rider crossing alone to gallop hard, keep spare pitch torches lit, and never whistle back at the treetops.",
+    "description": "Stretching desolate and flat between [[location:frostfen]] and [[location:harrowgate]] directly under the needle shadow of [[location:crowspire-ruins]], Crow-Gallows Moor earns its bitter name from twisted blackened pines weighted low with hundreds of silent unblinking ravens. Travelers crossing on muddy trackstones notice the birds never fight over carrion—turning their heads in chilling unison to track lanterns sliding past.\n\n[[person:scout-tamsin]] advises every rider crossing alone to gallop hard, keep spare pitch torches lit, and never whistle back at the treetops.\n\nBlack feathers litter damp wheel-ruts year-round where birds roost patiently above rusted chain-links waiting for dusk.",
     "tags": [
       "landmark",
       "third-arm",
@@ -1712,7 +1712,7 @@
     "population": "Uninhabited (sulfur vents)",
     "climate": "Choking warm steam; yellow crusted rock",
     "summary": "A jagged volcanic caldera streaked bright sulfur-yellow along the Third Arm ridge—harvested in secret by Cinder Choir zealots.",
-    "description": "Cracking open right along the barren mountain spine between [[location:bleeding-mire]] and [[location:citadel-of-shah]], Brimstone Basin belches pale greenish-yellow fumes from dozens of boiling clay fissures. Snow never lingers within half a mile; stunted black lichen crusts the rim rocks.\n\nMortals choke within minutes breathing the raw vent-air without damp cloth hoods. Yet fanatics of [[lineage:the-cinder-choir]] gather thick yellow sulfur-tar inside iron pots here to smear ritual fire-marks across shields carried down toward [[location:graveyard-of-banners]].",
+    "description": "Cracking open right along the barren mountain spine between [[location:bleeding-mire]] and [[location:citadel-of-shah]], Brimstone Basin belches pale greenish-yellow fumes from dozens of boiling clay fissures. Snow never lingers within half a mile; stunted black lichen crusts the rim rocks.\n\nMortals choke within minutes breathing the raw vent-air without damp cloth hoods. Yet fanatics of [[lineage:the-cinder-choir]] gather thick yellow sulfur-tar inside iron pots here to smear ritual fire-marks across shields carried down toward [[location:graveyard-of-banners]].\n\nCrusty yellow rim-pools hiss softly between cracked black boulders, tainting iron buckles green within a single damp overnight camp.",
     "tags": [
       "landmark",
       "third-arm",
@@ -1738,7 +1738,7 @@
     "population": "Uninhabited",
     "climate": "Icy gray squalls; black silt beaches",
     "summary": "Collapsed blackened timber wharves jutting into the sluggish outer river east of Citadel of Shah—remnant of lost ancient river trade.",
-    "description": "Half-buried beneath black volcanic grit washed downward from [[location:citadel-of-shah]], charred pilings of the Ash Docks still poke jaggedly out of stagnant reed banks near the mouth of the Third Arm. Rusted bronze mooring rings thick as thighs show massive freight barges once sailed smoothly past these shores centuries before [[event:the-truce-event|The Truce]].\n\nToday only bloated eel-ripples and drifting ash-flecks disturb the water; even desperate outlaws steer wide of the collapsing wooden planks.",
+    "description": "Half-buried beneath black volcanic grit washed downward from [[location:citadel-of-shah]], charred pilings of the Ash Docks still poke jaggedly out of stagnant reed banks near the mouth of the Third Arm. Rusted bronze mooring rings thick as thighs show massive freight barges once sailed smoothly past these shores centuries before [[event:the-truce-event|The Truce]].\n\nToday only bloated eel-ripples and drifting ash-flecks disturb the water; even desperate outlaws steer wide of the collapsing wooden planks.\n\nCreaking cedar pilings black with oil-smoke accept cargo skiffs quietly before dawn, moving salt barrels and unlicensed glass inward off misty shoals.",
     "tags": [
       "ruin",
       "third-arm",
@@ -1761,7 +1761,7 @@
     "population": "Uninhabited",
     "climate": "Blistering noon glare; roaring sandstorms",
     "summary": "A solitary leaning needle of rust-red sandstone rising starkly between the Glass Wastes and Mirror-Sea Dunes.",
-    "description": "Towering two hundred feet above flat crusted alkali gravel bordering [[location:glass-wastes]] and [[location:mirror-sea-dunes]], the Ochre Spire serves nomadic trackers and rare outer explorers as a compass mark visible across two full days of marching. Deep wind-carved hollows near its shaded base store brief pockets of cold rainwater during rare winter storms.\n\nCarved forty feet up its smooth northern flank—far beyond ladder reach—glints a single spiral emblem identical to markings inside [[location:sunken-sanctum-of-kan]].",
+    "description": "Towering two hundred feet above flat crusted alkali gravel bordering [[location:glass-wastes]] and [[location:mirror-sea-dunes]], the Ochre Spire serves nomadic trackers and rare outer explorers as a compass mark visible across two full days of marching. Deep wind-carved hollows near its shaded base store brief pockets of cold rainwater during rare winter storms.\n\nCarved forty feet up its smooth northern flank—far beyond ladder reach—glints a single spiral emblem identical to markings inside [[location:sunken-sanctum-of-kan]].\n\nRed iron sandstone rises like a solitary thumb above parched scrub, throwing thin midday shade prized fiercely by exhausted caravan drivers.",
     "tags": [
       "landmark",
       "beyond",
@@ -1784,7 +1784,7 @@
     "population": "Uninhabited (salvager landmark)",
     "climate": "Roaring sea spray; dense salt fogs",
     "summary": "A leaning alabaster sea-tower emerging half-submerged through black volcanic surf west of the Ashen Coast.",
-    "description": "Rising starkly out of churning slate-green shoals along the western fringe of [[location:ashen-coast]], the Sunken Lighthouse tilts seaward like a broken ivory tooth. At lowest spring tide, salvagers led by [[person:wreck-salvager-yara]] wade carefully over slippery basalt ribs to peer into its dark circular lantern room—rumored once to house a magnificent fused crystal beacon focusing sunlight ten miles across open water.\n\nWhether the sea drowned the lighthouse during the cataclysm preceding [[event:the-truce-event|The Truce]] or coastal cliffs sank gradually across millennia remains hotly argued inside [[location:sunspire-abbey]].",
+    "description": "Rising starkly out of churning slate-green shoals along the western fringe of [[location:ashen-coast]], the Sunken Lighthouse tilts seaward like a broken ivory tooth. At lowest spring tide, salvagers led by [[person:wreck-salvager-yara]] wade carefully over slippery basalt ribs to peer into its dark circular lantern room—rumored once to house a magnificent fused crystal beacon focusing sunlight ten miles across open water.\n\nWhether the sea drowned the lighthouse during the cataclysm preceding [[event:the-truce-event|The Truce]] or coastal cliffs sank gradually across millennia remains hotly argued inside [[location:sunspire-abbey]].\n\nLow tide exposes arched brick ribs coated in pale barnacles—silent marker reminding captains how steeply old coastlines sank after pre-Truce storms.",
     "tags": [
       "ruin",
       "beyond",
@@ -1807,7 +1807,7 @@
     "population": "Seasonal horse-clan trading camps",
     "climate": "Crisp endless wind; sweet bright summers",
     "summary": "A deep mossy grass-ringed artesian spring serving as seasonal trading crossroads for the free Steppe Riders.",
-    "description": "Lying along the sunlit eastern sweep of [[location:whispering-steppe]] just north of the towering mountain jaws past [[location:embercrag-watch]], Nomad's Well bubbles clean icy sweet water upward through bright white limestone pebbles. Every high summer, [[person:khan-tark]] and blind [[person:steppe-shaman-sura]] pitch painted felt yurts around the spring for lively horse races, bow contests, and quiet swaps of resin amber for forged [[location:ironhearth]] cooking pots.\n\nNo iron weapon may be drawn within fifty paces of the spring stones—an ancient steppe taboo enforced swiftly by braided lariats and blunt willow staves.",
+    "description": "Lying along the sunlit eastern sweep of [[location:whispering-steppe]] just north of the towering mountain jaws past [[location:embercrag-watch]], Nomad's Well bubbles clean icy sweet water upward through bright white limestone pebbles. Every high summer, [[person:khan-tark]] and blind [[person:steppe-shaman-sura]] pitch painted felt yurts around the spring for lively horse races, bow contests, and quiet swaps of resin amber for forged [[location:ironhearth]] cooking pots.\n\nNo iron weapon may be drawn within fifty paces of the spring stones—an ancient steppe taboo enforced swiftly by braided lariats and blunt willow staves.\n\nSunk twenty feet behind battered drystone rims, its cold slightly brackish water feeds horses, goats, and reluctant truce-talks between wary outriders.",
     "tags": [
       "landmark",
       "beyond",
@@ -1833,7 +1833,7 @@
     "population": "Uninhabited (occasional drifter shelter)",
     "climate": "Dry valley dust; hollow whistling eaves",
     "summary": "A roofless stone customs post between Silverbrook Mill and Grainford—abandoned once Crownwatch Gate consolidated road tolls.",
-    "description": "Standing slightly askew beside an older grass-grown bend of the King's Road between [[location:silverbrook-mill]] and [[location:grainford]], the Old Toll-House once collected copper wheel-dues before [[location:crownwatch-gate]] grew tall enough to funnel every cart inside one iron inspection yard. Its oak shutters now swing raggedly off rusted hinges above a dry stone hearth stained dark with vagrant campfires.\n\nTraveling merchants rarely pause inside its shade, muttering that coin-boxes buried beneath cracked hearthstones still whisper faintly whenever wind whistles off the ridge—though skeptical [[lineage:the-royal-guard]] sergeants blame nesting barn owls and drought cracks.",
+    "description": "Standing slightly askew beside an older grass-grown bend of the King's Road between [[location:silverbrook-mill]] and [[location:grainford]], the Old Toll-House once collected copper wheel-dues before [[location:crownwatch-gate]] grew tall enough to funnel every cart inside one iron inspection yard. Its oak shutters now swing raggedly off rusted hinges above a dry stone hearth stained dark with vagrant campfires.\n\nTraveling merchants rarely pause inside its shade, muttering that coin-boxes buried beneath cracked hearthstones still whisper faintly whenever wind whistles off the ridge—though skeptical [[lineage:the-royal-guard]] sergeants blame nesting barn owls and drought cracks.\n\nChipped slate roof and warped oak barrier-bar still smell of sour ale and wet horsehair, marking the lazy frontier hinge where road gossip swaps faster than silver.",
     "tags": [
       "ruin",
       "heartland",
@@ -1859,7 +1859,7 @@
     "population": "~310 vintners, coopers & guards",
     "climate": "Warm sheltered sun-slope; dry dusty soil",
     "summary": "Stepped stony vineyard walls overlooking the Heartland plain—producing the crisp dry white wine poured across Ashenburg's Noble Crescent.",
-    "description": "Climbing sun-warmed inner limestone shelves northeast of [[location:ashenburg]], terraced rows of knotted hardy vines catch golden afternoon rays deflected cleanly off pale quarry cliffs. Funded proudly by [[lineage:house-ashgar]] across generations, the estate's chalk-cool stone wine cellars supply dry golden vintage poured at tourney banquets and traded north in waxed [[location:oakhaven]] oak casks.\n\nThree dry summers under [[event:onset-heartland-drought]] shriveled yields nearly in half—shrinking harvests into bitter sharp vintages fiercely hoarded by vintners and bitterly taxed by factor clerks wearing [[item:gilded-ledger-wax-stamp]].",
+    "description": "Climbing sun-warmed inner limestone shelves northeast of [[location:ashenburg]], terraced rows of knotted hardy vines catch golden afternoon rays deflected cleanly off pale quarry cliffs. Funded proudly by [[lineage:house-ashgar]] across generations, the estate's chalk-cool stone wine cellars supply dry golden vintage poured at tourney banquets and traded north in waxed [[location:oakhaven]] oak casks.\n\nThree dry summers under [[event:onset-heartland-drought]] shriveled yields nearly in half—shrinking harvests into bitter sharp vintages fiercely hoarded by vintners and bitterly taxed by factor clerks wearing [[item:gilded-ledger-wax-stamp]].\n\nDry gravel terraces trap late afternoon sun warmly behind grey fieldstone walls, letting tough dark grapes ripen rich even when fog blankets lower riverbanks.",
     "tags": [
       "landmark",
       "heartland",
@@ -1885,7 +1885,7 @@
     "population": "Uninhabited (guarded perimeter)",
     "climate": "Stagnant dry heat overhead; icy echoing vaults below",
     "summary": "Collapsed bronze-lined underground basins east of Amberwell—dry on the surface yet echoing far down with cold invisible water.",
-    "description": "Marked above ground only by a ring of greenish tarnished copper hatch-rings protruding through dusty scrub near [[location:amberwell]], these pre-modern water chambers predated [[lineage:house-marlowe]]'s seven deep working town cisterns. Local herdsmen swear dropped stones fall four dizzying heartbeats before splashing loudly far underground.\n\nDrought-crazed farmers twice attempted rigging hemp windlasses to haul cool water upward—only to flee pale-faced after strange dry incense wafted cleanly out from below, echoing the exact eerie scent whispered inside [[location:whitequarry]].",
+    "description": "Marked above ground only by a ring of greenish tarnished copper hatch-rings protruding through dusty scrub near [[location:amberwell]], these pre-modern water chambers predated [[lineage:house-marlowe]]'s seven deep working town cisterns. Local herdsmen swear dropped stones fall four dizzying heartbeats before splashing loudly far underground.\n\nDrought-crazed farmers twice attempted rigging hemp windlasses to haul cool water upward—only to flee pale-faced after strange dry incense wafted cleanly out from below, echoing the exact eerie scent whispered inside [[location:whitequarry]].\n\nEchoing cool arches smell clean of damp lime and old brass rivets, guarding weeks of emergency drinking water quietly below crowded capital alleys.",
     "tags": [
       "ruin",
       "heartland",
@@ -1911,7 +1911,7 @@
     "population": "Uninhabited",
     "climate": "Cool damp cliff; constantly trickling rock sheen",
     "summary": "A dark slate cliff overhanging the northern King's Road bend where icy springs bead endlessly down vertical moss like silver tears.",
-    "description": "Towering sharply above misty pine bends just northward past [[location:mossbridge]], Weeping Bluff earned its poetic name from dozens of icy hairline fissures weeping constant clear drips across hanging ferns—forming shallow chilled basins where northbound coach drivers water sweating teams.\n\nLocal wardens serving [[lineage:house-corvin]] keep painted white stone arrows guiding riders safely clear of loose shale falls, warning newcomers never to climb the slick mossy ledges after sunset lest fog hide the drop back down to the road.",
+    "description": "Towering sharply above misty pine bends just northward past [[location:mossbridge]], Weeping Bluff earned its poetic name from dozens of icy hairline fissures weeping constant clear drips across hanging ferns—forming shallow chilled basins where northbound coach drivers water sweating teams.\n\nLocal wardens serving [[lineage:house-corvin]] keep painted white stone arrows guiding riders safely clear of loose shale falls, warning newcomers never to climb the slick mossy ledges after sunset lest fog hide the drop back down to the road.\n\nIron-red groundwater streaks pale clay seams constantly downslope, turning footing slick as mutton tallow whenever autumn sleet begins.",
     "tags": [
       "landmark",
       "first-arm",
@@ -1937,7 +1937,7 @@
     "population": "~290 burners & teamsters",
     "climate": "Heavy wood-smoke haze; cool resin-scented nights",
     "summary": "A ring of dome-shaped earth-covered charcoal mounds supplying smokeless forge fuel to Silvervein Hold and Oakhaven smiths.",
-    "description": "Tucked safely outside the red-painted [[location:elder-wood]] forestry line east of [[location:oakhaven]], Charcoal Hollow glows faintly orange beneath dozen turf-smothered clay kilns tended round the clock by soot-blackened burners affiliated with [[lineage:the-timberwrights-guild]]. Clean hardwood charcoal forged here burns fiercely hot enough to melt [[location:silvervein-hold]] ingots without tainting bright metal.\n\nBurners live strictly inside sturdy timber bunk-huts built on stilt posts—never stepping off packed ash paths at night, remembering old tales of glowing amber eyes slipping silently between smoking heaps.",
+    "description": "Tucked safely outside the red-painted [[location:elder-wood]] forestry line east of [[location:oakhaven]], Charcoal Hollow glows faintly orange beneath dozen turf-smothered clay kilns tended round the clock by soot-blackened burners affiliated with [[lineage:the-timberwrights-guild]]. Clean hardwood charcoal forged here burns fiercely hot enough to melt [[location:silvervein-hold]] ingots without tainting bright metal.\n\nBurners live strictly inside sturdy timber bunk-huts built on stilt posts—never stepping off packed ash paths at night, remembering old tales of glowing amber eyes slipping silently between smoking heaps.\n\nSlow blue plumes drift low across moss mounds stacked tightly beneath damp sod—watched sleeplessly through night watches so open flame never eats precious fuel.",
     "tags": [
       "town",
       "first-arm",
@@ -1963,7 +1963,7 @@
     "population": "Uninhabited",
     "climate": "Chilly damp air; unnaturally still twilight",
     "summary": "A row of flat mossy pre-Truce stepping-stones spanning a quiet metallic brook near the southern fringe of the Elder Wood.",
-    "description": "Resting silently where the dim canopy of [[location:elder-wood]] thins slightly approaching [[location:lakeshore]]'s runed road, these wide flat granite stepping-stones fit seamlessly into submerged river foundations older than [[lineage:house-paxis]]. Even during heavy autumn rains, the clear glassy stream creeps calmly without splashing above ankle height.\n\nTravelers heeding [[person:sir-glenn]]'s strict rule step briskly across dry stone crowns—never trailing a boot heel or palm through the shimmering metallic water feeding downward from [[location:whispering-weir]].",
+    "description": "Resting silently where the dim canopy of [[location:elder-wood]] thins slightly approaching [[location:lakeshore]]'s runed road, these wide flat granite stepping-stones fit seamlessly into submerged river foundations older than [[lineage:house-paxis]]. Even during heavy autumn rains, the clear glassy stream creeps calmly without splashing above ankle height.\n\nTravelers heeding [[person:sir-glenn]]'s strict rule step briskly across dry stone crowns—never trailing a boot heel or palm through the shimmering metallic water feeding downward from [[location:whispering-weir]].\n\nSmooth dark river cobbles hide sudden knee-deep pockets during spring runoff; mules cross noses tied close behind steady lead horses.",
     "tags": [
       "landmark",
       "first-arm",
@@ -1989,7 +1989,7 @@
     "population": "Uninhabited (haunted by black ravens)",
     "climate": "Biting gusts; sweeping lake-mist view",
     "summary": "A jagged needle pinnacle overlooking Mirror Lake where dozens of silent unblinking ravens watch riders crossing toward Runestone Pass.",
-    "description": "Piercing low pearly clouds above the eastern curve of [[location:mirror-lake]], Raven-Roost Crag commands sweeping unobstructed sightlines all the way back toward ruined [[location:lakeshore]] and up toward [[location:shadowcliff-castle]]. Matte-black ravens cluster tightly along every fractured basalt ledge, turning heads in eerie unison whenever carts clatter northward.\n\nBoatmen belonging to [[lineage:the-barge-masters]] steer fishing nets wide of the crag's cold afternoon shadow—knowing scouts like [[person:sable-wing]] and [[person:dandan]] watch every bright lantern below.",
+    "description": "Piercing low pearly clouds above the eastern curve of [[location:mirror-lake]], Raven-Roost Crag commands sweeping unobstructed sightlines all the way back toward ruined [[location:lakeshore]] and up toward [[location:shadowcliff-castle]]. Matte-black ravens cluster tightly along every fractured basalt ledge, turning heads in eerie unison whenever carts clatter northward.\n\nBoatmen belonging to [[lineage:the-barge-masters]] steer fishing nets wide of the crag's cold afternoon shadow—knowing scouts like [[person:sable-wing]] and [[person:dandan]] watch every bright lantern below.\n\nGuano coats narrow limestone ledges where courier birds shelter flat from gale gusts, launching cleanly over sheer drops carrying waxed message quills.",
     "tags": [
       "landmark",
       "first-arm",
@@ -2015,7 +2015,7 @@
     "population": "~160 seasonal shepherds",
     "climate": "Raw windy turf; sweeping drizzle",
     "summary": "Rolling heather-and-limestone grazing ridges supplying hardy gray fleeces sheared and hauled westward to Wooltown.",
-    "description": "Stretching softly outward above foggy [[location:mistford]] toward [[location:wooltown]], Pale-Flock Downs shelter tough thick-coated mountain ewes inside circular dry-stone sheepfolds capped with jagged hawthorn tops against prowling beasts. Young shepherds whistle coded horn-calls across gray turf whenever ridge mist drops suddenly below knee height.\n\nEach spring shearing drives booming wool carts straight down to [[location:kettleford]]'s steaming indigo dye-vats—paying [[lineage:house-greymoor]]'s vital ridge-watch dues.",
+    "description": "Stretching softly outward above foggy [[location:mistford]] toward [[location:wooltown]], Pale-Flock Downs shelter tough thick-coated mountain ewes inside circular dry-stone sheepfolds capped with jagged hawthorn tops against prowling beasts. Young shepherds whistle coded horn-calls across gray turf whenever ridge mist drops suddenly below knee height.\n\nEach spring shearing drives booming wool carts straight down to [[location:kettleford]]'s steaming indigo dye-vats—paying [[lineage:house-greymoor]]'s vital ridge-watch dues.\n\nRolling windy turf dotted with stubborn drythorn hedges feeds hardy thick-fleeced flocks valued fiercely by distant urban weavers.",
     "tags": [
       "landmark",
       "second-arm",
@@ -2041,7 +2041,7 @@
     "population": "~480 ore-splitters & muleteers",
     "climate": "Sharp iron-dust gusts; frosty ridge dawns",
     "summary": "Stepped timber-and-stone miners' camp sitting directly above Ironhearth's northern blast chutes, splitting raw ochre hematite.",
-    "description": "Clinging stubbornly along rusted switchback ledges high above [[location:soot-bridges]] and [[location:ironhearth]], Iron-Quarry Camp houses tough families swinging sledges day-round to feed [[location:redstone-foundry]]'s roaring bins. Red oxide coats every boot, kettle, and slate shingle within half a mile.\n\nArmed crossbow towers overlook both hauling roads after recent alarms warned of ember-drinking shadows creeping straight out from deep sulfur vents.",
+    "description": "Clinging stubbornly along rusted switchback ledges high above [[location:soot-bridges]] and [[location:ironhearth]], Iron-Quarry Camp houses tough families swinging sledges day-round to feed [[location:redstone-foundry]]'s roaring bins. Red oxide coats every boot, kettle, and slate shingle within half a mile.\n\nArmed crossbow towers overlook both hauling roads after recent alarms warned of ember-drinking shadows creeping straight out from deep sulfur vents.\n\nSteady metallic clinks echo from dawn till fogfall beside stacked split-timber cribbing, smelling sharply of iron dust and damp hemp rope.",
     "tags": [
       "town",
       "second-arm",
@@ -2067,7 +2067,7 @@
     "population": "~590 tanners, saddlers & teamsters",
     "climate": "Damp pungent hollow; drifting lime-vat steam",
     "summary": "Pungent riverside hamlet south of Ironhearth curing stiff ox-hide aprons, saddle straps, and heavy furnace bellows.",
-    "description": "Placed deliberately downwind of [[location:ironhearth]]'s dense stone walls, Tanners' Crossing lines muddy brook bends with dozens of sunken lime-and-bark soaking pits transforming raw cattle hides from [[location:pale-flock-downs]] into tough heat-resistant blacksmith aprons, thick leather sword-frogs, and towering blast-bellows.\n\nTravelers pinch kerchiefs over noses crossing its plank footbridge—yet [[lineage:the-ironwright-conclave]] guards its smelly vats jealously, for no iron furnace breathes without stitched ox-hide.",
+    "description": "Placed deliberately downwind of [[location:ironhearth]]'s dense stone walls, Tanners' Crossing lines muddy brook bends with dozens of sunken lime-and-bark soaking pits transforming raw cattle hides from [[location:pale-flock-downs]] into tough heat-resistant blacksmith aprons, thick leather sword-frogs, and towering blast-bellows.\n\nTravelers pinch kerchiefs over noses crossing its plank footbridge—yet [[lineage:the-ironwright-conclave]] guards its smelly vats jealously, for no iron furnace breathes without stitched ox-hide.\n\nPungent oak-bark vats stain ditch margins walnut brown beside wide plank ramps hauling heavy ox-hides uphill from river flats.",
     "tags": [
       "town",
       "second-arm",
@@ -2093,7 +2093,7 @@
     "population": "~210 garrison spears & kin",
     "climate": "Sleet-bitten gray stone ridge; howling drafts",
     "summary": "A stark square border-keep held by House Thorne watching rocky ravines between Bellwether Keep and the Second Arm Wilds.",
-    "description": "Crowning a blunt gray spur above steep shingle slides north of [[location:second-arm-wilds]], Cold-Ford Watch flies the silver-and-green thorn-rose banner of [[lineage:house-thorne]]. Built strictly for endurance rather than banquet comfort, its narrow central well and iron-barred gatehouse shield frightened shepherds whenever beast-packs spill downward off outer crags.\n\nHorn-men atop its single pitched slate tower trade brass alert blasts straight across misty air with [[location:bellwether-keep]] and patrols roaming near [[location:wulfgars-cairn]].",
+    "description": "Crowning a blunt gray spur above steep shingle slides north of [[location:second-arm-wilds]], Cold-Ford Watch flies the silver-and-green thorn-rose banner of [[lineage:house-thorne]]. Built strictly for endurance rather than banquet comfort, its narrow central well and iron-barred gatehouse shield frightened shepherds whenever beast-packs spill downward off outer crags.\n\nHorn-men atop its single pitched slate tower trade brass alert blasts straight across misty air with [[location:bellwether-keep]] and patrols roaming near [[location:wulfgars-cairn]].\n\nA single wind-shielded iron brazier burns continuously above slick gravel shoals, honoring ancient pike discipline against low dusk raids.",
     "tags": [
       "fortress",
       "second-arm",
@@ -2119,7 +2119,7 @@
     "population": "Uninhabited",
     "climate": "Stagnant misty bowl; slippery mossy stone",
     "summary": "A flooded grassy hollow containing shattered stone flour-wheels abandoned decades ago when blight struck nearby orchards.",
-    "description": "Downhill of [[location:cold-ford-watch]] where an old mill-pond dike burst unmended after [[event:weeping-orchards-purge]], jagged stone wheel-arches poke miserably out of dark reed pools. No cart tracks enter the muddy rim; iron mill-axles lie red with rust half-buried inside cattails.\n\nScouts passing between [[location:bellwether-keep]] and [[location:blackbriar-market]] avoid lighting campfires along its wet gravel floor—swearing damp mist holds faint rhythmic splashing long after dusk stills every wind.",
+    "description": "Downhill of [[location:cold-ford-watch]] where an old mill-pond dike burst unmended after [[event:weeping-orchards-purge]], jagged stone wheel-arches poke miserably out of dark reed pools. No cart tracks enter the muddy rim; iron mill-axles lie red with rust half-buried inside cattails.\n\nScouts passing between [[location:bellwether-keep]] and [[location:blackbriar-market]] avoid lighting campfires along its wet gravel floor—swearing damp mist holds faint rhythmic splashing long after dusk stills every wind.\n\nHalf-submerged oak paddles lean mossy beside stagnant reed-beds harvested quietly by boot-clad healers searching out prized red-flecked leeches.",
     "tags": [
       "ruin",
       "second-arm",
@@ -2145,7 +2145,7 @@
     "population": "Uninhabited (pack ambush corridor)",
     "climate": "Funneled freezing winds; echoing bark & howl",
     "summary": "A narrow razor-sided shale ravine overlooking Weeping Orchards—notorious hunting corridor haunted by beast-form packs.",
-    "description": "Sliced steeply through fractured slate ridges flanking [[location:weeping-orchards]], Wolf-Fang Gorge earns its stark name from jagged limestone pinnacles lining the rim like yellowed canine teeth. Wind funnels straight down its tight gravel chute carrying chilling metallic howls from half a league away.\n\n[[lineage:the-howling-pack]] runs fast night sweeps through these crooked rock bends under [[person:varg-sulfur-hound]] and [[person:vein-drinker]]—leaving wise caravan drivers under [[lineage:the-salt-caravan-pact]] circling two full hours out of the way.",
+    "description": "Sliced steeply through fractured slate ridges flanking [[location:weeping-orchards]], Wolf-Fang Gorge earns its stark name from jagged limestone pinnacles lining the rim like yellowed canine teeth. Wind funnels straight down its tight gravel chute carrying chilling metallic howls from half a league away.\n\n[[lineage:the-howling-pack]] runs fast night sweeps through these crooked rock bends under [[person:varg-sulfur-hound]] and [[person:vein-drinker]]—leaving wise caravan drivers under [[lineage:the-salt-caravan-pact]] circling two full hours out of the way.\n\nTwin jagged basalt jaws squeeze sunlight into brief noon bands while horn blasts bounce harshly off dark echo-pockets along upper cliffs.",
     "tags": [
       "pass",
       "second-arm",
@@ -2171,7 +2171,7 @@
     "population": "~35 checkpoint spears",
     "climate": "Dry soot-choked gusts; icy nights",
     "summary": "A bleak stone-cut road notch ascending steeply from Blackbriar Market up toward Gallows Ridge and the Third Arm penal line.",
-    "description": "Every convict wagon, coal sled, and heavily armed scout column leaving the lively clamor of [[location:blackbriar-market]] grinds uphill along black shale dust lining Cinder-Trail Pass. A cramped squat guardhouse manned by grumpy [[lineage:the-ashen-watch]] spearmen verifies iron leg-shackles and oil-pitch barrels before unlocking the heavy bar leading over [[location:gallows-ridge]].\n\nLookout posts hang iron wind-chimes beside every shutter to catch strange howling blasts dropping cleanly off the Third Arm ridge.",
+    "description": "Every convict wagon, coal sled, and heavily armed scout column leaving the lively clamor of [[location:blackbriar-market]] grinds uphill along black shale dust lining Cinder-Trail Pass. A cramped squat guardhouse manned by grumpy [[lineage:the-ashen-watch]] spearmen verifies iron leg-shackles and oil-pitch barrels before unlocking the heavy bar leading over [[location:gallows-ridge]].\n\nLookout posts hang iron wind-chimes beside every shutter to catch strange howling blasts dropping cleanly off the Third Arm ridge.\n\nGritty black gravel crunches loudly underfoot above sheer drops smelling faintly warm from deep rock vents unseen below fog.",
     "tags": [
       "pass",
       "second-arm",
@@ -2197,7 +2197,7 @@
     "population": "Uninhabited",
     "climate": "Bone-chilling frost; bleached gray branches",
     "summary": "A ghostly valley choked with barkless silver-white dead spruces killed long ago by drifting sulfur winds from the outer spine.",
-    "description": "Stretching eerily between [[location:slag-hollow]] and [[location:lodgetown]], hundreds of bare bleached spruce trunks rattle dryly together whenever bitter northern gusts blow inward—producing clicking wooden rhythms unsettlingly like skeletal knucklebones. No lichen or bird nest clings to the gray wood.\n\nTrappers serving [[person:hunter-draven]] gather dry kindling along its sunny lip in daylight, never lingering once long blue shadows crawl across the hollow floor.",
+    "description": "Stretching eerily between [[location:slag-hollow]] and [[location:lodgetown]], hundreds of bare bleached spruce trunks rattle dryly together whenever bitter northern gusts blow inward—producing clicking wooden rhythms unsettlingly like skeletal knucklebones. No lichen or bird nest clings to the gray wood.\n\nTrappers serving [[person:hunter-draven]] gather dry kindling along its sunny lip in daylight, never lingering once long blue shadows crawl across the hollow floor.\n\nGray needle mats smother normal twig snap beneath heavy quiet—locals hang simple crossed ash twigs outside doors facing uphill.",
     "tags": [
       "landmark",
       "third-arm",
@@ -2223,7 +2223,7 @@
     "population": "~110 rotating border watch",
     "climate": "Subzero glare-ice; whistling ridge storms",
     "summary": "A squat dark-stone choke wall blocking a narrow highland shortcut above Ashveil Bastion—held steadfastly by House Kestrel officers.",
-    "description": "Wedged squarely between twin sheer basalt cliffs northeast of [[location:ashveil-bastion]], Frost-Wall Gate freezes into a solid gleaming tooth of ice-crusted masonry every Longfrost. Officers bearing the hawk-and-iron badge of [[lineage:house-kestrel]] hold iron chains shut across the narrow arch—blocking stray raiders and scouting packs creeping inward toward [[location:rimewatch-beacon]].\n\nSoldiers burn thick coal sacks hauled uphill from [[location:slag-hollow]] day and night merely to keep hinge-locks thawed enough to swing open.",
+    "description": "Wedged squarely between twin sheer basalt cliffs northeast of [[location:ashveil-bastion]], Frost-Wall Gate freezes into a solid gleaming tooth of ice-crusted masonry every Longfrost. Officers bearing the hawk-and-iron badge of [[lineage:house-kestrel]] hold iron chains shut across the narrow arch—blocking stray raiders and scouting packs creeping inward toward [[location:rimewatch-beacon]].\n\nSoldiers burn thick coal sacks hauled uphill from [[location:slag-hollow]] day and night merely to keep hinge-locks thawed enough to swing open.\n\nSixteen-foot iron-bound oak leaves groan heavily against greased pintles, locking freezing northern winds out of gentler valley tracks.",
     "tags": [
       "fortress",
       "third-arm",
@@ -2249,7 +2249,7 @@
     "population": "Uninhabited",
     "climate": "Pungent warm gas vents; stinging fog",
     "summary": "Steep stepped rock staircases stained bright mineral yellow climbing dangerously past Frostfen toward Crowspire Ruins.",
-    "description": "Carved painstakingly centuries back into sharp shale cliffs overlooking [[location:frostfen]] and [[location:crow-gallows]], the Sulfur Steps zigzag upward through drifting warm mineral vapors that sting eyes and tarnish brass buttons green within a single day.\n\nMortals avoid the yellow stair entirely; hooded agents belonging to [[lineage:the-velvet-web]] glide cleanly up and down through foul steam carrying stolen letters and bone whistles straight to [[person:corvax-the-ledger]].",
+    "description": "Carved painstakingly centuries back into sharp shale cliffs overlooking [[location:frostfen]] and [[location:crow-gallows]], the Sulfur Steps zigzag upward through drifting warm mineral vapors that sting eyes and tarnish brass buttons green within a single day.\n\nMortals avoid the yellow stair entirely; hooded agents belonging to [[lineage:the-velvet-web]] glide cleanly up and down through foul steam carrying stolen letters and bone whistles straight to [[person:corvax-the-ledger]].\n\nWet yellow steam coils sluggishly across tiered rock terraces where seasoned scouts keep soaked rags tucked ready beneath leather chin-straps.",
     "tags": [
       "pass",
       "third-arm",
@@ -2275,7 +2275,7 @@
     "population": "~12 horn-spotters",
     "climate": "Shrieking snow squalls; brutal visibility",
     "summary": "A wind-scoured granite summit cairn commanding wide northern vistas past Harrowgate toward the Bleeding Mire.",
-    "description": "Stacked chest-thick around a tiny shuttered iron stove clinging above [[location:harrowgate]]'s slate wall, Bleak Cairn houses twelve grim rotating outriders listening intently across whistling wind for hoofbeats, horn blasts, or unnatural drumbeats rolling out of [[location:brimstone-basin]].\n\nEvery watch-change brings one fresh leather flask of hot spiced tea and chalk checks marking every glowing red pinprick counted along the horizon.",
+    "description": "Stacked chest-thick around a tiny shuttered iron stove clinging above [[location:harrowgate]]'s slate wall, Bleak Cairn houses twelve grim rotating outriders listening intently across whistling wind for hoofbeats, horn blasts, or unnatural drumbeats rolling out of [[location:brimstone-basin]].\n\nEvery watch-change brings one fresh leather flask of hot spiced tea and chalk checks marking every glowing red pinprick counted along the horizon.\n\nStacked shale windbreaks barely shelter one kneeling watcher above cloud-drift; spare flint boxes sleep inside warm wool vests every hour.",
     "tags": [
       "landmark",
       "third-arm",
@@ -2301,7 +2301,7 @@
     "population": "Occasional Ash-Smith scavengers",
     "climate": "Dry cindery gusts; rust-stained gravel",
     "summary": "A cratered hollow choked with corroded pre-Truce spearheads and shattered bronze plates mined secretly by Ash-Smiths.",
-    "description": "Scarring the desolate ash valley below [[location:citadel-of-shah]] far east of [[location:bleeding-mire]], this wide sunken pit collects centuries of bent halberds, rusted breastplates, and broken shield bosses washed downward from ancient post-Truce clashes. Mortal blacksmiths refuse to touch its brittle cursed scrap.\n\nBy contrast, furnace crews of [[lineage:the-ash-smiths]] rake the pit nightly under dark sky—dragging oxidized metal up toward [[location:brimstone-basin]] to re-forge jagged weapons for [[lineage:the-cinder-choir]].",
+    "description": "Scarring the desolate ash valley below [[location:citadel-of-shah]] far east of [[location:bleeding-mire]], this wide sunken pit collects centuries of bent halberds, rusted breastplates, and broken shield bosses washed downward from ancient post-Truce clashes. Mortal blacksmiths refuse to touch its brittle cursed scrap.\n\nBy contrast, furnace crews of [[lineage:the-ash-smiths]] rake the pit nightly under dark sky—dragging oxidized metal up toward [[location:brimstone-basin]] to re-forge jagged weapons for [[lineage:the-cinder-choir]].\n\nCrossed weathered planks seal off dark whistling draft rising out of crushed struts—quiet warning reminding miners how steeply ore asks payment.",
     "tags": [
       "ruin",
       "third-arm",
@@ -2324,7 +2324,7 @@
     "population": "Uninhabited",
     "climate": "Dry whistling wind; pale shimmering sky",
     "summary": "A towering solitary archway cut from seamless black volcanic glass standing isolated halfway between Mirror-Sea Dunes and Bone Cathedral.",
-    "description": "No crumbling curtain wall flanks either base of the Obsidian Arch—only forty vertical feet of gleaming matte-black glass framing empty horizon straight toward [[location:bone-cathedral]]. Travelers daring the dry trek northeast past [[location:ochre-spire]] report sudden icy quiet descending inside the arch's narrow shadow even when noon air shimmers blisteringly outside.\n\nPersistent desert folklore warns never to toss pebbles through the hollow span lest an unseen foot kick them sharply back out from the opposite side.",
+    "description": "No crumbling curtain wall flanks either base of the Obsidian Arch—only forty vertical feet of gleaming matte-black glass framing empty horizon straight toward [[location:bone-cathedral]]. Travelers daring the dry trek northeast past [[location:ochre-spire]] report sudden icy quiet descending inside the arch's narrow shadow even when noon air shimmers blisteringly outside.\n\nPersistent desert folklore warns never to toss pebbles through the hollow span lest an unseen foot kick them sharply back out from the opposite side.\n\nAir cools unmistakably under this seamless volcanic span where sailors pause oar-strokes briefly in instinctive silence.",
     "tags": [
       "ruin",
       "beyond",
@@ -2347,7 +2347,7 @@
     "population": "Uninhabited (seasonal scavengers)",
     "climate": "Blinding furnace noon; freezing clear nights",
     "summary": "Blinding flat plains of white crystalline salt crusted over splintered amber glass east of the Glass Wastes.",
-    "description": "Cracking loud as thin pond ice beneath thick leather boots, these razor-flat alkali pans blind unprotected eyes inside an hour of noon sun. Scavengers of [[lineage:the-glass-scavengers]] cross strictly wrapped in linen face-masks—prying loose translucent green chips sold westward across [[location:salt-tooth-crossing]] for knapping [[item:khor-salt-glass-dagger]] blades.\n\nOn dead-calm starlit nights, the entire white pan reflects constellations cleanly underfoot—making careless wanderers feel dizzyingly suspended between two black skies.",
+    "description": "Cracking loud as thin pond ice beneath thick leather boots, these razor-flat alkali pans blind unprotected eyes inside an hour of noon sun. Scavengers of [[lineage:the-glass-scavengers]] cross strictly wrapped in linen face-masks—prying loose translucent green chips sold westward across [[location:salt-tooth-crossing]] for knapping [[item:khor-salt-glass-dagger]] blades.\n\nOn dead-calm starlit nights, the entire white pan reflects constellations cleanly underfoot—making careless wanderers feel dizzyingly suspended between two black skies.\n\nBlinding noon glare turns dry crust into trembling mirages, blistering ungreased heels and punishing any scout who rations water poorly.",
     "tags": [
       "landmark",
       "beyond",
@@ -2370,7 +2370,7 @@
     "population": "~60 harbor guards & oil-tenders",
     "climate": "Blistering salt-spray winds; humid evenings",
     "summary": "A sun-glaring octagonal copper-capped sea tower lighting spice and slave galleys into Chainmarket of Khor.",
-    "description": "Standing starkly atop the ochre limestone breakwater east of [[location:chainmarket-of-khor]], the Copper Beacon burns imported sea-oil inside tall brass mirrors guiding merchant hulls clear of razor reef ledges. Heavy iron chain booms stretch across the inner harbor channel every dusk under orders from [[person:magister-khor-voss]].\n\nPrisoners shackled below decks spot its harsh green-copper flare first—marking the dreaded arrival inside foreign auction courts far beyond [[location:dreadthorn]].",
+    "description": "Standing starkly atop the ochre limestone breakwater east of [[location:chainmarket-of-khor]], the Copper Beacon burns imported sea-oil inside tall brass mirrors guiding merchant hulls clear of razor reef ledges. Heavy iron chain booms stretch across the inner harbor channel every dusk under orders from [[person:magister-khor-voss]].\n\nPrisoners shackled below decks spot its harsh green-copper flare first—marking the dreaded arrival inside foreign auction courts far beyond [[location:dreadthorn]].\n\nOil-fed amber flames blink stubbornly over crashing reef spray, guiding runaways and merchant dhows alike past submerged iron teeth.",
     "tags": [
       "fortress",
       "beyond",
@@ -2393,7 +2393,7 @@
     "population": "Uninhabited (sacred clan ground)",
     "climate": "Endless pale wind; sweet silver grass",
     "summary": "Sweeping grassy barrows ringed in weathered horse-skull stones honoring free Steppe chieftains since before the Truce.",
-    "description": "Rolling softly across the western wind-sea south of [[location:whispering-steppe]], dozens of mossy turf-covered mounds mark fallen chieftains buried sitting upright holding wooden bows alongside cherished amber beads. Blind seers belonging to [[lineage:the-steppe-seers]] visit each solstice leaving small bowls of fermented milk across white threshold rocks.\n\nNot even the boldest treasure-thief dares dig inside a rider barrow—fearing swift arrows from [[person:khan-tark]]'s watching ridge pickets far more than spirits.",
+    "description": "Rolling softly across the western wind-sea south of [[location:whispering-steppe]], dozens of mossy turf-covered mounds mark fallen chieftains buried sitting upright holding wooden bows alongside cherished amber beads. Blind seers belonging to [[lineage:the-steppe-seers]] visit each solstice leaving small bowls of fermented milk across white threshold rocks.\n\nNot even the boldest treasure-thief dares dig inside a rider barrow—fearing swift arrows from [[person:khan-tark]]'s watching ridge pickets far more than spirits.\n\nGrass-capped stone domes face gently away from the capital mountains, ringed by dry wind-bleached ribbons tied against lonely sky.",
     "tags": [
       "ruin",
       "beyond",
@@ -2416,13 +2416,598 @@
     "population": "Uninhabited",
     "climate": "Cool damp mist; unnaturally magnetic dust",
     "summary": "A wide circular emerald-rimmed bowl south-west of the Spiral where pale bluish iron nodules refuse ever to rust.",
-    "description": "Resting silently halfway between [[location:abyssal-rift]] and the rainbow mist of [[location:celestial-falls]], Starfall Crater stretches nearly a mile across—lined smoothly inside with dark glassy sand sparkling faintly under cold moonlight. Compass needles spun inside [[item:steppe-amber-compass]] whip wildly around its rim rather than pointing straight inward toward [[location:the-eye]].\n\nBold scholars reading [[item:chronicles-forgotten-kingdom]] quietly speculate ancient forgemasters harvested fallen star-iron from rims just like this to quench [[lore:seven-enchanted-weapons|original Enchanted Weapons]] centuries before the seven furnaces cooled dark.",
+    "description": "Resting silently halfway between [[location:abyssal-rift]] and the rainbow mist of [[location:celestial-falls]], Starfall Crater stretches nearly a mile across—lined smoothly inside with dark glassy sand sparkling faintly under cold moonlight. Compass needles spun inside [[item:steppe-amber-compass]] whip wildly around its rim rather than pointing straight inward toward [[location:the-eye]].\n\nBold scholars reading [[item:chronicles-forgotten-kingdom]] quietly speculate ancient forgemasters harvested fallen star-iron from rims just like this to quench [[lore:seven-enchanted-weapons|original Enchanted Weapons]] centuries before the seven furnaces cooled dark.\n\nBlack vitrified rim-glass rings a shallow hollow littered with cold iron lumps refusing rust even beneath blowing coastal salt.",
     "tags": [
       "landmark",
       "beyond",
       "crater",
       "star-iron",
       "mystery"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "varins-weir",
+    "name": "Varin's Weir",
+    "subtitle": "Heartland Sluice-Keep",
+    "type": "fortress",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 0.5,
+      "offset": 0
+    },
+    "lineageId": "house-varin",
+    "population": "~1,400",
+    "climate": "Temperate river-valley",
+    "summary": "Stone floodgate manor regulating irrigation canals and mill races across the central basin.",
+    "description": "Heavy oak sluice-beams creak rhythmically over foaming green channels while clerks tally bushel marks on oiled pine boards. During drought summers, tempers run sharper around these dry stone steps than at any city tax table.",
+    "tags": [
+      "heartland",
+      "water",
+      "mills"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "pyre-meadow",
+    "name": "Pyre Meadow",
+    "subtitle": "Field of Ash Hearths",
+    "type": "landmark",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 0.78,
+      "offset": 14
+    },
+    "lineageId": "the-ash-monks-of-pyre",
+    "population": "~180",
+    "climate": "Breezy upland turf",
+    "summary": "Quiet grassy bowl ringed by dry-stacked stone funeral hearths tended continuously by linen-robed monks.",
+    "description": "Clean white juniper smoke lifts daily over flat stone benches where commoners and travelers lay winter dead safely above marsh fog. No weapon may cross the low moss wall without drawing cold rebuke.",
+    "tags": [
+      "heartland",
+      "burial",
+      "religion"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "millstone-crossing",
+    "name": "Millstone Crossing",
+    "subtitle": "Flour Market & Bridge",
+    "type": "town",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 2.6,
+      "offset": 22
+    },
+    "lineageId": "the-millers-syndicate",
+    "population": "~3,100",
+    "climate": "Mild & damp",
+    "summary": "Bustling stone bridge-town choked with ox-wagons hauling white sacks from riverside water-wheels.",
+    "description": "Fine pale flour coats eyebrows, cobbles, and inn railings alike inside this brisk market hinge. Guild stewards test every sack with calibrated iron probes before wagons roll onward toward [[location:the-eye]].",
+    "tags": [
+      "heartland",
+      "trade",
+      "grain"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "sunken-granary",
+    "name": "Sunken Granary",
+    "subtitle": "Old Vaults of House Sylvane",
+    "type": "ruin",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 3.3,
+      "offset": 22
+    },
+    "lineageId": "house-sylvane",
+    "population": "Uninhabited (watched)",
+    "climate": "Cool & subterranean",
+    "summary": "Mossy limestone grain-cellars left behind by extinct House Sylvane, now quietly padlocked by Silent Bailiffs.",
+    "description": "Damp stairwells dip twenty feet beneath wild rye grass into vaulted rooms lined with faded green rose-tiles. Locals swear dry barley still keeps unrotted inside sealed rear niches nobody dares pry open.",
+    "tags": [
+      "heartland",
+      "ruin",
+      "mystery"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "red-clay-kilns",
+    "name": "Red Clay Kilns",
+    "subtitle": "Brick & Tile Hollow",
+    "type": "town",
+    "turn": "heartland",
+    "spiral": {
+      "mode": "valley",
+      "theta": 4,
+      "offset": -22
+    },
+    "lineageId": "the-quarry-brotherhood",
+    "population": "~1,900",
+    "climate": "Warm & smoky",
+    "summary": "Terraced brickyards baking roof-tiles, drainpipes, and cistern liners feeding capital masonry.",
+    "description": "Rows of beehive mud ovens glow dull cherry after dusk, scenting wet wind with baked earth and damp straw. Soot-cheeked kids stack cooling tiles cleanly onto low padded carts before dawn fog drops.",
+    "tags": [
+      "heartland",
+      "craft",
+      "brick"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "lantern-workshop-terrace",
+    "name": "Lantern Terrace",
+    "subtitle": "Tinkers & Horn-Grinders",
+    "type": "town",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 6.34,
+      "offset": -14
+    },
+    "lineageId": "the-lantern-smiths",
+    "population": "~1,650",
+    "climate": "Crisp foothill breeze",
+    "summary": "Hillside rows of copper-solderers and wick-braiders supplying stormproof watch lanterns across the realm.",
+    "description": "Thick steamed cow-horn dries stretched across cedar frames outside rattling windows while apprentices test brass hoods against roaring bellows blasts. Smart couriers never skip replenishing spare wick coils here.",
+    "tags": [
+      "first-arm",
+      "craft",
+      "lanterns"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "couriers-roost",
+    "name": "Courier's Roost",
+    "subtitle": "Cinder-Rider Relay Station",
+    "type": "fortress",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 6.76,
+      "offset": 0
+    },
+    "lineageId": "the-cinder-riders",
+    "population": "~420",
+    "climate": "Windy ridge-saddle",
+    "summary": "Fortified stone stable yard rotating fresh lathered relay horses across tight mountain switches.",
+    "description": "Iron hoof-clatter never quits past midnight here: saddlers swap brass oil-pouches and oiled cloaks in thirty flat seconds while exhausted riders swallow hot barley broth leaning upright against posts.",
+    "tags": [
+      "first-arm",
+      "relay",
+      "military"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "old-quarry-steps",
+    "name": "Old Quarry Steps",
+    "subtitle": "Abandoned Granite Cut",
+    "type": "ruin",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 7.04,
+      "offset": 14
+    },
+    "lineageId": "the-stone-surveyors",
+    "population": "Seasonal camps",
+    "climate": "Sharp & echoing",
+    "summary": "Stepped white rock faces scored by pre-Truce wedges and studied closely by traveling surveyors.",
+    "description": "Echoes ring oddly crisp inside this flat basin where moss fills ancient square pry-holes cut double the width of modern chisels. Surveyors sleep light whenever autumn mist settles low inside the benches.",
+    "tags": [
+      "first-arm",
+      "ruin",
+      "stone"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "spruce-bridge-hamlet",
+    "name": "Spruce Bridge",
+    "subtitle": "Logging Ford & Alehouse",
+    "type": "town",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 7.18,
+      "offset": 0
+    },
+    "lineageId": "the-timberwrights-guild",
+    "population": "~880",
+    "climate": "Cool pine mist",
+    "summary": "Snug plank bridge flanked by drying log-stacks, saw-pits, and warm cedar taprooms.",
+    "description": "Fresh pitch scent cuts through cool rain above rushing trout pools. Teamsters trade blunt road rumors here over dark spruce beer before tackling steeper muddy turns uphill.",
+    "tags": [
+      "first-arm",
+      "timber",
+      "bridge"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "amber-spring-creek",
+    "name": "Amber Spring",
+    "subtitle": "Warm Mineral Seep",
+    "type": "landmark",
+    "turn": "first-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 7.6,
+      "offset": 0
+    },
+    "lineageId": "the-leech-wardens",
+    "population": "~60",
+    "climate": "Mild steam-pocket",
+    "summary": "Shallow iron-warm pools bubbling quietly between mossy fir roots, prized for bruised winter joints.",
+    "description": "Thin pale steam drifts over rusty pebble beds smelling mildly of iron nail-water. Healers gather clear silt clay here before autumn freeze shuts mountain tracks.",
+    "tags": [
+      "first-arm",
+      "healing",
+      "water"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "calder-smelt-yards",
+    "name": "Calder Smelt-Yards",
+    "subtitle": "Baronial Ironworks",
+    "type": "town",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 11.8,
+      "offset": 0
+    },
+    "lineageId": "house-calder",
+    "population": "~2,900",
+    "climate": "Sooty & dry",
+    "summary": "Clattering ring of charcoal blast-ovens and nail hammers feeding freight wagons along the Second Arm.",
+    "description": "Glowing slag heaps hiss softly in drizzle beside heavy oak ore-carts rolling nonstop off shale ridges. Tough smiths drink bitter salt-beer after shifts to keep heat-cramps quiet.",
+    "tags": [
+      "second-arm",
+      "iron",
+      "industry"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "dorn-cliff-tower",
+    "name": "Dorn Cliff-Tower",
+    "subtitle": "Second Arm Drop-Gate",
+    "type": "fortress",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 11.94,
+      "offset": 0
+    },
+    "lineageId": "house-dorn",
+    "population": "~640",
+    "climate": "Bleak updrafts",
+    "summary": "Blunt limestone keep bolted directly against vertical cliff-rock blocking outlaw bypass tracks.",
+    "description": "Sling-winches lift winter flour barrels sixty vertical feet straight into iron trapdoors above sheer scree. Guards here waste zero words smiling at unsealed merchant papers.",
+    "tags": [
+      "second-arm",
+      "fortress",
+      "pass"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "salt-smoke-hamlet",
+    "name": "Salt-Smoke Hamlet",
+    "subtitle": "Cove Boiling-Huts",
+    "type": "town",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.22,
+      "offset": 0
+    },
+    "lineageId": "the-salt-smugglers-ring",
+    "population": "~520",
+    "climate": "Briny fog",
+    "summary": "Cluster of low turf-roofed sheds boiling untaxed salt pans under protective cliff-mist.",
+    "description": "Acrid grey brine-smoke hides illicit oar-skiffs sliding cleanly past watchmen at nightfall. Villagers keep sharp lookouts posted uphill along dry grass benches.",
+    "tags": [
+      "second-arm",
+      "smugglers",
+      "salt"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "iron-hook-landing",
+    "name": "Iron Hook Landing",
+    "subtitle": "Chain-Winch Wharf",
+    "type": "landmark",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.5,
+      "offset": 0
+    },
+    "lineageId": "the-barge-masters",
+    "population": "~260",
+    "climate": "Gusty spray",
+    "summary": "Steep stone ramp sporting rusted capstans used to drag ore-boats past whitewater shelves.",
+    "description": "Coiled hemp ropes thick as wrists groan against oiled rollers whenever heavy spring current runs wild. Experienced hands keep toes clear of snapping wooden wedges.",
+    "tags": [
+      "second-arm",
+      "river",
+      "trade"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "briar-hollow-inn",
+    "name": "Briar Hollow Inn",
+    "subtitle": "Crossroad Wayhouse",
+    "type": "landmark",
+    "turn": "second-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 12.78,
+      "offset": 0
+    },
+    "lineageId": "the-whisper-brokers",
+    "population": "~140",
+    "climate": "Sheltered & damp",
+    "summary": "Low timber tavern ringed by wild dog-rose ditches, known widely for clean stew and silent gossip trades.",
+    "description": "Double-bolted shutters seal early once night fog drifts past the well-post. Travelers who keep chalk stubs dry and mouths polite wake with intact boots and sharper warnings for morning.",
+    "tags": [
+      "second-arm",
+      "inn",
+      "rumors"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "wind-harp-ridge",
+    "name": "Wind-Harp Ridge",
+    "subtitle": "Hollow Choir Crags",
+    "type": "pass",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.5,
+      "offset": 0
+    },
+    "lineageId": "the-hollow-choir",
+    "population": "Uninhabited",
+    "climate": "Howling shale gales",
+    "summary": "Perforated basalt spine humming eerie chord-notes through wind gusts—haunt of subtle acoustic Souled.",
+    "description": "Every crack whistles slightly off key in sharp autumn wind, drowning distant mule bells cleanly. Veterans knot ankle-cords tightly before crossing in dusk mist so nobody follows a false voice sideways.",
+    "tags": [
+      "third-arm",
+      "pass",
+      "demons"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "black-shale-pass",
+    "name": "Black Shale Pass",
+    "subtitle": "Brittle Ridge Switchback",
+    "type": "pass",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.64,
+      "offset": 0
+    },
+    "lineageId": "the-frost-oath-kin",
+    "population": "Uninhabited",
+    "climate": "Freezing sleet",
+    "summary": "Knife-edge gravel cut where hooves slide dry slabs straight toward misty ravines.",
+    "description": "No wagon clears these bends safely past October frost; pack trains wrap burlap over iron horseshoes to stop sparks and hold brittle grip down loose black plates.",
+    "tags": [
+      "third-arm",
+      "pass",
+      "hazard"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "frost-oath-camp",
+    "name": "Frost-Oath Camp",
+    "subtitle": "Exile Timber Stockade",
+    "type": "town",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 17.92,
+      "offset": 0
+    },
+    "lineageId": "the-frost-oath-kin",
+    "population": "~390",
+    "climate": "Bitter highland cold",
+    "summary": "Huddled smoke-pits and hide tents shielding runaways, failed miners, and proud mountain hunters.",
+    "description": "Flat rules govern entry: share wood cleanly, drop old feuds at the brook, and never ride uphill wearing royal tax ribbons unless keen on walking home barefoot.",
+    "tags": [
+      "third-arm",
+      "camp",
+      "outlaws"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "charred-watch-ruin",
+    "name": "Charred Watch",
+    "subtitle": "Fallen Signal Tower",
+    "type": "ruin",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 18.06,
+      "offset": 0
+    },
+    "lineageId": "the-royal-knights",
+    "population": "Uninhabited",
+    "climate": "Dry soot & wind",
+    "summary": "Half-collapsed stone signal tower blackened decades ago during an undocumented border skirmish.",
+    "description": "Green moss refuses the heat-glazed interior sill where rusted bracket-iron still curls inward. Scouts shelter briefly beneath its downwind shoulder—never lighting tall flames visible across the canyon.",
+    "tags": [
+      "third-arm",
+      "ruin",
+      "mystery"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ember-vent-ledge",
+    "name": "Ember Vent Ledge",
+    "subtitle": "Sulfur Forge Shelf",
+    "type": "landmark",
+    "turn": "third-arm",
+    "spiral": {
+      "mode": "valley",
+      "theta": 18.2,
+      "offset": 0
+    },
+    "lineageId": "the-ash-smiths",
+    "population": "~110",
+    "climate": "Hot volcanic steam",
+    "summary": "Cracked basalt apron roaring softly with orange gas seams tapped quietly by outlaw bladesmiths.",
+    "description": "Soot turns sky pale amber overhead while rogue smiths hammer serrated steel straight over raw earth heat—spurning guild rules and drinking salt-water constantly between brutal shifts.",
+    "tags": [
+      "third-arm",
+      "forge",
+      "hazard"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "khor-salt-wharves",
+    "name": "Khor Salt Wharves",
+    "subtitle": "Outer Market Quays",
+    "type": "town",
+    "turn": "outer-beyond",
+    "x": 1460,
+    "y": 220,
+    "lineageId": "the-chain-lords-of-khor",
+    "population": "~2,400",
+    "climate": "Hot coastal haze",
+    "summary": "Tarred timber docks stretching seaward beneath [[location:chainmarket-of-khor]], noisy with cranes and foreign oars.",
+    "description": "Salt crust rims every bollard where dhows offload indigo tubs, dried figs, and iron collars bound for crowded inland pens. Armed factors check cargo marks ruthlessly at every gangplank.",
+    "tags": [
+      "outer-beyond",
+      "port",
+      "khor"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "broken-monolith-field",
+    "name": "Broken Monolith Field",
+    "subtitle": "Toppled Boundary Stones",
+    "type": "ruin",
+    "turn": "outer-beyond",
+    "x": 120,
+    "y": 260,
+    "lineageId": "forgotten-kingdom",
+    "population": "Uninhabited",
+    "climate": "Arid howling flats",
+    "summary": "Dozens of massive carved slabs lying cracked in clean concentric arcs facing back toward The Eye.",
+    "description": "Nobody knows whether lightning, ancient siege-engines, or deliberate shame felled these basalt fingers. Dry lizards bask silently across unreadable notches carved deeper than modern chisels bite.",
+    "tags": [
+      "outer-beyond",
+      "ruin",
+      "ancient"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "red-dune-cistern",
+    "name": "Red Dune Cistern",
+    "subtitle": "Amber Court Well",
+    "type": "landmark",
+    "turn": "outer-beyond",
+    "x": 120,
+    "y": 580,
+    "lineageId": "the-amber-court",
+    "population": "Seasonal parley",
+    "climate": "Scorching days, icy nights",
+    "summary": "Ancient shaded reservoir wrapped in sandstone arches where arid Souled jurists honor stark oasis truces.",
+    "description": "Sweet dark water sits cool forty feet beneath red grit—drawn strictly by braided camel rope under silent unwritten law. Spill deliberate blood across its lip and desert winds remember.",
+    "tags": [
+      "outer-beyond",
+      "oasis",
+      "demons"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "wreckers-cove",
+    "name": "Wrecker's Cove",
+    "subtitle": "Corsair Anchorage",
+    "type": "fortress",
+    "turn": "outer-beyond",
+    "x": 1490,
+    "y": 480,
+    "lineageId": "the-khor-corsairs",
+    "population": "~580",
+    "climate": "Salt gales",
+    "summary": "Hidden reef-sheltered inlet concealing fast corsair hulls behind jagged black sea-stacks.",
+    "description": "False shore-lamps occasionally lure lost foreign skippers straight onto grinding basalt teeth inside dark autumn fog. Inside the cove ring sit timber dry-slips, stolen brass bells, and taut lookouts.",
+    "tags": [
+      "outer-beyond",
+      "pirates",
+      "coast"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "sunken-bronze-causeway",
+    "name": "Sunken Bronze Causeway",
+    "subtitle": "Tidal Ruin Spine",
+    "type": "ruin",
+    "turn": "outer-beyond",
+    "x": 220,
+    "y": 1040,
+    "lineageId": "forgotten-kingdom",
+    "population": "Uninhabited",
+    "climate": "Blowing spray",
+    "summary": "Submerged ancient highway slabs ribbed in green bronze cleats exposed briefly at spring low tide.",
+    "description": "Sea-foam hisses cleanly along laser-straight edges stretching blindly out toward grey horizon—silent proof the [[lineage:forgotten-kingdom]] once traded far beyond maps modern captains dare ink.",
+    "tags": [
+      "outer-beyond",
+      "ruin",
+      "coast"
     ],
     "status": "expanded",
     "spoilerArc": 0
