@@ -428,8 +428,17 @@
 .genealogy-svg {
   display: block;
   margin: 0 auto;
-  max-width: 100%;
+  min-width: min-content;
   height: auto;
+}
+
+.genealogy-legend {
+  margin-top: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+  text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .tree-node {

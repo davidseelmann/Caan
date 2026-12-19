@@ -320,6 +320,12 @@ body.is-map-page {
   color: var(--moss);
 }
 
+.badge-expanded {
+  border-color: rgba(156, 111, 35, 0.45);
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
 .badge-crimson {
   border-color: rgba(140, 45, 35, 0.36);
   background: var(--crimson-soft);

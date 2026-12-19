@@ -3,22 +3,31 @@
     "id": "geography-of-the-spiral",
     "name": "Geography of The Spiral",
     "category": "World & Cartography",
-    "summary": "The concentric spiral layout of the realm—The Eye, the Heartland, the Three Arms, and the foulness gradient leading outward.",
+    "summary": "The concentric spiral layout of the realm—The Eye, the Heartland, the Three Arms, the foulness gradient leading outward, and the legendary lands beyond.",
     "sections": [
       {
         "heading": "Center, Heartland & Three Arms",
-        "body": "[[person:annie]] draws the realm in the grass as a coil: [[location:the-eye]] sits at the center as the King's capital, encircled by **the Heartland** (home to [[location:ashenburg]]), and spiraling outward through **the First Arm** (containing [[location:elder-wood]], [[location:mount-umbra]], [[location:shadowcliff-castle]], [[location:lakeshore]], and [[location:mirror-lake]]), **the Second Arm** ([[location:wooltown]] and [[location:second-arm-wilds]]), and **the Third Arm** ([[location:lodgetown]] and [[location:third-arm-frontier]])."
+        "body": "[[person:annie]] draws the realm in the grass as a single unbroken coil: [[location:the-eye]] sits at the center as the King's seat (~85,000 souls, guarded by [[location:crownwatch-gate]]), encircled by **the Heartland** (home to [[location:sunspire-abbey]], [[location:grainford]], [[location:hollow-river-crossing]], white-walled [[location:ashenburg]]—the realm's **second-largest city**—[[location:whitequarry]], and [[location:amberwell]]). Coiling outward unfold **the First Arm** ([[location:mossbridge]], [[location:watchtower-outcrop]], third-ranked [[location:oakhaven]], [[location:silvervein-hold]], [[location:elder-wood]], [[location:whispering-weir]], [[location:mount-umbra]], [[location:shadowcliff-castle]], [[location:lakeshore]], [[location:greywater-landing]], [[location:mirror-lake]], and [[location:runestone-pass]]), **the Second Arm** ([[location:sunken-sanctum-of-kan]], [[location:mistford]], [[location:wooltown]], [[location:cinderwatch-citadel]], fourth-ranked [[location:ironhearth]], [[location:redstone-foundry]], [[location:saltmere]], [[location:bellwether-keep]], [[location:second-arm-wilds]], [[location:weeping-orchards]], and [[location:blackbriar-market]]), and **the Third Arm** ([[location:ashveil-bastion]], [[location:slag-hollow]], [[location:lodgetown]], [[location:frostfen]], [[location:crowspire-ruins]], [[location:bone-ferry]], frontier city [[location:harrowgate]], [[location:bleeding-mire]], [[location:third-arm-frontier]], [[location:citadel-of-shah]], [[location:embercrag-watch]], and [[location:graveyard-of-banners]])."
       },
       {
         "heading": "The Gradient of Corruption",
-        "body": "As Annie warns [[person:caan-salvas]]: *\"The farther you stray from the center, the fouler the land becomes.\"* [[lineage:the-royal-knights]] spend most of their time fighting monsters and curses out in the Arms, rarely appearing in the Heartland—yet lately, something has been drawing demons inward from the outer rings."
+        "body": "As Annie warns [[person:caan-salvas]]: *\"The farther you stray from the center, the fouler the land becomes.\"* The inner Heartland basks in sunlight, paved trade roads, and rare Royal Knight visits. Beyond [[location:runestone-pass]], rain turns colder, beasts grow stranger, and rumors bleed into fact. Along the Third Arm, iron-red marshes, ash fogs, and sulfur tang replace barley fields—traditionally confining [[lineage:the-souled]] far outward until a mysterious shift began pulling demon hosts straight inward toward the Eye."
+      },
+      {
+        "heading": "City Hierarchy & Mountain Peaks",
+        "body": "Two iron geographic facts govern the realm: **[[location:the-eye]]** is the undisputed largest city, and **[[location:ashenburg]]** is always the **second-largest** (~42,000), ahead of [[location:oakhaven]] (~24,000), [[location:ironhearth]] (~18,500), foreign [[location:chainmarket-of-khor]] (~16,000), and frontier [[location:harrowgate]] (~6,200). Likewise, **[[location:mount-umbra]]** stands strictly as the tallest peak anywhere along the entire First Arm."
       },
       {
         "heading": "Beyond the Spiral",
-        "body": "Past the comfort of the King's Road lie remote borders and legends: [[location:dreadthorn]] (beyond which slavery persists), the [[location:glass-wastes]], the [[location:bone-cathedral]], and the [[location:celestial-falls]]."
+        "body": "Past the jagged mouth of [[location:dreadthorn]] (where slavery endures at [[location:salt-tooth-crossing]] and [[location:chainmarket-of-khor]]) lie mythic outer horizons known from [[item:chronicles-forgotten-kingdom]]: the [[location:glass-wastes]], [[location:mirror-sea-dunes]], [[location:bone-cathedral]], [[location:whispering-steppe]], [[location:abyssal-rift]], [[location:celestial-falls]], and [[location:ashen-coast]]."
       }
     ],
-    "relatedIds": ["location:the-eye", "location:ashenburg", "location:dreadthorn", "lore:thresholds-and-elder-wood"],
+    "relatedIds": [
+      "location:the-eye",
+      "location:ashenburg",
+      "location:dreadthorn",
+      "lore:thresholds-and-elder-wood"
+    ],
     "status": "canon",
     "spoilerArc": 0
   },
@@ -30,18 +39,24 @@
     "sections": [
       {
         "heading": "Before Kan and Shah",
-        "body": "In the ruins of [[location:lakeshore]], [[person:the-iron-warden]] explains that demons call themselves **[[lineage:the-souled|the Souled]]** and ordinary humans **the Unsouled**. Under the **Old Way** (the Old Rules), both lived in balance: the Souled relinquished unions among themselves to halt **the Offspring**, and in return could slip into new forms whenever their old bodies withered."
+        "body": "In the blackened ruins of [[location:lakeshore]], [[person:the-iron-warden]] unveils a history erased from Heartland schoolrooms: demons call themselves **[[lineage:the-souled|the Souled]]** and ordinary mortals *the Unsouled*. Under the **Old Way** (the Old Rules), both peoples shared sunlight in fragile balance. Convened under leaders remembered as [[person:kan-the-first-bound|Kan]], the Souled relinquished unions among themselves to halt **the Offspring**, retaining in exchange the liberty to slip into fresh bodies whenever old flesh withered."
       },
       {
         "heading": "The Truce & Degradation",
-        "body": "According to [[person:dandan]] and [[person:curran]], humans and the [[lineage:the-royal-knights]] turned against them after [[event:the-truce-event|The Truce]], stealing their lands, names, and souls. Forbidden from taking human form, all save a few lost the art and degraded continually—first from lordly humans, then to beasts, and finally to reanimated corpses."
+        "body": "Following [[event:shahs-sundering]] and [[event:the-truce-event|The Truce]], mortal armies and [[lineage:the-royal-knights]] hunted proud former lords like [[person:dandan]] and [[person:curran]] across the mountains—stripping away their lands, names, and human shapes. Forbidden human form for centuries, nearly all forgot the ancient art and tumbled into relentless degradation: first lordly men, then stalking beasts (bears, owls, ravens, hounds), and finally twitching decomposing corpse-hosts."
       },
       {
         "heading": "The King's Hypocrisy",
-        "body": "The Iron Warden accuses [[person:the-king]] of ruling from the shadows and slipping *\"from one body to the next, living countless lives, but denies us the same freedom.\"* The Souled fight to restore the Old Way and shed their wretched forms."
+        "body": "Worse still in Souled eyes is the court's supreme lie: [[person:the-iron-warden]] accuses [[person:the-king]] of ruling from the shadows and slipping *\"from one body to the next, living countless lives, but denies us the same freedom.\"* The Souled do not merely hunger for slaughter—they fight to shatter a centuries-old lock and reclaim their lost right to walk in daylight."
       }
     ],
-    "relatedIds": ["lineage:the-souled", "person:the-iron-warden", "person:dandan", "person:curran"],
+    "relatedIds": [
+      "lineage:the-souled",
+      "person:the-iron-warden",
+      "person:dandan",
+      "person:curran",
+      "lore:kan-shah-and-the-offspring"
+    ],
     "status": "canon",
     "spoilerArc": 4
   },
@@ -53,18 +68,23 @@
     "sections": [
       {
         "heading": "Spirits in Borrowed Bodies",
-        "body": "At their core, demons are spirits that inhabit other bodies. **Wild Demons** only possess plants and animals and are usually the easiest to kill. Higher demons retain intelligence, speech, ancient tongues, and hierarchical loyalty to masters such as [[person:the-iron-warden]] and [[person:zyx]]."
+        "body": "At their core, demons are enduring spirits wearing borrowed flesh. **Wild Demons** possess only plants and beasts, lack complex strategy, and rank easiest to slay. Higher Souled retain intellect, courtly memory, ancient tongues, and fierce loyalty (or bitter rivalry) beneath ancient masters such as [[person:the-iron-warden]], [[person:zyx]], and [[person:vespera-of-the-ash]]."
       },
       {
         "heading": "Sensory Manipulation & Shedding Forms",
-        "body": "Inside a host, demons cannot truly enter a victim's mind, yet they bend senses—making illusions of fire or flight indistinguishable from real power. Severely wounding a demon's physical body rarely destroys its spirit: [[person:curran]] *\"shed his form\"* after being battered by [[person:manrock]], and the raven handler would have taken shape again had it not been destroyed outright."
+        "body": "Demons cannot read or enter mortal minds directly—yet they twist human senses seamlessly, conjuring illusory fire, shifting shadows, or paralyzing roars (such as bear-form [[person:curran]]'s hold) indistinguishable from physical reality. Breaking a host rarely destroys the spirit inside: wounded Curran painfully *\"shed his form\"* into a decomposing human corpse, while Manrock's raven handler would have reconstituted elsewhere had [[person:sir-glenn]]'s lightning not shattered its core."
       },
       {
-        "heading": "Observed Forms & Weaknesses",
-        "body": "Across the chronicle, demons appear as owls, ravens, crows, vultures, bears, shapeshifting humans, shadow-pools, skeletal swordsmen, corpse-hosts, patchwork giants, sky-tentacles, hounds, and living storms—frequently betrayed by glowing **crimson/red eyes** and the stench of rot and sulfur. Shadow-pool demons die when **fire** (a burning torch) meets steel, while the [[item:white-dagger-shard|white dagger / shard]] unravels demons directly into ash and smoke."
+        "heading": "Observed Forms & Practical Weaknesses",
+        "body": "Across the chronicle, demons inhabit owls, ravens, crows, vultures, bears, shapeshifting humans, phasing shadow-pools, skeletal swordsmen, corpse-hosts, twenty-foot patchwork giants (stitched by horrors like [[person:grimjaw-the-stitcher]]), sky-tentacles, hounds, and living storms—commonly betrayed by **glowing crimson or yellow eyes** and the sour tang of rot and sulfur. Phasing shadow-pools collapse when **fire meets steel**; ordinary embodied hosts die to heart-piercing or skull-splitting wounds; only [[item:white-dagger-shard|a Shard]] unravels spirits cleanly into ash and smoke."
       }
     ],
-    "relatedIds": ["person:curran", "person:dandan", "person:cloaked-shapeshifter", "lore:demon-hunters-and-methods"],
+    "relatedIds": [
+      "person:curran",
+      "person:dandan",
+      "person:cloaked-shapeshifter",
+      "lore:complete-demon-bestiary"
+    ],
     "status": "canon",
     "spoilerArc": 0
   },
@@ -76,14 +96,19 @@
     "sections": [
       {
         "heading": "Nature of the Debt",
-        "body": "When [[person:manrock]] lied to [[person:sir-glenn]] about the route of the thieves who stole [[item:revenge]] from [[location:ashenburg]], the [[person:cloaked-shapeshifter]] imposed a **Grievance** upon him. Once cast, word spreads across the entire demon race: no place stays safe while the debt remains unpaid."
+        "body": "When [[person:manrock]] lied to [[person:sir-glenn]] about the route taken by the thieves who stole [[item:revenge]] from [[location:ashenburg]], the [[person:cloaked-shapeshifter]] bound him under a **Grievance**—logged in iron ink by agents like [[person:corvax-the-ledger]] inside [[location:crowspire-ruins]]. Once spoken, the debt echoes across owls, ravens, and packs throughout all Three Arms: no town stays safe while the oath stands unpaid."
       },
       {
-        "heading": "Manrock's Sentence",
-        "body": "Manrock was ordered to deliver proof of Sir Glenn's death, trailed closely by a talking raven handler. As Sir Glenn later confirms in [[location:shadowcliff-castle]]'s bailey: *\"A Grievance never ends until it is repaired, and it is not repaired while I live.\"*"
+        "heading": "Manrock's Sentence & Anchor",
+        "body": "Manrock was ordered to deliver proof of Sir Glenn's death, shadowed relentlessly by a talking raven handler—and secretly seeded with slow-acting [[lore:soulrot-and-shards|Soulrot]] so any Souled tracker can scent him across dozens of leagues. As Glenn bluntly warns in [[location:shadowcliff-castle]]'s bailey: *\"A Grievance never ends until it is repaired, and it is not repaired while I live.\"*"
       }
     ],
-    "relatedIds": ["person:manrock", "person:cloaked-shapeshifter", "event:manrocks-grievance"],
+    "relatedIds": [
+      "person:manrock",
+      "person:cloaked-shapeshifter",
+      "event:manrocks-grievance",
+      "lore:grievances-oaths-and-demonic-law"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -94,19 +119,25 @@
     "summary": "The tracking corruption of demonic essence, and the rare, forbidden white blades called Shards that sever it—and disintegrate demons on contact.",
     "sections": [
       {
-        "heading": "Soulrot",
-        "body": "Soulrot is not ordinary poison, but a corruption of the very essence caused when a demon implants a piece of its essence inside a living host. It acts as a **tracking anchor** across any distance (used slowly on [[person:manrock]] so the Grievance can always find him), or recklessly as a rapid lethal plague (inflicted on [[person:annie]] by [[person:the-iron-warden]]). Symptoms include black crawling veins, radiating fever, convulsions, and coughing blood. **Bloodletting and leeches** slow its spread to buy time."
+        "heading": "Soulrot as Anchor & Plague",
+        "body": "Soulrot is no mundane venom, but an invasive corruption caused when a demon implants a sliver of its own spirit inside a living vessel. Applied slowly (as on [[person:manrock]]), it serves as a **tracking anchor** across any distance. Unleashed recklessly (as [[person:the-iron-warden]] did to [[person:annie]]), it races inward as a fatal plague: crawling black veins, radiating heat, convulsions, and coughing dark blood. **Bloodletting and leeches** taught by [[lineage:the-lantern-guild]] slow the spread to buy days—nothing more."
       },
       {
         "heading": "The Forbidden Cure: Shards",
-        "body": "[[person:dandan]] reveals Soulrot can only be severed by weapons deadly to demons—such as a **[[item:white-dagger-shard|shard]]**. [[person:lady-elara]] secretly kept a white dagger shard in [[location:lakeshore]] despite terrifying risks if discovered. When pressed into Annie's chest, it cured her Soulrot overnight; when it accidentally bounced into Elara's neck, Elara blackened and disintegrated into ash and smoke—confirming her secret nature."
+        "body": "[[person:dandan]] reveals Soulrot yields **solely** to demon-slaying weapons such as a **[[item:white-dagger-shard|Shard]]**. Cadet-royal [[person:lady-elara]] hid one secretly beside [[location:mirror-lake]] despite dire mortal risk. Pressed directly into Annie's bare chest, it cured her overnight; when accidentally knocked into Elara's throat, Elara blackened like spilled ink and vanished into ash and smoke—exposing her own hidden nature."
       },
       {
-        "heading": "Old Laws Around the Shard",
-        "body": "Dandan states *\"laws older than this world, binding as iron\"* forbid explaining everything the shard truly is. Its discovery at Lakeshore galvanizes the Souled as *\"our first real chance in centuries.\"*"
+        "heading": "Ancient Laws Around the Shard",
+        "body": "Dandan speaks hushedly of *\"laws older than this world, binding as iron\"* that forbid disclosing everything a Shard truly is. Its discovery at Lakeshore galvanized the entire Souled realm as *\"our first real chance in centuries\"*—sparking whispers of a lost twin resting at [[location:bone-cathedral]]."
       }
     ],
-    "relatedIds": ["item:white-dagger-shard", "person:lady-elara", "person:annie", "event:elaras-disintegration"],
+    "relatedIds": [
+      "item:white-dagger-shard",
+      "person:lady-elara",
+      "person:annie",
+      "event:elaras-disintegration",
+      "lore:medicine-and-soulrot-protocols"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -118,14 +149,20 @@
     "sections": [
       {
         "heading": "Lost Art of the Forgotten Kingdom",
-        "body": "Only **seven Enchanted Weapons** are known to exist across the realm, each wielded by one of the seven [[lineage:the-royal-knights]]. Forged using methods and materials lost with the [[lineage:forgotten-kingdom]], even royal smith [[person:edric-ironhand]] is believed incapable of making one, and trading one is considered treason. Known blades include the [[item:lightning-sword]], the [[item:pike-of-infinity]], and [[item:sir-glenns-sword]]."
+        "body": "Exactly **seven original Enchanted Weapons** are known to exist, each carried by one of the seven [[lineage:the-royal-knights]] and forged using lost methods of the [[lineage:forgotten-kingdom]]. Trading one constitutes capital treason. Among the seven, **[[item:lightning-sword]]** stands strictly as the **only longsword**; beside it stand [[item:sir-glenns-sword]] (lightning/wind arming blade), [[item:pike-of-infinity]] (extending polearm), [[item:whisperbough]] (gale hornbow), [[item:winterfang]] (frost greataxe), [[item:coiled-scythe]] (venom-mist war-scythe), and [[item:sunbreaker-maul]] (solar greatmaul)."
       },
       {
         "heading": "The Eighth Anomaly: Revenge",
-        "body": "[[item:revenge]] shocks both [[person:sir-glenn]] and [[person:the-iron-warden]]. At [[location:ashenburg]], it arcs **red lightning** and flies back into Caan's grip on wind. Inside [[location:shadowcliff-castle]], it summons itself through a blinding crack of light in sync with Caan's heartbeat. At [[location:lakeshore]], it awakens glowing gold and hurls invisible cutting forces that shear stone and snuff out [[person:the-dragon-knight]]'s fire. Worse, the Iron Warden discovers Revenge is neither lost nor forgotten—**it is brand new**, and deliberately sought out [[person:caan-salvas]]."
+        "body": "[[item:revenge]] bewilders both [[person:sir-glenn]] and [[person:the-iron-warden]]. Commissioned from royal smith [[person:edric-ironhand]] with [[item:westford-treasure-bag]], it awakens progressively: arcing **red lightning** and flying back on wind in [[location:ashenburg]], cracking light through [[location:shadowcliff-castle]] in sync with Caan's pulse, and glowing **blinding gold** in [[location:lakeshore]] to shear stone and extinguish the Dragon Knight's flames. Worse: the Warden proves it is neither lost nor ancient—**it is brand new**, and deliberately sought out [[person:caan-salvas]]."
       }
     ],
-    "relatedIds": ["item:revenge", "item:lightning-sword", "item:pike-of-infinity", "item:sir-glenns-sword"],
+    "relatedIds": [
+      "item:revenge",
+      "item:lightning-sword",
+      "item:pike-of-infinity",
+      "item:sir-glenns-sword",
+      "lore:seven-knights-compendium"
+    ],
     "status": "canon",
     "spoilerArc": 0
   },
@@ -136,15 +173,20 @@
     "summary": "The terrifying truth behind the King's seven winged champions and their mandate to leave no living witnesses when revealed.",
     "sections": [
       {
-        "heading": "Angels of Fire and Lightning",
-        "body": "Though public legend treats [[lineage:the-royal-knights]] as peerless mortal champions, both [[person:sir-glenn]] and [[person:the-dragon-knight]] possess inhuman powers: winged flight, lightning/fire manipulation, apparent immortality, and irresistible commanding voices. [[person:caan-salvas]] erupts in horror at realizing they may be demons slaying rival demons."
+        "heading": "Angels of Fire, Wind, Frost & Lightning",
+        "body": "Though Heartland ballads paint [[lineage:the-royal-knights]] as peerless mortal champions, every member of the Seven conceals inhuman might: feathered or flaming wings, elemental devastation, apparent immortality, and commanding voices able to compel obedience from brave men. [[person:caan-salvas]] erupts in bitter rage at realizing the King's winged knights may be little different from the demons they slaughter."
       },
       {
         "heading": "Eliminate All Witnesses",
-        "body": "As Sir Glenn reveals bluntly during [[event:fall-of-lakeshore]]: *\"When Royal Knights reveal their forms, we are bound to eliminate all witnesses. No one will escape. Neither demon nor man.\"* This ruthless edict drove the Dragon Knight to seal Lakeshore inside a living dome of fire, and explains why [[person:zaya]] was spared only because she remained unconscious throughout."
+        "body": "Enacted centuries back after [[event:first-witness-protocol]], the ruthless mandate drives every action once helmets open and wings unfurl. As [[person:sir-glenn]] discloses plainly inside burning [[location:lakeshore]]: *\"When Royal Knights reveal their forms, we are bound to eliminate all witnesses. No one will escape. Neither demon nor man.\"* Only unconscious [[person:zaya]] walked out alive because she never laid eyes on the sky."
       }
     ],
-    "relatedIds": ["lineage:the-royal-knights", "person:sir-glenn", "person:the-dragon-knight"],
+    "relatedIds": [
+      "lineage:the-royal-knights",
+      "person:sir-glenn",
+      "person:the-dragon-knight",
+      "lore:seven-knights-compendium"
+    ],
     "status": "canon",
     "spoilerArc": 3
   },
@@ -152,18 +194,23 @@
     "id": "demon-hunters-and-methods",
     "name": "Demon Hunters & Field Methods",
     "category": "Tradecraft",
-    "summary": "How Sir Glenn's company tracks, studies, and fights demons using folklore analysis, attention, and cold steel.",
+    "summary": "How Sir Glenn's company tracks, studies, and fights demons using folklore cross-referencing, discipline, attention, and cold steel.",
     "sections": [
       {
         "heading": "Reading Folklore Against Reality",
-        "body": "As [[person:aris]] explains in [[location:ashenburg]], demon hunters gather dusty folk tales from local archives and cross-reference traits across towns (comparing Ashenburg's **Black Imp** with [[location:wooltown]]'s **dark imp of the sewers**) to separate real demons from superstition."
+        "body": "Hunters begin inside dusty town archives rather than taverns. [[person:aris]] compares independent legends—matching [[location:ashenburg]]'s **Black Imp** against [[location:wooltown]]'s **dark imp of the sewers**—to separate tall tales from genuine recurring [[lineage:the-souled|Souled]] operatives like [[person:the-black-imp|Vexil]] or [[person:the-winged-night|Malkor]]."
       },
       {
-        "heading": "Killing Demons",
-        "body": "Per Aris, killing an embodied demon often mirrors killing a man: *\"You stab it through the heart... Or you can split open its skull... or let it bleed out, I guess.\"* Yet [[person:annie]] stresses vigilance—*\"with demons, attention is everything\"*—while veteran [[person:manrock]] offers the bleak counter-rule: *\"You don't fight demons. You survive them.\"*"
+        "heading": "Field Survival Rules",
+        "body": "Embodied demons often die like mortals: *\"You stab it through the heart… Or you can split open its skull… or let it bleed out, I guess.\"* Yet [[person:annie]] stresses relentless vigilance—*\"with demons, attention is everything\"*—while [[person:manrock]] distills harder frontier wisdom: *\"You don't fight demons. You survive them.\"* Smart squads pack [[item:ashen-watch-lantern|pitch lanterns]], [[item:silver-salt-ward|Saltmere salt]], and [[item:cold-iron-manacles|cold-iron chains]]."
       }
     ],
-    "relatedIds": ["lineage:glenn-company", "person:aris", "person:annie", "person:manrock"],
+    "relatedIds": [
+      "lineage:glenn-company",
+      "person:aris",
+      "person:annie",
+      "person:manrock"
+    ],
     "status": "canon",
     "spoilerArc": 0
   },
@@ -175,18 +222,23 @@
     "sections": [
       {
         "heading": "The Annual Tourney",
-        "body": "Hosted by [[person:count-ashgar]] outside [[location:ashenburg]], the tourney features **the melee** (50 combatants, round of four, final round; **20 silver coins** prize), **the joust**, and **the archery contest**. Official melee rules forbid lethal force or threatening a man's life; disarming ends a match. Unwritten rules taught to Caan by an old knight: avoid fighting early, keep blades sheathed until needed, and play the underdog."
+        "body": "Hosted by [[person:count-ashgar]] outside [[location:ashenburg]]'s north gate, the tourney draws mercenaries, nobles, and [[lineage:the-gilded-ledger]] bookmakers for **the melee** (50 combatants, round of four, final duel; **20 silver coins** prize), **the joust**, and **the archery contest**. Written rules forbid lethal force; disarming ends a match. Unwritten rules drilled into Caan by [[person:old-knight-tourney-mentor|Old Ser Hal]]: avoid early fights, keep your best steel sheathed, and let proud rivals underestimate you."
       },
       {
-        "heading": "Law & Justice",
-        "body": "[[person:judge-jason]] defines two fountains of justice: **written law** and **the King's authority** (*\"When the law is silent, it is the king's power that speaks\"*). Horse theft carries at least a year in prison or losing a hand; harming royal blood carries the gallows or beheading."
+        "heading": "Two Fountains of Justice",
+        "body": "As [[person:judge-jason]] famously defines Spiral jurisprudence: **written law** governs ordinary theft and brawls (horse theft carries a year in irons or a lost hand; harming royal blood brings the gallows or block), while **the King's power** fills every silence above civic courts."
       },
       {
-        "heading": "Currency & Drought",
-        "body": "Coins run from **coppers** (1 copper buys a filthy room and supper at The Laughing Bear) to **silver coins** and **gold/jewels**. Prolonged drought has withered Heartland harvests, frayed trade routes, and left mercenary work scarce."
+        "heading": "Currency & Drought Pressure",
+        "body": "Coin runs from **coppers** (1 copper buys a filthy mattress and meager supper at The Laughing Bear) through **silver coins** to **gold rings and uncut jewels**. [[event:onset-heartland-drought]] has cracked fields around [[location:grainford]], driving up bread prices and flooding tourney grounds with hungry drifters."
       }
     ],
-    "relatedIds": ["location:ashenburg", "person:judge-jason", "person:count-ashgar", "event:ashenburg-melee"],
+    "relatedIds": [
+      "location:ashenburg",
+      "person:judge-jason",
+      "person:count-ashgar",
+      "lore:economy-trade-and-drought"
+    ],
     "status": "canon",
     "spoilerArc": 1
   },
@@ -198,14 +250,19 @@
     "sections": [
       {
         "heading": "Thresholds",
-        "body": "[[person:sir-glenn]] describes [[location:shadowcliff-castle]] as *\"a place of high spiritual activity... not just a ruin—it's a threshold. The veil between worlds is thinner there.\"* Demons naturally cluster around Forgotten Kingdom ruins steeped in death, history, and lingering magic."
+        "body": "[[person:sir-glenn]] names [[location:shadowcliff-castle]] *\"a place of high spiritual activity… not just a ruin—it's a threshold. The veil between worlds is thinner there.\"* Demons naturally flock to [[lineage:forgotten-kingdom]] strongholds saturated with ancient history, residual magic, and heavy death—sites like Shadowcliff, [[location:citadel-of-shah]], and [[location:sunken-sanctum-of-kan]]."
       },
       {
         "heading": "The Elder Wood Anomaly",
-        "body": "Demons inexplicably avoid the [[location:elder-wood]] stretching between [[location:ashenburg]], [[location:mount-umbra]], and [[location:lakeshore]]. Even so, its stillness is dangerous: water shimmers unnaturally, trees lean away from Mount Umbra, and dreams can spill into waking flesh—leaving [[item:dark-curved-thorn]] embedded in Caan's palm without a single mark on his throat."
+        "body": "By stark contrast, **[[lineage:the-souled]] avoid the [[location:elder-wood]]** completely. Even so, its silence bites back: water shimmers unnaturally beside [[location:whispering-weir]], trunks lean subtly away from [[location:mount-umbra]], and vivid dream-bleeds pierce sleeping flesh—leaving [[item:dark-curved-thorn]] buried bleeding inside Caan's palm without marking his throat."
       }
     ],
-    "relatedIds": ["location:shadowcliff-castle", "location:elder-wood", "item:dark-curved-thorn"],
+    "relatedIds": [
+      "location:shadowcliff-castle",
+      "location:elder-wood",
+      "item:dark-curved-thorn",
+      "lore:secrets-of-the-elder-wood"
+    ],
     "status": "canon",
     "spoilerArc": 2
   },
@@ -217,19 +274,1084 @@
     "sections": [
       {
         "heading": "Regional Demon Tales",
-        "body": "In [[location:ashenburg]]'s City Archives, [[person:aris]] documents the **Black Imp** (matching **[[location:wooltown]]'s dark imp of the sewers**—small, subterranean, manipulating important people) and begins discussing **the Winged Night** before being interrupted."
+        "body": "Inside [[location:ashenburg]]'s City Archives, [[person:aris]] links the **Black Imp** directly to **[[location:wooltown]]'s dark imp of the sewers** ([[person:the-black-imp|Vexil]])—and begins sharing the nocturnal terror of **the Winged Night** ([[person:the-winged-night|Malkor]], remembered across [[location:oakhaven]]) before interruption."
       },
       {
-        "heading": "Witchcraft & Ancient Runes",
-        "body": "Roadside stone markers outside [[location:lakeshore]] bear ancient runes worn smooth by time. Townsfolk whispered that [[person:lady-elara]] was a witch able to heal, talk to animals, grow plants by touch, and know hidden things. Common folk throughout the Spiral swear by plural **Gods** and wear protective **amulets**."
+        "heading": "Runes, Gods & Witchcraft",
+        "body": "Ancient boundary monoliths along [[location:runestone-pass]] and the road above [[location:lakeshore]] carry worn spiraling runes nobody fully deciphers today. Commoners swear by plural **Gods**, hang ash-twigs on wagon lanterns, and wear small protective amulets—easily fearing gifted eccentrics like [[person:lady-elara]] as witches."
       },
       {
-        "heading": "Beyond the King's Road",
-        "body": "Far past the known valleys lie wonders recorded in the [[item:chronicles-forgotten-kingdom]]: the [[location:glass-wastes]], the [[location:bone-cathedral]], and the [[location:celestial-falls]], as well as the distant lands beyond [[location:dreadthorn]]."
+        "heading": "Wonders Beyond the King's Road",
+        "body": "Frayed pages of [[item:chronicles-forgotten-kingdom]] preserve awe-inspiring landmarks past ordinary travel: the [[location:glass-wastes]], [[location:mirror-sea-dunes]], [[location:bone-cathedral]], [[location:celestial-falls]], [[location:whispering-steppe]], [[location:abyssal-rift]], and [[location:ashen-coast]]."
       }
     ],
-    "relatedIds": ["location:wooltown", "location:glass-wastes", "location:bone-cathedral", "location:celestial-falls"],
+    "relatedIds": [
+      "location:wooltown",
+      "location:glass-wastes",
+      "location:bone-cathedral",
+      "location:celestial-falls"
+    ],
     "status": "canon",
     "spoilerArc": 0
+  },
+  {
+    "id": "anatomy-of-the-eye",
+    "name": "Anatomy of The Eye",
+    "category": "World & Cartography",
+    "summary": "District-by-district guide to the realm's largest city—from the sunlit marble Council Ring down to the soot-stained Royal Forge and Beggar Terraces.",
+    "sections": [
+      {
+        "heading": "The High Spire & Council Ring",
+        "body": "Crowning the gentle volcanic plateau at the center of [[location:the-eye]], the **High Spire** rises in white marble inlaid with gilded copper spirals. Beside it spreads the open-air **Council Ring**, ringed by seven bronze braziers tended by [[person:herald-marcus-vane]] where [[person:the-king]] summons the full circle of [[lineage:the-royal-knights]]. Armed detachments of [[lineage:the-royal-guard]] seal every marble stair landing."
+      },
+      {
+        "heading": "Scholar's Tier & Master's Court",
+        "body": "One ring lower nestles the quiet **Scholar's Tier**, dominated by the cedar-vaulted **Royal Library** under [[person:master-archivist-corwin]] and the townhouses of [[lineage:house-verne]]. Across its broad paved courtyard booms the **Master's Court**, vibrating day and night from the bellows of [[person:edric-ironhand]]'s Royal Forge."
+      },
+      {
+        "heading": "Spindle Market & Merchant Houses",
+        "body": "Trade entering through [[location:crownwatch-gate]] converges on **Spindle Market**, where grain factors from [[location:grainford]], timber brokers from [[location:oakhaven]], and senior merchants like [[lineage:house-westford]] settle bills beneath striped wool awnings. Stone townhouses here burn oil-lamps past midnight and fund private night-watchmen."
+      },
+      {
+        "heading": "The Beggar Terraces & Deep Cisterns",
+        "body": "Sinking beneath the middle retaining walls lie cramped switchback alleys choked with drought refugees, crippled sellswords, and ragged laborers. Rainwater and city waste drain down covered brick conduits rumored to touch sealed [[lineage:forgotten-kingdom]] tunnels predating [[event:the-truce-event|The Truce]]—rumored targets for spies serving [[lineage:the-velvet-web]]."
+      }
+    ],
+    "relatedIds": [
+      "location:the-eye",
+      "location:crownwatch-gate",
+      "lineage:house-verne",
+      "person:edric-ironhand"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "governance-and-feudal-realm",
+    "name": "Governance, Feudal Law & How the Kingdom Works",
+    "category": "Society & Custom",
+    "summary": "How power flows down from the Crown through the Royal Guard, hereditary Countships, Magistrates, Guild Charters, and the distant dread of the Seven.",
+    "sections": [
+      {
+        "heading": "The Crown & Absolute Override",
+        "body": "At the apex sits **[[lineage:the-crown|House Solvane]]**, claiming absolute legal authority whenever civic statute falls silent. Counts swear oaths of road-upkeep, tax collection, and border watch in exchange for hereditary charters and mining/timber monopolies—such as [[lineage:house-halden]]'s silver assay right or [[lineage:house-corvin]]'s forestry charter."
+      },
+      {
+        "heading": "Countships, Magistrates & Civic Guards",
+        "body": "Major cities such as [[location:ashenburg]] ([[lineage:house-ashgar]]), [[location:oakhaven]] ([[lineage:house-corvin]]), and [[location:ironhearth]] ([[lineage:house-bracken]]) maintain local bailiffs, town clerks, and leather-vested guard watches alongside learned legalists like [[person:judge-jason]]. Ordinary crimes (theft, assault, contract fraud) fall under written civic code; anything touching royal blood, treason, or [[lore:seven-enchanted-weapons|Enchanted Weapons]] automatically shifts upward to [[location:the-eye]]."
+      },
+      {
+        "heading": "Taxation & Tithe Flow",
+        "body": "Silver flows inward like a river: gate tolls at [[location:crownwatch-gate]], axle fees across [[location:hollow-river-crossing]], timber tariffs at [[location:oakhaven]], brine dues at [[location:saltmere]], and grain tithes from [[location:grainford]] fund the Royal Guard, paving crews, and beacon posts along [[location:runestone-pass]]. During drought, royal bailiffs press rural hamlets ruthlessly, brewing quiet resentment."
+      },
+      {
+        "heading": "The Royal Knights Above the Law",
+        "body": "Outside every written chart operate the seven [[lineage:the-royal-knights]]. Counts dread their unannounced descent; they command garrisons, confiscate weapons, override executions (as [[person:sir-glenn]] does inside Ashenburg's dungeons), and answer exclusively to the King."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-crown",
+      "lineage:the-royal-guard",
+      "person:judge-jason",
+      "lore:ashenburg-tourney-and-law"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "economy-trade-and-drought",
+    "name": "Economy, Coinage, Guilds & The Great Drought",
+    "category": "Society & Custom",
+    "summary": "Complete price ledger, trade routes along the King's Road, major guilds, wages, and the crippling economic squeeze of the three-year Heartland drought.",
+    "sections": [
+      {
+        "heading": "Coinage & Everyday Prices",
+        "body": "Royal mints in [[location:the-eye]] strike three metals assayed by [[lineage:house-halden]]: **Copper Bits** (day-labor wages; 1 copper buys a filthy mattress and thin supper at The Laughing Bear; 2 coppers pay the axle toll at [[location:hollow-river-crossing]]), **Silver Coins** (craftsman pay and regional taxes; 20 silvers win [[location:ashenburg]]'s annual melee; 10 silvers buy off horse-theft charges), and **Gold Pieces / Uncut Jewels** (noble dowries, royal smith commissions like [[item:revenge]], and caravan fortunes)."
+      },
+      {
+        "heading": "The Four Great Guilds",
+        "body": "Commercial muscle concentrates inside four chartered brotherhoods: **[[lineage:the-gilded-ledger]]** (wagering, toll bridges, caravan insurance, high-interest drought loans), **[[lineage:the-ironwright-conclave]]** (blast furnaces and cold-iron supply from [[location:ironhearth]] to [[location:redstone-foundry]]), **[[lineage:the-lantern-guild]]** (clinics, apothecaries, quarantine), and senior merchant houses like **[[lineage:house-westford]]**."
+      },
+      {
+        "heading": "The Spiral Trade Spine",
+        "body": "Raw resources spiral inward while finished luxuries roll out: wheat and barley leave [[location:grainford]]; limestone exits [[location:whitequarry]]; seasoned oak rafters raft from [[location:oakhaven]]; true silver descends from [[location:silvervein-hold]]; oiled wool cloaks leave [[location:wooltown]]; preserving salt packs out of [[location:saltmere]]; and spike-frames clatter off [[location:ironhearth]] carts toward [[location:harrowgate]]."
+      },
+      {
+        "heading": "Impact of the Three-Year Drought",
+        "body": "Since [[event:onset-heartland-drought]], dry winds cracked clay ditches around [[location:grainford]] and forced locked well rationing at [[location:amberwell]]. Bread prices doubled inside two summers, roadside innkeepers thinned stew, bandit gangs under men like [[person:red-kaleb]] swelled with deserters, and desperate sellswords crowded tourney grounds begging for coin."
+      },
+      {
+        "heading": "Sample Price Ledger (Pre- & Mid-Drought)",
+        "body": "Rough reference values for authors and campaigns: **1 copper** = squalid straw cot & watery stew at [[person:old-barnaby-laughing-bear]]'s Laughing Bear; **2 coppers** = axle toll crossing [[location:hollow-river-crossing]]; **4 coppers** = thick spiced bowl & ale at **The Briar & Wheel**; **1–2 silver** = waxed [[item:silver-salt-ward]] salt-tin or sturdy oiled [[location:wooltown]] cloak; **10 silver** = horse-theft payoff or half the Ashenburg prize; **20 silver** = grand prize in [[item:ashenburg-tourney-purse]]; **gold/jewels** = luxury caravans, royal smith commissions, or bribes sealing secret writs."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-gilded-ledger",
+      "lineage:house-westford",
+      "event:onset-heartland-drought",
+      "location:grainford"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "royal-dynasty-and-vessel-secret",
+    "name": "House Solvane & The Vigil of the Crown",
+    "category": "Cosmology & History",
+    "summary": "Public six-generation lineage of the royal bloodline contrasted against the dark secret of the Vigil of the Crown and the Cadet Line.",
+    "sections": [
+      {
+        "heading": "Six Generations on the Marble Throne",
+        "body": "Public chronicles honor a clean hereditary chain descending from [[person:king-aldrin-i]] and [[person:queen-isolde-solvane]]: through **[[person:king-corvus-solvane]]**, **[[person:king-edmund-solvane]]**, **[[person:king-aldrin-ii]]** (the Sixty-Year Quiet Reign), **[[person:king-valen-solvane]]**, and reigning **[[person:the-king|King Aldrin III]]** alongside heirs [[person:crown-prince-julian]] and [[person:princess-aurelia-solvane]]. Strategic royal marriages bound [[lineage:house-ashgar]], [[lineage:house-corvin]], [[lineage:house-bracken]], [[lineage:house-greymoor]], [[lineage:house-halden]], and [[lineage:house-westford]] tightly to the throne."
+      },
+      {
+        "heading": "The Vigil of the Crown",
+        "body": "Every accession includes a strictly private rite: the **Vigil of the Crown**. Alone inside the shuttered throne chamber with [[item:crown-of-the-eye]], the newly named heir remains behind bolted bronze doors from sunset until dawn. Repeatedly across generations—starting with [[person:king-corvus-solvane]] and repeating at [[event:cold-coronation-aldrin-iii]]—monarchs emerge uncannily composed, shedding youthful mannerisms, switching handwriting, and mirroring portraits of dead ancestors."
+      },
+      {
+        "heading": "Whispers & Silenced Voices",
+        "body": "Only a handful spotted the pattern: [[person:princess-lyra-solvane]] died abruptly days after questioning Corvus (leaving a micro-script warning folded inside [[item:isolde-silver-locket]]); [[person:prince-gareth-solvane]] was chained past [[location:dreadthorn]] after opening a sealed High Spire vault; and today [[person:queen-celeste-solvane]] burns incense nightly praying for her eighteen-year-old son Julian."
+      },
+      {
+        "heading": "The Quiet Cadet Branch",
+        "body": "Founded by [[person:prince-vaelor-solvane]] and [[person:lady-sybilla-corvin]], the cadet line drifted safely out of succession through [[person:lord-theron-solvane]], [[person:lady-rowena-solvane]], and [[person:lord-aldous-solvane]]—preserving distant royal blood (and secretly sheltering [[item:white-dagger-shard]]) all the way down to [[person:lady-elara]] in [[location:lakeshore]]."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-crown",
+      "person:the-king",
+      "person:princess-lyra-solvane",
+      "person:lady-elara",
+      "item:crown-of-the-eye"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "seven-knights-compendium",
+    "name": "Compendium of the Seven Royal Knights",
+    "category": "Factions & Law",
+    "summary": "Complete tactical and personal dossier of all seven winged knights of the Crown—their titles, domains, wing forms, Enchanted Weapons, and rivalries.",
+    "sections": [
+      {
+        "heading": "Sir Glenn — The Griffin Knight",
+        "body": "Wields **[[item:sir-glenns-sword]]** (lightning, white light, cold wind; arming blade). Wears bone-white and blue-silver [[item:sir-glenns-armor]]. Unfurls **white-and-gold feathered wings**. Operates as hunter-investigator leading [[lineage:glenn-company]]; freed [[person:annie]], recruited [[person:aris]], and surprisingly took [[person:caan-salvas]] as squire."
+      },
+      {
+        "heading": "The Dragon Knight — Fire of the Sky",
+        "body": "Wields **[[item:lightning-sword]]** (flame-rivers, fire serpents, living fire domes—the **only longsword** among the original seven). Wears blood-red horned [[item:dragon-knights-armor]]. Unfurls **wings of blazing fire**. Merciless enforcer of the Witness Protocol; slew Caan's parents and burned [[location:lakeshore]]."
+      },
+      {
+        "heading": "Sir Torvald — The Bull Knight",
+        "body": "Wields **[[item:pike-of-infinity]]** (extending bronze-ringed polearm). Wears [[item:bull-knights-plate]] and commands [[location:cinderwatch-citadel]] across the Second Arm. Famous in Heartland lore for ringing [[item:bell-of-ashenburg]] directly from the market square below."
+      },
+      {
+        "heading": "Lady Vaelen — The Stag Knight",
+        "body": "Wields **[[item:whisperbough]]** (emerald gale hornbow). Wears [[item:stag-knights-mantle]] around [[location:oakhaven]]'s misty timber eaves; manifests emerald-tinted wings. Drove [[person:the-winged-night|Malkor]] from Oakhaven's roofs and openly disdains the Dragon Knight's scorched-earth recklessness."
+      },
+      {
+        "heading": "Sir Korran — The Wolf Knight",
+        "body": "Wields **[[item:winterfang]]** (bearded hoarfrost greataxe). Wears [[item:wolf-knights-pelt-plate]] atop frozen [[location:embercrag-watch]]; manifests slate-gray storm wings. Grim, solitary sentinel watching the Third Arm border and [[location:graveyard-of-banners]]."
+      },
+      {
+        "heading": "Lady Nyssa — The Serpent Knight & Sir Aurelius — The Lion Knight",
+        "body": "**Lady Nyssa** wields **[[item:coiled-scythe]]** (shadow-mist war-scythe), wears [[item:serpent-knights-scales]], and runs the order's informant network that originally alerted Glenn to [[item:revenge]]. Eldest knight **Sir Aurelius, the Lion Knight**, wields **[[item:sunbreaker-maul]]** (solar shockwave greatmaul), wears [[item:lion-knights-gilt-plate]], and guards the Council Ring inside [[location:the-eye]]."
+      },
+      {
+        "heading": "Complete Seven Accessories & Heraldic Signs",
+        "body": "Each knight carries unmistakable secondary regalia beyond their primary Enchanted Weapon: **[[person:the-bull-knight|Sir Torvald]]** packs [[item:bull-knights-saddle-chains]]; **[[person:the-stag-knight|Lady Vaelen]]** carries [[item:stag-knights-gale-quiver]] holding emerald feather charms; **[[person:the-wolf-knight|Sir Korran]]** clamps [[item:wolf-knights-ice-spurs]] into cliff glare-ice; **[[person:the-serpent-knight|Lady Nyssa]]** seals viper dispatches with [[item:serpent-knights-cipher-ring]]; and eldest **[[person:the-lion-knight|Sir Aurelius]]** calls formal Council sessions via [[item:lion-knights-sun-horn]]."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-royal-knights",
+      "lore:royal-knights-and-secrecy",
+      "lore:seven-enchanted-weapons"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "complete-demon-bestiary",
+    "name": "Complete Bestiary of the Souled",
+    "category": "Supernatural",
+    "summary": "Field manual cataloging every demon manifestation recorded across the Three Arms—recognition signs, combat behavior, and proven mortal countermeasures.",
+    "sections": [
+      {
+        "heading": "Wild Demons & Possessed Swarms",
+        "body": "Lacking higher speech, Wild Demons seep into flora, crows, ravens, vultures, boars, and marsh cranes—common around [[location:bleeding-mire]]. Individually fragile, **bird cyclones** (hundreds striking simultaneously) strip unarmored defenders to bone within seconds, as suffered by [[person:lakeshore-innkeeper]]. Counter: heavy shutters, pitch-smoke, crossbow volleys."
+      },
+      {
+        "heading": "Shadow-Pools & Phasing Night-Walkers",
+        "body": "Inky rippling stains across walls or cobblestones that engulf boots and drag victims under, alongside jagged phasing figures that burst into smoke upon striking wooden barricades and reform grinning behind defenders. Counter: **fire paired with steel**—lit [[item:ashen-watch-lantern|pitch torches]] sear away their grip instantly."
+      },
+      {
+        "heading": "Shapeshifters, Sewer-Imps & Skeletal Swordsmen",
+        "body": "Cunning infiltrators like [[person:cloaked-shapeshifter]] and [[person:the-black-imp|Vexil]] possess flawless dark-vision, yellow/crimson eyes, and subtle mimicry—preferring bribery, blackmail, and blinding ambushes. Hooded **skeletal swordsmen** wield cold jagged blades without fatigue during sieges."
+      },
+      {
+        "heading": "Beast-Forms, Corpse-Hosts & Patchwork Giants",
+        "body": "Fallen noble Souled endure brutal degradation: massive **bear-forms** (such as [[person:curran]]) unleash reality-warping paralyzing roars; **corpse-hosts** hide rotting skulls beneath deep hoods; and grotesque **patchwork giants** stitched by [[person:grimjaw-the-stitcher]] tower twenty feet tall through city gates, shattering barricades until met by Enchanted Weapons."
+      },
+      {
+        "heading": "Sky-Tentacles, Living Storms & Ancient Lords",
+        "body": "Rare battlefield phenomena unleashed near major sieges or ancient elders like [[person:the-iron-warden]]: sky-blotting curling tendrils, crackling tempests rolling off black lakes, and towering flame-winged shadows swinging molten steel. Ordinary mortals cannot duel these—only survive long enough to flee, pray, or summon a [[item:white-dagger-shard|Shard]]."
+      },
+      {
+        "heading": "Rare Variant Horrors Across the Outer Rings",
+        "body": "Beyond common packs, outer veterans warn against singular terrors: ember-drinking **Hearth-Eaters** snuffing furnace grates inside [[location:ironhearth]]; translucent-ribbed **[[person:glass-bellied-crow|Glass-Bellied Crows]]** relaying troop counts straight to [[location:crowspire-ruins]]; whispering **[[person:blight-tongue|Blight-Tongue]]** tainting [[location:blackbriar-market]] wells; polite toll-road mimics like **[[person:hollow-bailiff]]**; tar-jawed **[[person:vein-drinker]]** spreading slow Soulrot; tireless **[[person:oath-gnawer]]** enforcing broken Grievances; and the massive dormant **[[person:mire-mother]]** sunk across [[location:bleeding-mire]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:demon-taxonomy-and-abilities",
+      "person:grimjaw-the-stitcher",
+      "person:the-black-imp",
+      "person:varg-sulfur-hound"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "factions-of-the-souled",
+    "name": "Politics of the Damned: Factions of the Souled",
+    "category": "Factions & Law",
+    "summary": "Internal rivalries dividing the ancient demon race between the Iron Warden's patient Court, Zyx's Velvet Web, and Vespera's fiery Cinder Choir.",
+    "sections": [
+      {
+        "heading": "Court of the Iron Warden",
+        "body": "Anchored at [[location:shadowcliff-castle]] around [[person:the-iron-warden]], [[person:dandan]], [[person:curran]], and tracking packs led by [[person:varg-sulfur-hound]], the Court clings to aristocratic discipline and old-world memory. They seek to reclaim balance and shatter the King's monopoly—treating [[person:caan-salvas]] as the prophesied **Forbidden Child** rather than mere prey."
+      },
+      {
+        "heading": "The Velvet Web",
+        "body": "Operating out of [[location:crowspire-ruins]] under shrewd strategist [[person:zyx]], [[person:corvax-the-ledger]], [[person:orenth-pale-scribe]], and subterranean agents like [[person:the-black-imp|Vexil]], the Velvet Web wages quiet war through stolen books, blackmail, mimics, and binding **Grievances**. Often sharing intelligence with the Warden while keeping separate motives."
+      },
+      {
+        "heading": "The Cinder Choir",
+        "body": "Rejecting patience entirely inside [[location:citadel-of-shah]], zealot matron [[person:vespera-of-the-ash]], flesh-shaper [[person:grimjaw-the-stitcher]], and stirring warlord [[person:malakor-ash-crowned]] preach burning revenge against every mortal city and Royal Knight—viewing diplomacy with the Forbidden Child as cowardly treason."
+      }
+    ],
+    "relatedIds": [
+      "lineage:court-of-the-iron-warden",
+      "lineage:the-velvet-web",
+      "lineage:the-cinder-choir",
+      "person:the-iron-warden"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "kan-shah-and-the-offspring",
+    "name": "Kan, Shah, the Offspring & the Forbidden Child",
+    "category": "Cosmology & History",
+    "summary": "The deepest myth-history of the Spiral: the ancient covenant that halted the Offspring, its shattering at Shah, and the prophecy surrounding Caan Salvas.",
+    "sections": [
+      {
+        "heading": "What Were the Offspring?",
+        "body": "Mentioned starkly by [[person:the-iron-warden]] as the reason the Souled sacrificed unions among themselves, *the Offspring* haunt fragmented inscriptions inside [[location:sunken-sanctum-of-kan]] and [[item:codex-of-kan-and-shah]]. Legends warn that when two ancient Souled spirits mingle to birth new life, the resulting entity carries boundless spirit-hunger—able to overwrite living minds, warp stone, or fracture the veil across whole valleys."
+      },
+      {
+        "heading": "Kan's Restraint vs. Shah's Rupture",
+        "body": "Under **[[person:kan-the-first-bound|Kan]]**, the Souled chose barren restraint in exchange for peaceful body-renewal. When **[[person:shah-the-oathbreaker|Shah]]** defied those oaths during [[event:shahs-sundering]], fear swept mortal kings and fueled the ruthless crackdown of [[event:the-truce-event|The Truce]]."
+      },
+      {
+        "heading": "The Forbidden Child Mystery",
+        "body": "Why does the Iron Warden kneel before **[[person:caan-salvas]]** as **\"Forbidden Child\"**? Multiple chilling possibilities echo through campaign lore: a forgotten bloodline tied to pre-Truce pacts, a mortal soul somehow bearing an echo of an Offspring without turning monster, or the sole living human chosen freely by a **brand-new eighth Enchanted Weapon** ([[item:revenge]]) forged without the Forgotten Kingdom."
+      }
+    ],
+    "relatedIds": [
+      "lore:the-souled-and-the-old-way",
+      "person:kan-the-first-bound",
+      "person:shah-the-oathbreaker",
+      "item:codex-of-kan-and-shah"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "magic-runes-and-witchcraft",
+    "name": "Popular Faith, Runes & Witchcraft Rumors",
+    "category": "Myth & Legend",
+    "summary": "How commoners worship plural Gods, carve boundary runes, buy threshold salt, and whisper nervously about witches in mist-wrapped towns.",
+    "sections": [
+      {
+        "heading": "The Plural Gods & Everyday Piety",
+        "body": "The Spiral supports no single rigid cathedral monopoly. Ordinary farmers, innkeepers, and guards swear casually by **the Gods**, lay copper coins inside ancient stone cracks atop [[location:runestone-pass]], hang dried ash-twigs from coach lanterns at [[location:mossbridge]], and nail tin spiral charms over barn lintels against livestock blight."
+      },
+      {
+        "heading": "Weathered Boundary Runes",
+        "body": "Along ancient approaches like [[location:runestone-pass]] and the winding road above [[location:lakeshore]] stand mossy granite monoliths engraved with swirling characters—faithfully sketched in [[item:runestone-boundary-seal]]. Even scholars of [[lineage:order-of-the-sun-dial]] admit they read less than a third of the script, suspecting the markers once kept wandering spirits clear of mortal roads."
+      },
+      {
+        "heading": "Witchcraft Rumors",
+        "body": "Because true magic remains hidden inside secret relics and royal halls, commoners explain uncanny talent—such as [[person:lady-elara]] coaxing pale ferns through frost or soothing bruised sparrows—as **witchcraft**. Accusations rarely trigger organized burnings in the peaceful Heartland, yet stir cold fear and dangerous gossip whenever drought or illness strikes."
+      }
+    ],
+    "relatedIds": [
+      "lore:folklore-and-distant-wonders",
+      "item:runestone-boundary-seal",
+      "person:lady-elara",
+      "location:runestone-pass"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "medicine-and-soulrot-protocols",
+    "name": "Medicine, Bloodletting & Soulrot Protocols",
+    "category": "Tradecraft",
+    "summary": "The four stages of demonic Soulrot, Lantern Guild quarantine rules, herbal palliatives, and why mortal medicine can only delay the end.",
+    "sections": [
+      {
+        "heading": "Stages of Soulrot Progression",
+        "body": "Documented in [[item:treatise-on-soulrot]], rapid Soulrot escalates inside days: **Stage I** brings bitter chills and faint ink-dark veins beneath the skin; **Stage II** radiates blistering dry fever and sharp exhaustion; **Stage III** unleashes violent convulsions and coughing clots of dark blood; **Stage IV** ends in essence collapse and death. Slow tracking Soulrot (as laid on [[person:manrock]]) stalls indefinitely at faint soreness—serving strictly as a demonic hound-trail."
+      },
+      {
+        "heading": "Bloodletting, Leechcraft & Green Lanterns",
+        "body": "Sworn healers of [[lineage:the-lantern-guild]] hang pale green glass lanterns outside any clinic holding suspected corruption. Careful **bloodletting and fat river leeches** flush tainted fluid outward, slowing progression by critical days—as [[person:aris]] desperately proved during [[event:elaras-disintegration]]. Secondary salves such as [[item:sulfur-bane-salve]] soothe throat rot yet never purge essence."
+      },
+      {
+        "heading": "The Sole Known Cure",
+        "body": "Every honest Guild master admits mortal herbs fail utterly against advanced Soulrot. Only weapons deadly to demons—chief among them a forbidden **[[item:white-dagger-shard|Shard]]**—can sever the demonic anchor cleanly without slaying the human host."
+      }
+    ],
+    "relatedIds": [
+      "lore:soulrot-and-shards",
+      "lineage:the-lantern-guild",
+      "item:treatise-on-soulrot",
+      "person:arch-physician-lysa"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "military-and-fortifications",
+    "name": "Military, Fortifications & Frontier Warfare",
+    "category": "Society & Custom",
+    "summary": "How Spiral cities defend against bandits and demons—from Ironhearth spike-frames and fire-beacons to the grim funeral-pyre laws of the Third Arm.",
+    "sections": [
+      {
+        "heading": "Three Tiers of Mortal Arms",
+        "body": "Civic militias wear leather vests (such as [[location:ashenburg]]'s bell-tower guards) carrying rusted pikes and oak bucklers meant for thieves and riots. Regional lordships ([[lineage:house-ashgar]], [[lineage:house-corvin]], [[lineage:house-bracken]], [[lineage:house-greymoor]]) maintain mounted road patrols and iron-plated wall crews. At the pinnacle sit [[lineage:the-royal-guard]] inside [[location:crownwatch-gate]] and the hardened exiles of [[lineage:the-ashen-watch]] holding [[location:harrowgate]]."
+      },
+      {
+        "heading": "Anti-Demon Engineering",
+        "body": "Practical border engineering revolves around **cold iron, light, and fire**: [[item:ironhearth-barricade-spikes]] blunt beast charges; shuttered [[item:ashen-watch-lantern|pitch lanterns]] spaced twenty paces apart deter shadow-pools; triple signal braziers atop [[location:runestone-pass]] and [[location:harrowgate]] telegraph outer raids inward within hours; and **corpse-burning pyres** at [[location:frostfen]] deny dead bodies to degraded corpse-hosts."
+      },
+      {
+        "heading": "Why Barricades Fail Against Ancient Hosts",
+        "body": "As [[person:orric]] learns in horror during [[event:fall-of-lakeshore]], timber stakes and iron tips cannot halt **phasing shadow-demons** that shatter into smoke against points and reform inside, nor cyclones of shrieking crows diving past battlements. Without Enchanted Weapons or fire-disciplined veterans, ordinary town walls buy only minutes."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-ashen-watch",
+      "location:harrowgate",
+      "item:ironhearth-barricade-spikes",
+      "item:ashen-watch-lantern"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "everyday-life-in-the-spiral",
+    "name": "Everyday Life, Inns, Food & Festivals",
+    "category": "Society & Custom",
+    "summary": "How ordinary mortals live across the Spiral—from meat pies at The Mirror's Fancy and filthy 1-copper beds to curfew bells, wool cloaks, and autumn fairs.",
+    "sections": [
+      {
+        "heading": "Food, Ale & Tavern Tiers",
+        "body": "In prosperous towns beside clean waters, inns like **The Mirror's Fancy** in [[location:lakeshore]] serve flaky peppered meat pies, smoked perch from [[location:greywater-landing]], crusty loaves, and dark barley ale. At the opposite bottom rung stand squalid 1-copper dives like **The Laughing Bear** in [[location:ashenburg]], offering lumpy straw mattresses, watery porridge, and sour beer thinned by drought."
+      },
+      {
+        "heading": "Dress & Practical Gear",
+        "body": "Heartland merchants wear dyed purple vests and feathered caps; city guards wear dark leather vests stamped with civic crests; outer travelers rely universally on heavy rain-shedding oiled wool cloaks milled in [[location:wooltown]] paired with thick laced boots and salt-tins."
+      },
+      {
+        "heading": "Festivals, Fairs & Tourneys",
+        "body": "Annual civic rhythms bind scattered valleys: **Ashenburg's Annual Tourney** (50-man melee, joust, archery; 20 silvers grand prize), **[[location:amberwell]]'s Autumn Horse Fair**, **[[location:lodgetown]]'s Split Antler Cudgel Match**, and quiet harvest thanksgivings beneath [[location:sunspire-abbey]]'s brass dial."
+      },
+      {
+        "heading": "Curfews & Night Habits",
+        "body": "In the peaceful Heartland, streets quiet past midnight chiefly against cutpurses. Out past [[location:oakhaven]], dusk triggers iron curfew bells, barred double shutters, salt lines across thresholds, and shuttered pitch-lanterns kept glowing until dawn."
+      },
+      {
+        "heading": "Regional Staples Across the Rings",
+        "body": "Meals tell travelers instantly which Arm holds their boots: warm barley loaves and olive oil in [[location:the-eye]] and [[location:silverbrook-mill]]; tough mutton broth and woad-stained cheese around [[location:kettleford]] and [[location:wooltown]]; salted perch and flaky peppered meat pies along [[location:mirror-lake]] and [[location:greywater-landing]]; smoked wolf-jerky, pine tea, and bitter oats around [[location:lodgetown]] and [[location:harrowgate]]."
+      }
+    ],
+    "relatedIds": [
+      "location:ashenburg",
+      "location:lakeshore",
+      "location:amberwell",
+      "location:lodgetown"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "calendar-seasons-and-weather",
+    "name": "Calendar, Seasons & Spiral Microclimates",
+    "category": "World & Cartography",
+    "summary": "How the Order of the Sun-Dial tracks years across concentric mountain rain-shadows, from mild Eye autumns to nine-month Frostfen winters.",
+    "sections": [
+      {
+        "heading": "Reckoning of Years & Seasons",
+        "body": "From the giant tilted brass dial at [[location:sunspire-abbey]], chroniclers under [[person:abbess-mira-dawn]] divide the year into four balanced quarters (*Thaw*, *Highsun*, *Amberfall*, and *Longfrost*), counting reigns publicly by royal coronations (e.g., *Year 29 of Count Ashgar's Tourney*). Common folk tell time simply by bell-chimes, harvest fairs, and dry or wet summers."
+      },
+      {
+        "heading": "Concentric Climate Zones",
+        "body": "The coiled mountain spine generates sharp rain-shadows: **The Eye** enjoys mild winters and golden autumns; **the Heartland** bakes warm and dusty (severely vulnerable to [[event:onset-heartland-drought]]); **the First Arm** cools into damp mossy forests, crisp lake mists, and heavy winter snows; **the Second Arm** turns raw, foggy, and rain-scoured; and **the Third Arm** endures freezing gales, subzero blizzards at [[location:embercrag-watch]], and nine months of peat rime at [[location:frostfen]]."
+      }
+    ],
+    "relatedIds": [
+      "location:sunspire-abbey",
+      "lineage:order-of-the-sun-dial",
+      "person:brother-hale-scribe"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "language-script-and-literacy",
+    "name": "Languages, Scripts & The Literacy Divide",
+    "category": "Society & Custom",
+    "summary": "Common speech, Court Cant, widespread illiteracy among commoners and hunters, ancient demonic tongues, and undeciphered Forgotten Kingdom runes.",
+    "sections": [
+      {
+        "heading": "Common Speech & Court Cant",
+        "body": "One shared vernacular connects every ring from [[location:grainford]] to [[location:lodgetown]], shifting in accent from clipped capital vowels in [[location:the-eye]] to flat highland burrs in [[location:wooltown]] and blunt iron slang in [[location:ironhearth]]. High noble houses mix archaic legal phrasing (*\"when law is silent\"*) into correspondence."
+      },
+      {
+        "heading": "The Literacy Divide",
+        "body": "Reading and writing belong largely to nobles, guild factors, [[lineage:order-of-the-sun-dial]] monks, and Royal Librarians—**both [[person:caan-salvas]] and [[person:annie]] are canonically illiterate**, a stark reminder of how fiercely book-learning divides classes. Even formidable sellswords like [[person:manrock]] conceal private reading habits to maintain their rough arena persona."
+      },
+      {
+        "heading": "Ancient Demonic Speech & Forgotten Runes",
+        "body": "Higher [[lineage:the-souled]] and talking raven handlers command a **guttural, rasping ancient tongue** capable of rattling even an elder like [[person:the-iron-warden]] for a stunned heartbeat—utterly unreadable to mortals without years of forbidden study. Older still are the geometric spiral runes weathered across [[location:runestone-pass]] and [[location:lakeshore]]'s road markers."
+      }
+    ],
+    "relatedIds": [
+      "person:aris",
+      "person:caan-salvas",
+      "person:annie",
+      "item:runestone-boundary-seal"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "forging-and-metallurgy",
+    "name": "Forging, Cold Iron & Lost Enchanted Craft",
+    "category": "Artifacts & Magic",
+    "summary": "From village blacksmith anvils and Ironhearth blast furnaces to silver-edged blades and the baffled impossibility behind Revenge.",
+    "sections": [
+      {
+        "heading": "Mundane Iron, Cold Iron & Silver Edging",
+        "body": "Village smiths like [[person:caan-father]] and [[person:torin-lakeshore-smith]] turn soft iron into horseshoes, hinges, and sturdy knives. Industrial [[location:ironhearth]] blasts sulfuric [[location:redstone-foundry]] ore into tempered **cold iron** prized for [[item:cold-iron-manacles]] and barricade spikes. For hunting demons, [[lineage:house-halden]] supplies pure assayed silver hammered as thin razor edges onto swords like [[item:annies-blades]]."
+      },
+      {
+        "heading": "Why Enchanted Weapons Defy Modern Forges",
+        "body": "Even master smiths led by [[person:master-garrick-anvil]] and royal warrant holder [[person:edric-ironhand]] openly admit no known bellows burns hot enough—and no lost alloy survives—to replicate the **[[lore:seven-enchanted-weapons|original seven Enchanted Weapons]]**. Their blades resist rust, never dull, hold weight impossibly, and channel lightning, fire, frost, gale, venom, or solar shockwaves."
+      },
+      {
+        "heading": "The Unsolved Riddle of Edric's Forge",
+        "body": "How did sixteen-year-old [[person:caan-salvas]] walk out of Edric's courtyard holding **[[item:revenge]]**—a *brand-new eighth Enchanted Weapon*? Three whispered theories haunt scholars: Edric stumbled across a single buried ingot of pre-Truce metal; a silent shadow entity substituted the finished blade overnight while Caan wasn't watching; or Revenge forged itself around Caan's vengeance using Edric's fire purely as a doorway."
+      }
+    ],
+    "relatedIds": [
+      "item:revenge",
+      "person:edric-ironhand",
+      "lineage:the-ironwright-conclave",
+      "location:ironhearth"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "forgotten-kingdom-architecture",
+    "name": "Architecture of the Forgotten Kingdom & Thresholds",
+    "category": "Geography & Magic",
+    "summary": "How to recognize pre-Truce ruins—pale luminous blocks, mortarless crescent dams, hexagonal black shafts, silver veins, and thin-veiled thresholds.",
+    "sections": [
+      {
+        "heading": "Three Diagnostic Signatures",
+        "body": "Scholars of [[lineage:order-of-the-sun-dial]] identify [[lineage:forgotten-kingdom]] remains by unmistakable craftsmanship: **seamless mortarless joins** too narrow for knife blades (as at [[location:whispering-weir]]), **luminous mica-rich pale stone** that glows softly at dusk (echoed by [[location:whitequarry]] blocks), and **obsidian-smooth hexagonal shafts** sealed deep underground (like the pit [[person:foreman-brigg]] bricked shut)."
+      },
+      {
+        "heading": "Fortresses Carved Inside Stone",
+        "body": "Unlike mortal castles stacked atop open hilltops, the ancients hollowed directly into living rock—best seen in [[location:shadowcliff-castle]], complete with motionless obsidian sentinels, onyx-eyed raven relief carvings, vast sunlit balconies, and plummeting mines drilled straight toward silver-veined roots."
+      },
+      {
+        "heading": "Threshold Resonance",
+        "body": "Where ancient blood, heavy magic, and forgotten stone concentrate, the **veil between worlds thins**—turning sites like Shadowcliff, [[location:citadel-of-shah]], and [[location:sunken-sanctum-of-kan]] into magnets drawing [[lineage:the-souled]] across centuries."
+      }
+    ],
+    "relatedIds": [
+      "lineage:forgotten-kingdom",
+      "location:shadowcliff-castle",
+      "location:whitequarry",
+      "location:whispering-weir"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "outer-lands-and-slavery",
+    "name": "Beyond the Dreadthorn: Outer Lands & Slavery",
+    "category": "World & Cartography",
+    "summary": "Gazetteer of regions outside royal Spiral law—Chainmarket of Khor, Glass Wastes, Bone Cathedral, Celestial Falls, Whispering Steppe, Abyssal Rift, and Ashen Coast.",
+    "sections": [
+      {
+        "heading": "The Dreadthorn & The Slave Ports",
+        "body": "Past the razor black briars of [[location:dreadthorn]] and the brackish toll well at [[location:salt-tooth-crossing]] lies [[location:chainmarket-of-khor]] (~16,000, strictly smaller than [[location:ashenburg]])—ruled by [[lineage:the-chain-lords-of-khor]] under [[person:magister-khor-voss]]. Human bondage thrives openly beneath copper awnings; here young [[person:annie]] endured an [[item:khor-iron-collar]] until [[person:sir-glenn]] struck down her master."
+      },
+      {
+        "heading": "The Glass Wastes & Bone Cathedral",
+        "body": "Eastward glare the singing amber dunes of the [[location:glass-wastes]] (rumored home of veiled [[person:sibyl-of-glass]]) and shifting [[location:mirror-sea-dunes]]. Far northeast stands the ivory-ribbed [[location:bone-cathedral]], rumored resting place of both exiled [[person:prince-gareth-solvane]] and a lost twin white blade [[item:lost-shard-bone-cathedral|Shard]]."
+      },
+      {
+        "heading": "Steppe, Rift, Falls & Black Shore",
+        "body": "North-west roll the silver plains of [[location:whispering-steppe]], fiercely defended by free nomads ([[lineage:steppe-riders-of-the-pale]]). West yawns the mist-breathing [[location:abyssal-rift]]. Southwest roars the rainbow-drenched [[location:celestial-falls]] (*\"reveals a mortal's true name\"*). Far south stretches volcanic black gravel along the [[location:ashen-coast]], studded with sunken ancient piers."
+      }
+    ],
+    "relatedIds": [
+      "location:dreadthorn",
+      "location:chainmarket-of-khor",
+      "location:glass-wastes",
+      "location:bone-cathedral",
+      "location:celestial-falls"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "secrets-of-the-elder-wood",
+    "name": "Secrets & Anomalies of the Elder Wood",
+    "category": "Geography & Magic",
+    "summary": "Deep examination of the Spiral's strangest forest—why demons refuse to enter, shimmering water warnings, dream-bleeds, Thornmother, and the Old Driver.",
+    "sections": [
+      {
+        "heading": "The Repelling Silence",
+        "body": "Every Souled scout, beast-pack, and crow swarm stops dead at the dark canopy wall of the [[location:elder-wood]]. Whether ancient masonry anchored at [[location:whispering-weir]] emits a silent barrier or older territorial power claims the roots, the forest offers travelers the Spiral's sole reliable refuge from demon pursuit."
+      },
+      {
+        "heading": "Rules of Survival Beneath the Canopy",
+        "body": "Hunters entering the deep woods follow three grim precautions: **do not touch the glassy shimmering streams**, **watch carefully around leaning trunks near [[location:mount-umbra]]**, and **never trust fireside dreams**. Nocturnal dream-bleeds cross straight into waking skin—as when a strangling shadow-vine vanished at dawn leaving [[item:dark-curved-thorn]] embedded bleeding in [[person:caan-salvas]]'s palm."
+      },
+      {
+        "heading": "Thornmother & The Old Driver Mystery",
+        "body": "Expanded folklore links the forest's deep stillness to [[person:thornmother-of-the-weir]]—explicitly **NOT a Souled demon**, but something far older rooted inside the Weir's stone. Meanwhile, the unsettling presence of [[person:the-old-driver]] (appearing silently inside deep woods serving faintly metallic mushrooms unnoticed by Glenn, Annie, or Aris) raises chills about who—or what—truly drives Sir Glenn's carriage."
+      },
+      {
+        "heading": "The Red-Paint Forestry Line & Edge Warnings",
+        "body": "Surveyors of [[lineage:house-corvin]] paint wide crimson bands around boundary trunks above [[location:pinehollow-camp]] so even illiterate cutters know where ordinary pine ends and ancient hush begins. Scarred edge-walkers like [[person:poacher-wren]] confirm the boundary works strictly two ways: Souled beasts stop dead outside it, while human trespassers carry out nightmare thorns matching [[item:thorn-woven-crown]] and [[item:dark-curved-thorn]]."
+      }
+    ],
+    "relatedIds": [
+      "location:elder-wood",
+      "location:whispering-weir",
+      "person:thornmother-of-the-weir",
+      "person:the-old-driver"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "grievances-oaths-and-demonic-law",
+    "name": "Grievances, Iron-Laws & Demonic Jurisprudence",
+    "category": "Demonic Law",
+    "summary": "Why ancient demons obey binding debts, how Grievances are logged at Crowspire, and the \"laws older than this world\" forbidding full revelation of Shards.",
+    "sections": [
+      {
+        "heading": "Anatomy of a Binding Grievance",
+        "body": "Unlike mortal bribes or petty grudges, a **[[lore:the-grievance|Grievance]]** requires an infraction—such as [[person:manrock]] lying straight to an investigating hunter while concealing demonic tracks. Once sealed by a demon operative and logged in iron ink via [[item:grievance-quill]] by [[person:corvax-the-ledger]] inside [[location:crowspire-ruins]], the debtor carries an unmistakable scent-mark echoed across every crow, owl, and beast in the Arms."
+      },
+      {
+        "heading": "Completion, Death & Handler Loopholes",
+        "body": "Killing the assigned raven handler removes the immediate voice, **not** the debt itself—as [[person:sir-glenn]] reminds Manrock starkly. Only delivering demanded restitution (e.g., Glenn's death) or dying outright wipes the parchment clean."
+      },
+      {
+        "heading": "The Iron-Laws Around Shards",
+        "body": "Even defiant ancient spirits recoil before *\"laws older than this world, binding as iron\"*—compelling [[person:dandan]] to bite back half-truths whenever pressed on what a **[[item:white-dagger-shard|Shard]]** truly was carved from. Breaking such older covenants allegedly unravels a spirit's own cohesion faster than fire."
+      }
+    ],
+    "relatedIds": [
+      "lore:the-grievance",
+      "person:corvax-the-ledger",
+      "item:grievance-quill",
+      "item:white-dagger-shard"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "informant-networks-and-espionage",
+    "name": "Shadow Wars: Informants & Espionage Networks",
+    "category": "Factions & Law",
+    "summary": "How Lady Nyssa's Royal Knight spy web, Zyx's Velvet Web, and Gilded Ledger brokers wage a quiet intelligence war across gates, sewers, and inns.",
+    "sections": [
+      {
+        "heading": "The Serpent Knight's Web",
+        "body": "Operated secretly from [[location:the-eye]] by **[[person:the-serpent-knight|Lady Nyssa]]**, the Royal Knights' informant web bribes gate sergeants, tavern cooks, apothecaries ([[lineage:the-lantern-guild]]), and sharp-eared couriers to flag anomalous relics, sudden mass migrations, or impossible cures—generating the very dispatch ([[event:nyssa-informant-dispatch]]) that sent [[person:sir-glenn]] racing to [[location:ashenburg]] for [[item:revenge]]."
+      },
+      {
+        "heading": "Zyx's Velvet Web & Sewer Imps",
+        "body": "Mirroring Nyssa from beneath the cobblestones, **[[person:zyx]]** deploys yellow-eyed shapeshifters ([[person:cloaked-shapeshifter]]), perched raven handlers, and tiny drain-dwelling agents like [[person:the-black-imp|Vexil]] beneath [[location:wooltown]] and [[location:ashenburg]]—turning greedy aldermen like [[person:alderman-pewter]] into unwitting levers."
+      },
+      {
+        "heading": "Neutral Brokers & Tavern Chalkboards",
+        "body": "Caught between both invisible empires stand neutral rumor-sellers like [[person:broker-sable]] at [[location:blackbriar-market]] and [[lineage:the-gilded-ledger]] clerks—selling clean gossip to the highest silver purse while praying neither angels nor demons draw steel inside their taprooms."
+      }
+    ],
+    "relatedIds": [
+      "person:the-serpent-knight",
+      "person:zyx",
+      "person:the-black-imp",
+      "person:broker-sable"
+    ],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "campaign-and-story-hooks",
+    "name": "Campaign & Story Hooks Gazetteer",
+    "category": "World & Cartography",
+    "summary": "Master Author's Workbench: 15 rich, ready-to-write story and tabletop campaign seeds spanning The Eye, the Heartland, all Three Arms, and Beyond.",
+    "sections": [
+      {
+        "heading": "Heartland & Eye Hooks (Intrigue & Conspiracy)",
+        "body": "1. **The Vigil of Julian**: [[person:princess-aurelia-solvane]] slips out of the Royal Library carrying [[item:isolde-silver-locket]] and begs trustworthy hunters to uncover what really killed [[person:princess-lyra-solvane]] before [[person:crown-prince-julian]]'s Vigil begins.  2. **The Sealed Shaft of Whitequarry**: Someone broke [[person:foreman-brigg]]'s iron timbers inside [[location:whitequarry]], and two guards wandered out whispering pre-Truce syllables.  3. **Bounty on Red Kaleb**: [[person:aldous-westford]] pays gold to hunt [[person:red-kaleb]]'s forest-road band—and discovers Kaleb knows *who* really tipped off the ambush.  4. **The Blinded Captain's Reckoning**: Humiliated and blind inside [[location:ashenburg]], [[person:sir-ecco]] hires cutthroats to track the laughing raven—stumbling straight into [[person:the-black-imp|Vexil]]'s culvert."
+      },
+      {
+        "heading": "First Arm Hooks (Mystery & Survival)",
+        "body": "5. **The Drowned Bell of Whispering Weir**: A desperate scholar hires guides past [[location:oakhaven]]'s curfew zone to trace the metallic streams straight to [[location:whispering-weir]] without touching a single drop.  6. **Where Did Edgar Ride?**: Before [[event:fall-of-lakeshore]], steward [[person:edgar]] rode out holding [[person:count-paxis]]'s urgent secret letter—finding who received it unveils why [[person:lady-elara]] hid beside [[location:mirror-lake]].  7. **The Timber-Poacher's Dream**: Loggers cutting too close to [[location:elder-wood]] wake wearing real curved thorns pulled straight from nightmare vines.  8. **Greywater Ghosts**: Terrified fishermen at [[location:greywater-landing]] spot a second hooded figure collecting ash jars down beside ruined Lakeshore."
+      },
+      {
+        "heading": "Second Arm Hooks (Horror & Iron)",
+        "body": "9. **Culvert Cleanout in Wooltown**: [[person:alderman-pewter]] pays handsome silver to clear \"sewer rats\" below the Dye Hall—forgetting to mention the small clicking whispers offering bargains in the dark.  10. **Orchard Harvest**: Apothecaries at [[location:blackbriar-market]] double payouts for fresh pale gum scraped deep inside [[location:weeping-orchards]], where [[person:lady-marrow]] mimics dead kin.  11. **Stolen Ore at Redstone**: An entire cartload of iron ore vanishes en route to [[location:ironhearth]], leaving [[person:talia-bracken]] suspecting Velvet Web sabotage before the siege season."
+      },
+      {
+        "heading": "Third Arm & Beyond Hooks (Epic Frontier)",
+        "body": "12. **Knocking Below Slag Hollow**: Convicts inside [[location:ashveil-bastion]] refuse to enter Deep Seam Four after metallic knocking answers their pickaxes in steady rhythms.  13. **The Ferryman's Lantern**: An urgent prisoner transfer crosses [[location:bone-ferry]] during a gale that threatens every flame—while [[person:baron-soren-drowned]] claws along the planks below.  14. **The Exiled Prince's Shard**: Chasing rumors beyond [[location:dreadthorn]] and [[location:salt-tooth-crossing]] toward [[location:bone-cathedral]] to learn whether [[person:prince-gareth-solvane]] still guards [[item:lost-shard-bone-cathedral]].  15. **Chain-Lord Retribution**: [[person:magister-khor-voss]] hires desert killers to trap [[person:annie]] or [[person:sir-glenn]] at [[location:salt-tooth-crossing]]—forcing old scars beyond the thorns wide open."
+      },
+      {
+        "heading": "Master Historical Reference",
+        "body": "Campaigns set earlier in the timeline can anchor directly into [[event:dragon-knight-ashenburg]], [[event:bull-knight-bell]], [[event:elara-marries-paxis]], [[event:sir-leonard-death]], [[event:trial-and-squirehood]], [[event:march-elder-wood]], [[event:shadowcliff-ambush]], [[event:aerial-duel-shadowcliff]], [[event:escape-shadowcliff]], [[event:fall-of-lakeshore]], [[event:warden-kneels-to-caan]], [[event:nyssa-informant-dispatch]], [[event:annies-rescue]], [[event:whitequarry-black-shaft]], and [[event:prince-marcus-vanishes]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:geography-of-the-spiral",
+      "lore:secrets-of-the-elder-wood",
+      "lore:outer-lands-and-slavery",
+      "lore:informant-networks-and-espionage"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "taverns-inns-and-hospitality",
+    "name": "Taverns, Inns & Hospitality Across the Spiral",
+    "category": "Society & Custom",
+    "summary": "Complete directory of notable inns, dives, coaching stops, and taproom laws from The Laughing Bear and The Mirror's Fancy to The Crooked Lantern.",
+    "sections": [
+      {
+        "heading": "Heartland Taverns & Squalid Dives",
+        "body": "In [[location:ashenburg]], desperation finds cheap roof beneath [[person:old-barnaby-laughing-bear]] at **The Laughing Bear** (1 copper for lumpy straw, thin porridge, and zero questions). Out along the road near [[location:silverbrook-mill]], **The Dusty Hopper** welcomes off-duty royal patrols, while carters around [[location:grainford]] gather angrily over watered beer at **The Thresher's Rest**."
+      },
+      {
+        "heading": "First Arm Sanctuaries",
+        "body": "**The Briar & Wheel** at [[location:mossbridge]]—run briskly by [[person:innkeeper-nora-briar]]—serves hot barley stew and sells ash-twig charms before travelers cross into darker forest air. Until [[event:fall-of-lakeshore]], **The Mirror's Fancy** beside [[location:mirror-lake]] reigned unmatched across the First Arm for flaky meat pies preserved today inside [[item:mirrors-fancy-recipe-book]]."
+      },
+      {
+        "heading": "Second & Third Arm Rough Rooms",
+        "body": "Across the harsher middle rings, taverns double as fortresses: **The Shorn Ewe** at [[location:mistford]] gathers wet shepherds beside peat fires; **The Blue Thumb** warms [[location:kettleford]]'s dyers; **The Brine Barrel** serves [[location:saltmere]]'s flat-workers; and **The Crooked Lantern** at [[location:blackbriar-market]] enforces [[person:broker-sable]]'s iron rule leaving blades outside inside the mud tub. Far out along the Third Arm stands **The Split Antler** at [[location:lodgetown]], famed for rough wolf-pelt brawls."
+      },
+      {
+        "heading": "Unwritten Rules of the Hearth",
+        "body": "Across every ring past [[location:mossbridge]], slamming an inn door unlocked past curfew draws furious cursing; pouring out salt carelessly across threshold planks invites cold silence; and travelers refusing to show bare hands inside a dim corner seat quickly earn wooden cudgels aimed straight at their chin."
+      }
+    ],
+    "relatedIds": [
+      "location:ashenburg",
+      "location:mossbridge",
+      "location:blackbriar-market",
+      "location:lodgetown",
+      "lore:everyday-life-in-the-spiral"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "tourneys-duels-and-martial-schools",
+    "name": "Tourneys, Duels & Martial Schools",
+    "category": "Society & Custom",
+    "summary": "How fighting traditions differ across the Spiral—from Heartland melee rules and Greymoor twin-blade fencing to Lodgetown brawling and Khor pit-rings.",
+    "sections": [
+      {
+        "heading": "Ashenburg's Annual Games & The Brotherhood",
+        "body": "Hosted outside white walls since [[event:first-ashenburg-tourney]] and regulated loosely by [[lineage:the-tourney-brotherhood]], Count Ashgar's festival pairs **50-man melee**, **joust**, and **archery** for prizes led by [[item:ashenburg-tourney-purse]]. Written honor bans killing blows; disarming wins rounds cleanly—yet savvy drifters apply [[person:old-knight-tourney-mentor|Old Ser Hal]]'s ruthless underdog tricks."
+      },
+      {
+        "heading": "Regional Fighting Traditions",
+        "body": "Each noble region drills starkly distinct habits: **[[lineage:house-greymoor]]** trains balanced twin short swords ([[item:twin-blades-of-greymoor]]) built for narrow scree paths; **[[location:ironhearth]]** favors heavy brutal iron halberds and spike-shields; **[[lineage:the-royal-guard]]** drills tight spear-walls guarding marble staircases; and **[[location:lodgetown]]** favors bone-bruising wooden-cudgel wrestling outside **The Split Antler**."
+      },
+      {
+        "heading": "Foreign Sand-Rings Beyond Dreadthorn",
+        "body": "Past [[location:dreadthorn]], blood draws silver directly inside [[location:chainmarket-of-khor]]'s sun-scorched pits—where fighters like [[person:khor-pit-champion-zarek]] face curved [[item:khor-salt-glass-dagger]] knives beneath copper awnings while chain-lords wager fortunes on lives."
+      }
+    ],
+    "relatedIds": [
+      "lore:ashenburg-tourney-and-law",
+      "lineage:the-tourney-brotherhood",
+      "person:old-knight-tourney-mentor",
+      "person:sir-gyldon"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "royal-court-etiquette-and-intrigue",
+    "name": "Royal Court Etiquette & High Spire Intrigue",
+    "category": "Factions & Law",
+    "summary": "Protocols, clothing colors, silent taboos, and whispered power games inside The Eye's marble terraces and Council Ring.",
+    "sections": [
+      {
+        "heading": "Colors, Bows & Spoken Titles",
+        "body": "Crimson velvet belongs strictly to [[lineage:the-crown]] and [[lineage:the-royal-guard]]; dark navy ink-robings mark [[lineage:house-verne]] and Royal Librarians; unbleached flax belted in brass denotes [[lineage:order-of-the-sun-dial]]. Counts drop cleanly to one knee inside the open Council Ring; commoners keep eyes lowered and speak only when addressed directly by heralds like [[person:herald-marcus-vane]]."
+      },
+      {
+        "heading": "The Unspoken Taboo: The Vigil & The Seven",
+        "body": "Two subjects freeze wine-glasses instantly across gilded parlors: **never question what occurs behind bolted bronze doors during the Vigil of the Crown**, and **never ask aloud how the seven [[lineage:the-royal-knights]] survive centuries without graying.** Curious nobles asking carelessly draw polite visits from [[person:the-serpent-knight]]'s network—or quiet chains leaving [[location:crownwatch-gate]]."
+      },
+      {
+        "heading": "Faction Chess Under the Marble",
+        "body": "While [[person:queen-celeste-solvane]] smiles icy calm to shield [[person:crown-prince-julian]], [[person:princess-aurelia-solvane]] sneaks downward carrying [[item:isolde-silver-locket]] brushing dangerously close to [[lineage:the-vault-seekers]]—even as [[person:aldous-westford]] quietly trades treasury favors chasing vengeance along the forest road."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-crown",
+      "lineage:the-vault-seekers",
+      "lore:royal-dynasty-and-vessel-secret",
+      "person:herald-marcus-vane"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "crime-prisons-and-the-underworld",
+    "name": "Crime, Prisons & The Underworld",
+    "category": "Society & Custom",
+    "summary": "Punishments from horse-theft irons and Ashveil Bastion coal-gangs to Red Kaleb's bandits, sewer smugglers, and the black markets of Blackbriar.",
+    "sections": [
+      {
+        "heading": "Law, Irons & Gallows",
+        "body": "Heartland magistrates like [[person:judge-jason]] punish theft harshly: horse stealing brings **one year chained or a lost hand**; highway robbery earns hanging or marching outward to [[location:ashveil-bastion]]; **harming royal blood guarantees gallows or the block**. City Hall dungeons beneath [[location:ashenburg]] rely on pitch darkness and thumbscrews, transcribed patiently by clerks like [[person:master-scribe-elias]]."
+      },
+      {
+        "heading": "Ashveil Bastion & Gallows Ridge",
+        "body": "Shackled columns trudging over [[location:gallows-ridge]] vanish into [[location:ashveil-bastion]]'s bleak slate ramparts under [[person:warden-greaves-ashveil]]. Convicts dig seam coal down toward [[location:slag-hollow]] wearing [[item:cold-iron-manacles]]—earning rare sentence trims only by standing parapet watches when Outer Arm alarms ring."
+      },
+      {
+        "heading": "Outlaws & Contraband Lanes",
+        "body": "Drought swelled [[lineage:the-red-road-outlaws]] under [[person:red-kaleb]] around [[location:cracked-causeway]] and [[location:amberwell]]. Farther out, contraband salt-glass knives, forged travel writs, and forbidden rumors slide smoothly past [[location:salt-tooth-crossing]] via guides like [[person:smuggler-pippa-salt]]—or whisper straight through locked grates via [[person:the-black-imp|Vexil]]."
+      }
+    ],
+    "relatedIds": [
+      "location:ashveil-bastion",
+      "location:gallows-ridge",
+      "lineage:the-red-road-outlaws",
+      "person:warden-greaves-ashveil"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "dreams-omens-and-visions",
+    "name": "Dreams, Omens & Reality-Bleeds",
+    "category": "Supernatural",
+    "summary": "Why sleep grows dangerous near thresholds, Elder Wood vines, and mirror-dunes—cataloging the prophetic visions of the Spiral chronicle.",
+    "sections": [
+      {
+        "heading": "The Golden Dragon's Helm",
+        "body": "Camping beside crumbling [[location:watchtower-outcrop]], [[person:caan-salvas]] dreams vividly of fire and a booming golden **Dragon's Helm** roaring *\"You carry what is not yours. And you will pay the price.\"* Sketched afterward inside [[item:dragons-helm-dream-sketch]], this warning links ancient memory directly to [[item:revenge]]'s impossible awakening."
+      },
+      {
+        "heading": "Elder Wood Dream-Bleeds",
+        "body": "Inside silent [[location:elder-wood]], sleep loses its thin wall separating imagination from flesh: nocturnal razor-vines choke travelers unconscious yet vanish without leaving throat marks—leaving *real* [[item:dark-curved-thorn|dark curved thorns]] bleeding inside palms. Scarred [[person:poacher-wren]] bears an identical mark near [[location:mossbridge]]."
+      },
+      {
+        "heading": "Distant Omens Beyond the Road",
+        "body": "Far outside the Spiral, desert ballads claim sleeping bare-faced across [[location:mirror-sea-dunes]] brings warm suffocating dreams of sunlit drowning, while staring too long into [[location:whispering-weir]]'s crown ([[item:thorn-woven-crown]]) stirs hushed rhythmic murmurs echoing back from before Kan and Shah."
+      }
+    ],
+    "relatedIds": [
+      "item:dragons-helm-dream-sketch",
+      "item:dark-curved-thorn",
+      "location:watchtower-outcrop",
+      "lore:secrets-of-the-elder-wood"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "flora-fauna-and-alchemy",
+    "name": "Flora, Fauna & Field Alchemy",
+    "category": "World & Cartography",
+    "summary": "Natural and blighted ecology across the Spiral—silver-barked Elder oaks, Weeping Orchard gum, sulfur marsh reeds, and leech-ponds.",
+    "sections": [
+      {
+        "heading": "Heartland & First Arm Wildlife",
+        "body": "Mild Heartland fields harbor larks, shy foxes, hardy plow oxen, and dusty scrub-rabbits; [[location:oakhaven]]'s outer pine woods supply oak, yew favored by [[person:bowyer-gideon]], deer, boar, and lake perch dried at [[location:greywater-landing]]. Inside [[location:elder-wood]], birdsong and insects cut off abruptly beneath silver-barked ancient firs leaning outward from [[location:mount-umbra]]."
+      },
+      {
+        "heading": "Blighted Harvests & Salves",
+        "body": "Along the Second Arm, twisted trunks inside [[location:weeping-orchards]] ooze thick amber gum scraped cautiously by noon pickers into pungent [[item:sulfur-bane-salve]] sold at [[location:blackbriar-market]]. Clean brackish spring ponds outside [[location:saltmere]] raise prized bloodletting worms tended inside [[item:red-flecked-leech-jar]] by [[person:leech-keeper-hester]]."
+      },
+      {
+        "heading": "Outer Wonders & Steppe Beasts",
+        "body": "Shaggy short-backed ponies carry [[lineage:steppe-riders-of-the-pale]] across silver grass yielding river amber stones; harsh alkali flats around [[location:dreadthorn]] grow iron-hard black briars taller than cavalry mounts; and iron-red reeds inside [[location:bleeding-mire]] harbor bubbling methane wisps and silent possessed wading birds."
+      }
+    ],
+    "relatedIds": [
+      "item:sulfur-bane-salve",
+      "item:red-flecked-leech-jar",
+      "location:weeping-orchards",
+      "location:saltmere"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "roads-caravans-and-travel-hazards",
+    "name": "Roads, Caravans & Travel Hazards",
+    "category": "World & Cartography",
+    "summary": "Practical guide to moving across the Spiral—King's Road paving, toll bridges, four-wagon convoy laws, winter passes, and shortcut perils.",
+    "sections": [
+      {
+        "heading": "The King's Road Spine",
+        "body": "Paved during [[event:kings-road-construction]], the great central road winds smoothly from [[location:crownwatch-gate]] past [[location:grainford]], [[location:hollow-river-crossing]], [[location:ashenburg]], [[location:mossbridge]], [[location:oakhaven]], and [[location:runestone-pass]] into [[location:mistford]] and onward toward [[location:harrowgate]]. Coaching carts manage roughly 15 leagues daily in dry weather; foot travelers grind ~7."
+      },
+      {
+        "heading": "Convoy Laws & Mountain Cuts",
+        "body": "Following [[event:salt-caravan-freeze]], [[lineage:the-salt-caravan-pact]] and [[person:mistford-bailiff-otto]] enforce minimum four-wagon trains across foggy Second Arm valleys. Tempting high mountain cuts save days off spiral curves—yet drop riders squarely amid [[location:gallows-ridge]] sleet, [[location:bramblekeep]] pack-trails, or [[location:cracked-causeway]] ambushes."
+      },
+      {
+        "heading": "River Ferries & Outer Crossings",
+        "body": "Crossing the dark sulfur-black Third Arm current requires [[person:ferryman-corin]]'s lit-lantern rule at [[location:bone-ferry]]. Leaving the Spiral entirely means bribing thorn-guides like [[person:smuggler-pippa-salt]] past [[location:dreadthorn]] and paying silver upfront at [[person:caravan-captain-darik]]'s well."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-salt-caravan-pact",
+      "location:hollow-river-crossing",
+      "location:bone-ferry",
+      "location:runestone-pass"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "death-burial-and-funeral-pyres",
+    "name": "Death, Burial & The Pyre Law",
+    "category": "Society & Custom",
+    "summary": "Why Heartland families bury kin beneath mossy stone while Third Arm wardens burn every corpse to ash before dawn.",
+    "sections": [
+      {
+        "heading": "Heartland Earth-Burials",
+        "body": "Inside the peaceful sunlit rings sheltered by [[lineage:the-crown]], ordinary mortals bury kin gently beneath stone head-slabs, tolling bells like [[item:bell-of-ashenburg]] for prominent houses (as mourned for [[person:lady-helena-ashgar]] and [[person:lady-isabel-paxis]]). Rumors of walking dead rarely trouble sunny clay soils."
+      },
+      {
+        "heading": "The Third Arm Pyre Law",
+        "body": "Everything turns ruthless past [[location:gallows-ridge]]. Ever since [[event:frostfen-corpse-law]] sent frozen bog-dead pounding on hearth doors, **[[lineage:the-ashen-watch]] burns every corpse cleanly atop high pitch-fed stone pyres**—enforced strictly by [[person:marshal-kane-ashen]] in [[location:harrowgate]]'s Roll-Call Square and [[person:bog-warden-marta]] out in [[location:frostfen]]. Depriving degraded [[lineage:the-souled]] of empty human shells outweighs tender sentiment."
+      },
+      {
+        "heading": "Demonic Dissolution",
+        "body": "When a higher demon falls to [[item:white-dagger-shard|a Shard]], zero body remains to bury or burn: skin blackens like spilled ink, smoke hisses sharply, and the entire vessel crumbles straight into dry gray ash—leaving haunting emptiness as witnessed at [[event:elaras-disintegration]]."
+      }
+    ],
+    "relatedIds": [
+      "event:frostfen-corpse-law",
+      "person:bog-warden-marta",
+      "person:marshal-kane-ashen",
+      "location:frostfen"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "music-ballads-and-oral-history",
+    "name": "Music, Tavern Ballads & Oral History",
+    "category": "Myth & Legend",
+    "summary": "Because commoners cannot read, ballads, ring-songs, and hearth-tales preserve both true legends and disguised clues across generations.",
+    "sections": [
+      {
+        "heading": "Why Songs Outlive Archives",
+        "body": "With literacy confined heavily to nobles and [[lineage:order-of-the-sun-dial]], ordinary folk across [[location:grainford]], [[location:oakhaven]], and [[location:wooltown]] carry history inside tavern jigs and lullabies. Bards celebrate [[event:bull-knight-bell]], warn children softly about *the shadow wider than the roof* ([[person:the-winged-night]]), and murmur of blind pilgrims hearing true names beneath [[location:celestial-falls]]."
+      },
+      {
+        "heading": "Forbidden Verses & Caravan Rumors",
+        "body": "Certain verses vanish quickly whenever [[lineage:the-royal-guard]] passes through town: dark border rhymes hinting exiled [[person:prince-gareth-solvane]] still rides east toward [[location:bone-cathedral]], or sour ditty tunes mocking how *\"five dead kings share one cold stare.\"*"
+      },
+      {
+        "heading": "Steppe Chants & Choir Dirges",
+        "body": "Beyond the Spiral, [[lineage:steppe-riders-of-the-pale]] pluck horsehair fiddles beside [[location:nomads-well]] reciting lineages older than House Solvane—while high above [[location:graveyard-of-banners]], [[person:ash-singer-lyris]] and [[lineage:the-cinder-choir]] answer in bone-rattling alto hymns rolling out of [[location:citadel-of-shah]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:language-script-and-literacy",
+      "lore:folklore-and-distant-wonders",
+      "person:ash-singer-lyris"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "independent-demon-hunters",
+    "name": "Independent Demon Hunters & Bounty Craft",
+    "category": "Tradecraft",
+    "summary": "How mortal bands like the Night-Lanterns survive hunting outer-Arm monsters without Enchanted Weapons, wings, or royal protection.",
+    "sections": [
+      {
+        "heading": "Royal Companies vs. Mortal Bands",
+        "body": "While [[lineage:glenn-company]] moves quickly under hidden angelic backing and royal authority, independent mortal squads like [[lineage:the-night-lanterns]]—led by [[person:captain-varen-night]], [[person:mira-cold-iron]], and [[person:young-pip-lantern]]—answer village chalkboards for honest silver. Zero Witness Protocol binds them, yet zero wings carry them clear when sieges surge."
+      },
+      {
+        "heading": "The Five-Item Survival Kit",
+        "body": "Every veteran stepping past [[location:blackbriar-market]] checks five non-negotiables: **1)** [[item:night-lanterns-oil-flask|sticky pitch-oil flasks]] & steel flint; **2)** brass-caged [[item:ashen-watch-lantern]]; **3)** waxed tin of [[item:silver-salt-ward]]; **4)** pot of [[item:sulfur-bane-salve]]; **5)** short cold-iron blade edged lightly in [[location:silvervein-hold]] silver."
+      },
+      {
+        "heading": "Knowing When to Run",
+        "body": "Echoing [[person:manrock]]'s stark rule (*\"You don't fight demons. You survive them.\"*), mortal hunters track wild beasts, clear cellar shadows, and burn corpses—yet bolt straight uphill toward [[location:bramblekeep]] or [[location:harrowgate]] the instant ancient bronze armor or flaming wings breach the sky."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-night-lanterns",
+      "person:captain-varen-night",
+      "item:night-lanterns-oil-flask",
+      "lore:demon-hunters-and-methods"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "obsidian-sentinels-and-shadowcliff",
+    "name": "Obsidian Sentinels & Secrets of the Shroud",
+    "category": "Geography & Magic",
+    "summary": "Close architectural study of Shadowcliff Castle's outer black curtain wall, motionless armor guardians, onyx ravens, and yawning mine.",
+    "sections": [
+      {
+        "heading": "The Shroud & Motionless Watch",
+        "body": "Carved directly into silver-veined cliffs of [[location:mount-umbra]], **the Shroud** rises sheer and black as poured pitch above twin raven-and-serpent gatehouse towers. Lining its rim stand [[lineage:the-obsidian-sentinels]]—headed by towering [[person:silent-sentinel-umbra]] gripping [[item:obsidian-sentinel-halberd]]. Neither frost nor wind draws a single creak out of their hollow armor, yet every intruder entering the bailey feels unseen eyes glide across their neck."
+      },
+      {
+        "heading": "The Yawning Mine & Peak Cavern",
+        "body": "Far beneath Shadowcliff's ice-slick stairs plunges an unlit mine shaft descending toward dense dark rock veins matching rumors buried beneath [[location:whitequarry]] and [[location:redstone-foundry]]. High above, the sunlit balcony and peak cavern shelter fleeting warmth—yet three full royal mapping expeditions ([[event:three-shadowcliff-expeditions]]) never walked back down."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-obsidian-sentinels",
+      "location:shadowcliff-castle",
+      "item:obsidian-sentinel-halberd",
+      "event:three-shadowcliff-expeditions"
+    ],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "trade-goods-and-regional-crafts",
+    "name": "Regional Crafts, Exports & Guild Monopolies",
+    "category": "Society & Custom",
+    "summary": "Quick-reference atlas of what every Spiral settlement makes, mines, mills, dyes, salts, and trades along the winding King's Road.",
+    "sections": [
+      {
+        "heading": "Heartland & First Arm Goods",
+        "body": "[[location:grainford]] & [[location:silverbrook-mill]] export wheat and barley flour; [[location:whitequarry]] cuts luminous pale stone for [[location:ashenburg]]; [[location:amberwell]] raises hardy riding horses; [[location:oakhaven]] & [[location:pinehollow-camp]] supply seasoned oak beams, barrels, and yew bows ([[lineage:the-timberwrights-guild]]); [[location:silvervein-hold]] assays coin silver via [[item:silvervein-assay-scales]]; [[location:greywater-landing]] smokes perch."
+      },
+      {
+        "heading": "Second & Third Arm Goods",
+        "body": "[[location:wooltown]] & [[location:kettleford]] dye heavy rain-shedding oiled wool cloaks; [[location:redstone-foundry]] & [[location:ironhearth]] forge cold-iron chains, spike-frames, and furnace steel; [[location:saltmere]] dries crystal brine salt and raises [[item:red-flecked-leech-jar|medical leeches]]; [[location:ashveil-bastion]] & [[location:slag-hollow]] haul seam coal and lamp pitch fueling outer watchfires."
+      },
+      {
+        "heading": "Outer & Foreign Goods",
+        "body": "[[location:whispering-steppe]] trades golden river amber and fast ponies around [[location:nomads-well]]; [[location:ashen-coast]] salvages ambergris, spiral shells, and drowned brass; [[location:chainmarket-of-khor]] sells desert glass, cloves, pearls, and [[item:khor-salt-glass-dagger]] knives alongside its hated slave auctions."
+      }
+    ],
+    "relatedIds": [
+      "lore:economy-trade-and-drought",
+      "lineage:the-timberwrights-guild",
+      "lineage:the-salt-caravan-pact",
+      "location:ironhearth"
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "secret-societies-and-whispered-cults",
+    "name": "Secret Societies & Whispered Circles",
+    "category": "Factions & Law",
+    "summary": "Clandestine networks operating between tavern cellars, royal stacks, and ruined spires—from the Vault-Seekers to Cinder Choir sympathizers.",
+    "sections": [
+      {
+        "heading": "The Vault-Seekers of The Eye",
+        "body": "Huddled behind shuttered lamps below the Scholar's Tier, [[lineage:the-vault-seekers]] collect torn pre-Truce fragments, trace [[item:forgotten-hex-key]] drawings left by exiled [[person:prince-gareth-solvane]], and pass whispered warnings referencing [[person:princess-lyra-solvane]]'s fate. Zero weapons, deadly dangerous curiosity."
+      },
+      {
+        "heading": "Smugglers & Wreck-Clans",
+        "body": "Along distant rims thrive loose silent compacts: thorn-running smugglers tied through [[person:smuggler-pippa-salt]] slipping runaways clear of [[location:chainmarket-of-khor]], and insular coastal salvagers under [[lineage:the-wreckers-of-ashen-coast]] hoarding pre-Truce crystals like [[item:sunken-lighthouse-lens]]."
+      },
+      {
+        "heading": "Whispered Sympathizers of the Old Way",
+        "body": "In bitter drought towns or neglected Outer Arm steadings, desperate whispers occasionally question why commoners bleed defending kings who never descend past [[location:crownwatch-gate]]—fertile soil silently exploited by [[lineage:the-velvet-web]] mimics like [[person:hollow-bailiff]] and [[person:the-black-imp|Vexil]]."
+      }
+    ],
+    "relatedIds": [
+      "lineage:the-vault-seekers",
+      "lineage:the-wreckers-of-ashen-coast",
+      "lineage:the-velvet-web",
+      "lore:informant-networks-and-espionage"
+    ],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "chronology-and-unsolved-mysteries",
+    "name": "The Great Ledger of Unsolved Mysteries",
+    "category": "Cosmology & History",
+    "summary": "Every major unanswered question across canon and expanded lore—gathered cleanly in one reference sheet for authors writing Arc V and campaigns.",
+    "sections": [
+      {
+        "heading": "Mysteries of Caan & Revenge",
+        "body": "1. **How was [[item:revenge]] forged as a brand-new eighth Enchanted Weapon** inside [[person:edric-ironhand]]'s forge without [[person:apprentice-finn-forge]] hearing hammerblows?  2. **Why does [[person:the-iron-warden]] kneel to Caan Salvas as \"Forbidden Child\"?**  3. **What truly caused [[person:the-dragon-knight]] to burn Caan's childhood valley home** years earlier?"
+      },
+      {
+        "heading": "Mysteries of the Crown & Royal Family",
+        "body": "4. **What exactly occurs inside the bolted Vigil of the Crown**, and can [[person:crown-prince-julian]] survive keeping his own mind?  5. **What did [[person:prince-gareth-solvane]] unlock beneath the High Spire**, and does [[item:lost-shard-bone-cathedral]] really wait at [[location:bone-cathedral]]?  6. **Where did [[person:edgar]] ride** carrying [[person:count-paxis]]'s urgent secret letter before [[event:fall-of-lakeshore]]?"
+      },
+      {
+        "heading": "Mysteries of the World & Elder Wood",
+        "body": "7. **Who or what is [[person:the-old-driver]]**, and how did he enter deep [[location:elder-wood]] unnoticed?  8. **What lies sealed inside [[location:whitequarry]]'s hexagonal black shaft** and beneath [[location:ashveil-bastion]]'s knocking Deep Seam Four?  9. **Was [[person:lady-elara]] truly descended from ancient [[lineage:the-souled]]**, and how did her cadet line acquire the [[item:white-dagger-shard]]?  10. **What lies down inside the bottomless [[location:abyssal-rift]]** and what true name echoes behind [[location:celestial-falls]]?"
+      },
+      {
+        "heading": "Additional Charted Locations",
+        "body": "Cross-referenced codex records: [[location:ash-docks]]."
+      },
+      {
+        "heading": "Additional Historical Events",
+        "body": "Cross-referenced codex records: [[event:amber-dunes-shaping]], [[event:ashen-coast-drowning]], [[event:pact-of-silent-canopy]], [[event:naming-seven-forges]], [[event:fall-silvervein-citadels]], [[event:burning-old-libraries]], [[event:first-flight-dragon-knight]], [[event:steppe-riders-flight]], [[event:grainford-flood-charter]], [[event:founding-tourney-brotherhood]], [[event:redstone-foundry-explosion]], [[event:timber-riot-oakhaven]], [[event:charter-gilded-ledger]], [[event:first-bell-bellwether]], [[event:birth-of-vault-seekers]], [[event:founding-night-lanterns]], [[event:count-ashgar-accession]], [[event:first-wife-paxis-dies]], [[event:sir-ecco-first-crown]], [[event:red-kaleb-desertion]], [[event:finn-midnight-forge]], [[event:bramblekeep-stand]], [[event:second-arm-refugee-trickle]]."
+      },
+      {
+        "heading": "Additional Codex Treatises",
+        "body": "Cross-referenced codex records: [[lore:taverns-inns-and-hospitality]], [[lore:tourneys-duels-and-martial-schools]], [[lore:flora-fauna-and-alchemy]], [[lore:music-ballads-and-oral-history]], [[lore:independent-demon-hunters]], [[lore:obsidian-sentinels-and-shadowcliff]], [[lore:trade-goods-and-regional-crafts]], [[lore:secret-societies-and-whispered-cults]]."
+      },
+      {
+        "heading": "Additional Relics & Equipment",
+        "body": "Cross-referenced codex records: [[item:corvax-raven-whistle]], [[item:vespera-cinder-mask]], [[item:ash-crowned-war-horn]], [[item:hollow-bailiff-brass-scales]]."
+      }
+    ],
+    "relatedIds": [
+      "lore:campaign-and-story-hooks",
+      "lore:royal-dynasty-and-vessel-secret",
+      "lore:kan-shah-and-the-offspring",
+      "lore:secrets-of-the-elder-wood"
+    ],
+    "status": "expanded",
+    "spoilerArc": 4
   }
 ]

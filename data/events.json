@@ -1,80 +1,1238 @@
 [
   {
+    "id": "shaping-of-the-spiral",
+    "name": "Shaping of the Spiral & The First Cities",
+    "order": 1,
+    "yearDisplay": "Dawn of Myth",
+    "eraId": "old-way",
+    "locationIds": [
+      "the-eye",
+      "abyssal-rift",
+      "ashen-coast",
+      "glass-wastes"
+    ],
+    "personIds": [],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [],
+    "summary": "Mythic age when the coiled mountain spine rose around The Eye, and forgotten harbors flourished along what is now the Ashen Coast and outer desert.",
+    "description": "Older than every surviving parchment inside [[location:the-eye]] or [[location:sunspire-abbey]], scattered architectural clues suggest the Spiral's ringed valleys once linked bustling coastal piers along [[location:ashen-coast]] to soaring outer sanctuaries like [[location:bone-cathedral]] and [[location:celestial-falls]]. Whether the [[location:abyssal-rift]] and [[location:glass-wastes]] formed during the realm's birth or its cataclysmic fall remains debated by scholars.\n\nCarved into ring-shaped mountain shelves spiraling outward from a mild volcanic eye toward harsher outer wastes, the Spiral's dramatic rain-shadow climate explains why wheat thrives around [[location:grainford]] while sleet lashes [[location:embercrag-watch]] across the exact same sky. No living empire remembers who first paved the sunken stone roads beneath [[location:cracked-causeway]] or lit the beacon atop [[location:sunken-lighthouse]].",
+    "impact": "Created the physical concentric geography that defines every kingdom and border since.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "amber-dunes-shaping",
+    "name": "Scorching of the Glass Wastes & Amber Dunes",
+    "order": 2,
+    "eraId": "old-way",
+    "yearDisplay": "Mythic Antiquity",
+    "locationIds": [
+      "glass-wastes",
+      "mirror-sea-dunes",
+      "ochre-spire"
+    ],
+    "personIds": [
+      "sibyl-of-glass"
+    ],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "glass-wastes-prism"
+    ],
+    "summary": "Mythic cataclysm fuses eastern sand flats into blinding translucent amber glass and shifting pearl dunes outside the King's Road.",
+    "description": "Scholars reading brittle notes inside [[item:chronicles-forgotten-kingdom]] speculate that immense celestial fire—either unleashed by vanished kings or a fractured ancient artifact—melted miles of eastern shore into jagged translucent obsidian and singing amber dunes around [[location:ochre-spire]]. Whether [[person:sibyl-of-glass]] dwells there keeping memory of that blazing noon alive remains whispered border legend.",
+    "impact": "Created the treacherous arid barrier separating the Spiral from distant eastern horizons.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "ashen-coast-drowning",
+    "name": "Great Tide Drowns the Southern Harbors",
+    "order": 3,
+    "eraId": "old-way",
+    "yearDisplay": "Mythic Antiquity",
+    "locationIds": [
+      "ashen-coast",
+      "sunken-lighthouse"
+    ],
+    "personIds": [
+      "wreck-salvager-yara"
+    ],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "sunken-lighthouse-lens"
+    ],
+    "summary": "A towering black-sea surge submerges forgotten alabaster piers and leans the Sunken Lighthouse far out past the modern coast.",
+    "description": "Exposed briefly at lowest spring tides combed by [[person:wreck-salvager-yara]], clean dressed granite blocks running straight offshore toward [[location:sunken-lighthouse]] testify to thriving coastal harbors lost violently beneath slate-green swells centuries before [[event:the-truce-event|The Truce]]. Broken crystal recovered inside the drowned lantern room still throws warm amber sunlight over black gravel.",
+    "impact": "Severed maritime trade routes and turned the southern rim into sparse wreck-salvage beaches.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
     "id": "the-old-way",
     "name": "Before Kan and Shah — The Old Way",
-    "order": 1,
+    "order": 4,
     "yearDisplay": "Ancient Past",
     "eraId": "old-way",
-    "locationIds": ["the-eye"],
-    "personIds": ["the-iron-warden"],
-    "lineageIds": ["the-souled"],
-    "itemIds": [],
+    "locationIds": [
+      "the-eye",
+      "sunken-sanctum-of-kan"
+    ],
+    "personIds": [
+      "the-iron-warden",
+      "kan-the-first-bound"
+    ],
+    "lineageIds": [
+      "the-souled"
+    ],
+    "itemIds": [
+      "codex-of-kan-and-shah"
+    ],
     "summary": "The Souled and Unsouled live in balance; the Souled relinquish unions among themselves to halt the Offspring while keeping the right to slip into new forms.",
-    "description": "Recounted by [[person:the-iron-warden]] in [[location:lakeshore]]'s ruins, before **Kan and Shah** there existed no eternal war between human and demon. Under the Old Rules, [[lineage:the-souled|the Souled]] gave up unions among themselves to halt **the Offspring**, retaining the power to slip into new forms whenever their bodies withered.",
-    "impact": "Establishes the lost balance the Souled still fight to restore.",
+    "description": "Recounted by [[person:the-iron-warden]] in [[location:lakeshore]]'s blackened ruins—and echoed faintly inside charred fragments of [[item:codex-of-kan-and-shah]] kept beneath [[location:sunspire-abbey]]—before **Kan and Shah** there existed no endless war between human and demon. Under the Old Rules, [[lineage:the-souled|the Souled]] convened at places such as [[location:sunken-sanctum-of-kan]] and gave up unions among themselves to halt **the Offspring**, retaining the power to slip cleanly into new bodies whenever their old flesh withered.",
+    "impact": "Establishes the lost covenant the Souled still fight to restore.",
     "status": "canon",
     "spoilerArc": 4
   },
   {
-    "id": "forging-of-seven-weapons",
-    "name": "Rise of the Forgotten Kingdom & Seven Weapons",
-    "order": 2,
+    "id": "pact-of-silent-canopy",
+    "name": "The Pact of the Silent Canopy",
+    "order": 5,
+    "eraId": "old-way",
+    "yearDisplay": "Ancient Past",
+    "locationIds": [
+      "elder-wood",
+      "whispering-weir",
+      "withered-shrine"
+    ],
+    "personIds": [
+      "thornmother-of-the-weir"
+    ],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "thorn-woven-crown"
+    ],
+    "summary": "Primordial root-binding settles stillness across the Elder Wood—creating the eerie ward that keeps demons outside its perimeter.",
+    "description": "Long before mortal axes ever touched [[location:pinehollow-camp]], deep silent bindings took root around [[location:whispering-weir]] and its living crown [[item:thorn-woven-crown]]. Unlike [[location:withered-shrine]] out in the Third Arm—whose cracked stone ward died centuries ago—the Elder Wood's hush stayed fiercely unbroken, driving [[lineage:the-souled]] away in wordless dread.",
+    "impact": "Gave travelers the realm's sole demon-free sanctuary—at the cost of dangerous dream-bleeds.",
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "whispering-weir-built",
+    "name": "Raising of the Whispering Weir",
+    "order": 6,
     "yearDisplay": "Ancient Past",
     "eraId": "old-way",
-    "locationIds": ["shadowcliff-castle", "ashenburg", "mount-umbra"],
+    "locationIds": [
+      "elder-wood",
+      "whispering-weir"
+    ],
+    "personIds": [
+      "thornmother-of-the-weir"
+    ],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [],
+    "summary": "Seamless stone dam raised inside the deep Elder Wood—anchoring the ancient silence and boundary that demons inexplicable refuse to cross.",
+    "description": "Using mortarless crescent masonry impossible to replicate today, builders of the [[lineage:forgotten-kingdom]] anchored [[location:whispering-weir]] across an emerald forest basin deep inside the [[location:elder-wood]]. Whether by deliberate design or awakened pact with [[person:thornmother-of-the-weir]], the surrounding forest settled into glassy stillness, dream-bleeds, and an invisible repelling aura that keeps [[lineage:the-souled]] outside its perimeter to this day.\n\nStill water pooling over its mortarless white crescent stone never freezes or grows stagnant—whispering softly beneath misty pine roots even during bitter Longfrost storms. Every Souled creature advancing past [[location:mount-umbra]] stops cold outside its silent aura, preserving [[location:elder-wood]] as the sole natural refuge inside the entire realm.",
+    "impact": "Created the Spiral's lone sanctuary avoided by demons—and its eerily dangerous still waters.",
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "forging-of-seven-weapons",
+    "name": "Rise of the Forgotten Kingdom & Seven Weapons",
+    "order": 7,
+    "yearDisplay": "Ancient Past",
+    "eraId": "old-way",
+    "locationIds": [
+      "shadowcliff-castle",
+      "ashenburg",
+      "mount-umbra"
+    ],
     "personIds": [],
-    "lineageIds": ["forgotten-kingdom"],
-    "itemIds": ["lightning-sword", "pike-of-infinity", "sir-glenns-sword"],
-    "summary": "The ancient Fortress of Veils is carved into Mount Umbra and the seven Enchanted Weapons are forged using arts now lost to history.",
-    "description": "Already ancient to the ancients, the [[lineage:forgotten-kingdom]] hollowed [[location:shadowcliff-castle|the Fortress of Veils]] directly inside [[location:mount-umbra]], possibly ruling from [[location:ashenburg]]. Their lost forging arts produced the [[lore:seven-enchanted-weapons]].",
-    "impact": "Left behind thin-veiled thresholds and relics that draw demons millennia later.",
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "lightning-sword",
+      "pike-of-infinity",
+      "sir-glenns-sword",
+      "whisperbough",
+      "winterfang",
+      "coiled-scythe",
+      "sunbreaker-maul"
+    ],
+    "summary": "The ancient Fortress of Veils is carved into Mount Umbra and the seven original Enchanted Weapons are forged using arts now lost to history.",
+    "description": "Already ancient to the ancients, the [[lineage:forgotten-kingdom]] hollowed [[location:shadowcliff-castle|the Fortress of Veils]] directly inside silver-veined [[location:mount-umbra]], possibly ruling from terraces now paved beneath [[location:ashenburg]]. Their lost forging mastery produced the **[[lore:seven-enchanted-weapons|seven original Enchanted Weapons]]**—among which [[item:lightning-sword]] stands alone as the only longsword, balanced by a horn bow, polearm, arming blade, greataxe, war-scythe, and greatmaul.",
+    "impact": "Left behind thin-veiled thresholds and the seven unmatched weapons that enforce royal rule millennia later.",
     "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "the-truce-event",
-    "name": "The Truce & Cursing of the Souled",
-    "order": 3,
+    "id": "naming-seven-forges",
+    "name": "Extinguishing of the Seven Ancient Forges",
+    "order": 8,
+    "eraId": "old-way",
+    "yearDisplay": "Late Ancient Past",
+    "locationIds": [
+      "shadowcliff-castle",
+      "mount-umbra",
+      "redstone-foundry"
+    ],
+    "personIds": [],
+    "lineageIds": [
+      "forgotten-kingdom"
+    ],
+    "itemIds": [
+      "lightning-sword",
+      "sir-glenns-sword",
+      "pike-of-infinity"
+    ],
+    "summary": "Shortly after crafting the seven Enchanted Weapons, the master furnaces of the Forgotten Kingdom go permanently dark.",
+    "description": "Following [[event:forging-of-seven-weapons]], every furnace secret required to bind wind, lightning, frost, fire, venom, solar force, or endless reach into metal vanished abruptly from the Spiral. Even deep galleries inside [[location:redstone-foundry]] still yield traces of glassy blue ore nobody today can melt—leaving the Seven irreplaceable until [[item:revenge]] broke every rule centuries later.",
+    "impact": "Made Enchanted Weapons priceless royal monopolies and stunned everyone when an eighth blade emerged.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "shahs-sundering",
+    "name": "Shah's Defiance & Sundering of the Old Way",
+    "order": 9,
+    "yearDisplay": "Late Ancient Past",
+    "eraId": "old-way",
+    "locationIds": [
+      "citadel-of-shah",
+      "sunken-sanctum-of-kan"
+    ],
+    "personIds": [
+      "shah-the-oathbreaker",
+      "kan-the-first-bound"
+    ],
+    "lineageIds": [
+      "the-souled",
+      "the-cinder-choir"
+    ],
+    "itemIds": [],
+    "summary": "Refusing Kan's restraint at the Citadel of Shah, factions of the Souled fracture the ancient truce—sparking the bitter blood-war preceding the Truce.",
+    "description": "Oral chants preserved inside [[location:citadel-of-shah]] blame [[person:shah-the-oathbreaker]] for breaking the fragile balance forged by [[person:kan-the-first-bound]]—unleashing bitter fear among mortal valley lords that the Offspring would return. Obsidian arches fused smooth as glass across Shah's upper ridge still scar the horizon from that final fiery rupture.\n\nFused black glass scars still ring the high stone amphitheater of [[location:citadel-of-shah]] where bitter debate shattered into flame. Fearing the return of boundless *Offspring* hunger, frightened valley counts abandoned ancient trust forever—forging mortal coalitions that crushed Souled lordships across every ring.",
+    "impact": "Delivered mortal kings the pretext to outlaw human form for every Souled spirit.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "blood-signing-at-shah",
+    "name": "Blood-Signing at the Citadel of Shah",
+    "order": 10,
     "yearDisplay": "Centuries Ago",
     "eraId": "the-truce",
-    "locationIds": ["the-eye", "third-arm-frontier"],
-    "personIds": ["the-king", "dandan", "curran"],
-    "lineageIds": ["the-souled", "the-crown", "the-royal-knights"],
+    "locationIds": [
+      "citadel-of-shah"
+    ],
+    "personIds": [
+      "king-aldrin-i",
+      "shah-the-oathbreaker"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "the-souled"
+    ],
+    "itemIds": [
+      "crown-of-the-eye"
+    ],
+    "summary": "Mortal victors dictate harsh surrender terms atop scorched basalt ridges, marking the legal death of the Old Way.",
+    "description": "Beneath cooling ash drifting off [[location:citadel-of-shah]], emerging mortal lord [[person:king-aldrin-i]] sealed the grim parchment that stripped the [[lineage:the-souled]] of estates, noble titles, and permission to hold mortal shape. Though painted in royal ballads as a peace treaty bringing light to the valleys, the Souled remember it purely as betrayal.\n\nInk mixed with gray cinder dried stiff across torn calfskin while [[person:shah-the-oathbreaker]] glared down broken basalt steps at victorious mortal spears. Though court singers praise the moment as dawn of peace, [[lineage:the-souled]] remember strictly exile, stolen names, and centuries of slow twisting degradation.",
+    "impact": "Codified eternal hostility between Crown law and exiled demons.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "the-truce-event",
+    "name": "The Truce & Cursing of the Souled",
+    "order": 11,
+    "yearDisplay": "Centuries Ago",
+    "eraId": "the-truce",
+    "locationIds": [
+      "the-eye",
+      "third-arm-frontier"
+    ],
+    "personIds": [
+      "the-king",
+      "dandan",
+      "curran"
+    ],
+    "lineageIds": [
+      "the-souled",
+      "the-crown",
+      "the-royal-knights"
+    ],
     "itemIds": [],
     "summary": "The Souled are forbidden human form, hunted across the mountains, and forced to degrade from lords into beasts and corpses.",
-    "description": "Following **the Truce**, former human lords like [[person:dandan]] and [[person:curran]] were branded *\"demons,\"* stripped of their lands, names, and souls, and hunted across the mountains for centuries. Forbidden to take human form, all save a few lost the art—while [[person:the-king]] continued slipping between bodies across countless lives.",
+    "description": "Following **the Truce**, former human lords like [[person:dandan]] and [[person:curran]] were branded *\"demons,\"* stripped of their lands, names, and souls, and hunted across the mountains for centuries. Forbidden to take human form, all save a few lost the art—while [[person:the-king]] continued slipping between bodies across countless lives beneath [[location:the-eye]].",
     "impact": "Created the modern hierarchy between the Crown, Royal Knights, and the banished Souled.",
     "status": "canon",
     "spoilerArc": 3
   },
   {
+    "id": "fall-silvervein-citadels",
+    "name": "Seizure of the Silver-Vein Ridges",
+    "order": 12,
+    "eraId": "the-truce",
+    "yearDisplay": "Centuries Ago",
+    "locationIds": [
+      "silvervein-hold",
+      "mount-umbra"
+    ],
+    "personIds": [
+      "king-aldrin-i"
+    ],
+    "lineageIds": [
+      "house-halden",
+      "the-souled"
+    ],
+    "itemIds": [
+      "silvervein-assay-scales"
+    ],
+    "summary": "Mortal forces drive ancient defenders from silver-veined First Arm cliffs, establishing the earliest mines under House Halden.",
+    "description": "Securing true silver needed to mint coin and edge demon-hunting steel, early royal forces under [[person:king-aldrin-i]] captured the rugged ledges around [[location:silvervein-hold]] while sealing off the colder tainted veins rising closer to [[location:mount-umbra]]. [[lineage:house-halden]] earned hereditary assay rights lasting down to [[person:lord-darian-halden]].",
+    "impact": "Funded the newborn Crown's mints and armed mortal hunters with silver-edged steel.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "coronation-aldrin-seven-oaths",
+    "name": "Coronation of Aldrin I & The Seven Oaths",
+    "order": 13,
+    "yearDisplay": "Centuries Ago",
+    "eraId": "the-truce",
+    "locationIds": [
+      "the-eye",
+      "crownwatch-gate"
+    ],
+    "personIds": [
+      "king-aldrin-i",
+      "queen-isolde-solvane",
+      "the-lion-knight"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "the-royal-knights",
+      "the-royal-guard"
+    ],
+    "itemIds": [
+      "crown-of-the-eye",
+      "sunbreaker-maul",
+      "isolde-silver-locket"
+    ],
+    "summary": "First monarch of House Solvane binds the seven winged Royal Knights under seven bronze braziers inside the new Council Ring.",
+    "description": "Setting the seven-pointed [[item:crown-of-the-eye]] upon his brow alongside [[person:queen-isolde-solvane]], [[person:king-aldrin-i]] raised the High Spire's open-air Council Ring and swore the **Seven Oaths** with the founding knights—including eldest champion **[[person:the-lion-knight|Sir Aurelius]]**—establishing [[lineage:the-royal-guard]] to defend [[location:the-eye]] while the Seven patrolled the distant Arms.\n\nSeven bronze fire-baskets blazed skyward above unfinished white marble steps as [[person:the-lion-knight]] struck [[item:sunbreaker-maul]] gently against the plinth. Sealed under [[item:seven-brazier-council-seal]], every knight pledged silent vigilance across the Arms and eternal secrecy regarding their true winged forms.",
+    "impact": "Founded the House Solvane dynasty and the institutional structure of the Spiral Kingdom.",
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "burning-old-libraries",
+    "name": "The Great Purge of Old-Way Scrolls",
+    "order": 14,
+    "eraId": "the-truce",
+    "yearDisplay": "Centuries Ago",
+    "locationIds": [
+      "the-eye",
+      "sunspire-abbey",
+      "crowspire-ruins"
+    ],
+    "personIds": [
+      "king-aldrin-i",
+      "orenth-pale-scribe"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "order-of-the-sun-dial",
+      "the-velvet-web"
+    ],
+    "itemIds": [
+      "codex-of-kan-and-shah"
+    ],
+    "summary": "Royal heralds torch pre-Truce chronicles painting the Souled as human peers—while monks and Orenth rescue charred survivors.",
+    "description": "To ensure peasant levies viewed banished demons solely as soulless beasts, royal bailiffs fed hundreds of ancient scrolls into market bonfires inside [[location:the-eye]]. Courageous scribes hid [[item:codex-of-kan-and-shah]] beneath [[location:sunspire-abbey]], while [[person:orenth-pale-scribe]] wept silently smuggling scorched fragments into [[location:crowspire-ruins]]'s damp cellar.",
+    "impact": "Erased the Old Way from public education and forced scholars like Aris to hunt folklore instead.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "first-flight-dragon-knight",
+    "name": "First Blazing Flight of the Dragon Knight",
+    "order": 15,
+    "eraId": "the-truce",
+    "yearDisplay": "Centuries Ago",
+    "locationIds": [
+      "third-arm-frontier",
+      "citadel-of-shah"
+    ],
+    "personIds": [
+      "the-dragon-knight"
+    ],
+    "lineageIds": [
+      "the-royal-knights",
+      "the-souled"
+    ],
+    "itemIds": [
+      "lightning-sword",
+      "dragon-knights-armor"
+    ],
+    "summary": "The Dragon Knight breaks the final siege ring around Shah by unveiling wings of living fire across the midnight sky.",
+    "description": "Remembered in terrified hushed lullabies across outer settlements, [[person:the-dragon-knight]] plunged down through sulfur fog inside [[item:dragon-knights-armor]], unleashing flame rivers from [[item:lightning-sword]] that shattered Souled rearguards—establishing his reputation as the Crown's most merciless winged terror.",
+    "impact": "Cemented dread of crimson horned plate across both mortal and demonic memories.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "great-hunting-banners",
+    "name": "The Great Hunting & Stand at the Banners",
+    "order": 16,
+    "yearDisplay": "Centuries Ago",
+    "eraId": "the-truce",
+    "locationIds": [
+      "graveyard-of-banners",
+      "third-arm-frontier"
+    ],
+    "personIds": [
+      "malakor-ash-crowned",
+      "the-wolf-knight"
+    ],
+    "lineageIds": [
+      "the-souled",
+      "the-royal-knights"
+    ],
+    "itemIds": [
+      "winterfang"
+    ],
+    "summary": "Remnant Souled armies make a desperate final stand near the outer mouth—leaving thousands of rusted spears protruding from the gravel.",
+    "description": "Refusing quiet exile into barren wastelands, proud cavalry lords led by [[person:malakor-ash-crowned]] rallied beneath tattered silk banners at what became the [[location:graveyard-of-banners]]. Pursued into freezing blizzard gales by [[person:the-wolf-knight]] wielding [[item:winterfang]], their broken host shattered cleanly—forcing the surviving Souled underground into shadow, beast, and corpse forms.\n\nThousands of shattered ash lances and corroded spears still jut stubbornly from gray wind-scoured gravel marking where [[person:malakor-ash-crowned]]'s proud host fell beneath [[person:the-wolf-knight]]'s frost gales. That crushing defeat forced proud Souled lords underground into animal hides, shadows, and rotting skulls.",
+    "impact": "Ended open Souled armies for centuries and cemented the foulness of the outer Third Arm.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "steppe-riders-flight",
+    "name": "Flight of the Steppe Riders Beyond the Rim",
+    "order": 17,
+    "eraId": "the-truce",
+    "yearDisplay": "Centuries Ago",
+    "locationIds": [
+      "whispering-steppe",
+      "nomads-well",
+      "embercrag-watch"
+    ],
+    "personIds": [
+      "khan-tark",
+      "steppe-shaman-sura"
+    ],
+    "lineageIds": [
+      "steppe-riders-of-the-pale"
+    ],
+    "itemIds": [
+      "steppe-horsehair-standard"
+    ],
+    "summary": "Independent horse-clans refuse to kneel inside mortal stone walls and migrate freely beyond the outermost peaks.",
+    "description": "Watching both Crown armies and hunted Souled tear each other apart through bloody mountain passes, ancestral clans rode northwest past [[location:embercrag-watch]] into the endless silver grass of [[location:whispering-steppe]]—raising [[item:steppe-horsehair-standard]] at [[location:nomads-well]] and swearing never again to submit to walled kings.",
+    "impact": "Established free nomadic neighbors guarding the northwest horizon.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "first-witness-protocol",
+    "name": "First Invocation of the Witness Protocol",
+    "order": 18,
+    "yearDisplay": "Centuries Ago",
+    "eraId": "the-truce",
+    "locationIds": [
+      "third-arm-frontier"
+    ],
+    "personIds": [
+      "the-lion-knight",
+      "the-dragon-knight"
+    ],
+    "lineageIds": [
+      "the-royal-knights",
+      "the-crown"
+    ],
+    "itemIds": [],
+    "summary": "After panicked frontier levies turn spears against winged champions, the Crown seals its merciless secret law: leave no living witnesses.",
+    "description": "Early in the Great Hunting, a terrified border village glimpsed two Royal Knights unfurl feathered and blazing wings mid-skirmish—branding them angels one day and rival demons the next. Fearing realm-wide rebellion if commoners realized the Seven weren't ordinary mortal heroes, [[lineage:the-crown]] sealed the absolute **[[lore:royal-knights-and-secrecy|Witness Protocol]]**: *neither demon nor man walks away once the true form is seen.*\n\nPanic erupted almost immediately after two feathered knights saved a frontier hamlet from shadow-wolves—terrified peasants grabbed pitchforks screaming *demons wearing golden armor!* From that night onward, the Crown locked one chilling iron edict behind every knight's visor: *no witness walks away alive once wings appear.*",
+    "impact": "Explains centuries of secrecy—and foreshadows the fiery annihilation of Lakeshore.",
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "founding-library-and-sundial",
+    "name": "Founding of the Royal Library & Sunspire Abbey",
+    "order": 19,
+    "yearDisplay": "Centuries Ago",
+    "eraId": "the-truce",
+    "locationIds": [
+      "the-eye",
+      "sunspire-abbey"
+    ],
+    "personIds": [
+      "queen-isolde-solvane",
+      "princess-lyra-solvane"
+    ],
+    "lineageIds": [
+      "order-of-the-sun-dial",
+      "the-crown"
+    ],
+    "itemIds": [
+      "codex-of-kan-and-shah"
+    ],
+    "summary": "Queen Isolde and Princess Lyra raise the cedar stacks of the Royal Library while Sun-Dial monks build their giant ridge brass dial.",
+    "description": "To standardize royal calendars, archive regional folklore, and lock away volatile pre-Truce fragments, [[person:queen-isolde-solvane]] endowed [[location:sunspire-abbey]] while [[person:princess-lyra-solvane]] spent her youth cataloging the **Royal Library** in [[location:the-eye]]—creating the scholarly foundation where [[person:aris]] would work generations later.\n\nBracketing [[location:the-eye]]'s calm plateau with both ink and brass starlight, [[person:queen-isolde-solvane]] and [[person:princess-lyra-solvane]] secured duplicate histories between [[location:sunspire-abbey]] and the cedar galleries of the **Royal Library**—quietly preserving clues royal kings later wished scrubbed clean.",
+    "impact": "Preserved both official histories and forbidden clues hidden between the margins.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "kings-road-construction",
+    "name": "Paving of the King's Road & Crownwatch Gate",
+    "order": 20,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "crownwatch-gate",
+      "grainford",
+      "hollow-river-crossing",
+      "runestone-pass"
+    ],
+    "personIds": [
+      "king-edmund-solvane"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "the-royal-guard"
+    ],
+    "itemIds": [],
+    "summary": "King Edmund Solvane binds the Eye outward through the Heartland and Arms with paved stone switchbacks, toll bridges, and fire-beacon passes.",
+    "description": "Deploying royal stonemasons and levied oxen across decades, [[person:king-edmund-solvane]] straightened rough mule paths into the paved **King's Road**—throwing basalt arches over [[location:hollow-river-crossing]], anchoring [[location:crownwatch-gate]], and mounting iron signal braziers atop [[location:runestone-pass]].\n\nChiseled straight through shale ridges and paved flat over boggy meadows by levied oxen, [[person:king-edmund-solvane]]'s highway knitted [[location:crownwatch-gate]] out to [[location:runestone-pass]] and [[location:harrowgate]]—turning wild valleys into taxable roads bridged cleanly by [[location:hollow-river-crossing]].",
+    "impact": "Transformed isolated mountain valleys into a taxable, defensible spiral kingdom.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "grainford-flood-charter",
+    "name": "The Great Grainford Flood & Dike Charter",
+    "order": 21,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "grainford",
+      "silverbrook-mill"
+    ],
+    "personIds": [
+      "king-corvus-solvane",
+      "miller-hodge"
+    ],
+    "lineageIds": [
+      "the-crown"
+    ],
+    "itemIds": [],
+    "summary": "Sudden spring melt washes away inner valley bridges, prompting royal earthen dikes and the stone millhouses at Silverbrook.",
+    "description": "Rare torrents rolling off snowy ridges flooded early barley flats around [[location:grainford]], forcing [[person:king-corvus-solvane]] to bank stout clay levees and raise dependable bedrock wheelhouses at [[location:silverbrook-mill]]—making the ironies of the modern drought strike farmers even more bitterly.",
+    "impact": "Shaped the Heartland irrigation ditches feeding The Eye.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "charter-of-ashenburg-walls",
+    "name": "Charter of Ashenburg's White Walls & Bell Tower",
+    "order": 22,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "ashenburg",
+      "whitequarry"
+    ],
+    "personIds": [
+      "king-corvus-solvane",
+      "queen-mira-ashgar"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "the-crown"
+    ],
+    "itemIds": [
+      "bell-of-ashenburg"
+    ],
+    "summary": "Royal marriage seals Whitequarry rights, raising Ashenburg's gleaming pale curtain walls and white-and-gold bell tower.",
+    "description": "Following the royal marriage of [[person:king-corvus-solvane]] to [[person:queen-mira-ashgar]], [[lineage:house-ashgar]] quarried mica-rich white limestone from [[location:whitequarry]] to ring [[location:ashenburg]]—cementing its pride as the **second-largest city in the Spiral** and hoisting the bronze [[item:bell-of-ashenburg]] high above Bell Square.\n\nCut pale and luminous from [[location:whitequarry]]'s mica-rich cliffs and capped by gilded bronze casting [[item:bell-of-ashenburg]], Ashenburg's rounded white ramparts announced [[lineage:house-ashgar]]'s enduring pride as second-largest city across the entire Spiral.",
+    "impact": "Created the luminous white-walled icon dominating the Heartland.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "first-ashenburg-tourney",
+    "name": "First Annual Tourney of Ashenburg",
+    "order": 23,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "count-ashgar"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "the-tourney-brotherhood"
+    ],
+    "itemIds": [
+      "ashenburg-tourney-purse"
+    ],
+    "summary": "House Ashgar opens the sandy north-gate melee grounds—tradition renewed decades later by Count Ashgar for 29 consecutive years.",
+    "description": "Conceived to keep restless sellswords entertained outside [[location:ashenburg]]'s pale white walls rather than brawling in taverns, the opening games fixed the classic trio of melee, joust, and archery alongside strict non-lethal disarming rules honored down to [[event:ashenburg-melee]].",
+    "impact": "Turned Ashenburg into the Heartland's premier showcase for fighters chasing coin and glory.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "founding-tourney-brotherhood",
+    "name": "Chartering of the Tourney Brotherhood",
+    "order": 24,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "ashenburg",
+      "amberwell"
+    ],
+    "personIds": [
+      "old-knight-tourney-mentor"
+    ],
+    "lineageIds": [
+      "the-tourney-brotherhood",
+      "the-gilded-ledger"
+    ],
+    "itemIds": [],
+    "summary": "Itinerant arena veterans, armor-menders, and fair heralds organize standardized purses and betting rules across Heartland fairs.",
+    "description": "Linking [[location:ashenburg]]'s games with [[location:amberwell]]'s autumn horse market, the Brotherhood hammered out clear disarm standards and shared camp tents—even as cynical old hands like [[person:old-knight-tourney-mentor|Old Ser Hal]] whispered unwritten survival tricks beside cook-fires.",
+    "impact": "Sustained a lively traveling martial culture across the Heartland.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "princess-lyra-mystery",
+    "name": "Princess Lyra's Suspicious Death (First Silent Succession)",
+    "order": 25,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "the-eye",
+      "sunspire-abbey"
+    ],
+    "personIds": [
+      "princess-lyra-solvane",
+      "king-corvus-solvane"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "order-of-the-sun-dial"
+    ],
+    "itemIds": [
+      "isolde-silver-locket"
+    ],
+    "summary": "Scholar-princess Lyra dies abruptly of \"winter fever\" three days after confronting Corvus over his uncanny left-handed writing and gaze.",
+    "description": "Quiet notes tucked inside [[item:isolde-silver-locket]] and [[location:sunspire-abbey]] reveal that [[person:princess-lyra-solvane]] spotted the first chilling anomaly of the House Solvane throne: after the locked-door Vigil of the Crown, [[person:king-corvus-solvane]] moved and spoke like their dead father [[person:king-aldrin-i]]. Her sudden death ended questions inside the palace for generations.\n\nComparing wax-sealed wheat grants drafted weeks apart, sharp-eyed Lyra spotted her brother's crisp left-handed slant replacing twenty years of sweeping right-handed ink—and paid with sudden silent death days later. Her folded micro-note inside [[item:isolde-silver-locket]] still guides [[person:princess-aurelia-solvane]] centuries afterward.",
+    "impact": "Left a faint warning note passed quietly down to future royal daughters.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "founding-of-ironhearth",
+    "name": "Founding of Ironhearth & The Ironwright Conclave",
+    "order": 26,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "ironhearth",
+      "redstone-foundry",
+      "saltmere"
+    ],
+    "personIds": [
+      "king-edmund-solvane",
+      "queen-serena-bracken"
+    ],
+    "lineageIds": [
+      "house-bracken",
+      "the-ironwright-conclave"
+    ],
+    "itemIds": [
+      "cold-iron-manacles",
+      "ironhearth-barricade-spikes"
+    ],
+    "summary": "Royal charter grants House Bracken smelting rights over Redstone ore, growing Ironhearth into the realm's fourth-largest city.",
+    "description": "Backed by [[person:queen-serena-bracken]], [[lineage:house-bracken]] and [[lineage:the-ironwright-conclave]] fired blast furnaces along the Second Arm valley below [[location:redstone-foundry]]—producing standard cold-iron chains, pike-tips, and [[item:ironhearth-barricade-spikes]] supplying garrisons across the entire realm.\n\nThick choking smoke darkened Second Arm valleys as [[lineage:house-bracken]] raised towering blast furnaces below [[location:redstone-foundry]], forging standard chains, spear-tips, and [[item:ironhearth-barricade-spikes]] that armored every garrison down to [[location:harrowgate]].",
+    "impact": "Made the Second Arm indispensable to royal military supply.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "redstone-foundry-explosion",
+    "name": "The Great Redstone Blast & Soot Bridges",
+    "order": 27,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "redstone-foundry",
+      "soot-bridges",
+      "ironhearth"
+    ],
+    "personIds": [
+      "baron-rikard-bracken",
+      "master-garrick-anvil"
+    ],
+    "lineageIds": [
+      "house-bracken",
+      "the-ironwright-conclave"
+    ],
+    "itemIds": [],
+    "summary": "Ignited sulfur pockets shatter an old ore-chute, forcing Ironwright smiths to bolt riveted iron truss bridges across the canyon.",
+    "description": "A blinding roar shook [[location:ironhearth]]'s lower alleys when trapped volcanic gas caught miner lanterns inside [[location:redstone-foundry]]'s deep shaft. Rebuilding smarter, [[lineage:the-ironwright-conclave]] riveted twin iron spans over [[location:soot-bridges]] and mandated strict damp-cloth masks and salt-pots around furnace vents.",
+    "impact": "Hardened Ironhearth engineering into the toughest industrial infrastructure in the Spiral.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "treaty-of-oakhaven",
+    "name": "Treaty of Oakhaven & The Forestry Charter",
+    "order": 28,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "oakhaven",
+      "mossbridge",
+      "elder-wood"
+    ],
+    "personIds": [
+      "prince-vaelor-solvane",
+      "lady-sybilla-corvin"
+    ],
+    "lineageIds": [
+      "house-corvin",
+      "the-crown"
+    ],
+    "itemIds": [],
+    "summary": "Marriage into the Solvane cadet branch grants House Corvin timber charters while strictly forbidding felling inside the deep Elder Wood.",
+    "description": "Uniting [[person:prince-vaelor-solvane]] with [[person:lady-sybilla-corvin]], the Crown formalized [[location:oakhaven]] as the **third-largest city in the Spiral**—regulating sawmills, river quays, and mounted road-wardens while cementing taboo against cutting timber deeper into the silent [[location:elder-wood]].\n\nPledged beneath Antler Hall's green-tiled roof with [[item:vaelors-lost-astrolabe]] resting beside wax seals, the charter balanced thriving sawmill prosperity along [[location:pinehollow-camp]] against strict iron protection of deep silent [[location:elder-wood]].",
+    "impact": "Balanced lumber prosperity against deep-forest survival rules.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "timber-riot-oakhaven",
+    "name": "The Timber Riot of Oakhaven",
+    "order": 29,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "oakhaven",
+      "pinehollow-camp"
+    ],
+    "personIds": [
+      "lord-roderick-corvin",
+      "bowyer-gideon"
+    ],
+    "lineageIds": [
+      "house-corvin",
+      "the-timberwrights-guild"
+    ],
+    "itemIds": [],
+    "summary": "Starving sawyers storm royal tax sheds demanding permission to fell deeper inside Elder Wood—halted firmly at spear-point.",
+    "description": "When a wet summer stalled mill wheels along [[location:pinehollow-camp]], desperate loggers threatened to cross the red-painted forestry boundary deep inside [[location:elder-wood]]. [[lineage:house-corvin]] eased timber tolls rather than spill blood—keeping the ancient forest untouched.",
+    "impact": "Reinforced the sacred unwritten rule separating outer lumbering from deep twilight.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "night-of-the-winged-night",
+    "name": "The Winged Night Over Oakhaven",
+    "order": 30,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "oakhaven"
+    ],
+    "personIds": [
+      "the-winged-night",
+      "the-stag-knight"
+    ],
+    "lineageIds": [
+      "house-corvin",
+      "the-royal-knights",
+      "the-souled"
+    ],
+    "itemIds": [
+      "whisperbough"
+    ],
+    "summary": "Nocturnal moth-winged predator Malkor stalks Oakhaven's gabled eaves until the Stag Knight pins him clear past the clouds.",
+    "description": "For three moonless autumns, watchmen atop [[location:oakhaven]]'s palisade vanished without cries whenever oil-lanterns sputtered out—snatched silently by [[person:the-winged-night|Malkor]]. Only after [[lineage:house-corvin]] begged aid from [[lineage:the-royal-knights]] did [[person:the-stag-knight]] descend on emerald gales, driving Malkor away with shafts from [[item:whisperbough]] and birthing the city's lasting dusk curfew.\n\nThree moonless autumns vanished sentries right off lit timber ramparts until [[person:the-stag-knight]] pinned [[person:the-winged-night|Malkor]] high above gable shingles—leaving [[item:malkor-charcoal-pinion]] framed behind glass as grim reminder never to extinguish dusk curfew lamps.",
+    "impact": "Kept Oakhaven lanterns burning every night for generations and birthed the legend Aris later cited.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "weeping-orchards-purge",
+    "name": "The Weeping Orchards Purge",
+    "order": 31,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "weeping-orchards",
+      "bellwether-keep"
+    ],
+    "personIds": [
+      "lady-marrow",
+      "the-bull-knight"
+    ],
+    "lineageIds": [
+      "house-greymoor",
+      "the-souled"
+    ],
+    "itemIds": [
+      "sulfur-bane-salve"
+    ],
+    "summary": "Wild Demons warp a thriving fruit valley into weeping amber rot; Royal torches burn half the terraces yet leave Lady Marrow rooted inside.",
+    "description": "When blossom-grafted fruit rotted gray overnight across the thriving Second Arm valley, local levies panicked and summoned steel. Half the timber terraces were charred to ash, forcing abandonment of [[location:weeping-orchards]]—though [[person:lady-marrow]] still lingers amid pale sap harvested into [[item:sulfur-bane-salve]].\n\nBlazing pine brands rolled across rich Second Arm fruit terraces, charring presses and fences to charcoal—yet [[person:lady-marrow]] sank peacefully deep inside weeping pale bark, leaving travelers wary of picking amber-sap plums after sunset.",
+    "impact": "Shrank Second Arm arable land and tightened border poverty around House Greymoor.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "salt-caravan-freeze",
+    "name": "The Great Salt-Caravan Freeze",
+    "order": 32,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "saltmere",
+      "mistford",
+      "kettleford"
+    ],
+    "personIds": [
+      "salt-master-bren",
+      "mistford-bailiff-otto"
+    ],
+    "lineageIds": [
+      "the-salt-caravan-pact",
+      "house-greymoor"
+    ],
+    "itemIds": [
+      "silver-salt-ward"
+    ],
+    "summary": "Sudden early blizzards strand solo fleece and salt wagons across the Second Arm—birthing the four-cart convoy law.",
+    "description": "Trapped under drifting whiteouts between [[location:kettleford]] and [[location:saltmere]], a dozen lone traders vanished beneath snow and prowling ridge packs. Survivors forged [[lineage:the-salt-caravan-pact]], mandating minimum four-wagon escorts enforced still today by [[person:mistford-bailiff-otto]].",
+    "impact": "Established enduring caravan safety laws across the foggy Second Arm.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "charter-of-harrowgate",
+    "name": "Charter of Harrowgate & The Ashen Watch",
+    "order": 33,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "harrowgate",
+      "ashveil-bastion",
+      "slag-hollow",
+      "frostfen",
+      "bone-ferry"
+    ],
+    "personIds": [
+      "king-edmund-solvane"
+    ],
+    "lineageIds": [
+      "the-ashen-watch",
+      "the-crown"
+    ],
+    "itemIds": [
+      "ashen-watch-lantern"
+    ],
+    "summary": "Penal bastion, coal outpost, cable ferry, and slate-walled Harrowgate knit the Third Arm into a permanent defensive rim.",
+    "description": "Under [[person:king-edmund-solvane]]'s iron frontier decrees, [[lineage:the-ashen-watch]] fortified [[location:harrowgate]], erected [[location:ashveil-bastion]] over deep coal beds above [[location:slag-hollow]], and mandated funeral pyres at [[location:frostfen]]—establishing the harsh grim line keeping outer terrors from spilling unnoticed inland.\n\nHammered from dark wet slate and stocked with coal dragged down from [[location:ashveil-bastion]] and [[location:slag-hollow]], Harrowgate anchored [[lineage:the-ashen-watch]] as the thin stubborn wall separating ordinary farms from the outer abyss.",
+    "impact": "Gave exiles and veterans a bloody bargain holding the Spiral's outer edge.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "frostfen-corpse-law",
+    "name": "The Frostfen Corpse-Rising & Pyre Law",
+    "order": 34,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "frostfen"
+    ],
+    "personIds": [
+      "bog-warden-marta"
+    ],
+    "lineageIds": [
+      "the-ashen-watch",
+      "the-souled"
+    ],
+    "itemIds": [],
+    "summary": "After three frost-preserved village dead climb dripping from acidic peat under demonic possession, Frostfen mandates burning every body.",
+    "description": "Terrified residents barred cabin shutters through two howling nights as gray mud-stained corpses returned pounding at hearth doors carrying crimson gleams in frozen eyes. [[lineage:the-ashen-watch]] torched the marsh cairn—and ever since, keepers like [[person:bog-warden-marta]] burn every soul cleanly atop raised stone pyres so degraded corpse-hosts find zero empty shells.",
+    "impact": "Turned funeral pyres into sacred survival law throughout the Third Arm.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "founding-lantern-guild",
+    "name": "Founding of the Lantern Guild & Soulrot Laws",
+    "order": 35,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "the-eye",
+      "ashenburg",
+      "oakhaven",
+      "ironhearth"
+    ],
+    "personIds": [
+      "princess-clara-solvane"
+    ],
+    "lineageIds": [
+      "the-lantern-guild",
+      "the-crown"
+    ],
+    "itemIds": [
+      "treatise-on-soulrot"
+    ],
+    "summary": "Princess Clara funds realm-wide clinics and green-glass quarantine lamps after black-veined Soulrot strikes couriers entering Crownwatch.",
+    "description": "Moved by dying Third Arm scouts blackened with crawling essence rot, [[person:princess-clara-solvane]] endowed [[lineage:the-lantern-guild]] and funded early drafts of [[item:treatise-on-soulrot]]. Guild clinics soon spread through all four walled cities, standardizing bloodletting and leeches as the lone mortal delaying tactic.\n\nWorking quietly beside cousin [[person:lady-vivienne-solvane]], compassionate [[person:princess-clara-solvane]] financed clean clinics hung with pale green glass—laying down quarantine rules and [[item:treatise-on-soulrot]] procedures honored even today by [[person:arch-physician-lysa]].",
+    "impact": "Institutionalized medical awareness of demonic corruption across the kingdom.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "three-shadowcliff-expeditions",
+    "name": "Loss of Three Shadowcliff Expeditions",
+    "order": 36,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "shadowcliff-castle",
+      "mount-umbra"
+    ],
+    "personIds": [
+      "silent-sentinel-umbra"
+    ],
+    "lineageIds": [
+      "the-obsidian-sentinels",
+      "the-crown"
+    ],
+    "itemIds": [
+      "obsidian-sentinel-halberd"
+    ],
+    "summary": "Three royal mapping teams climb Mount Umbra seeking lost Forgotten Kingdom vaults—none return down the cliffside stairs.",
+    "description": "Enticed by ancient legends inside [[item:chronicles-forgotten-kingdom]], ambitious scholars and soldiers marched past [[location:shadowcliff-castle]]'s obsidian sentinels only to vanish behind cold frost-rimmed gates. Ever afterward, royal archivists marked the Fortress of Veils strictly off-limits in red wax.",
+    "impact": "Deepened the dread surrounding Shadowcliff before Sir Glenn's company stepped inside.",
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "charter-gilded-ledger",
+    "name": "Founding Charter of the Gilded Ledger",
+    "order": 37,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "ashenburg",
+      "hollow-river-crossing",
+      "blackbriar-market"
+    ],
+    "personIds": [
+      "factor-voss-ledger",
+      "toll-master-joren"
+    ],
+    "lineageIds": [
+      "the-gilded-ledger"
+    ],
+    "itemIds": [
+      "gilded-ledger-wax-stamp"
+    ],
+    "summary": "Merchant houses pool silver to pave toll bridges, standardize bills of exchange, and insure caravans from Heartland to Blackbriar.",
+    "description": "Replacing clumsy silver chest hauls with brass-stamped paper notes signed by [[item:gilded-ledger-wax-stamp]], the consortium brought soaring trade prosperity alongside steep high-interest leverage—turning clerks quietly into power brokers nearly matching counts.",
+    "impact": "Built the financial backbone linking every town across the Spiral.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "first-bell-bellwether",
+    "name": "Casting of Bellwether's Watch-Bell",
+    "order": 38,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "bellwether-keep",
+      "wulfgars-cairn"
+    ],
+    "personIds": [
+      "lord-harlan-greymoor",
+      "lord-osric-greymoor"
+    ],
+    "lineageIds": [
+      "house-greymoor"
+    ],
+    "itemIds": [],
+    "summary": "House Greymoor hangs a massive triple-chime bronze warning bell above their ridge pit—echoing across Wooltown and Mistford.",
+    "description": "Funded from ten winters of wool levies, the deep warning toll rings three sharp strokes whenever prowling beasts creep near [[location:wulfgars-cairn]]—rallying shepherds swiftly behind [[location:bellwether-keep]]'s slate walls.",
+    "impact": "Inspired House Greymoor's stern motto: *Ring the Bell Before the Fog.*",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "exile-of-prince-gareth",
+    "name": "The Vault Door & Exile of Prince Gareth",
+    "order": 39,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "the-eye",
+      "dreadthorn",
+      "bone-cathedral"
+    ],
+    "personIds": [
+      "king-aldrin-ii",
+      "prince-gareth-solvane"
+    ],
+    "lineageIds": [
+      "the-crown"
+    ],
+    "itemIds": [
+      "lost-shard-bone-cathedral"
+    ],
+    "summary": "Caught breaching a sealed High Spire vault, King Aldrin II's younger brother Gareth is stripped of title and driven beyond the Dreadthorn.",
+    "description": "During the quiet prosperity of [[person:king-aldrin-ii]]'s reign, curious [[person:prince-gareth-solvane]] broke open an ancient vault door beneath the High Spire—allegedly discovering records tying the throne to forbidden Shards. Marched silently out through [[location:crownwatch-gate]] in chains, Gareth vanished beyond [[location:dreadthorn]], birthing persistent tales linking him to [[location:bone-cathedral]].\n\nShocked white-faced after prying open a barred vault door deep below the High Spire, outspoken Prince Gareth was stripped of name and marched south through [[location:crownwatch-gate]] before sunrise—spawning both [[lineage:the-vault-seekers]] and lingering tales of [[location:bone-cathedral]].",
+    "impact": "Sealed royal vaults tighter than ever and left a haunting loose thread beyond the borders.",
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "birth-of-vault-seekers",
+    "name": "Birth of the Vault-Seekers After Gareth's Exile",
+    "order": 40,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "the-eye",
+      "sunspire-abbey"
+    ],
+    "personIds": [
+      "prince-gareth-solvane",
+      "princess-aurelia-solvane"
+    ],
+    "lineageIds": [
+      "the-vault-seekers"
+    ],
+    "itemIds": [
+      "forgotten-hex-key"
+    ],
+    "summary": "A dozen horrified clerks and noble sympathizers begin meeting in damp cellars to piece together Lyra's and Gareth's forbidden hints.",
+    "description": "Whispering behind shuttered lantern glass after [[event:exile-of-prince-gareth]], curious scholars forged [[lineage:the-vault-seekers]]—collecting duplicate charters, matching [[item:forgotten-hex-key]] sketches, and keeping quiet vigil over House Solvane's uncanny throne successions.",
+    "impact": "Preserved secret royal dissent silently right underneath the High Spire.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "sewer-imp-scandals",
+    "name": "The Sewer-Imp Scandals of Wooltown & Ashenburg",
+    "order": 41,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "wooltown",
+      "ashenburg"
+    ],
+    "personIds": [
+      "the-black-imp",
+      "alderman-pewter"
+    ],
+    "lineageIds": [
+      "the-velvet-web",
+      "house-greymoor",
+      "house-ashgar"
+    ],
+    "itemIds": [],
+    "summary": "Unexplained fortunes, missing guild ledgers, and scratched iron culvert grates birth matching legends in Wooltown and Ashenburg.",
+    "description": "Across two different rings of the Spiral, ambitious clerks suddenly grew rich and magistrates reversed harsh rulings overnight—each preceded by small wet soot prints leading straight back to locked brick drains. Folk blamed **the Black Imp** in [[location:ashenburg]] and **the dark imp of the sewers** in [[location:wooltown]], unaware both tales described [[person:the-black-imp|Vexil]] quietly weaving leverage for [[lineage:the-velvet-web]].\n\nMatching wet soot fingerprints crawling out of brick culverts beneath Dye Hall in [[location:wooltown]] and Bell Square in [[location:ashenburg]] fed tavern terror for decades—unknowingly tracing [[person:the-black-imp|Vexil]]'s invisible ledger web for [[person:zyx]].",
+    "impact": "Created the exact parallel clues [[person:aris]] cross-references decades later.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "sixty-year-quiet-reign",
+    "name": "The Sixty-Year Quiet Reign of Aldrin II",
+    "order": 42,
+    "yearDisplay": "Generations Past",
+    "eraId": "age-of-crowns",
+    "locationIds": [
+      "the-eye",
+      "grainford",
+      "wooltown",
+      "ashenburg"
+    ],
+    "personIds": [
+      "king-aldrin-ii",
+      "queen-catherine-greymoor"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "house-greymoor",
+      "the-gilded-ledger"
+    ],
+    "itemIds": [],
+    "summary": "Six decades of full granaries, growing Gilded Ledger caravans, and rare Royal Knight sightings lull Heartland nobles into complacency.",
+    "description": "Under [[person:king-aldrin-ii]] and [[person:queen-catherine-greymoor]], harvests bloomed from [[location:grainford]] to [[location:amberwell]], [[lineage:the-gilded-ledger]] expanded bridge tolls across the realm, and citizens began dismissing Outer Arm monsters as fireside fables—forgetting how tightly the Seven held back the rim.\n\nGolden harvests stacked high inside [[location:grainford]] led soft Heartland lords to laugh off Second Arm warnings as drunk tavern chatter—leaving citizens utterly unprepared when drought and surging demons struck together.",
+    "impact": "Softened the Heartland just before drought and surging demons returned.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "founding-night-lanterns",
+    "name": "Founding of the Night-Lanterns Brotherhood",
+    "order": 43,
+    "eraId": "age-of-crowns",
+    "yearDisplay": "Generations Past",
+    "locationIds": [
+      "blackbriar-market",
+      "bramblekeep"
+    ],
+    "personIds": [
+      "captain-varen-night"
+    ],
+    "lineageIds": [
+      "the-night-lanterns"
+    ],
+    "itemIds": [
+      "night-lanterns-oil-flask"
+    ],
+    "summary": "Dismissed frontier soldiers and smith-kin unite around Blackbriar Market to hunt minor outer-Arm beasts for fair silver.",
+    "description": "Tired of waiting weeks for winged Royal Knights to notice missing sheep or cellar shadows, ordinary mortals forged [[lineage:the-night-lanterns]]—proving discipline, pitch-oil fire, and cold iron hold grim outer villages alive when angels ignore them.",
+    "impact": "Created the Spiral's most respected independent mortal monster-hunting band.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
     "id": "dragon-knight-ashenburg",
     "name": "The Dragon Knight's Last Visit to Ashenburg",
-    "order": 4,
+    "order": 44,
     "yearDisplay": "50+ Years Ago",
     "eraId": "recent-years",
-    "locationIds": ["ashenburg"],
-    "personIds": ["the-dragon-knight"],
-    "lineageIds": ["the-royal-knights"],
-    "itemIds": ["lightning-sword"],
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "the-dragon-knight"
+    ],
+    "lineageIds": [
+      "the-royal-knights"
+    ],
+    "itemIds": [
+      "lightning-sword"
+    ],
     "summary": "More than fifty years prior to the 29th tourney, the Dragon Knight makes his last recorded visit to white-walled Ashenburg.",
-    "description": "Royal Knights rarely enter the Heartland. [[person:the-dragon-knight]] has not visited [[location:ashenburg]] in over half a century, making rumors of his [[item:lightning-sword]] resurfacing in the melee doubly alarming to [[person:count-ashgar]].",
-    "impact": "Made Caan's sword look unmistakably scandalous to Heartland nobles.",
+    "description": "Royal Knights rarely enter the peaceful Heartland. [[person:the-dragon-knight]] has not visited [[location:ashenburg]] in over half a century, making rumors of his [[item:lightning-sword]] resurfacing in the 29th melee doubly horrifying to [[person:count-ashgar]] and [[person:sir-ecco]].",
+    "impact": "Made Caan's dark bastard sword look unmistakably scandalous to Heartland nobles.",
     "status": "canon",
     "spoilerArc": 1
   },
   {
+    "id": "cold-coronation-aldrin-iii",
+    "name": "Death of King Valen & The Cold Coronation",
+    "order": 45,
+    "yearDisplay": "~30 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "the-eye",
+      "crownwatch-gate"
+    ],
+    "personIds": [
+      "king-valen-solvane",
+      "queen-elena-westford",
+      "the-king",
+      "queen-celeste-solvane"
+    ],
+    "lineageIds": [
+      "the-crown",
+      "the-royal-guard"
+    ],
+    "itemIds": [
+      "crown-of-the-eye"
+    ],
+    "summary": "Following King Valen's quiet passing, young Aldrin III emerges from the locked Vigil of the Crown strangely serene—and terrifyingly watchful.",
+    "description": "After months of shuttered silence inside the High Spire, [[person:king-valen-solvane]] died without public farewell. Emerging from the overnight Vigil bearing [[item:crown-of-the-eye]], his heir **[[person:the-king|King Aldrin III]]** showed zero youthful grief—settling immediately into centuries-old stillness that made even dowager [[person:queen-elena-westford]] avoid his eyes at supper.\n\nOutside bolted bronze doors, herald [[person:herald-marcus-vane]] counted hours beside seven low braziers until dawn revealed a calm unblinking sovereign carrying centuries of silent patience behind [[person:the-king|King Aldrin III]]'s youthful face.",
+    "impact": "Installed the current Sovereign presiding over the Spiral as the Iron Warden's prophecy nears.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "count-ashgar-accession",
+    "name": "Count Ashgar's Accession to Ashenburg",
+    "order": 46,
+    "eraId": "recent-years",
+    "yearDisplay": "~30 Years Ago",
+    "locationIds": [
+      "ashenburg",
+      "whitequarry"
+    ],
+    "personIds": [
+      "count-ashgar",
+      "lady-helena-ashgar"
+    ],
+    "lineageIds": [
+      "house-ashgar"
+    ],
+    "itemIds": [
+      "bell-of-ashenburg"
+    ],
+    "summary": "Young Count Ashgar takes the white city's seals beside Lady Helena, beginning three decades of cautious Heartland governance.",
+    "description": "Stepping into City Hall beneath ringing [[item:bell-of-ashenburg]] chimes roughly thirty years prior to [[event:ashenburg-melee]], Ashgar vowed steady masonry upkeep, clean grain tallies, and lively annual tourneys—never imagining how brutally drought and an impossible dark blade would fracture his twilight years.",
+    "impact": "Set thirty years of stability framing the opening chapters of Arc I.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
     "id": "bull-knight-bell",
     "name": "The Bull Knight Rings Ashenburg's Bell",
-    "order": 5,
+    "order": 47,
     "yearDisplay": "During Ashgar's Reign",
     "eraId": "recent-years",
-    "locationIds": ["ashenburg"],
-    "personIds": ["the-bull-knight", "count-ashgar"],
-    "lineageIds": ["the-royal-knights"],
-    "itemIds": ["pike-of-infinity"],
+    "locationIds": [
+      "ashenburg",
+      "cinderwatch-citadel"
+    ],
+    "personIds": [
+      "the-bull-knight",
+      "count-ashgar"
+    ],
+    "lineageIds": [
+      "the-royal-knights",
+      "house-ashgar"
+    ],
+    "itemIds": [
+      "pike-of-infinity",
+      "bell-of-ashenburg"
+    ],
     "summary": "Standing in the market square below, the Bull Knight extends the Pike of Infinity to ring Ashenburg's high bell tower.",
-    "description": "Remembered vividly by [[person:count-ashgar]], [[person:the-bull-knight]] demonstrated the power of the [[lore:seven-enchanted-weapons]] by striking [[location:ashenburg]]'s great white-and-gold bell from the square below using the [[item:pike-of-infinity]].",
+    "description": "Remembered vividly by [[person:count-ashgar]] decades later, [[person:the-bull-knight|Sir Torvald, the Bull Knight]] rode briefly down from [[location:cinderwatch-citadel]] and demonstrated the limitless reach of the [[lore:seven-enchanted-weapons]]—striking [[item:bell-of-ashenburg]] clean from the cobblestones of Bell Square below using [[item:pike-of-infinity]].",
     "impact": "Remained the only Enchanted Weapon Ashgar had ever seen with his own eyes.",
     "status": "canon",
     "spoilerArc": 1
@@ -82,95 +1240,513 @@
   {
     "id": "murder-of-caans-parents",
     "name": "Burning of Caan's Childhood Home",
-    "order": 6,
+    "order": 48,
     "yearDisplay": "Caan's Childhood",
     "eraId": "recent-years",
-    "locationIds": ["ashenburg"],
-    "personIds": ["caan-salvas", "caan-father", "caan-mother", "the-dragon-knight"],
-    "lineageIds": ["house-salvas", "the-royal-knights"],
-    "itemIds": ["lightning-sword"],
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "caan-father",
+      "caan-mother",
+      "the-dragon-knight"
+    ],
+    "lineageIds": [
+      "house-salvas",
+      "the-royal-knights"
+    ],
+    "itemIds": [
+      "lightning-sword",
+      "dragon-knights-armor"
+    ],
     "summary": "The Dragon Knight burns Caan's thatched home and kills his mother and father while young Caan hides under the kitchen table.",
-    "description": "Blood-armored [[person:the-dragon-knight]] stepped calmly through smoke and screams with a blood-wet sword, slaying [[person:caan-mother]] and [[person:caan-father]] without glancing under the overturned chair/kitchen table where young [[person:caan-salvas]] trembled.",
+    "description": "Blood-armored [[person:the-dragon-knight]] stepped calmly through smoke and screams with a wet sword during a nameless night in the valley, slaying [[person:caan-mother]] and blacksmith [[person:caan-father]] without glancing under the overturned chair and kitchen table where young [[person:caan-salvas]] trembled unseen.",
     "impact": "Forged Caan's lifelong vow of vengeance against the Dragon Knight.",
     "status": "canon",
     "spoilerArc": 0
   },
   {
-    "id": "annies-rescue",
-    "name": "Annie Freed Beyond the Dreadthorn",
-    "order": 7,
-    "yearDisplay": "3–5 Years Prior",
+    "id": "prince-marcus-vanishes",
+    "name": "Disappearance of Prince Marcus in the Second Arm",
+    "order": 49,
+    "yearDisplay": "~12 Years Ago",
     "eraId": "recent-years",
-    "locationIds": ["dreadthorn"],
-    "personIds": ["annie", "sir-glenn"],
-    "lineageIds": ["glenn-company"],
-    "itemIds": ["sir-glenns-sword"],
-    "summary": "Sir Glenn kills Annie's cruel slave master beyond the Dreadthorn and takes her into his demon-hunting company.",
-    "description": "Far beyond [[location:dreadthorn]] in lands where slavery still exists, [[person:sir-glenn]] slew the master who owned young [[person:annie]]. She has fought fiercely at his side ever since, refusing pity from anyone.",
-    "impact": "Anchored Annie's unshakable loyalty to Sir Glenn and stark belief in light vs. darkness.",
-    "status": "canon",
+    "locationIds": [
+      "second-arm-wilds",
+      "runestone-pass"
+    ],
+    "personIds": [
+      "prince-marcus-solvane"
+    ],
+    "lineageIds": [
+      "the-crown"
+    ],
+    "itemIds": [],
+    "summary": "King Valen's younger brother rides into the Second Arm Reaches with twelve hounds—leaving only a bent signet ring at Runestone Pass.",
+    "description": "Eager to prove royal steel needed no winged knights, [[person:prince-marcus-solvane]] led a small hunting train past [[location:runestone-pass]]. None ever returned; his torn cloak was found draped deliberately across the left-hand monolith two weeks later.\n\nIgnoring every warning engraved across [[location:runestone-pass]], bold young Marcus galloped northward with baying hounds into cold fog—leaving only a bent silver ring laid neatly atop ancient boundary runes two quiet weeks later.",
+    "impact": "Hardened royal travel bans restricting noble sons from the outer Arms.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "edric-inherits-forge",
+    "name": "Edric Ironhand Assumes the Royal Forge",
+    "order": 50,
+    "yearDisplay": "~10 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "the-eye"
+    ],
+    "personIds": [
+      "edric-ironhand",
+      "master-garrick-anvil"
+    ],
+    "lineageIds": [
+      "the-ironwright-conclave",
+      "the-crown"
+    ],
+    "itemIds": [
+      "edrics-obsidian-hammer"
+    ],
+    "summary": "Master smith Edric receives royal warrant and the obsidian-headed heirloom hammer inside The Eye.",
+    "description": "With ceremonial blessings from [[person:master-garrick-anvil]] of [[lineage:the-ironwright-conclave]], taciturn [[person:edric-ironhand]] took command of the smoky Royal Forge in [[location:the-eye]]—raising eyebrows only years later when rumors connected his workshop to [[item:revenge]].\n\nClutching [[item:edrics-obsidian-hammer]] under soot-blackened oak rafters, taciturn [[person:edric-ironhand]] took quiet oath before [[person:master-garrick-anvil]]—running the Royal Forge flawlessly until [[item:revenge]] baffled every smith across the realm.",
+    "impact": "Positioned Edric at the center of the realm's greatest metallurgical riddle.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "first-wife-paxis-dies",
+    "name": "Death of Lady Isabel of Lakeshore",
+    "order": 51,
+    "eraId": "recent-years",
+    "yearDisplay": "~6 Years Prior",
+    "locationIds": [
+      "lakeshore",
+      "mirror-lake"
+    ],
+    "personIds": [
+      "lady-isabel-paxis",
+      "count-paxis"
+    ],
+    "lineageIds": [
+      "house-paxis"
+    ],
+    "itemIds": [],
+    "summary": "Lung-fever claims Count Paxis's gentle first wife, sparking grief-drunk decline before royal marriage ties him to Lady Elara.",
+    "description": "Warmly mourned by fisher-families across [[location:lakeshore]], [[person:lady-isabel-paxis]]'s quiet passing ended the calm steadiness holding [[person:count-paxis]] sober—setting up the prestige marriage one year later with cadet-royal [[person:lady-elara]] ([[event:elara-marries-paxis]]).",
+    "impact": "Directly opened the door bringing the forbidden Shard into Mirror Lake.",
+    "status": "expanded",
     "spoilerArc": 3
+  },
+  {
+    "id": "sir-ecco-first-crown",
+    "name": "Sir Ecco's First Melee Crown (Year 24)",
+    "order": 52,
+    "eraId": "recent-years",
+    "yearDisplay": "5 Years Prior",
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "sir-ecco",
+      "sir-rowan-ashgar",
+      "count-ashgar"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "the-tourney-brotherhood"
+    ],
+    "itemIds": [],
+    "summary": "Golden-haired Sir Ecco claims defending champion honors—fueling the vanity that shatters against Caan Salvas five years later.",
+    "description": "Parading his shimmering silk cloak past roaring bleachers during [[person:count-ashgar]]'s 24th tourney, Ecco blew kisses down the sands while proud father [[person:sir-rowan-ashgar]]'s old watchmen cheered—forging an arrogant reputation utterly unprepared for red lightning.",
+    "impact": "Cemented Ecco's bitter humiliation during the 29th Ashenburg melee.",
+    "status": "expanded",
+    "spoilerArc": 1
   },
   {
     "id": "elara-marries-paxis",
     "name": "Lady Elara Comes to Lakeshore",
-    "order": 8,
+    "order": 53,
     "yearDisplay": "5 Years Prior",
     "eraId": "recent-years",
-    "locationIds": ["lakeshore", "mirror-lake"],
-    "personIds": ["lady-elara", "count-paxis"],
-    "lineageIds": ["house-paxis", "the-crown"],
-    "itemIds": ["white-dagger-shard"],
+    "locationIds": [
+      "lakeshore",
+      "mirror-lake"
+    ],
+    "personIds": [
+      "lady-elara",
+      "count-paxis",
+      "lord-aldous-solvane"
+    ],
+    "lineageIds": [
+      "house-paxis",
+      "the-crown"
+    ],
+    "itemIds": [
+      "white-dagger-shard",
+      "elaras-botanical-journal"
+    ],
     "summary": "After Count Paxis's first wife dies, young royal-blooded Lady Elara moves to Lakeshore—sparking whispers of witchcraft.",
-    "description": "Just of age when married to [[person:count-paxis]], [[person:lady-elara]] came to [[location:lakeshore]] carrying royal connections and a secret [[item:white-dagger-shard]]. Townsfolk soon murmured she healed wounds, spoke to animals, and grew plants by touch.",
+    "description": "Just of age when wed to [[person:count-paxis]], cadet-royal [[person:lady-elara]] carried [[item:white-dagger-shard]] quietly into [[location:lakeshore]] from her parents' estate. Soon townsfolk whispered she healed wounds, spoke to birds, and coaxed green stems out of cold earth.",
     "impact": "Positioned a forbidden Shard silently beside Mirror Lake for five years.",
     "status": "canon",
     "spoilerArc": 3
   },
   {
+    "id": "annies-rescue",
+    "name": "Annie Freed Beyond the Dreadthorn",
+    "order": 54,
+    "yearDisplay": "3–5 Years Prior",
+    "eraId": "recent-years",
+    "locationIds": [
+      "dreadthorn",
+      "chainmarket-of-khor"
+    ],
+    "personIds": [
+      "annie",
+      "sir-glenn",
+      "magister-khor-voss"
+    ],
+    "lineageIds": [
+      "glenn-company",
+      "the-chain-lords-of-khor"
+    ],
+    "itemIds": [
+      "sir-glenns-sword",
+      "khor-iron-collar"
+    ],
+    "summary": "Sir Glenn crosses the Dreadthorn, kills Annie's cruel slave master in Chainmarket of Khor, and takes her into his company.",
+    "description": "Far beyond [[location:dreadthorn]] inside the slave-ports of [[location:chainmarket-of-khor]], [[person:sir-glenn]] struck apart the [[item:khor-iron-collar]] binding young [[person:annie]] and slew her cruel Chain-Lord master—earning a permanent grudge from [[person:magister-khor-voss]] and Annie's unshakable loyalty.",
+    "impact": "Anchored Annie's fierce devotion to Sir Glenn and stark belief in light vs. darkness.",
+    "status": "canon",
+    "spoilerArc": 3
+  },
+  {
+    "id": "red-kaleb-desertion",
+    "name": "Red Kaleb's Desertion & Rise of the Red-Road Outlaws",
+    "order": 55,
+    "eraId": "recent-years",
+    "yearDisplay": "~4 Years Prior",
+    "locationIds": [
+      "amberwell",
+      "cracked-causeway"
+    ],
+    "personIds": [
+      "red-kaleb"
+    ],
+    "lineageIds": [
+      "the-red-road-outlaws"
+    ],
+    "itemIds": [],
+    "summary": "Cut pay and sour grain rations push sergeant Red Kaleb to desert Heartland patrols and gather desperate riders along the forest road.",
+    "description": "Stripping insignia straight off his wool collar near [[location:cracked-causeway]], scarred [[person:red-kaleb]] began robbing lone luxury coaches slipping outside [[location:amberwell]]—gradually assembling the cruel gang responsible for [[event:westford-convoy-ambush]].",
+    "impact": "Created the deadly road threat that inadvertently delivered Revenge to Caan.",
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
     "id": "westford-convoy-ambush",
     "name": "The Westford Ambush & Forging of Revenge",
-    "order": 9,
+    "order": 56,
     "yearDisplay": "A Few Years Prior (Caan at 16)",
     "eraId": "recent-years",
-    "locationIds": ["the-eye"],
-    "personIds": ["caan-salvas", "lynoleus-westford", "lya-westford", "edric-ironhand"],
-    "lineageIds": ["house-westford"],
-    "itemIds": ["westford-treasure-bag", "revenge"],
-    "summary": "Sixteen-year-old Caan rescues Lynoleus and Lya Westford, buys Revenge at the Eye with their jewels, and loses them to bandits the next day.",
-    "description": "Guard to the rear of [[person:lynoleus-westford]]'s convoy on the forest road to [[location:the-eye]], sixteen-year-old [[person:caan-salvas]] fled the treetop ambush before turning back to slay two bandits (his first kills) and rescue Lynoleus and [[person:lya-westford]]. Rewarded with the [[item:westford-treasure-bag]], he paid [[person:edric-ironhand]] upfront for [[item:revenge]]. Bandits tracked and murdered Lynoleus and Lya at a nearby farm the following day.",
+    "locationIds": [
+      "the-eye",
+      "amberwell"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "lynoleus-westford",
+      "lya-westford",
+      "edric-ironhand",
+      "red-kaleb"
+    ],
+    "lineageIds": [
+      "house-westford"
+    ],
+    "itemIds": [
+      "westford-treasure-bag",
+      "revenge"
+    ],
+    "summary": "Sixteen-year-old Caan rescues Lynoleus and Lya Westford from Red Kaleb's bandits, buys Revenge at the Eye, and loses them the next day.",
+    "description": "Guarding the rear of [[person:lynoleus-westford]]'s convoy along the forest road to [[location:the-eye]], sixteen-year-old [[person:caan-salvas]] fled [[person:red-kaleb]]'s treetop ambush before turning back to slay two bandits (his first kills). Rewarded with [[item:westford-treasure-bag]], he paid [[person:edric-ironhand]] upfront for [[item:revenge]]. Bandits tracked and murdered Lynoleus and [[person:lya-westford]] at a nearby farm the very next day.",
     "impact": "Placed the inexplicable eighth Enchanted Weapon into Caan's hands.",
     "status": "canon",
     "spoilerArc": 1
   },
   {
+    "id": "finn-midnight-forge",
+    "name": "Apprentice Finn's Strange Midnight at the Royal Forge",
+    "order": 57,
+    "eraId": "recent-years",
+    "yearDisplay": "A Few Years Prior",
+    "locationIds": [
+      "the-eye"
+    ],
+    "personIds": [
+      "apprentice-finn-forge",
+      "edric-ironhand"
+    ],
+    "lineageIds": [
+      "the-ironwright-conclave"
+    ],
+    "itemIds": [
+      "revenge",
+      "edrics-obsidian-hammer"
+    ],
+    "summary": "Locked outside early on the eve Revenge finished, young Finn glimpses cold pale light spilling under Edric's door seam.",
+    "description": "Creeping past cinder buckets the night after sixteen-year-old [[person:caan-salvas]] dropped [[item:westford-treasure-bag]] onto the anvil, [[person:apprentice-finn-forge]] remembers zero hammering sparks—only dead cold silence, rushing wind underneath bolted planks, and [[item:revenge]] gleaming razor-sharp upon the cooling rack by morning.",
+    "impact": "Adds eerie eyewitness testimony confirming Sir Glenn's suspicion Caan never saw the sword forged.",
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "whitequarry-black-shaft",
+    "name": "Sealing of the Hexagonal Shaft at Whitequarry",
+    "order": 58,
+    "yearDisplay": "3 Years Ago",
+    "eraId": "recent-years",
+    "locationIds": [
+      "whitequarry"
+    ],
+    "personIds": [
+      "foreman-brigg"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "forgotten-kingdom"
+    ],
+    "itemIds": [],
+    "summary": "Quarry blasts crack into a smooth pre-Truce black-tiled shaft; miners return amnesia-struck and Foreman Brigg bricks it shut.",
+    "description": "Deep in the limestone ribs of [[location:whitequarry]], powder charges uncovered an unweathered hexagonal chimney bearing zero chisel scars. When two lowered miners climbed back staring blankly for seven days, [[person:foreman-brigg]] barred the opening beneath iron-nailed timbers.\n\nShaking nervously after hauling two amnesia-struck quarrymen clear of unweathered hexagonal black rock, [[person:foreman-brigg]] buried [[item:whitequarry-black-slab]] inside his bunk wrap and spiked iron planks straight across the shaft rim.",
+    "impact": "Quiet clue that Forgotten Kingdom stonework runs far deeper beneath Ashenburg's ridge than anyone admits.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "onset-heartland-drought",
+    "name": "Onset of the Three-Year Heartland Drought",
+    "order": 59,
+    "yearDisplay": "~3 Years Ago – Present",
+    "eraId": "recent-years",
+    "locationIds": [
+      "grainford",
+      "ashenburg",
+      "amberwell"
+    ],
+    "personIds": [
+      "miller-hodge",
+      "well-keeper-ida",
+      "factor-voss-ledger"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "the-gilded-ledger"
+    ],
+    "itemIds": [],
+    "summary": "Unseasonal dry winds shrink harvests across Grainford and Amberwell, pushing coin prices up and unemployed sellswords onto the roads.",
+    "description": "Three successive dry summers cracked irrigation canals outside [[location:grainford]] and forced strict bucket rationing under [[person:well-keeper-ida]] at [[location:amberwell]]. [[lineage:the-gilded-ledger]] hiked loan interest while desperate drifters flooded [[location:ashenburg]]'s tourney grounds.\n\nSplitting clay ditches across [[location:grainford]] and halving well buckets beneath [[person:well-keeper-ida]]'s brass padlocks at [[location:amberwell]], three parched summers doubled bread prices, swelled [[lineage:the-red-road-outlaws]], and crowded desperate sellswords onto tourney sands.",
+    "impact": "Created the strained economic backdrop framing Arc I.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "bramblekeep-stand",
+    "name": "The Night-Lanterns' Stand at Bramblekeep",
+    "order": 60,
+    "eraId": "recent-years",
+    "yearDisplay": "~2 Years Prior",
+    "locationIds": [
+      "bramblekeep",
+      "blackbriar-market"
+    ],
+    "personIds": [
+      "captain-varen-night",
+      "mira-cold-iron",
+      "vein-drinker"
+    ],
+    "lineageIds": [
+      "the-night-lanterns",
+      "court-of-the-iron-warden"
+    ],
+    "itemIds": [
+      "night-lanterns-oil-flask"
+    ],
+    "summary": "Varen and Mira hold Bramblekeep's ruined cellar through a freezing night siege using flaming pitch-flasks against Soulrot hounds.",
+    "description": "Trapped inside [[location:bramblekeep]] during driving autumn sleet, [[person:captain-varen-night]] and [[person:mira-cold-iron]] poured flaming [[item:night-lanterns-oil-flask]] barriers across the cellar stairs until dawn drove [[person:vein-drinker]]'s pack howling back uphill—winning lasting legends inside [[location:blackbriar-market]].",
+    "impact": "Proved mortal resolve keeps Second Arm passes navigable without Enchanted blades.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "second-arm-refugee-trickle",
+    "name": "Refugee Trickle Into Ashenburg & The Eye",
+    "order": 61,
+    "eraId": "recent-years",
+    "yearDisplay": "Recent Months",
+    "locationIds": [
+      "ashenburg",
+      "the-eye",
+      "runestone-pass"
+    ],
+    "personIds": [
+      "lord-bram-ashgar",
+      "sergeant-tomas-bell"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "the-royal-guard"
+    ],
+    "itemIds": [
+      "beggar-terrace-brass-token"
+    ],
+    "summary": "Fearful sheep-farmers slip past Runestone Pass crowding Heartland inns and Beggar Terraces with unsettling stories of crimson eyes.",
+    "description": "Weeks before [[event:ashenburg-melee]], weathered families arrived nervously behind [[person:lord-bram-ashgar]]'s quarry wagons and [[person:sergeant-tomas-bell]]'s inspections—swelling relief lines trading [[item:beggar-terrace-brass-token]] discs while whispering furiously of restlessness pushing inward from [[location:second-arm-wilds]].",
+    "impact": "Telegraphed the looming monster surge straight inside peaceful Heartland walls.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "third-arm-banners-stir",
+    "name": "Banners Stirring in the Third Arm",
+    "order": 62,
+    "yearDisplay": "Recent Months",
+    "eraId": "recent-years",
+    "locationIds": [
+      "graveyard-of-banners",
+      "embercrag-watch",
+      "harrowgate"
+    ],
+    "personIds": [
+      "the-wolf-knight",
+      "vespera-of-the-ash",
+      "malakor-ash-crowned",
+      "marshal-kane-ashen"
+    ],
+    "lineageIds": [
+      "the-cinder-choir",
+      "the-ashen-watch"
+    ],
+    "itemIds": [],
+    "summary": "Scouts atop Embercrag Watch spot hundreds of crimson lights and fresh smoke plumes gathering amid the Graveyard of Banners.",
+    "description": "For the first time in living memory, [[person:marshal-kane-ashen]] ordered triple fire-beacons lit along [[location:harrowgate]]'s slate rim as [[person:the-wolf-knight]] tracked massed [[lineage:the-souled]] hosts abandoning outer dens to stream inward toward the First Arm and [[location:the-eye]].\n\nWatching hundreds of tiny red coals blink slowly awake beneath flapping tattered lances across [[location:graveyard-of-banners]], [[person:the-wolf-knight]] dispatched [[person:scout-tamsin]] racing hard past [[location:rimewatch-beacon]] toward [[location:harrowgate]]'s alarm horns.",
+    "impact": "Directly precipitated the Dragon Knight's alarm and the urgent Council summons.",
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "nyssa-informant-dispatch",
+    "name": "The Serpent Knight's Dispatch on an Eighth Blade",
+    "order": 63,
+    "yearDisplay": "Weeks Before Tourney",
+    "eraId": "recent-years",
+    "locationIds": [
+      "the-eye",
+      "ashenburg"
+    ],
+    "personIds": [
+      "the-serpent-knight",
+      "sir-glenn"
+    ],
+    "lineageIds": [
+      "the-royal-knights"
+    ],
+    "itemIds": [
+      "revenge"
+    ],
+    "summary": "Spy network built by Lady Nyssa intercepts tavern whispers of an unnaturally sharp black-hilted sword drifting near Ashenburg.",
+    "description": "Funneling rumors from roadside innkeepers and gate clerks inside [[location:the-eye]], **[[person:the-serpent-knight|Lady Nyssa]]** passed a sealed note straight to [[person:sir-glenn]]—putting the Griffin Knight on the road to [[location:ashenburg]] just in time to catch [[person:caan-salvas]] inside the gatehouse.\n\nStamped secretly in green viper-wax by [[item:serpent-knights-cipher-ring]], [[person:the-serpent-knight]]'s crisp dispatch redirected [[person:sir-glenn]] cleanly into [[location:ashenburg]] just hours before [[person:caan-salvas]] swung [[item:revenge]] on tourney sand.",
+    "impact": "Explains canonically how Royal Knight informants already awaited Revenge before the melee.",
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
     "id": "sir-leonard-death",
-    "name": "Death of Sir Leonard & The Drought",
-    "order": 10,
+    "name": "Death of Sir Leonard & Recruitment of Aris",
+    "order": 64,
     "yearDisplay": "Recent Year / 1 Week Prior",
     "eraId": "recent-years",
-    "locationIds": ["the-eye", "ashenburg"],
-    "personIds": ["sir-leonard", "manrock", "aris", "sir-glenn"],
-    "lineageIds": ["the-crown", "glenn-company"],
+    "locationIds": [
+      "the-eye",
+      "ashenburg"
+    ],
+    "personIds": [
+      "sir-leonard",
+      "manrock",
+      "aris",
+      "sir-glenn",
+      "master-archivist-corwin"
+    ],
+    "lineageIds": [
+      "the-royal-guard",
+      "glenn-company"
+    ],
     "itemIds": [],
-    "summary": "Drought starves the Heartland, Aris joins Sir Glenn from the Royal Library, and Sir Leonard's death opens a seat in the Royal Guard.",
-    "description": "Over the past year, drought fractured trade routes and drained coin across the Heartland while [[person:aris]] joined [[person:sir-glenn]] from the Royal Library. One week before the Ashenburg tourney, frail [[person:sir-leonard]] died of fever—driving [[person:manrock]] to chase a Royal Guard appointment.",
-    "impact": "Set Manrock, Caan, and Sir Glenn on a collision course at Ashenburg.",
+    "summary": "Aris joins Sir Glenn from the Royal Library, and Sir Leonard's fever death opens a coveted seat in the Royal Guard.",
+    "description": "Over the past year, [[person:sir-glenn]] rescued bookish [[person:aris]] from imminent dismissal by [[person:master-archivist-corwin]]. One week before the 29th [[location:ashenburg]] tourney, frail veteran [[person:sir-leonard]] died of fever—driving [[person:manrock]] to chase a [[lineage:the-royal-guard]] appointment.",
+    "impact": "Set Manrock, Caan, and Sir Glenn on a direct collision course at Ashenburg.",
     "status": "canon",
     "spoilerArc": 1
   },
   {
+    "id": "seven-braziers-lit",
+    "name": "Seven Braziers Lit: Eve of the Council",
+    "order": 65,
+    "eraId": "recent-years",
+    "yearDisplay": "1 Week After Lakeshore",
+    "locationIds": [
+      "the-eye"
+    ],
+    "personIds": [
+      "herald-marcus-vane",
+      "the-lion-knight",
+      "the-dragon-knight",
+      "the-serpent-knight"
+    ],
+    "lineageIds": [
+      "the-royal-knights",
+      "the-crown"
+    ],
+    "itemIds": [
+      "seven-brazier-council-seal",
+      "lion-knights-sun-horn"
+    ],
+    "summary": "Herald Marcus polishes all seven bronze braziers and stamps the supreme wax seal as all seven Royal Knights converge on The Eye.",
+    "description": "For the first time in living memory, [[person:the-dragon-knight]]'s urgent warning carries [[item:seven-brazier-council-seal]] outward to every roost—summoning [[person:the-wolf-knight]] off [[location:embercrag-watch]], [[person:the-stag-knight]] above [[location:oakhaven]], [[person:the-bull-knight]] from [[location:cinderwatch-citadel]], [[person:the-serpent-knight]] out of capital shadows, and [[person:sir-glenn]] marching uphill alongside Caan Salvas bearing both [[item:revenge]] and the [[item:white-dagger-shard]].",
+    "impact": "Sets the razor-tense stage awaiting Arc IV inside the capital.",
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
     "id": "ashenburg-melee",
     "name": "The 29th Ashenburg Melee",
-    "order": 11,
+    "order": 66,
     "yearDisplay": "Arc I · Day 2 Morning",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["ashenburg"],
-    "personIds": ["caan-salvas", "manrock", "sir-ecco", "sir-gyldon", "sir-glenn", "count-ashgar"],
-    "lineageIds": ["house-ashgar", "glenn-company"],
-    "itemIds": ["revenge", "manrocks-spiked-club"],
-    "summary": "Caan disarms Sir Gyldon, breaks Sir Ecco's arm with red lightning, and unconsciously summons Revenge back on wind—sparking cries of 'Sorcery!'",
-    "description": "Entering the 50-man melee to pay off horse theft, [[person:caan-salvas]] uses survival tricks until forced to draw [[item:revenge]]. In the round of four, red lightning arcs along the blade and dislocates [[person:sir-ecco]]'s left arm. In the final, [[person:manrock]] offers money and Dragon Knight intel to throw the fight; Caan refuses, gets disarmed, and furiously summons Revenge straight back into his hand before the panicked crowd.",
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "manrock",
+      "sir-ecco",
+      "sir-gyldon",
+      "sir-glenn",
+      "count-ashgar"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "glenn-company",
+      "house-greymoor"
+    ],
+    "itemIds": [
+      "revenge",
+      "manrocks-spiked-club",
+      "twin-blades-of-greymoor"
+    ],
+    "summary": "Caan disarms Sir Gyldon, breaks Sir Ecco's arm with red lightning, and unconsciously summons Revenge back on wind—sparking cries of \"Sorcery!\"",
+    "description": "Entering the 50-man melee to pay off horse theft to [[person:willy-and-barney]], [[person:caan-salvas]] uses [[person:old-knight-tourney-mentor|Old Ser Hal]]'s survival rules until forced to draw [[item:revenge]]. In the round of four, red lightning arcs along the blade and dislocates [[person:sir-ecco]]'s left arm. In the final, [[person:manrock]] offers money and Dragon Knight intel to throw the bout; Caan refuses, gets disarmed, and furiously summons Revenge straight back on wind before the panicked crowd.",
     "impact": "Exposed Revenge publicly and brought Caan before Sir Glenn.",
     "status": "canon",
     "spoilerArc": 1
@@ -178,13 +1754,27 @@
   {
     "id": "trial-and-squirehood",
     "name": "Dungeon Interrogation & Caan's Squirehood",
-    "order": 12,
+    "order": 67,
     "yearDisplay": "Arc I · Day 2 Afternoon–Dusk",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["ashenburg"],
-    "personIds": ["caan-salvas", "sir-glenn", "count-ashgar", "judge-jason", "annie", "aris"],
-    "lineageIds": ["house-ashgar", "glenn-company"],
-    "itemIds": ["revenge"],
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "sir-glenn",
+      "count-ashgar",
+      "judge-jason",
+      "annie",
+      "aris"
+    ],
+    "lineageIds": [
+      "house-ashgar",
+      "glenn-company"
+    ],
+    "itemIds": [
+      "revenge"
+    ],
     "summary": "Caan stalls torture for 10 pages of fake confessions; Sir Glenn reveals Revenge is not the Dragon Knight's sword and takes Caan as squire.",
     "description": "While [[person:count-ashgar]], [[person:judge-jason]], and [[person:sir-ecco]] debate Caan's fate, [[person:sir-glenn]] arrives, stops the dungeon torture, cracks Caan's thumbnail with a thumbscrew to hear the Westford story, and shocks [[person:annie]] and [[person:aris]] by naming Caan his squire.",
     "impact": "Bound Caan directly to Sir Glenn's demon-hunting company.",
@@ -194,15 +1784,29 @@
   {
     "id": "manrocks-grievance",
     "name": "City Hall Heist, Blinding of Ecco & Manrock's Grievance",
-    "order": 13,
+    "order": 68,
     "yearDisplay": "Arc I–II · Night & Departure",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["ashenburg"],
-    "personIds": ["cloaked-shapeshifter", "sir-ecco", "manrock", "caan-salvas"],
-    "lineageIds": ["the-souled", "house-ashgar"],
-    "itemIds": ["revenge"],
+    "locationIds": [
+      "ashenburg"
+    ],
+    "personIds": [
+      "cloaked-shapeshifter",
+      "sir-ecco",
+      "manrock",
+      "caan-salvas",
+      "corvax-the-ledger"
+    ],
+    "lineageIds": [
+      "the-velvet-web",
+      "house-ashgar"
+    ],
+    "itemIds": [
+      "revenge",
+      "grievance-quill"
+    ],
     "summary": "The yellow-eyed shapeshifter infiltrates City Hall, his raven blinds Sir Ecco, Revenge is stolen, and Manrock is cursed with a Grievance to kill Glenn.",
-    "description": "Mimicking [[person:sir-ecco]] and [[person:count-ashgar]], the [[person:cloaked-shapeshifter]] glides into [[location:ashenburg]]'s dungeons as his laughing raven claws out the real Sir Ecco's eyes, stealing [[item:revenge]]. The next morning in a rampart tower, Manrock is cursed with [[lore:the-grievance|a Grievance]] (and slow Soulrot) for lying about the thieves' route, ordered to kill [[person:sir-glenn]].",
+    "description": "Mimicking [[person:sir-ecco]] and [[person:count-ashgar]], the [[person:cloaked-shapeshifter]] glides into [[location:ashenburg]]'s pitch-black dungeons as his laughing raven claws out the real Sir Ecco's eyes, stealing [[item:revenge]]. The next morning in a rampart tower, Manrock is cursed with [[lore:the-grievance|a Grievance]] (and slow Soulrot) for lying about the thieves' route, ordered to kill [[person:sir-glenn]].",
     "impact": "Sent Sir Glenn's company north toward Shadowcliff Castle—with Manrock stalking close behind.",
     "status": "canon",
     "spoilerArc": 1
@@ -210,15 +1814,30 @@
   {
     "id": "march-elder-wood",
     "name": "March Through the Elder Wood",
-    "order": 14,
+    "order": 69,
     "yearDisplay": "Arc II · Days 1–4",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["watchtower-outcrop", "elder-wood", "mount-umbra"],
-    "personIds": ["caan-salvas", "sir-glenn", "annie", "aris", "the-old-driver"],
-    "lineageIds": ["glenn-company"],
-    "itemIds": ["chronicles-forgotten-kingdom", "dark-curved-thorn"],
+    "locationIds": [
+      "watchtower-outcrop",
+      "elder-wood",
+      "mount-umbra"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "sir-glenn",
+      "annie",
+      "aris",
+      "the-old-driver"
+    ],
+    "lineageIds": [
+      "glenn-company"
+    ],
+    "itemIds": [
+      "chronicles-forgotten-kingdom",
+      "dark-curved-thorn"
+    ],
     "summary": "At Watchtower Outcrop Caan dreams of the golden Dragon's Helm; inside the silent Elder Wood a dream-vine leaves a real thorn in his palm.",
-    "description": "Riding north from [[location:ashenburg]] along the King's Road, the company camps at [[location:watchtower-outcrop]], abandons the carriage at the [[location:elder-wood]]'s edge, and marches silently toward [[location:mount-umbra]]—where [[person:caan-salvas]] wakes with [[item:dark-curved-thorn]] embedded in his palm and [[person:the-old-driver]] inexplicably appears in camp.",
+    "description": "Riding north from [[location:ashenburg]] along the King's Road, the company camps at [[location:watchtower-outcrop]], abandons the carriage at the [[location:elder-wood]]'s edge, and marches silently toward [[location:mount-umbra]]—where [[person:caan-salvas]] wakes with [[item:dark-curved-thorn]] embedded in his palm and [[person:the-old-driver]] inexplicably appears in camp serving metallic mushrooms.",
     "impact": "Revealed the Elder Wood's dream-reality bleed and deepened mystery around the old driver.",
     "status": "canon",
     "spoilerArc": 2
@@ -226,13 +1845,29 @@
   {
     "id": "shadowcliff-ambush",
     "name": "Shadowcliff Ambush & The Iron Warden's Awakening",
-    "order": 15,
+    "order": 70,
     "yearDisplay": "Arc II · Day 4",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["shadowcliff-castle"],
-    "personIds": ["caan-salvas", "annie", "aris", "sir-glenn", "curran", "manrock", "the-iron-warden"],
-    "lineageIds": ["glenn-company", "the-souled"],
-    "itemIds": ["manrocks-spiked-club", "iron-wardens-whip"],
+    "locationIds": [
+      "shadowcliff-castle"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "curran",
+      "manrock",
+      "the-iron-warden"
+    ],
+    "lineageIds": [
+      "glenn-company",
+      "court-of-the-iron-warden"
+    ],
+    "itemIds": [
+      "manrocks-spiked-club",
+      "iron-wardens-whip"
+    ],
     "summary": "Bear-form Curran chains Annie and paralyzes Caan; Manrock rescues them, and Mount Umbra trembles as the Iron Warden awakens.",
     "description": "Inside the freezing corridors of [[location:shadowcliff-castle]], bear-form [[person:curran]] drags [[person:annie]] away and kills an annoying bat-owl demon. [[person:manrock]] breaks Curran's paralyzing roar with [[item:manrocks-spiked-club]], frees Annie, and leads them onto a sunlit balcony—just as thunderous impacts herald [[person:the-iron-warden]]'s awakening.",
     "impact": "Forced an uneasy alliance between Manrock, Caan, and Annie—and poisoned Annie with Soulrot.",
@@ -242,13 +1877,29 @@
   {
     "id": "aerial-duel-shadowcliff",
     "name": "Aerial Duel of Sir Glenn & The Iron Warden",
-    "order": 16,
+    "order": 71,
     "yearDisplay": "Arc II · Day 4 Afternoon",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["shadowcliff-castle", "mount-umbra"],
-    "personIds": ["sir-glenn", "the-iron-warden", "caan-salvas", "annie", "manrock", "aris"],
-    "lineageIds": ["the-royal-knights", "the-souled"],
-    "itemIds": ["sir-glenns-sword", "iron-wardens-whip"],
+    "locationIds": [
+      "shadowcliff-castle",
+      "mount-umbra"
+    ],
+    "personIds": [
+      "sir-glenn",
+      "the-iron-warden",
+      "caan-salvas",
+      "annie",
+      "manrock",
+      "aris"
+    ],
+    "lineageIds": [
+      "the-royal-knights",
+      "court-of-the-iron-warden"
+    ],
+    "itemIds": [
+      "sir-glenns-sword",
+      "iron-wardens-whip"
+    ],
     "summary": "Sir Glenn reveals white-and-gold feathered wings and blue lightning to duel the flame-winged Iron Warden above the Spine of the Mountain.",
     "description": "Pursued up the exterior cliff staircase by [[person:the-iron-warden]]'s molten whip, the fugitives are saved when [[person:sir-glenn]] hovers overhead on radiant white-and-gold wings and blasts the Warden with blue lightning from [[item:sir-glenns-sword]]. Both plunge below fighting; Manrock's raven handler is found charred dead on the stone.",
     "impact": "Revealed Sir Glenn's true angelic/supernatural nature to Caan for the first time.",
@@ -258,13 +1909,32 @@
   {
     "id": "escape-shadowcliff",
     "name": "Summoning of Revenge & Escape from Shadowcliff",
-    "order": 17,
+    "order": 72,
     "yearDisplay": "Arc II · Autumn Sunset",
     "eraId": "ashenburg-shadowcliff",
-    "locationIds": ["shadowcliff-castle", "elder-wood"],
-    "personIds": ["caan-salvas", "sir-glenn", "manrock", "annie", "aris", "the-iron-warden", "dandan"],
-    "lineageIds": ["glenn-company", "the-souled"],
-    "itemIds": ["revenge", "manrocks-spiked-club", "iron-wardens-armor"],
+    "locationIds": [
+      "shadowcliff-castle",
+      "elder-wood"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "sir-glenn",
+      "manrock",
+      "annie",
+      "aris",
+      "the-iron-warden",
+      "dandan",
+      "zyx"
+    ],
+    "lineageIds": [
+      "glenn-company",
+      "court-of-the-iron-warden"
+    ],
+    "itemIds": [
+      "revenge",
+      "manrocks-spiked-club",
+      "iron-wardens-armor"
+    ],
     "summary": "Revenge teleports into Caan's palm in sync with his heartbeat; Caan brokers peace in the bailey as the Warden learns Revenge is brand new.",
     "description": "Called by a heartbeat vibration inside [[location:shadowcliff-castle]]'s peak corridor, [[item:revenge]] slams into Caan's palm through a crack of light. At sunset in the bailey, Caan persuades [[person:manrock]] to surrender his club so [[person:sir-glenn]] lets them crank open the iron gate. Inside the Throne Room, [[person:the-iron-warden]] reveals to [[person:dandan]] that Revenge is a **new** enchanted weapon—and notes [[person:zyx]] followed from Ashenburg.",
     "impact": "Turned Caan and Revenge into the central mystery sought by both Crown and Souled.",
@@ -274,13 +1944,34 @@
   {
     "id": "elaras-disintegration",
     "name": "Annie's Soulrot & Lady Elara's Disintegration",
-    "order": 18,
+    "order": 73,
     "yearDisplay": "Arc III · Days 1–4",
     "eraId": "lakeshore-council",
-    "locationIds": ["elder-wood", "lakeshore", "mirror-lake"],
-    "personIds": ["annie", "caan-salvas", "lady-elara", "sir-glenn", "aris", "count-paxis", "nadya", "zaya", "curran", "dandan"],
-    "lineageIds": ["house-paxis", "glenn-company", "the-souled"],
-    "itemIds": ["white-dagger-shard"],
+    "locationIds": [
+      "elder-wood",
+      "lakeshore",
+      "mirror-lake"
+    ],
+    "personIds": [
+      "annie",
+      "caan-salvas",
+      "lady-elara",
+      "sir-glenn",
+      "aris",
+      "count-paxis",
+      "nadya",
+      "zaya",
+      "curran",
+      "dandan"
+    ],
+    "lineageIds": [
+      "house-paxis",
+      "glenn-company",
+      "court-of-the-iron-warden"
+    ],
+    "itemIds": [
+      "white-dagger-shard"
+    ],
     "summary": "Lady Elara uses a forbidden white dagger shard to cure Annie's Soulrot—and disintegrates into ash when Caan accidentally knocks it into her neck.",
     "description": "Racing to [[location:lakeshore]] after [[person:aris]] slows [[person:annie]]'s [[lore:soulrot-and-shards|Soulrot]] by bloodletting, [[person:sir-glenn]] begs [[person:lady-elara]] for her hidden [[item:white-dagger-shard]]. Bursting in mid-healing, [[person:caan-salvas]] accidentally causes the blade to bounce into Elara's neck—dissolving her instantly into ash and smoke. Panicking, Caan buries the shard beneath a boulder (seen by [[person:zaya]]), then inadvertently speaks the word *\"shard\"* before corpse-form [[person:curran]] and [[person:dandan]] at [[location:mirror-lake]].",
     "impact": "Alerted the Iron Warden to the Shard's presence—triggering the siege of Lakeshore.",
@@ -290,15 +1981,42 @@
   {
     "id": "fall-of-lakeshore",
     "name": "Siege & Annihilation of Lakeshore",
-    "order": 19,
+    "order": 74,
     "yearDisplay": "Arc III · Day 7 Night",
     "eraId": "lakeshore-council",
-    "locationIds": ["lakeshore", "elder-wood"],
-    "personIds": ["caan-salvas", "annie", "aris", "sir-glenn", "the-dragon-knight", "nadya", "zaya", "lakeshore-innkeeper", "orric", "jarven", "count-paxis"],
-    "lineageIds": ["the-royal-knights", "the-souled", "mirrors-fancy-family", "house-paxis"],
-    "itemIds": ["revenge", "lightning-sword", "dragon-knights-armor", "white-dagger-shard"],
+    "locationIds": [
+      "lakeshore",
+      "elder-wood",
+      "greywater-landing"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "the-dragon-knight",
+      "nadya",
+      "zaya",
+      "lakeshore-innkeeper",
+      "orric",
+      "jarven",
+      "count-paxis",
+      "old-boatman-fenn"
+    ],
+    "lineageIds": [
+      "the-royal-knights",
+      "the-souled",
+      "mirrors-fancy-family",
+      "house-paxis"
+    ],
+    "itemIds": [
+      "revenge",
+      "lightning-sword",
+      "dragon-knights-armor",
+      "white-dagger-shard"
+    ],
     "summary": "Hundreds of demons overwhelm Lakeshore; the Dragon Knight seals the town in fire, Caan awakens Revenge (accidentally killing Nadya), and only the party and unconscious Zaya escape.",
-    "description": "At dusk, [[person:orric]] and [[person:jarven]]'s barricade falls to demonic crows and phasing shadow-demons. Inside **The Mirror's Fancy**, demonic birds devour the [[person:lakeshore-innkeeper]]. Arriving from the clouds, [[person:the-dragon-knight]] slays a 20-foot patchwork colossus and seals [[location:lakeshore]] inside a living dome of fire to kill all witnesses. Triggered by memories of his parents, [[person:caan-salvas]] awakens [[item:revenge]]'s golden cutting waves, snuffing out the Dragon Knight's sword-fire—only for a wild slash to collapse a roof onto [[person:nadya]]. [[person:sir-glenn]] shields the party and extracts unconscious [[person:zaya]]; the Dragon Knight warns of demon hosts from the Second and Third Arms and sets the Council at [[location:the-eye]] for one week later.",
+    "description": "At dusk, [[person:orric]] and [[person:jarven]]'s barricade falls to demonic crows and phasing shadow-demons. Inside **The Mirror's Fancy**, demonic birds devour the [[person:lakeshore-innkeeper]]. Arriving from the clouds, [[person:the-dragon-knight]] slays a 20-foot patchwork colossus and seals [[location:lakeshore]] inside a living dome of fire to kill all witnesses. Triggered by memories of his parents, [[person:caan-salvas]] awakens [[item:revenge]]'s golden cutting waves, snuffing out the Dragon Knight's sword-fire—only for a wild slash to collapse a roof onto [[person:nadya]]. [[person:sir-glenn]] shields the party and extracts unconscious [[person:zaya]]; terrified skiffs carry distant whispers northward toward [[location:greywater-landing]]. Warning of demon hosts from the Second and Third Arms, the Dragon Knight sets the Council at [[location:the-eye]] for one week later.",
     "impact": "Reduced Lakeshore to blackened ashes and shattered Caan's innocence forever.",
     "status": "canon",
     "spoilerArc": 3
@@ -306,16 +2024,33 @@
   {
     "id": "warden-kneels-to-caan",
     "name": "The Iron Warden Kneels to the Forbidden Child",
-    "order": 20,
+    "order": 75,
     "yearDisplay": "Arc IV · Day 8 Night",
     "eraId": "lakeshore-council",
-    "locationIds": ["lakeshore", "mirror-lake", "elder-wood"],
-    "personIds": ["caan-salvas", "the-iron-warden", "dandan", "curran", "annie"],
-    "lineageIds": ["the-souled", "house-salvas"],
-    "itemIds": ["white-dagger-shard", "iron-wardens-whip", "annies-blades"],
+    "locationIds": [
+      "lakeshore",
+      "mirror-lake",
+      "elder-wood"
+    ],
+    "personIds": [
+      "caan-salvas",
+      "the-iron-warden",
+      "dandan",
+      "curran",
+      "annie"
+    ],
+    "lineageIds": [
+      "court-of-the-iron-warden",
+      "house-salvas"
+    ],
+    "itemIds": [
+      "white-dagger-shard",
+      "iron-wardens-whip",
+      "annies-blades"
+    ],
     "summary": "After Dandan and Curro ambush Caan and Annie in Lakeshore's ruins, the Iron Warden descends from a storm, kneels before Caan Salvas, and reveals the Old Way.",
     "description": "Sneaking back into [[location:lakeshore]]'s ruins, [[person:caan-salvas]] and [[person:annie]] are ambushed by [[person:dandan]]'s horde; Annie's sword shatters and [[person:curran|Curro]] has her strangled until Caan recovers the [[item:white-dagger-shard]] from the scorched inn floorboard. Dissolving two attackers into ash, Caan faces [[person:the-iron-warden]] rising from a storm over [[location:mirror-lake]]. The Warden **kneels** before *\"Caan Salvas, Forbidden Child,\"* reveals the history of [[lore:the-souled-and-the-old-way|the Old Way]], Kan and Shah, the Offspring, and [[person:the-king]]'s body-hopping—then vanishes with his demons, declaring Caan has *\"no choice.\"*",
-    "impact": "Leaves Caan holding both Revenge and the Shard as the Council at the Eye looms.",
+    "impact": "Leaves Caan holding both Revenge and the Shard as the decisive Council at the Eye looms.",
     "status": "canon",
     "spoilerArc": 4
   }

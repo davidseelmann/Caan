@@ -13,8 +13,8 @@
       "pattern": "quarter",
       "emblem": "sun-spiral"
     },
-    "summary": "Elite order of seven winged, elemental-blade-wielding knights—each carrying one of the seven Enchanted Weapons—who enforce the King's order across the Arms.",
-    "description": "Known to commoners as feared emissaries of [[lineage:the-crown]], the seven Royal Knights operate independently, spending most of their time in the outer Arms rather than the Heartland. Known members are **[[person:sir-glenn|Sir Glenn (the Griffin Knight)]]**, **[[person:the-dragon-knight|the Dragon Knight]]**, and **[[person:the-bull-knight|the Bull Knight]]**.\n\nThey maintain an informant network to track anomalous relics like [[item:revenge]]. In truth, they possess supernatural forms—white-and-gold feathered wings and blue lightning for Glenn; fiery wings and flame for the Dragon Knight—and are bound by a ruthless mandate ([[lore:royal-knights-and-secrecy]]): whenever their forms are revealed, they must **eliminate every witness, demon or man**.",
+    "summary": "Elite order of seven winged, elemental-armed knights—each carrying one of the seven Enchanted Weapons—who enforce the King's order across the Arms.",
+    "description": "Known to commoners across the Heartland as awe-inspiring mortal champions of [[lineage:the-crown]], the **seven Royal Knights** operate almost entirely independently, patrolling the violent outer reaches of the Second and Third Arms while rarely stepping foot inside peaceful Heartland cities. Each bears a totemic animal crest, commands an elemental discipline, flies on supernatural wings when unveiled, and carries one of the **seven original Enchanted Weapons** forged in the [[lineage:forgotten-kingdom]].\n\nConfirmed canonical knights include **[[person:sir-glenn|Sir Glenn (the Griffin Knight)]]** (white-and-gold feathered wings and blue lightning), **[[person:the-dragon-knight|the Dragon Knight]]** (wings of fire and the [[item:lightning-sword]]—the sole longsword among the original seven), and **[[person:the-bull-knight|the Bull Knight]]** (wielder of the [[item:pike-of-infinity]]). Alongside them in the expanded Seven stand **the Stag Knight**, **the Wolf Knight**, **the Serpent Knight**, and **the Lion Knight**—completing the full Council circle summoned at [[location:the-eye]].\n\nBeneath their spotless armor runs a ruthless mandate ([[lore:royal-knights-and-secrecy]]): **whenever their inhuman forms are revealed, they must eliminate every witness, demon or man.** They maintain a secretive kingdom-wide informant network tracking anomalous relics like [[item:revenge]] and operate far above the jurisdiction of counts, judges, or townsfolk.\n\nReputedly immortal and carrying voices capable of compelling hesitation even in brave fighters, the Seven are privately feared by mortal rulers like [[person:count-paxis]] as *\"tyrannical emissaries of the king\"*—and bitterly cursed by [[lineage:the-souled]] as traitors who uphold a hypocrite throne.\n\nThe ruthless secrecy binding every knight traces back to [[event:first-witness-protocol]]—sealed quietly in blood centuries ago.",
     "territoryTurns": [],
     "status": "canon",
     "spoilerArc": 0
@@ -34,7 +34,7 @@
       "emblem": "compass-quill"
     },
     "summary": "The small demon-hunting retinue led by Sir Glenn, traveling across the Spiral with Annie, Aris, the old driver, and newly recruited squire Caan Salvas.",
-    "description": "Led by **[[person:sir-glenn]]**, this company tracks demons pushing inward from the Second and Third Arms toward the Heartland. Members include **[[person:annie]]** (three to five years with Glenn; fighter and planner), **[[person:aris]]** (one year; scholar recruited from the Royal Library), the enigmatic **[[person:the-old-driver]]**, and **[[person:caan-salvas]]** (unexpectedly appointed squire despite Glenn's habit of refusing squires).\n\nThey cross-reference regional folklore ([[lore:folklore-and-distant-wonders]]) against real supernatural events and investigate lost or anomalous relics like [[item:revenge]].",
+    "description": "Operating from a sweeping white-canvas command tent pitched outside city gates or beside remote King's Road watchtowers, **[[person:sir-glenn]]**'s compact company tracks [[lineage:the-souled|demons]] surging inward from the Second and Third Arms toward the Heartland. Unlike heavily armored border levies, the retinue travels light and fast—relying on observation, folklore study, silver-edged steel, and Glenn's hidden authority.\n\nIts veteran fighter and field planner is **[[person:annie]]** (three to five years at Glenn's side after he freed her from slavery beyond [[location:dreadthorn]]). Its scholar is **[[person:aris]]** (recruited a year prior from the Royal Library in [[location:the-eye]]), who lugs crates of fragile volumes like [[item:chronicles-forgotten-kingdom]] to cross-reference tales across [[location:ashenburg]], [[location:wooltown]], and distant ruins. Guiding their carriage is the unsettlingly strong **[[person:the-old-driver]]**, whose quiet presence hides unexplained mysteries inside the [[location:elder-wood]].\n\nTo the astonishment of Annie—who long sought formal recognition—Glenn unexpectedly names sellsword **[[person:caan-salvas]]** his squire during [[event:trial-and-squirehood]], binding the wielder of [[item:revenge]] directly to the company through [[location:shadowcliff-castle]], [[location:lakeshore]], and the looming summons to the Council.",
     "territoryTurns": [],
     "status": "canon",
     "spoilerArc": 0
@@ -53,17 +53,22 @@
       "pattern": "chevron",
       "emblem": "anvil-peak"
     },
-    "summary": "What 'demons' call themselves—ancient beings, some once proud human lords, cursed after the Truce into beasts, shadows, and corpses.",
-    "description": "Known to humans as **demons**, the Souled call ordinary mortals *the Unsouled*. According to [[person:the-iron-warden]] and [[person:dandan]], before **Kan and Shah** they lived in balance under the [[lore:the-souled-and-the-old-way|Old Way]]—relinquishing unions among themselves to halt *the Offspring* while keeping the power to slip into new forms when bodies withered.\n\nHunted and cursed since [[event:the-truce-event|The Truce]], most have lost the art of human form and degraded into beasts, ravens, owls, shadow-pools, or corpses. Organized around masters like the Iron Warden, [[person:zyx]], and the [[person:cloaked-shapeshifter]], they bind human debtors via [[lore:the-grievance|a Grievance]] and seek a [[item:white-dagger-shard|shard]] to break their curse and topple [[person:the-king]].",
+    "summary": "What \"demons\" call themselves—ancient spirits, many once proud human lords, cursed after the Truce into beasts, shadows, and decomposing corpses.",
+    "description": "Known to common mortals as **demons**, the Souled refer to ordinary humans as *the Unsouled*. According to revelations voiced by [[person:the-iron-warden]], [[person:dandan]], and [[person:curran]], before **Kan and Shah** both peoples lived in fragile truce under [[lore:the-souled-and-the-old-way|the Old Way]]—the Souled surrendering unions among themselves to halt *the Offspring* in exchange for the liberty to slip into fresh bodies when old flesh withered.\n\nBetrayed and hunted across the mountains after [[event:the-truce-event|The Truce]], stripped of lands, names, and human shape, all save a formidable handful forgot how to hold mortal form and spiraled into continual degradation: from proud lords of men to beasts (bears, owls, ravens, hounds), shadow-pools, and agonized corpse-hosts. Lesser **Wild Demons** possess only plants and beasts and lack higher speech.\n\nFar from a single mindless swarm, the Souled divide across bitter factions—among them **[[lineage:court-of-the-iron-warden]]** (anchored inside [[location:shadowcliff-castle]]), **[[lineage:the-velvet-web]]** (shadow spies gathered around [[person:zyx]] at [[location:crowspire-ruins]]), and **[[lineage:the-cinder-choir]]** (zealots chanting amidst the volcanic ash of [[location:citadel-of-shah]]). Bound by strict ancient codes such as [[lore:the-grievance|the Grievance]], they covet a [[item:white-dagger-shard|Shard]] as their first true weapon in centuries to overthrow [[person:the-king]].",
     "territoryTurns": [
-      { "type": "band", "thetaStart": 11.2, "thetaEnd": 18.6, "offset": 56 }
+      {
+        "type": "band",
+        "thetaStart": 11.2,
+        "thetaEnd": 18.6,
+        "offset": 56
+      }
     ],
     "status": "canon",
     "spoilerArc": 0
   },
   {
     "id": "the-crown",
-    "name": "The Crown & Royal Guard",
+    "name": "The Crown & Royal Dynasty (House Solvane)",
     "type": "royal-house",
     "motto": "When Law Is Silent, the King's Power Speaks",
     "seatId": "the-eye",
@@ -75,10 +80,12 @@
       "pattern": "spiral-field",
       "emblem": "sun-spiral"
     },
-    "summary": "The ruling monarchy seated at the Eye, protected by the Royal Guard and accused by the Iron Warden of slipping from body to body across countless lives.",
-    "description": "Ruling from [[location:the-eye]], **[[person:the-king]]** commands both [[lineage:the-royal-knights]] and the **Royal Guard** (which recently lost the frail veteran [[person:sir-leonard]] to fever—the seat [[person:manrock]] hopes to win). [[person:lady-elara]] was a distant relation of royal blood, making harm to her a capital crime.\n\nIn the ruins of [[location:lakeshore]], [[person:the-iron-warden]] reveals a darker claim: the King *\"slips from one body to the next, living countless lives, but denies us the same freedom.\"*",
+    "summary": "The ruling dynasty of the Spiral seated at the Eye—publicly a proud six-generation bloodline, secretly accused of body-hopping immortality.",
+    "description": "Governing the entire Spiral from the sunlit marble terraces of [[location:the-eye]], the Crown rests atop a vast feudal structure combining royal magistrates, [[lineage:the-royal-guard]], tax bailiffs across the Heartland, and the terrifying distant reach of [[lineage:the-royal-knights]]. To ordinary citizens, the royal line—**House Solvane**—has ruled in steady hereditary succession for generations since the founding oaths following [[event:the-truce-event|The Truce]].\n\nRoyal blood carries sacred legal protection: harming even a distant cadet relation such as [[person:lady-elara]] warrants hanging or beheading without appeal. Great houses of the First and Second Arms—including [[lineage:house-ashgar]], [[lineage:house-corvin]], [[lineage:house-bracken]], [[lineage:house-greymoor]], and [[lineage:house-westford]]—have woven marriage ties into House Solvane across six generations, while a younger cadet branch sheltered royal blood quietly outside the capital.\n\nYet beneath those polished genealogies sits the chilling accusation voiced by [[person:the-iron-warden]] in [[location:lakeshore]]'s blackened ruins: that **[[person:the-king]]** *\"slips from one body to the next, living countless lives, but denies us the same freedom.\"* Whether every crowned heir truly kept his own soul after entering the throne room vigil remains the darkest unspoken secret of the realm.\n\nRecent monarchal transition occurred during [[event:cold-coronation-aldrin-iii]], while [[event:prince-marcus-vanishes]] and [[event:whitequarry-black-shaft]] left lingering unrest across the rings.",
     "territoryTurns": [
-      { "type": "eye" }
+      {
+        "type": "eye"
+      }
     ],
     "status": "canon",
     "spoilerArc": 0
@@ -97,8 +104,8 @@
       "pattern": "party-per-pale",
       "emblem": "anvil-peak"
     },
-    "summary": "The family of Caan Salvas—whose mother and father were slain before his eyes by the Dragon Knight, leaving him the 'Forbidden Child.'",
-    "description": "Remembered only in flashes of green hills, a valley river, a thatched house, and a father's forge smelling of hot iron, Caan's family was wiped out in his childhood when [[person:the-dragon-knight]] burned their home and murdered [[person:caan-mother]] and [[person:caan-father]] while young [[person:caan-salvas]] hid beneath the kitchen table.\n\nOnly in [[location:lakeshore]]'s ruins does [[person:the-iron-warden]] speak Caan's full name aloud—**Caan Salvas**—and kneel before him as the **Forbidden Child**.",
+    "summary": "The shattered family of Caan Salvas—whose blacksmith father and mother were slain before his eyes by the Dragon Knight, leaving him the \"Forbidden Child.\"",
+    "description": "Remembered by [[person:caan-salvas]] only in bright, agonizing fragments—green hills, a silver river curving through a quiet valley, a thatched timber-and-stone house, and a forge warm with coal smoke and hot iron—House Salvas was no ancient noble dynasty, merely a humble blacksmith's hearth extinguished in a single burning night.\n\nWhen [[person:the-dragon-knight]] stepped calmly through smoke and screams during [[event:murder-of-caans-parents]] and slew [[person:caan-mother]] and [[person:caan-father]], young Caan survived solely because he trembled silently beneath an overturned chair and the kitchen table. He carried no crest, no letters, and no gold—only iron-hard survival instincts and a consuming vow of vengeance.\n\nYet in the scorched ash of [[location:lakeshore]], [[person:the-iron-warden]] shocks Caan by speaking his full name aloud—**Caan Salvas**—and **kneeling** before him as **the Forbidden Child**, turning a penniless valley orphan's bloodline into a mystery feared and courted by both Crown and Souled.\n\nThough extinguished in a single terrible night, the name Salvas carries explosive weight across both factions: to [[lineage:the-crown]], an unknown orphan somehow carrying an eighth Enchanted Weapon ([[item:revenge]]); to [[lineage:the-souled]], the spoken title **\"Forbidden Child\"** forcing even ancient [[person:the-iron-warden]] down onto one knee inside Lakeshore's ash. Every smith who remembers [[person:caan-father]] recalls honest pride devoid of noble airs.",
     "territoryTurns": [],
     "status": "canon",
     "spoilerArc": 0
@@ -109,7 +116,7 @@
     "type": "noble-house",
     "motto": "White Walls & The Bell",
     "seatId": "ashenburg",
-    "foundedEra": "recent-years",
+    "foundedEra": "age-of-crowns",
     "heraldry": {
       "primary": "#6e553b",
       "secondary": "#ede2c9",
@@ -117,10 +124,15 @@
       "pattern": "party-per-pale",
       "emblem": "portcullis"
     },
-    "summary": "Ruling house of white-walled Ashenburg for thirty years, headed by Count Ashgar alongside his distant cousin Sir Ecco and Judge Jason.",
-    "description": "For three decades, **[[person:count-ashgar]]** has governed [[location:ashenburg]] and hosted its annual tourney (currently his 29th). His distant cousin **[[person:sir-ecco]]** captains the city guard, whose dark leather vests bear Ashenburg's official insignia: the city's white-and-gold bell tower.\n\nThe house is plunged into crisis after the [[event:ashenburg-melee]] when [[person:caan-salvas]] summons [[item:revenge]] in front of the crowd, drawing both [[person:sir-glenn]] and the [[person:cloaked-shapeshifter]] who blinds Sir Ecco.",
+    "summary": "Ruling house of white-walled Ashenburg for generations, currently led for thirty years by Count Ashgar alongside cousin Sir Ecco and Magistrate Judge Jason.",
+    "description": "Entrusted with chartering and keeping the luminous pale walls and white-and-gold bell tower of [[location:ashenburg]]—the realm's **second-largest city**—House Ashgar also governs the mica-limestone pits of [[location:whitequarry]] and the dry cistern-town of [[location:amberwell]]. City guards wear dark leather vests stamped with the white-and-gold bell tower insignia, reflecting civic pride rooted in generations of Heartland stability.\n\nOnce united by marriage to the royal line of [[lineage:the-crown]] during the Age of Crowns, the house has spent thirty years under **[[person:count-ashgar]]**, a careful, weary father and grandfather whose annual tourney—now its 29th—serves to draw coin, horses, and renown into drought-pinched markets.\n\nThe house endures severe humiliation and terror during [[event:ashenburg-melee]] and [[event:manrocks-grievance]], when [[item:revenge]] arcs red lightning in public, guard captain **[[person:sir-ecco]]** is blinded by a raven inside City Hall, and [[person:judge-jason]] insists matters touching royal relics belong strictly to [[location:the-eye]].",
     "territoryTurns": [
-      { "type": "band", "thetaStart": 1.4, "thetaEnd": 3.0, "offset": 56 }
+      {
+        "type": "band",
+        "thetaStart": 1.4,
+        "thetaEnd": 3,
+        "offset": 56
+      }
     ],
     "status": "canon",
     "spoilerArc": 0
@@ -131,7 +143,7 @@
     "type": "noble-house",
     "motto": "Lord of Mirror Lake",
     "seatId": "lakeshore",
-    "foundedEra": "recent-years",
+    "foundedEra": "age-of-crowns",
     "heraldry": {
       "primary": "#2a5c62",
       "secondary": "#dce3e0",
@@ -139,10 +151,15 @@
       "pattern": "chevron",
       "emblem": "oar-wheel"
     },
-    "summary": "Wealthy countship of Lakeshore held by Count Paxis and his royal-blooded wife Lady Elara until the town's destruction.",
-    "description": "Ruled from a town manor along [[location:lakeshore]]'s winding streets, House Paxis became tied to [[lineage:the-crown]] five years earlier when **[[person:count-paxis]]** married the distant royal relation **[[person:lady-elara]]** after his first wife's death.\n\nServed by the flustered retainer **[[person:edgar]]**, the house fell into terror and grief following Lady Elara's sudden disappearance and the subsequent [[event:fall-of-lakeshore]].",
+    "summary": "Wealthy countship of Lakeshore and Mirror Lake held by Count Paxis and his royal-blooded wife Lady Elara until the town's fiery annihilation.",
+    "description": "Ruling the thriving fishing and timber-trade shores of [[location:lakeshore]], [[location:mirror-lake]], and nearby [[location:greywater-landing]] from a comfortable stone manor tucked behind the market square, House Paxis grew wealthy on smoked fish, boat timber, and road dues coming off the [[location:elder-wood]] pass.\n\nFive years prior to [[event:fall-of-lakeshore]], widower **[[person:count-paxis]]** elevated his house's prestige by marrying **[[person:lady-elara]]**—a spirited young woman carrying distant royal blood of [[lineage:the-crown]]. That marriage bound Lakeshore under strict royal scrutiny, making any harm to Elara a capital offense punishable by gallows or block.\n\nServed faithfully by flustered steward **[[person:edgar]]** and town watch officer **[[person:orric]]**, the house collapsed in grief, terror, and ash when Elara vanished into smoke and the Dragon Knight sealed the entire town in fire.",
     "territoryTurns": [
-      { "type": "band", "thetaStart": 6.1, "thetaEnd": 8.6, "offset": 56 }
+      {
+        "type": "band",
+        "thetaStart": 6.1,
+        "thetaEnd": 8.6,
+        "offset": 56
+      }
     ],
     "status": "canon",
     "spoilerArc": 0
@@ -153,7 +170,7 @@
     "type": "guild",
     "motto": "Wealth Along the Forest Road",
     "seatId": "the-eye",
-    "foundedEra": "recent-years",
+    "foundedEra": "age-of-crowns",
     "heraldry": {
       "primary": "#496244",
       "secondary": "#ede2c7",
@@ -161,8 +178,8 @@
       "pattern": "party-per-pale",
       "emblem": "wheat-coil"
     },
-    "summary": "Wealthy merchant family known by reputation even to Sir Glenn; funded Revenge unknowingly through Lynoleus Westford's final reward.",
-    "description": "Known even to [[person:sir-glenn]], the Westford merchant house lost **[[person:lynoleus-westford]]** and his daughter **[[person:lya-westford]]** in a bandit ambush on the forest road to [[location:the-eye]] a few years prior. Their bag of jewels—given to sixteen-year-old [[person:caan-salvas]] for rescuing them—paid [[person:edric-ironhand]] in advance to forge [[item:revenge]].",
+    "summary": "Wealthy merchant dynasty known by reputation even to Sir Glenn; unwittingly funded Revenge through Lynoleus Westford's final reward.",
+    "description": "One of the oldest merchant dynasties keeping limestone townhouses in [[location:the-eye]]'s middle rings, House Westford built immense fortune moving [[location:grainford]] grain, [[location:oakhaven]] hardwood, and southern jewelry along the King's Road. Even [[person:sir-glenn]] recognizes the Westford name instantly.\n\nYears ago, the house struck a prestigious marriage alliance with [[lineage:the-crown]]—yet tragedy battered its senior line when **[[person:lynoleus-westford]]** and his daughter **[[person:lya-westford]]** fell victim to [[event:westford-convoy-ambush]]. Rewarded with [[item:westford-treasure-bag]] for saving them the first day, sixteen-year-old [[person:caan-salvas]] unwittingly paid [[person:edric-ironhand]] to forge [[item:revenge]]—haunted forever by bandits finding and murdering both Westfords the following morning.\n\nNow steered coldly by surviving kinsman [[person:aldous-westford]] inside [[location:the-eye]], the house pours generous coin into hunting [[person:red-kaleb]]'s bandits while carefully watching royal merchant tariffs—unaware how deeply [[item:westford-treasure-bag]] altered the fate of the entire kingdom.",
     "territoryTurns": [],
     "status": "canon",
     "spoilerArc": 1
@@ -181,8 +198,8 @@
       "pattern": "quarter",
       "emblem": "oar-wheel"
     },
-    "summary": "The innkeeping family of Lakeshore's largest inn—the widowed father, daughters Nadya and Zaya, and their blacksmith uncle.",
-    "description": "Operating the large timber-framed thatched inn beside [[location:mirror-lake]], the family stood at the emotional heart of the Lakeshore arc. The [[person:lakeshore-innkeeper]] died bravely swinging a chair against the demonic bird swarm to protect his daughters; **[[person:nadya]]** died when Caan's wild sword-slash collapsed a roof onto her; only younger sister **[[person:zaya]]** survived, pulled unconscious from the flames by [[person:annie]].",
+    "summary": "The warm innkeeping family of Lakeshore's grandest thatched inn—the widowed father, daughters Nadya and Zaya, and their blacksmith uncle.",
+    "description": "Running the spacious timber-framed thatched inn overlooking [[location:mirror-lake]], this close-knit townsfolk family embodied the warmth and tragedy of [[location:lakeshore]]. Widowed years earlier, the **[[person:lakeshore-innkeeper]]** raised sharp-eyed, affectionate elder daughter **[[person:nadya]]** and shy, dough-rolling younger daughter **[[person:zaya]]** beside his stout brother, the town's blacksmith.\n\nTheir hearth sheltered [[lineage:glenn-company]] during [[event:elaras-disintegration]], heard [[person:caan-salvas]] weep over his past crimes, and concealed the [[item:white-dagger-shard]] beneath a scorched upper floorboard throughout the inferno. Only Zaya survived [[event:fall-of-lakeshore]], pulled unconscious from flames by [[person:annie]] and spared under the [[lore:royal-knights-and-secrecy|Witness Protocol]] solely because she saw nothing.\n\nRemembered gently by scarred fishermen from [[location:greywater-landing]] and the weeping survivor [[person:zaya]], their hearth lives on through warm memories of flaky meat pies, uncle [[person:torin-lakeshore-smith]]'s heavy hammer, and [[person:nadya]]'s fierce grace toward Caan Salvas.",
     "territoryTurns": [],
     "status": "canon",
     "spoilerArc": 0
@@ -201,10 +218,511 @@
       "pattern": "spiral-field",
       "emblem": "spiral-field"
     },
-    "summary": "Vanished ancient empire whose lost arts created the seven Enchanted Weapons and the Fortress of Veils inside Mount Umbra.",
-    "description": "Recorded only in crumbling texts like the [[item:chronicles-forgotten-kingdom]], this extinct civilization raised the **Fortress of Veils** ([[location:shadowcliff-castle]]) and may have used [[location:ashenburg]] as its capital. Its lost forging methods produced the [[lore:seven-enchanted-weapons]]. Demons remain irresistibly drawn to its ruins wherever lingering magic, history, and death endure.",
+    "summary": "Vanished prehistoric empire whose lost arts created the seven Enchanted Weapons, the Fortress of Veils, and the silent wards of the Elder Wood.",
+    "description": "Known solely through frayed manuscripts like [[item:chronicles-forgotten-kingdom]], worn boundary runestones, and impossible stonework left behind across the Spiral, this extinct civilization raised the **Fortress of Veils** ([[location:shadowcliff-castle]]), laid seamless drowned arches at [[location:whispering-weir]], and may have built its ancient capital beneath modern [[location:ashenburg]].\n\nIts supreme legacy endures in metallurgy and threshold magic: the **[[lore:seven-enchanted-weapons|seven original Enchanted Weapons]]**, indestructible pale stone, silver-veined architecture, and towering outer marvels beyond the King's Road—the [[location:glass-wastes]], [[location:mirror-sea-dunes]], [[location:bone-cathedral]], and [[location:celestial-falls]]. Demons gather obsessively around its ruins wherever ancient power and death linger.",
     "territoryTurns": [],
     "status": "canon",
     "spoilerArc": 0
+  },
+  {
+    "id": "house-corvin",
+    "name": "House Corvin",
+    "type": "noble-house",
+    "motto": "Watch the Eaves, Guard the Road",
+    "seatId": "oakhaven",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#3d5a3b",
+      "secondary": "#261e17",
+      "accent": "#d9c79b",
+      "pattern": "chevron",
+      "emblem": "stag-antler"
+    },
+    "summary": "Wealthy timber barons of Oakhaven (the Spiral's third-largest city) patrolling the southern border of the Elder Wood.",
+    "description": "Governing [[location:oakhaven]] and the southern King's Road hamlet of [[location:mossbridge]], House Corvin draws vast timber, barrel, and carriage revenues while enforcing strict royal forestry charters that forbid felling deep inside the silent [[location:elder-wood]].\n\nAncestral allies of [[lineage:the-crown]]—having sent a daughter into the royal house generations ago—the Corvins run mounted road-wardens along the dark wooded stretches northward to [[location:watchtower-outcrop]]. Ever since a night terror swept Oakhaven's gabled rooftops in past generations, every Corvin heir swears an oath never to extinguish the timber gates' iron watch-lanterns between dusk and bell-dawn.\n\nBalancing sawyer wealth from [[lineage:the-timberwrights-guild]] with mounted road patrols down past [[location:mossbridge]] and [[location:pinehollow-camp]], House Corvin stays forever vigilant—keeping cold-iron spearheads sharp and night watch lanterns burning high atop Antler Hall.",
+    "territoryTurns": [
+      {
+        "type": "band",
+        "thetaStart": 3.05,
+        "thetaEnd": 4.55,
+        "offset": 56
+      }
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-bracken",
+    "name": "House Bracken",
+    "type": "noble-house",
+    "motto": "Tempered in Cold Iron",
+    "seatId": "ironhearth",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#5e2c23",
+      "secondary": "#302b29",
+      "accent": "#e3a857",
+      "pattern": "fess",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Stern industrial lords of Ironhearth (fourth-largest city) and Saltmere, forging the steel and barricade iron of the Spiral.",
+    "description": "Blunt-spoken, soot-fingered, and proud of practical strength over courtly poetry, House Bracken commands [[location:ironhearth]]'s blast furnaces and [[location:saltmere]]'s brine pans under close alliance with [[lineage:the-ironwright-conclave]]. Their armor bears blackened matte finishes instead of Heartland polish—built to resist wet rust, ash, and beast claws.\n\nMarried into [[lineage:the-crown]] in earlier centuries, House Bracken grows increasingly frustrated by heavy Heartland grain tariffs and the Crown's secrecy while Second Arm raids push closer to their slag walls.\n\nWorking hand-in-glove with [[person:master-garrick-anvil]] and [[person:chainwright-boris]], House Bracken fortifies [[location:soot-bridges]] and [[location:ironhearth]]'s double gates against every threat spilling out past [[location:shivering-tarn]].",
+    "territoryTurns": [
+      {
+        "type": "band",
+        "thetaStart": 10.2,
+        "thetaEnd": 11.4,
+        "offset": 56
+      }
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-greymoor",
+    "name": "House Greymoor",
+    "type": "noble-house",
+    "motto": "Ring the Bell Before the Fog",
+    "seatId": "bellwether-keep",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#4a5560",
+      "secondary": "#1d2228",
+      "accent": "#d4c39e",
+      "pattern": "saltire",
+      "emblem": "wolf-fang"
+    },
+    "summary": "Rugged Second Arm highland lords holding Bellwether Keep, Wooltown, and Mistford—kin to young melee knight Sir Gyldon.",
+    "description": "Hardened by centuries of sleet, sheep rustlers, and prowling Outer Arm beasts, House Greymoor defends the highland spine between [[location:mistford]], [[location:wooltown]], and [[location:bellwether-keep]]. Their sons train early with balanced twin short swords—a family fencing style carried southward by [[person:sir-gyldon]] during [[event:ashenburg-melee]].\n\nThough rich in pride and ancient marriage bonds to [[lineage:the-crown]], the Greymoors quietly struggle to fund permanent patrols against worsening Second Arm restlessness, leaving their knights eager for tourney purses and royal appointments.\n\nBalancing shrinking highland wool revenue across [[location:kettleford]], [[location:wooltown]], and [[location:mistford]] while guarding lonely landmarks like [[location:wulfgars-cairn]], the Greymoors cling proudly to old grit and matched short swords.",
+    "territoryTurns": [
+      {
+        "type": "band",
+        "thetaStart": 9.2,
+        "thetaEnd": 10.1,
+        "offset": 56
+      }
+    ],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-halden",
+    "name": "House Halden",
+    "type": "noble-house",
+    "motto": "Bright Metal, Quiet Tongue",
+    "seatId": "silvervein-hold",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#2d3b4e",
+      "secondary": "#a8b2bd",
+      "accent": "#f2e8cf",
+      "pattern": "party-per-pale",
+      "emblem": "scales-sword"
+    },
+    "summary": "Secretive ridge barons of Silvervein Hold controlling royal silver assaying and fine blade-edging metal across the Spiral.",
+    "description": "Perched quietly above the eaves of the [[location:elder-wood]] at [[location:silvervein-hold]], House Halden holds a prized hereditary charter from [[lineage:the-crown]]: only Halden-assayed silver enters the Eye's royal mints. That quiet monopoly makes the house discreetly wealthier than many sprawling valley counts.\n\nHalden smiths also supply thin silver strips hammered onto demon-hunting swords and ward-scrolls, earning tight working ties with [[lineage:the-lantern-guild]] and cautious respect from travelers like [[person:sir-glenn]].\n\nTheir secretive assay seal guarantees true coin purity from [[location:grainford]] to [[location:crownwatch-gate]], earning quiet respect even from suspicious smiths inside [[lineage:the-ironwright-conclave]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "house-verne",
+    "name": "House Verne",
+    "type": "noble-house",
+    "motto": "Ink Endures Longer Than Steel",
+    "seatId": "the-eye",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#2c4263",
+      "secondary": "#f0e7d1",
+      "accent": "#b58d3b",
+      "pattern": "fess",
+      "emblem": "compass-quill"
+    },
+    "summary": "Refined scholarly noble house of the Eye's Scholar's Tier—longtime patrons of the Royal Library and family of Aris's betrothed.",
+    "description": "Owning tall shuttered townhouses two lanes downhill from the Royal Library in [[location:the-eye]], House Verne trades quiet influence over court records, tax audits, and diplomatic charters rather than marshaling soldiers. Its matriarchs have endowed three entire reading galleries inside the capital.\n\nLong-standing family arrangements linked House Verne to young nobleman **[[person:aris]]**—who sheepishly blurts out he is *\"long betrothed\"*—yet Aris's dismissal-dodging leap into [[lineage:glenn-company]] strained those polite parlor plans to the breaking point.\n\nToday the scholarly house's patience is personified by [[person:lady-beatrice-verne]], [[person:aris]]'s composed, razor-witted betrothed waiting back in [[location:the-eye]].\n\nPreserving fragile ink traditions alongside [[person:master-archivist-corwin]] and poised [[person:lady-beatrice-verne]], House Verne quietly anchors the intellectual conscience of the Scholar's Tier—occasionally brushing uneasily against whispers of [[lineage:the-vault-seekers]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-royal-guard",
+    "name": "The Royal Guard",
+    "type": "order",
+    "motto": "Unbroken Before the Spire",
+    "seatId": "crownwatch-gate",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#7d201c",
+      "secondary": "#d4ab4e",
+      "accent": "#f7efd8",
+      "pattern": "quarter",
+      "emblem": "portcullis"
+    },
+    "summary": "Elite mortal household regiment defending The Eye, Crownwatch Gate, and the King's person—coveted seat of ambition for warriors like Manrock.",
+    "description": "Distinct from the mythic winged [[lineage:the-royal-knights]], the Royal Guard forms the realm's highest mortal military fraternity: disciplined men-at-arms clad in polished crimson-and-steel plate holding the High Spire, Council Ring, and [[location:crownwatch-gate]]. Admission carries lifelong pay, noble standing, and tax-free quarters inside [[location:the-eye]].\n\nPositions open rarely—usually only in death. One week before [[event:ashenburg-melee]], frail veteran **[[person:sir-leonard]]** died of fever, sparking fierce maneuvering by **[[person:manrock]]** to win the empty cloak through tourney glory.\n\nUnder iron-spined [[person:commander-aldric-vance]], crimson-cloaked troopers like [[person:sergeant-tomas-bell]] and ambitious [[person:royal-guard-sergeant-kyle]] stand unblinking outside the marble stair landings—proudly guarding mortal order while knowing little of the true inhuman storms waged by the Seven Knights.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "order-of-the-sun-dial",
+    "name": "Order of the Sun-Dial",
+    "type": "order",
+    "motto": "Count Every Shadow, Name Every Year",
+    "seatId": "sunspire-abbey",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#a67b2e",
+      "secondary": "#efe4c6",
+      "accent": "#3b2f24",
+      "pattern": "spiral-field",
+      "emblem": "sun-spiral"
+    },
+    "summary": "Monastic order of astronomers, archivists, and timekeepers based at Sunspire Abbey, preserving duplicate histories and calendar tables.",
+    "description": "Wearing unbleached flax robes belted in brass cord, brothers and sisters of the Sun-Dial keep the Spiral's shared reckoning of seasons, eclipses, and dry-year records from atop [[location:sunspire-abbey]]. Though devoutly honoring the plural Gods alongside folk tradition, they approach history like jewelers—weighing every charter and oral legend against weather tallies.\n\nTheir locked lower vaults secretly safeguard torn pre-Truce fragments scrubbed out of [[location:the-eye]]'s Royal Library, making the abbey a quiet prize for curious scholars like [[person:aris]].\n\nGuided by serene [[person:abbess-mira-dawn]], blind [[person:brother-hale-scribe]], and earnest [[person:archivist-novice-jude]], the Order tends distant ridge altars like [[location:thornwall-shrine]] while safeguarding [[item:codex-of-kan-and-shah]] against imperial forgetfulness.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-ashen-watch",
+    "name": "The Ashen Watch",
+    "type": "order",
+    "motto": "We Hold the Rim So the Eye May Sleep",
+    "seatId": "harrowgate",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#32383b",
+      "secondary": "#7d3d28",
+      "accent": "#e0d6be",
+      "pattern": "bend",
+      "emblem": "lantern-eye"
+    },
+    "summary": "Grim frontier brotherhood manning Harrowgate, Ashveil Bastion, Slag Hollow, Bone Ferry, and Frostfen along the bleak Third Arm.",
+    "description": "Forged from border veterans, exiled younger sons, pardoned poachers, and convicts earning their names back in coal-smoke, the Ashen Watch forms the thin iron crust between the foul [[location:third-arm-frontier|Third Arm]] and the wealthier inner rings. Their oiled-wool cloaks smell permanently of pitch-smoke, dried saltfish, and damp ash.\n\nEvery recruit swears to keep at least one lantern burning through the watch-bell and to burn the fallen on high stone pyres so no corpse-demon claims a dead brother's shell.\n\nFrom [[person:marshal-kane-ashen]] at [[location:harrowgate]] and [[person:warden-greaves-ashveil]] at [[location:ashveil-bastion]] down to [[person:scout-tamsin]], [[person:ferryman-corin]], and [[person:bog-warden-marta]], their bruised ranks stand tirelessly across [[location:gallows-ridge]], [[location:bramblekeep]], and [[location:rimewatch-beacon]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-lantern-guild",
+    "name": "The Lantern Guild",
+    "type": "guild",
+    "motto": "Bleed the Fever, Hold the Flame",
+    "seatId": "the-eye",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#1f5a55",
+      "secondary": "#efe7cf",
+      "accent": "#d99e36",
+      "pattern": "party-per-pale",
+      "emblem": "lantern-eye"
+    },
+    "summary": "Realm-wide guild of apothecaries, surgeons, and leech-masters trained to distinguish mundane fevers from demonic Soulrot.",
+    "description": "Founded after a terrifying border outbreak generations ago, the Lantern Guild trains sworn physicians carrying brass oil-lanterns etched with pale green glass. Its masters run clean clinics inside [[location:the-eye]], [[location:ashenburg]], [[location:oakhaven]], and [[location:ironhearth]], maintaining strict quarantine protocols for unexplained black-veined fevers.\n\nGuild healers openly confess **bloodletting and leeches** can only slow—never cure—true [[lore:soulrot-and-shards|Soulrot]], buying precious days in hopes of finding a forbidden weapon. Any Lantern apothecary who witnesses an impossible recovery is bound by royal writ to dispatch sealed ink notices straight to [[location:crownwatch-gate]].\n\nEstablished by [[person:princess-clara-solvane]] during [[event:founding-lantern-guild]], the guild operates green-glass clinics in every walled city.\n\nDirected by [[person:arch-physician-lysa]] and supplied by reed-walkers like [[person:leech-keeper-hester]], Guild apothecaries trade [[item:treatise-on-soulrot]] notes calmly across all four walled cities.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-ironwright-conclave",
+    "name": "The Ironwright Conclave",
+    "type": "guild",
+    "motto": "Fire Remembers Every Hammerblow",
+    "seatId": "ironhearth",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#423934",
+      "secondary": "#993b24",
+      "accent": "#e5b869",
+      "pattern": "saltire",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Ancient smiths' guild governing ore quality, weapon tempers, apprenticeships, and trade secrets across Ironhearth, Redstone, and the Eye.",
+    "description": "Controlling blast furnaces from [[location:redstone-foundry]] to [[location:ironhearth]] while exchanging ceremonial marks with the Royal Forge of [[person:edric-ironhand]] in [[location:the-eye]], the Ironwright Conclave jealously safeguards alloys, quenching oils, and cold-iron chaincraft.\n\nMaster smiths swear fierce skepticism toward \"sorcerous steel\": the sudden rumors of [[item:revenge]] emerging unmarred and razor-keen from Edric's workshop sent quiet panic through every Conclave hall from the Heartland to the Second Arm.\n\nIts capital forge entered its modern chapter during [[event:edric-inherits-forge]], years before [[item:revenge]] startled the entire guild.\n\nAnchored by [[person:master-garrick-anvil]], [[person:talia-bracken]], [[person:chainwright-boris]], and silently watched apprentice [[person:apprentice-finn-forge]], the Conclave treasures pure flame—remaining quietly shaken by how [[item:revenge]] defied every known metallurgical law.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-gilded-ledger",
+    "name": "The Gilded Ledger",
+    "type": "guild",
+    "motto": "Copper Builds the Road, Silver Keeps It Open",
+    "seatId": "ashenburg",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#8f6524",
+      "secondary": "#262018",
+      "accent": "#f5e6bd",
+      "pattern": "fess",
+      "emblem": "wheat-coil"
+    },
+    "summary": "Powerful caravan consortium managing toll bridges, tourney wagering, road insurance, and outer-border trade posts from Hollow River to Blackbriar.",
+    "description": "Headquartered beside Bell Square in [[location:ashenburg]] with counting-houses spanning [[location:hollow-river-crossing]], [[location:blackbriar-market]], and [[location:salt-tooth-crossing]], the Gilded Ledger binds merchant caravans into mutual escort pacts. When the Heartland drought slashed harvests, Ledger factors turned aggressively toward timber futures, tourney betting books, and steep loan interest.\n\nTheir brass-sealed bills of exchange let wealthy merchants travel lightly without lugging chests of silver—though mercenaries like [[person:caan-salvas]] sneer that Ledger ink steals faster than forest bandits.\n\nFrom [[person:factor-voss-ledger]]'s wagering desks in [[location:ashenburg]] to [[person:toll-master-joren]]'s bridge coins and [[person:broker-sable]]'s chalkboards in [[location:blackbriar-market]], Ledger ink follows every rolling wheel in the realm.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "court-of-the-iron-warden",
+    "name": "Court of the Iron Warden",
+    "type": "order",
+    "motto": "Await the Cracked Veil",
+    "seatId": "shadowcliff-castle",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#3d281e",
+      "secondary": "#111010",
+      "accent": "#5ea0c9",
+      "pattern": "spiral-field",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Ancient militant host of the Souled sworn directly to the Iron Warden inside Shadowcliff Castle—disciplined veterans of the Old Way.",
+    "description": "Centered on the jagged black throne of [[location:shadowcliff-castle]], the Court gathers ancient soldiers, scouts, and enforcers who cling to older discipline rather than mindless rage. Led by **[[person:the-iron-warden]]**, with trusted emissaries like **[[person:dandan]]** and battered enforcer **[[person:curran]]**, the Court prizes patience, relics, and restoring lost balance before Kan and Shah.\n\nUnlike wild Outer Arm packs, the Iron Warden's circle forbids wasting ancient spirits in futile assaults—until the startling emergence of [[item:revenge]] and [[item:white-dagger-shard]] compels hundreds of restless souls down upon [[location:lakeshore]].\n\nReinforced by ancient guardians like [[person:silent-sentinel-umbra]], mute scout [[person:sable-wing]], and tracking hounds [[person:varg-sulfur-hound]] and [[person:vein-drinker]], the Court favors patient centuries over hasty slaughter.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "the-velvet-web",
+    "name": "The Velvet Web",
+    "type": "order",
+    "motto": "Every Debt Finds Its Raven",
+    "seatId": "crowspire-ruins",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#261d2e",
+      "secondary": "#0f0c12",
+      "accent": "#c9a34c",
+      "pattern": "quarter",
+      "emblem": "raven-wing"
+    },
+    "summary": "Espionage and Grievance-brokerage network of the Souled centered at Crowspire Ruins—associated with Zyx and shapeshifter infiltrators.",
+    "description": "Where the [[lineage:court-of-the-iron-warden]] brings bronze armor and ancient spears, the Velvet Web wields yellow-eyed mimicry, laughing ravens, sewer whispers, and ironclad **[[lore:the-grievance|Grievances]]**. Operating silently out of [[location:crowspire-ruins]] and associated in rumor with **[[person:zyx]]** and the **[[person:cloaked-shapeshifter]]**, its agents infiltrate city gatehouses, prisons, and merchant alleys.\n\nMany Web operatives trade information *across* the Souled factions rather than pledging blind fealty—quietly watching both [[person:sir-glenn]] and the brand-new eighth blade [[item:revenge]] with sharp calculation.\n\nOperating silently through [[person:glass-bellied-crow|translucent-ribbed crows]], polite road mimics like [[person:hollow-bailiff]], grievance hound [[person:oath-gnawer]], and cellar archivist [[person:orenth-pale-scribe]], the Web weaves invisible threads straight across [[location:crow-gallows]] toward the Heartland.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "the-cinder-choir",
+    "name": "The Cinder Choir",
+    "type": "order",
+    "motto": "Sing Until the Crown Burns Cold",
+    "seatId": "citadel-of-shah",
+    "foundedEra": "the-truce",
+    "heraldry": {
+      "primary": "#631f1a",
+      "secondary": "#1e1614",
+      "accent": "#f09438",
+      "pattern": "chevron",
+      "emblem": "flame-chalice"
+    },
+    "summary": "Zealous apocalyptic sect of the Souled gathered inside the scorched Citadel of Shah, demanding fiery retribution rather than peaceful truce.",
+    "description": "Nested within the blackened ash-tiers of [[location:citadel-of-shah]], the Cinder Choir rejects every dream of gentle reconciliation under the Old Way. Their chants echo across the Third Arm ravines in rasping dissonant harmonies, calling for total fire against [[location:the-eye]] and the extermination of every Royal Knight.\n\nOften clashing philosophically with [[person:the-iron-warden]]'s patient restraint, Choir zealots drive patchwork monsters and fire-crazed swarms forward across [[location:graveyard-of-banners]] whenever war-drums stir.\n\nRecent drums echoed loud enough to spark [[event:third-arm-banners-stir]], pulling restless outer packs inward.\n\nFueled by sulfur-tar dug inside [[location:brimstone-basin]] and roused constantly by [[person:vespera-of-the-ash]] and blind [[person:ash-singer-lyris]], the Choir grows fiercer with every drum-beat rolling across [[location:graveyard-of-banners]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 4
+  },
+  {
+    "id": "the-chain-lords-of-khor",
+    "name": "The Chain-Lords of Khor",
+    "type": "guild",
+    "motto": "Iron Holds What Coin Buys",
+    "seatId": "chainmarket-of-khor",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#7d5228",
+      "secondary": "#261e1a",
+      "accent": "#d9c29c",
+      "pattern": "saltire",
+      "emblem": "portcullis"
+    },
+    "summary": "Cruel mercantile oligarchy ruling the foreign slaver port of Chainmarket of Khor far beyond the Dreadthorn.",
+    "description": "Far beyond [[location:dreadthorn]] and the reach of the Spiral's royal writ, the Chain-Lords govern [[location:chainmarket-of-khor]] through harbor tariffs, hired desert spears, and brutal slave-auction houses. They sell human captives alongside glass, spice, and coral—a cruel system from which [[person:sir-glenn]] violently tore young [[person:annie]].\n\nSince Glenn's midnight raid slew one of their premier houses, Chain-Lord agents quietly offer fat gold bounties across [[location:salt-tooth-crossing]] for news of any white-armored winged knight stepping beyond the thorns.\n\nWealthy pit masters like [[person:magister-khor-voss]] bankroll sand-ring champions such as [[person:khor-pit-champion-zarek]] while plotting quietly to trap any white-armored knight daring cross [[location:dreadthorn]] again.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 3
+  },
+  {
+    "id": "steppe-riders-of-the-pale",
+    "name": "Steppe Riders of the Pale",
+    "type": "noble-house",
+    "motto": "No Stone Wall Outlives the Wind",
+    "seatId": "whispering-steppe",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#566957",
+      "secondary": "#cfc5aa",
+      "accent": "#8c5328",
+      "pattern": "fess",
+      "emblem": "stag-antler"
+    },
+    "summary": "Free nomadic horse-clans roaming the Whispering Steppe north-west of the Spiral, trading golden amber while shunning walled stone cities.",
+    "description": "Roamings in loose seasonal camps across the endless silver grass of [[location:whispering-steppe]], the Steppe Riders remember oral lineages older than House Solvane. They ride hardy short-backed ponies, carve spirals out of river amber, and keep watch from low hills over riders creeping near [[location:abyssal-rift]].\n\nStrictly forbidding stone walls, slave collars, and Royal Knight emblems on their plains, they trade horses and cured hides cautiously only at open border clearings past [[location:embercrag-watch]].\n\nGathering every high summer around [[location:nomads-well]] beneath [[person:khan-tark]] and blind [[person:steppe-shaman-sura]], the free clans remain living proof that humans thrive freely without kneeling beneath stone crowns.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-night-lanterns",
+    "name": "The Night-Lanterns",
+    "type": "order",
+    "motto": "Dry Oil, Cold Iron, Steady Boots",
+    "seatId": "blackbriar-market",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#2d3336",
+      "secondary": "#8c5323",
+      "accent": "#f2c14e",
+      "pattern": "bend",
+      "emblem": "lantern-eye"
+    },
+    "summary": "Independent mortal demon-hunting brotherhood operating across the Second Arm out of Blackbriar Market and Bramblekeep.",
+    "description": "Born decades back when rural towns grew tired waiting months for winged [[lineage:the-royal-knights]] to answer minor beast-raids, the Night-Lanterns unite hardened ex-watchmen, smith-daughters, and sharp-eyed orphans lacking magic or Enchanted steel. Led today by grizzled [[person:captain-varen-night]], forge-trained [[person:mira-cold-iron]], and nimble [[person:young-pip-lantern]], the band shelters between [[location:blackbriar-market]]'s **The Crooked Lantern** and the briar-choked cellar of [[location:bramblekeep]].\n\nThey survive purely on practical craft: heavy [[item:ashen-watch-lantern|pitch lanterns]], [[item:silver-salt-ward|Saltmere salt]], cold-iron halberds edged at [[location:silvervein-hold]], and ruthless caution. Unlike [[lineage:glenn-company]], the Night-Lanterns charge honest silver bounties per pelt or cleared cellar—never guessing the true angelic terror behind royal wings.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-red-road-outlaws",
+    "name": "The Red-Road Outlaws",
+    "type": "guild",
+    "motto": "The Crown Takes Wheat; We Take What Rolls",
+    "seatId": "amberwell",
+    "foundedEra": "recent-years",
+    "heraldry": {
+      "primary": "#632620",
+      "secondary": "#241c18",
+      "accent": "#d99e43",
+      "pattern": "saltire",
+      "emblem": "wolf-fang"
+    },
+    "summary": "Drought-swollen forest-road bandit syndicate led by scarred deserter Red Kaleb—responsible for the Westford convoy ambush.",
+    "description": "Emerging out of bitter Heartland patrol pay-cuts and three parched drought summers ([[event:onset-heartland-drought]]), the Red-Road Outlaws operate along wooded stretches linking [[location:amberwell]], [[location:cracked-causeway]], and the forest road toward [[location:the-eye]]. Led by paranoid deserter sergeant [[person:red-kaleb]], the gang struck [[event:westford-convoy-ambush]]—losing two men to sixteen-year-old [[person:caan-salvas]] before tracking down [[person:lynoleus-westford]] and [[person:lya-westford]] the following dawn.\n\nHunted today by both [[person:aldous-westford]]'s gold bounty and [[lineage:the-royal-guard]] patrols, Kaleb's ragged band survives by bribing crooked stable-boys, shifting fires nightly, and avoiding any knight flying winged crests.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "the-tourney-brotherhood",
+    "name": "The Tourney Brotherhood",
+    "type": "guild",
+    "motto": "Sand, Silver & Unbroken Teeth",
+    "seatId": "ashenburg",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#7a582b",
+      "secondary": "#2c3e50",
+      "accent": "#f5e8c8",
+      "pattern": "quarter",
+      "emblem": "scales-sword"
+    },
+    "summary": "Itinerant fraternity of melee fighters, armor-menders, referees, and heralds following Ashenburg's annual games and Heartland fairs.",
+    "description": "Every high summer ahead of [[person:count-ashgar]]'s annual tourney outside [[location:ashenburg]]'s north gate, a noisy wagon-train of hammered tin shields, painted pavilions, betting clerks tied to [[lineage:the-gilded-ledger]], and seasoned ring veterans rolls in across the Heartland. Uniting proud noble entrants like [[person:sir-gyldon]] and [[person:sir-ecco]] with brutal prize-fighters like [[person:manrock]] and weary mentors like [[person:old-knight-tourney-mentor|Old Ser Hal]], the Brotherhood enforces written tourney rules forbidding lethal blows.\n\nBehind loud cheers and silver purses, their camp serves as a lively rumor mill—carrying tales from [[location:amberwell]] horse fairs to [[location:lodgetown]]'s Split Antler brawls straight into Heartland ears.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 1
+  },
+  {
+    "id": "the-timberwrights-guild",
+    "name": "The Timberwrights' Guild",
+    "type": "guild",
+    "motto": "Straight Oak Holds Every Wall",
+    "seatId": "oakhaven",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#496244",
+      "secondary": "#5e3d23",
+      "accent": "#efe2c3",
+      "pattern": "fess",
+      "emblem": "anvil-peak"
+    },
+    "summary": "Wealthy Oakhaven consortium of master sawyers, bowyers, coopers, and wagonwrights controlling lumber trade across the First Arm.",
+    "description": "Backed closely by [[lineage:house-corvin]]'s royal forestry charter inside [[location:oakhaven]], the Timberwrights operate the roaring water-mills, cooperages, and bowyer stalls lining the river race—led in craft pride by artisans like [[person:bowyer-gideon]]. From seasoned wine barrels to stout carriage frames rolling past [[location:mossbridge]] and cutting teams at [[location:pinehollow-camp]], nearly every oak beam in the Spiral bears a Timberwright brand.\n\nTheir single unbreakable guild law forbids cutting a single silver-barked sapling inside the silent deep heart of [[location:elder-wood]]—enforced fiercely by both [[person:lord-roderick-corvin]] and cold superstitious dread.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-salt-caravan-pact",
+    "name": "The Salt-Caravan Pact",
+    "type": "guild",
+    "motto": "Four Wagons Together Beat the Fog",
+    "seatId": "saltmere",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#426b73",
+      "secondary": "#e8e2d5",
+      "accent": "#9c6f23",
+      "pattern": "party-per-pale",
+      "emblem": "wheat-coil"
+    },
+    "summary": "Mutual-escort convoy alliance hauling Saltmere brine, Wooltown cloaks, and border goods across foggy Second Arm passes to Salt-Tooth Crossing.",
+    "description": "Forged after harsh winter raids battered lone peddlers between [[location:saltmere]] and [[location:blackbriar-market]], the Salt-Caravan Pact pools merchant silver to hire armored spearmen, spare mules, and iron-tipped escort carts. Working alongside [[person:salt-master-bren]], [[person:mistford-bailiff-otto]], and border well-master [[person:caravan-captain-darik]], Pact wagon-masters enforce strict convoy discipline: minimum four carts, double pitch-lanterns after dusk, and shared salt rations during whiteouts.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-obsidian-sentinels",
+    "name": "The Obsidian Sentinels",
+    "type": "order",
+    "motto": "Silence Guards the Shroud",
+    "seatId": "shadowcliff-castle",
+    "foundedEra": "old-way",
+    "heraldry": {
+      "primary": "#17161a",
+      "secondary": "#363238",
+      "accent": "#9aa5b1",
+      "pattern": "spiral-field",
+      "emblem": "portcullis"
+    },
+    "summary": "Eerie, motionless black-armored guardians standing permanent vigil atop Shadowcliff Castle's Shroud curtain wall.",
+    "description": "Lining the jagged black-granite parapets of **the Shroud** overlooking the twin-tower Gatehouse of [[location:shadowcliff-castle]], the Obsidian Sentinels appear at first glance like carved basalt statues—until hollow visors track moving intruders silently across the frost-slick bailey. Commanded by towering [[person:silent-sentinel-umbra]], they wear matte-black volcanic plate forged long before [[event:the-truce-event|The Truce]].\n\nWhether ancient Souled bound in unbreakable sentinel oath or hollow constructs shaped by lost [[lineage:forgotten-kingdom]] craft remains fiercely debated even among hunters inside [[lineage:glenn-company]].",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 2
+  },
+  {
+    "id": "the-wreckers-of-ashen-coast",
+    "name": "Wreckers of the Ashen Coast",
+    "type": "guild",
+    "motto": "What the Fog Claims, the Tide Returns",
+    "seatId": "ashen-coast",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#2d3b42",
+      "secondary": "#1c1816",
+      "accent": "#c9a66b",
+      "pattern": "chevron",
+      "emblem": "oar-wheel"
+    },
+    "summary": "Solitary wreck-salvagers combing volcanic black beaches and the Sunken Lighthouse for ancient brass, ambergris, and spiral shells.",
+    "description": "Living light behind driftwood lean-tos along the howling surf of [[location:ashen-coast]], these tough coastal scavengers—exemplified by keen-eyed [[person:wreck-salvager-yara]]—map low spring tides exposing pre-Truce stone piers reaching toward [[location:sunken-lighthouse]]. Clannish, salt-toughened, and deeply suspicious of royal tax collectors, they trade antique sea-bleached spiral shells and brass curiosities cautiously northward only twice a year.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 0
+  },
+  {
+    "id": "the-vault-seekers",
+    "name": "The Vault-Seekers",
+    "type": "order",
+    "motto": "Look at the Eyes After the Vigil",
+    "seatId": "the-eye",
+    "foundedEra": "age-of-crowns",
+    "heraldry": {
+      "primary": "#3d2c4a",
+      "secondary": "#1b1621",
+      "accent": "#d9b059",
+      "pattern": "saltire",
+      "emblem": "lantern-eye"
+    },
+    "summary": "Whispered underground circle of scholars and nervous noble sympathizers inside The Eye piecing together Lyra's and Gareth's forbidden discoveries.",
+    "description": "Born silently in candlelit cellars beneath [[location:the-eye]]'s Scholar's Tier after [[event:exile-of-prince-gareth]], the Vault-Seekers possess zero armies and zero public crest—only copied margin scraps, locked duplicate charters smuggled down from [[location:sunspire-abbey]], and quiet horror over the **Vigil of the Crown**. Sympathetic minds inside the circle whisper of [[person:princess-lyra-solvane]]'s reversed handwriting discovery and eagerly guard copies of [[item:codex-of-kan-and-shah]].\n\nThough [[person:princess-aurelia-solvane]] walks dangerously close to their shadows clutching [[item:isolde-silver-locket]], the Seekers stay terrified of drawing a single sideways glance from [[person:the-serpent-knight]]'s informants.",
+    "territoryTurns": [],
+    "status": "expanded",
+    "spoilerArc": 4
   }
 ]

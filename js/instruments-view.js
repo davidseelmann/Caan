@@ -9,7 +9,7 @@ import { escapeHtml } from './data-store.js';
 export function renderInstrumentsView(container, store, options = {}) {
   const audit = store.runIntegrityAudit();
   const completionPct = audit.total
-    ? Math.round((audit.canonCount / audit.total) * 100)
+    ? Math.round(((audit.canonCount + audit.expandedCount) / audit.total) * 100)
     : 0;
 
   let originId = 'ashenburg';
@@ -56,11 +56,11 @@ export function renderInstrumentsView(container, store, options = {}) {
         <!-- Instrument 2: World Ledger & Integrity Auditor -->
         <section class="instrument-card" id="world-ledger">
           <h2>2. World Ledger &amp; Integrity Auditor</h2>
-          <p class="instrument-desc">Live summary of canonical data extracted from <em>Demon_Hunters_4.docx</em> and cross-reference link health.</p>
+          <p class="instrument-desc">Live summary of canonical data from <em>Demon_Hunters_4.docx</em> alongside expanded codex lore and link health.</p>
 
           <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:0.72rem;color:var(--ink-muted)">
-            <span>Canon Coverage</span>
-            <span>${audit.canonCount} / ${audit.total} entries (${completionPct}%)</span>
+            <span>Codex Coverage (${audit.canonCount} Canon · ${audit.expandedCount} Expanded)</span>
+            <span>${audit.canonCount + audit.expandedCount} / ${audit.total} (${completionPct}%)</span>
           </div>
           <div class="progress-bar"><div class="progress-fill" style="width:${completionPct}%"></div></div>
 
@@ -182,7 +182,8 @@ export function renderInstrumentsView(container, store, options = {}) {
       <div class="field"><label for="b-name">Name</label><input class="field-input" id="b-name" placeholder="e.g. Council Hall" value="Council Hall"/></div>
       <div class="field"><label for="b-status">Status</label>
         <select class="field-select" id="b-status">
-          <option value="canon" selected>canon</option>
+          <option value="expanded" selected>expanded</option>
+          <option value="canon">canon</option>
         </select>
       </div>`;
 

@@ -297,11 +297,13 @@ export async function loadDataStore() {
 
     const allRecords = [...locations, ...lineages, ...people, ...events, ...lore, ...items, ...stories];
     const canonCount = allRecords.filter((r) => r.status === 'canon').length;
-    const placeholderCount = allRecords.length - canonCount;
+    const expandedCount = allRecords.filter((r) => r.status === 'expanded').length;
+    const placeholderCount = allRecords.length - canonCount - expandedCount;
 
     return {
       total: allRecords.length,
       canonCount,
+      expandedCount,
       placeholderCount,
       issues,
       counts: {

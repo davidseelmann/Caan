@@ -47,8 +47,8 @@ const checkUniqueIds = (name, arr) => {
     }
     if (seen.has(rec.id)) addError(`[${name}] Duplicate id "${rec.id}"`);
     seen.add(rec.id);
-    if (rec.status !== 'canon') {
-      addError(`[${name}:${rec.id}] Expected status "canon", found "${rec.status}"`);
+    if (rec.status !== 'canon' && rec.status !== 'expanded') {
+      addError(`[${name}:${rec.id}] Expected status "canon" or "expanded", found "${rec.status}"`);
     }
   }
 };
@@ -147,11 +147,42 @@ for (const p of people) {
   const lbl = `[person:${p.id}]`;
   checkRef(lbl, 'lineage', p.lineageId);
   checkRef(lbl, 'location', p.locationId);
-  for (const pid of p.parents || []) checkRef(lbl, 'person', pid);
-  for (const cid of p.children || []) checkRef(lbl, 'person', cid);
-  for (const sid of p.spouse || []) checkRef(lbl, 'person', sid);
+  for (const pid of p.parents || []) {
+    checkRef(lbl, 'person', pid);
+    const parent = registries.person.get(pid);
+    if (parent && !(parent.children || []).includes(p.id)) {
+      addError(`${lbl} lists parent "${pid}", but [person:${pid}] does not list "${p.id}" in children`);
+    }
+  }
+  for (const cid of p.children || []) {
+    checkRef(lbl, 'person', cid);
+    const child = registries.person.get(cid);
+    if (child && !(child.parents || []).includes(p.id)) {
+      addError(`${lbl} lists child "${cid}", but [person:${cid}] does not list "${p.id}" in parents`);
+    }
+  }
+  for (const sid of p.spouse || []) {
+    checkRef(lbl, 'person', sid);
+    const spRec = registries.person.get(sid);
+    if (spRec && !(spRec.spouse || []).includes(p.id)) {
+      addError(`${lbl} lists spouse "${sid}", but [person:${sid}] does not list "${p.id}" in spouse`);
+    }
+  }
   scanInlineLinks(lbl, p.summary);
   scanInlineLinks(lbl, p.biography);
+}
+
+// Check map pin proximity (warn if two pins are closer than 30px)
+const resolvedLocs = locations.map((loc) => ({ id: loc.id, pt: resolvePoint(loc) })).filter((x) => x.pt);
+for (let i = 0; i < resolvedLocs.length; i++) {
+  for (let j = i + 1; j < resolvedLocs.length; j++) {
+    const a = resolvedLocs[i];
+    const b = resolvedLocs[j];
+    const d = Math.hypot(a.pt.x - b.pt.x, a.pt.y - b.pt.y);
+    if (d < 30) {
+      warnings.push(`Map pin proximity: "${a.id}" and "${b.id}" are only ${d.toFixed(1)}px apart`);
+    }
+  }
 }
 
 for (const ev of events) {
@@ -204,11 +235,20 @@ const rows = [
   ['Story Chapters', stories.length],
 ];
 
-console.log('\nThe Spiral — Canonical Lore Validation Summary');
+const allSets = [locations, lineages, people, events, lore, items, stories];
+const totalEntries = allSets.reduce((s, a) => s + a.length, 0);
+const canonTotal = allSets.reduce((s, a) => s + a.filter((r) => r.status === 'canon').length, 0);
+const expandedTotal = allSets.reduce((s, a) => s + a.filter((r) => r.status === 'expanded').length, 0);
+
+console.log('\nThe Spiral — Living Codex Validation Summary');
 console.log('──────────────────────────────────────────────');
 for (const [label, count] of rows) {
   console.log(`  ${label.padEnd(26)} ${String(count).padStart(4)}`);
 }
+console.log('──────────────────────────────────────────────');
+console.log(`  ${'Total Entries'.padEnd(26)} ${String(totalEntries).padStart(4)}`);
+console.log(`  ${'  Manuscript Canon'.padEnd(26)} ${String(canonTotal).padStart(4)}`);
+console.log(`  ${'  Expanded Codex'.padEnd(26)} ${String(expandedTotal).padStart(4)}`);
 console.log('──────────────────────────────────────────────');
 
 if (warnings.length) {
@@ -222,4 +262,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('\n✓ 100% canon status. All schemas, foreign keys, inline wiki-links, and map bounds are valid.\n');
+console.log('\n✓ All schemas, foreign keys, family symmetry, inline wiki-links, and map bounds are valid.\n');

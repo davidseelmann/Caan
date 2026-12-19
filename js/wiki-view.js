@@ -7,9 +7,9 @@ import { TYPE_META, escapeHtml } from './data-store.js';
 import { renderHeraldryShield } from './heraldry.js';
 
 function statusBadge(status) {
-  return status === 'canon'
-    ? '<span class="badge badge-canon">Canon</span>'
-    : '<span class="badge badge-placeholder">Placeholder</span>';
+  if (status === 'canon') return '<span class="badge badge-canon">Canon</span>';
+  if (status === 'expanded') return '<span class="badge badge-expanded">Expanded</span>';
+  return '<span class="badge badge-placeholder">Placeholder</span>';
 }
 
 function renderGenealogyTree(lineageId, store, maxArc) {
@@ -18,7 +18,7 @@ function renderGenealogyTree(lineageId, store, maxArc) {
   );
   if (members.length < 2) return '';
 
-  // Also pull spouses from other houses so royal marriages read clearly
+  // Pull in spouses and direct children of lineage members (so married-out royals like Lady Elara show cleanly)
   const memberIds = new Set(members.map((m) => m.id));
   const included = [...members];
   for (const m of members) {
@@ -29,9 +29,31 @@ function renderGenealogyTree(lineageId, store, maxArc) {
         memberIds.add(sp.id);
       }
     }
+    for (const cId of m.children || []) {
+      const ch = store.getEntity('person', cId);
+      if (ch && !memberIds.has(ch.id) && (ch.spoilerArc ?? 0) <= maxArc) {
+        included.push(ch);
+        memberIds.add(ch.id);
+      }
+    }
   }
 
-  // Group into generations by depth of parents within included set
+  // Filter to only nodes that participate in a family edge within the included set when >= 2 such nodes exist
+  const connectedIds = new Set();
+  for (const p of included) {
+    const hasParent = (p.parents || []).some((id) => memberIds.has(id));
+    const hasChild = (p.children || []).some((id) => memberIds.has(id));
+    const hasSpouse = (p.spouse || []).some((id) => memberIds.has(id));
+    if (hasParent || hasChild || hasSpouse) {
+      connectedIds.add(p.id);
+    }
+  }
+  const treeNodes = connectedIds.size >= 2
+    ? included.filter((p) => connectedIds.has(p.id))
+    : included;
+  const activeIds = new Set(treeNodes.map((p) => p.id));
+
+  // Group into generations by depth of parents within active set
   const depthMap = new Map();
   const getDepth = (p, visiting = new Set()) => {
     if (depthMap.has(p.id)) return depthMap.get(p.id);
@@ -39,7 +61,7 @@ function renderGenealogyTree(lineageId, store, maxArc) {
     visiting.add(p.id);
     const parentRecs = (p.parents || [])
       .map((id) => store.getEntity('person', id))
-      .filter((pr) => pr && memberIds.has(pr.id));
+      .filter((pr) => pr && activeIds.has(pr.id));
     if (parentRecs.length === 0) {
       depthMap.set(p.id, 0);
       return 0;
@@ -48,38 +70,90 @@ function renderGenealogyTree(lineageId, store, maxArc) {
     depthMap.set(p.id, d);
     return d;
   };
-  included.forEach((p) => getDepth(p));
+  treeNodes.forEach((p) => getDepth(p));
+
+  // Align spouses without in-tree parents to their partner's generation depth (iterate until stable)
+  let changed = true;
+  let guard = 0;
+  while (changed && guard++ < 12) {
+    changed = false;
+    for (const p of treeNodes) {
+      const hasParent = (p.parents || []).some((id) => activeIds.has(id));
+      if (hasParent) continue;
+      const partnerDepths = (p.spouse || [])
+        .filter((sid) => activeIds.has(sid))
+        .map((sid) => depthMap.get(sid) ?? 0);
+      if (partnerDepths.length) {
+        const target = Math.max(...partnerDepths);
+        if (target > (depthMap.get(p.id) ?? 0)) {
+          depthMap.set(p.id, target);
+          changed = true;
+        }
+      }
+    }
+  }
 
   const gens = new Map();
-  for (const p of included) {
+  for (const p of treeNodes) {
     const d = depthMap.get(p.id) || 0;
     if (!gens.has(d)) gens.set(d, []);
     gens.get(d).push(p);
   }
   const genKeys = [...gens.keys()].sort((a, b) => a - b);
 
-  const nodeW = 166;
-  const nodeH = 54;
-  const gapX = 28;
-  const gapY = 58;
-  const maxCols = Math.max(...[...gens.values()].map((arr) => arr.length));
-  const svgW = Math.max(420, maxCols * (nodeW + gapX) + 40);
-  const svgH = genKeys.length * (nodeH + gapY) + 12;
-
+  // Order each generation so spouses sit adjacent and children cluster near parents
+  const nodeW = 178;
+  const nodeH = 56;
+  const gapX = 26;
+  const gapY = 60;
   const coords = new Map();
+
+  const orderRow = (row) => {
+    const placed = new Set();
+    const out = [];
+    const byId = new Map(row.map((p) => [p.id, p]));
+    // First score by parent average X if already placed
+    const sorted = [...row].sort((a, b) => {
+      const avgParentX = (p) => {
+        const xs = (p.parents || []).map((pid) => coords.get(pid)?.x).filter((v) => typeof v === 'number');
+        return xs.length ? xs.reduce((s, v) => s + v, 0) / xs.length : 99999;
+      };
+      const ax = avgParentX(a);
+      const bx = avgParentX(b);
+      if (ax !== bx) return ax - bx;
+      return a.name.localeCompare(b.name);
+    });
+    for (const p of sorted) {
+      if (placed.has(p.id)) continue;
+      out.push(p);
+      placed.add(p.id);
+      for (const sid of p.spouse || []) {
+        if (byId.has(sid) && !placed.has(sid)) {
+          out.push(byId.get(sid));
+          placed.add(sid);
+        }
+      }
+    }
+    return out;
+  };
+
+  const maxCols = Math.max(...[...gens.values()].map((arr) => arr.length));
+  const svgW = Math.max(460, maxCols * (nodeW + gapX) + 48);
+  const svgH = genKeys.length * (nodeH + gapY) + 18;
+
   genKeys.forEach((gk, rowIdx) => {
-    const row = gens.get(gk);
-    const rowW = row.length * nodeW + (row.length - 1) * gapX;
+    const ordered = orderRow(gens.get(gk));
+    const rowW = ordered.length * nodeW + (ordered.length - 1) * gapX;
     const startX = (svgW - rowW) / 2;
     const y = 20 + rowIdx * (nodeH + gapY);
-    row.forEach((p, colIdx) => {
+    ordered.forEach((p, colIdx) => {
       coords.set(p.id, { x: startX + colIdx * (nodeW + gapX), y });
     });
   });
 
   // Draw parent-child & spouse edges
   const edges = [];
-  for (const p of included) {
+  for (const p of treeNodes) {
     const cPos = coords.get(p.id);
     for (const pid of p.parents || []) {
       const pPos = coords.get(pid);
@@ -98,21 +172,23 @@ function renderGenealogyTree(lineageId, store, maxArc) {
         if (Math.abs(sPos.y - cPos.y) < 4) {
           const leftX = Math.min(cPos.x, sPos.x) + nodeW;
           const rightX = Math.max(cPos.x, sPos.x);
-          edges.push(`<line x1="${leftX}" y1="${cPos.y + nodeH / 2}" x2="${rightX}" y2="${sPos.y + nodeH / 2}" stroke="var(--crimson)" stroke-width="1.6" stroke-dasharray="4 3"/>`);
+          edges.push(`<line x1="${leftX}" y1="${cPos.y + nodeH / 2}" x2="${rightX}" y2="${sPos.y + nodeH / 2}" stroke="var(--crimson)" stroke-width="1.7" stroke-dasharray="4 3"/>`);
         }
       }
     }
   }
 
-  const nodes = included.map((p) => {
+  const truncate = (s, n = 24) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);
+  const nodes = treeNodes.map((p) => {
     const pos = coords.get(p.id);
     const sub = p.eraLabel || p.role;
     return `
       <a href="#/wiki/person/${p.id}">
         <g class="tree-node" transform="translate(${pos.x}, ${pos.y})">
+          <title>${escapeHtml(p.name)} — ${escapeHtml(p.title || p.role)}</title>
           <rect width="${nodeW}" height="${nodeH}" rx="5"/>
-          <text x="${nodeW / 2}" y="22" text-anchor="middle" font-family="var(--font-display)" font-size="11.2" font-weight="700" fill="var(--ink)">${escapeHtml(p.name.length > 22 ? p.name.replace(/^(Count|Sir|Captain|Judge|Innkeeper of)\s+/i, '') : p.name)}</text>
-          <text x="${nodeW / 2}" y="38" text-anchor="middle" font-family="var(--font-mono)" font-size="8.6" fill="var(--ink-muted)">${escapeHtml(sub)}</text>
+          <text x="${nodeW / 2}" y="23" text-anchor="middle" font-family="var(--font-display)" font-size="10.8" font-weight="700" fill="var(--ink)">${escapeHtml(truncate(p.name, 24))}</text>
+          <text x="${nodeW / 2}" y="40" text-anchor="middle" font-family="var(--font-mono)" font-size="8.4" fill="var(--ink-muted)">${escapeHtml(truncate(sub, 26))}</text>
         </g>
       </a>`;
   });
@@ -124,6 +200,7 @@ function renderGenealogyTree(lineageId, store, maxArc) {
         ${edges.join('')}
         ${nodes.join('')}
       </svg>
+      <div class="genealogy-legend">Solid gold line: descent · Dashed crimson line: marriage · Scroll horizontally on wide trees</div>
     </section>`;
 }
 
@@ -132,6 +209,7 @@ export function renderWikiDirectory(container, store, options = {}) {
   const maxArc = options.maxArc ?? 99;
   let search = '';
   let turnFilter = 'all';
+  let sourceFilter = 'all';
 
   const categories = [
     { id: 'all', label: 'All Entries' },
@@ -168,6 +246,7 @@ export function renderWikiDirectory(container, store, options = {}) {
     const q = search.trim().toLowerCase();
     const filtered = all.filter(({ type, rec }) => {
       if (category !== 'all' && type !== category) return false;
+      if (sourceFilter !== 'all' && rec.status !== sourceFilter) return false;
       if (turnFilter !== 'all' && type === 'location' && rec.turn !== turnFilter) return false;
       if (turnFilter !== 'all' && type !== 'location') return false;
       if (q) {
@@ -238,6 +317,11 @@ export function renderWikiDirectory(container, store, options = {}) {
 
         <div class="filter-row">
           <input type="search" class="filter-input" id="wiki-search-input" value="${escapeHtml(search)}" placeholder="Filter entries by name, role, tag, or summary…" />
+          <select class="filter-select" id="wiki-source-filter" aria-label="Filter by Lore Source">
+            <option value="all" ${sourceFilter === 'all' ? 'selected' : ''}>All Sources</option>
+            <option value="canon" ${sourceFilter === 'canon' ? 'selected' : ''}>Manuscript Canon</option>
+            <option value="expanded" ${sourceFilter === 'expanded' ? 'selected' : ''}>Expanded Codex</option>
+          </select>
           ${
             category === 'all' || category === 'location'
               ? `<select class="filter-select" id="wiki-turn-filter" aria-label="Filter by Spiral Turn">
@@ -271,6 +355,10 @@ export function renderWikiDirectory(container, store, options = {}) {
         ref.focus();
         ref.setSelectionRange(pos, pos);
       }
+    });
+    container.querySelector('#wiki-source-filter')?.addEventListener('change', (e) => {
+      sourceFilter = e.target.value;
+      draw();
     });
     container.querySelector('#wiki-turn-filter')?.addEventListener('change', (e) => {
       turnFilter = e.target.value;

@@ -9,14 +9,30 @@
     "wordCount": 1900,
     "publishedDate": "Arc I · Part 1",
     "status": "canon",
-    "featuredLocations": ["ashenburg"],
-    "featuredPeople": ["caan-salvas", "willy-and-barney", "sir-glenn"],
-    "featuredLore": ["geography-of-the-spiral", "ashenburg-tourney-and-law"],
+    "featuredLocations": [
+      "ashenburg",
+      "amberwell",
+      "whitequarry"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "willy-and-barney",
+      "sir-glenn",
+      "lord-bram-ashgar"
+    ],
+    "featuredLore": [
+      "geography-of-the-spiral",
+      "ashenburg-tourney-and-law",
+      "economy-trade-and-drought",
+      "everyday-life-in-the-spiral"
+    ],
     "content": [
       "[[person:caan-salvas]] rides a sluggish stolen mare along the forest road into [[location:ashenburg]]—stretching a one-day ride into three after brawling with a mocking man at a roadside inn and stealing his father's horse. Drought has frayed trade and left coin scarce, sharpening Caan's guilt over letting his hunt for [[person:the-dragon-knight]] drift—until rumors claim the Griffin Knight will attend Ashenburg's tourney.",
       "By noon, pale white walls and the white-and-gold bell tower rise ahead. While aristocratic carriages roll through unchallenged, gate guards [[person:willy-and-barney]] stop Caan, verify his name, and lock him in the gatehouse for horse theft.",
       "The loud horse owner arrives in a purple vest and feathered hat and slaps Caan twice—just as Caan glimpses [[person:sir-glenn]] walking past the gatehouse window in white-and-blue griffin armor. Energized, Caan strikes a bargain: let him enter tomorrow's melee, and he will split the 20-silver prize—10 silver to the horse owner and 10 to Willy, iron shackles awaiting if he loses.",
-      "Released into the streets, Caan searches until dusk without finding the Griffin Knight, then spends one of his last coppers for a filthy straw mattress and meager supper at **The Laughing Bear**, lying awake planning for the melee."
+      "Released into the streets, Caan searches until dusk without finding the Griffin Knight, then spends one of his last coppers for a filthy straw mattress and meager supper at **The Laughing Bear**, lying awake planning for the melee.",
+      "Even the dry Heartland breeze blowing off [[location:whitequarry]] smells of dust and tight coin—[[event:onset-heartland-drought]] has swelled tavern rumors from [[location:amberwell]] straight through the gatehouse, making Caan's desperation for tourney silver painfully familiar to every hungry sellsword inside the walls.",
+      "Later inside the cramped cellar-scented taproom of **The Laughing Bear**, toothless [[person:old-barnaby-laughing-bear]] slides a chipped bowl of lukewarm broth across the grease-slick table without asking names—eyeing [[person:silas-horse-merchant]]'s booming rage outside the gatehouse with dry amusement."
     ]
   },
   {
@@ -29,14 +45,31 @@
     "wordCount": 4200,
     "publishedDate": "Arc I · Part 2",
     "status": "canon",
-    "featuredLocations": ["ashenburg"],
-    "featuredPeople": ["caan-salvas", "manrock", "sir-ecco", "sir-gyldon", "sir-glenn", "count-ashgar"],
-    "featuredLore": ["ashenburg-tourney-and-law", "seven-enchanted-weapons"],
+    "featuredLocations": [
+      "ashenburg",
+      "bellwether-keep"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "manrock",
+      "sir-ecco",
+      "sir-gyldon",
+      "sir-glenn",
+      "count-ashgar",
+      "old-knight-tourney-mentor",
+      "factor-voss-ledger"
+    ],
+    "featuredLore": [
+      "ashenburg-tourney-and-law",
+      "seven-enchanted-weapons",
+      "forging-and-metallurgy"
+    ],
     "content": [
       "Waking from his recurring nightmare—hiding behind an overturned chair as the blood-armored [[person:the-dragon-knight]] enters amid smoke and screams—Caan arrives at the sandy tourney grounds for the 50-man melee alongside crowd favorites [[person:sir-ecco]] and [[person:manrock|Manrock the Beast]] (whom Caan once saw privately reading parchments by candlelight).",
       "Applying three unwritten survival rules taught by an old knight—dodge early fights, keep [[item:revenge]] sheathed against disarming, and play the underdog—Caan lasts deep into the brawl until Manrock disarms a black-bearded mace fighter to force Caan to draw. Spotting [[person:sir-glenn]] watching from the edge, Caan immediately disarms [[person:sir-gyldon]] with a \"Look out!\" bluff and shouts to request an audience.",
       "In the round of four, Caan lures and mocks Sir Ecco, dismissing \"honor\" as a rich man's lie. Committing to a spinning two-handed strike into Ecco's shield, Caan sees **red lightning** arc from skull-pommel to tip—shattering Ecco's stance and dislocating his left arm.",
-      "In the final against Manrock, the giant quietly offers the prize money—then reveals he has met the Dragon Knight once and offers intel—if Caan throws the match so Manrock can claim [[person:sir-leonard]]'s empty Royal Guard seat. When Caan refuses, Manrock roars (scattering birds from the trees), overwhelms him, and kicks Revenge across the sand. Driven by pure fury, Caan watches **Revenge fly straight back into his hand on a gust of wind**—triggering panicked cries of *\"Sorcery!\"* across the arena."
+      "In the final against Manrock, the giant quietly offers the prize money—then reveals he has met the Dragon Knight once and offers intel—if Caan throws the match so Manrock can claim [[person:sir-leonard]]'s empty Royal Guard seat. When Caan refuses, Manrock roars (scattering birds from the trees), overwhelms him, and kicks Revenge across the sand. Driven by pure fury, Caan watches **Revenge fly straight back into his hand on a gust of wind**—triggering panicked cries of *\"Sorcery!\"* across the arena.",
+      "Behind the painted timber viewing booths, [[lineage:the-gilded-ledger]] clerks—led by sharp-eyed [[person:factor-voss-ledger]]—scramble frantically over soaked betting ledgers as [[person:caan-salvas]]'s unknown dark blade upsets both [[lineage:house-greymoor]] pride and defending guard captain [[person:sir-ecco]]."
     ]
   },
   {
@@ -49,14 +82,34 @@
     "wordCount": 3100,
     "publishedDate": "Arc I · Part 3",
     "status": "canon",
-    "featuredLocations": ["ashenburg", "the-eye"],
-    "featuredPeople": ["count-ashgar", "judge-jason", "sir-ecco", "sir-glenn", "caan-salvas", "edric-ironhand", "lynoleus-westford", "lya-westford"],
-    "featuredLore": ["seven-enchanted-weapons", "ashenburg-tourney-and-law"],
+    "featuredLocations": [
+      "ashenburg",
+      "the-eye",
+      "crownwatch-gate"
+    ],
+    "featuredPeople": [
+      "count-ashgar",
+      "judge-jason",
+      "sir-ecco",
+      "sir-glenn",
+      "caan-salvas",
+      "edric-ironhand",
+      "lynoleus-westford",
+      "lya-westford",
+      "red-kaleb"
+    ],
+    "featuredLore": [
+      "seven-enchanted-weapons",
+      "ashenburg-tourney-and-law",
+      "governance-and-feudal-realm"
+    ],
     "content": [
       "Inside City Hall's council chamber, [[person:count-ashgar]] paces anxiously over his ruined 29th tourney alongside [[person:judge-jason]] and a splinted, furious [[person:sir-ecco]]. Ten witnesses—including [[person:manrock]]—wait outside. Assuming [[item:revenge]] is the Dragon Knight's [[item:lightning-sword]], Ashgar and Ecco panic while Jason cites royal law requiring transfer to [[location:the-eye]].",
       "[[person:sir-glenn]] arrives, curtly dismisses Ecco, and stuns them all: Revenge is **not** the Dragon Knight's sword—Royal Knight informants tracked this unknown blade near Ashenburg. Horrified that Ashgar sent Caan to be tortured, Glenn marches down into the pitch-black dungeons, where the casual jailer reveals Caan stalled torture for hours by dictating ten pages of fabricated confessions to a scribe.",
       "Impressed by Caan's resourcefulness, Glenn clears the cell and tightens a thumbscrew until Caan's thumbnail cracks. Caan recounts the truth: at sixteen, surviving the [[event:westford-convoy-ambush]], rescuing [[person:lynoleus-westford]] and [[person:lya-westford]], receiving [[item:westford-treasure-bag]], and paying [[person:edric-ironhand]] upfront in [[location:the-eye]] to forge Revenge—while bandits killed the Westfords the next day.",
-      "Doubting even Edric could craft a lost Enchanted Weapon, Glenn offers pardon for the truth, yet turns to leave when Caan holds fast. Caan stops him and confesses why he sought him: he wants to find [[person:the-dragon-knight]]—and vows no man under the sky will stop him from killing him."
+      "Doubting even Edric could craft a lost Enchanted Weapon, Glenn offers pardon for the truth, yet turns to leave when Caan holds fast. Caan stops him and confesses why he sought him: he wants to find [[person:the-dragon-knight]]—and vows no man under the sky will stop him from killing him.",
+      "The shadow of royal jurisprudence weighs heavily inside the council chamber: [[person:judge-jason]] reminds everyone that [[lineage:the-crown]]'s writ overrides local stone walls whenever Enchanted Weapons surface, even as Caan carries bitter guilt over [[person:red-kaleb]]'s forest-road ambush of the Westfords.",
+      "Down inside the pitch-black stone dungeon smelling faintly of damp limestone and candle tallow, exasperated [[person:master-scribe-elias]] rubs his ink-cramped wrist furiously across ten full pages of fabricated bandit confessions before [[person:sir-glenn]] finally clears the cell."
     ]
   },
   {
@@ -69,14 +122,34 @@
     "wordCount": 2400,
     "publishedDate": "Arc I · Part 4",
     "status": "canon",
-    "featuredLocations": ["ashenburg", "wooltown", "lakeshore"],
-    "featuredPeople": ["annie", "aris", "sir-glenn", "caan-salvas", "cloaked-shapeshifter", "manrock", "sir-ecco"],
-    "featuredLore": ["demon-hunters-and-methods", "folklore-and-distant-wonders"],
+    "featuredLocations": [
+      "ashenburg",
+      "wooltown",
+      "lakeshore",
+      "crowspire-ruins"
+    ],
+    "featuredPeople": [
+      "annie",
+      "aris",
+      "sir-glenn",
+      "caan-salvas",
+      "cloaked-shapeshifter",
+      "manrock",
+      "sir-ecco",
+      "the-black-imp",
+      "the-winged-night"
+    ],
+    "featuredLore": [
+      "demon-hunters-and-methods",
+      "folklore-and-distant-wonders",
+      "informant-networks-and-espionage"
+    ],
     "content": [
       "At dusk inside [[person:sir-glenn]]'s expansive white tent, [[person:annie]] presses her thin black rapier to [[person:aris]]'s throat for arriving late from Ashenburg's City Archives. Aris shares his findings: Ashenburg may have been capital of the [[lineage:forgotten-kingdom]], and the **Black Imp** tale matches [[location:wooltown]]'s dark imp of the sewers—small, subterranean, manipulating important people.",
       "Glenn enters with [[person:caan-salvas]], introducing Annie (handywoman, planner, fighter) and Aris (lore master). Confirming [[item:revenge]] is an **entirely new enchanted weapon**, Glenn announces they leave for [[location:lakeshore]] with Caan as his squire—sparking a tense stare-down with Annie, who protests Glenn never takes squires. Aris casually informs a stunned Caan that they are **demon hunters**.",
       "Meanwhile outside City Hall, a yellow-eyed [[person:cloaked-shapeshifter]] with a sinister raven drops his hood as **[[person:sir-ecco]]** to walk past the guards. Inside the antechamber, waiting [[person:manrock]] bows to what looks like **[[person:count-ashgar]]**—until a verbal slip triggers a clash, exposing the intruder as an unremarkable middle-aged man who shakes his head when asked if he came for Manrock or the Count.",
-      "When the real Sir Ecco exits the dungeon door, the raven violently claws out and blinds both his eyes. Declining to intervene, Manrock watches the shapeshifter walk calmly down into the pitch-black dungeons without needing a light, later telling the stunned guards the laughing bird attacked Ecco."
+      "When the real Sir Ecco exits the dungeon door, the raven violently claws out and blinds both his eyes. Declining to intervene, Manrock watches the shapeshifter walk calmly down into the pitch-black dungeons without needing a light, later telling the stunned guards the laughing bird attacked Ecco.",
+      "Unknown to [[person:aris]] as he leaves the dusty City Archives, the matching sewer-imp patterns linking [[location:ashenburg]] and [[location:wooltown]] trace directly to [[person:the-black-imp|Vexil]]—while the chilling night terror he barely begins naming echoes [[person:the-winged-night|Malkor]] over [[location:oakhaven]]."
     ]
   },
   {
@@ -89,13 +162,34 @@
     "wordCount": 2500,
     "publishedDate": "Arc II · Part 1",
     "status": "canon",
-    "featuredLocations": ["ashenburg", "elder-wood", "shadowcliff-castle"],
-    "featuredPeople": ["caan-salvas", "annie", "aris", "sir-glenn", "the-old-driver", "manrock", "cloaked-shapeshifter"],
-    "featuredLore": ["geography-of-the-spiral", "demon-taxonomy-and-abilities", "the-grievance"],
+    "featuredLocations": [
+      "ashenburg",
+      "elder-wood",
+      "shadowcliff-castle",
+      "mossbridge",
+      "crowspire-ruins"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "the-old-driver",
+      "manrock",
+      "cloaked-shapeshifter",
+      "corvax-the-ledger"
+    ],
+    "featuredLore": [
+      "geography-of-the-spiral",
+      "demon-taxonomy-and-abilities",
+      "the-grievance",
+      "grievances-oaths-and-demonic-law"
+    ],
     "content": [
       "Over breakfast at the camp outside [[location:ashenburg]], [[person:annie]] draws the Spiral in the grass for [[person:caan-salvas]], explaining the Heartland, the Three Arms, and the foulness gradient drawing demons inward. [[person:aris]] recalls being recruited from the Royal Library in [[location:the-eye]], explains Wild Demons, and describes how demons manipulate human senses.",
       "[[person:sir-glenn]] arrives with grim news: Caan's belongings—including [[item:revenge]]—were stolen from City Hall's dungeons after a raven attacked [[person:sir-ecco]]. Furious, Caan shouts at Glenn; Annie places her blade beneath his throat until Glenn lowers it, ordering immediate departure north for [[location:shadowcliff-castle]] because demons avoid the [[location:elder-wood]].",
-      "Packing beside the gnarled [[person:the-old-driver]], Caan draws a slap from Annie for reckless anger (*\"with demons, attention is everything\"*). As the company rides out along the King's Road, [[person:manrock]] watches from Ashenburg's ramparts—then enters a tower where the [[person:cloaked-shapeshifter]] casts [[lore:the-grievance|a Grievance]] on him for lying about the thieves' route, ordering proof of Sir Glenn's death or eternal pursuit by the entire demon race."
+      "Packing beside the gnarled [[person:the-old-driver]], Caan draws a slap from Annie for reckless anger (*\"with demons, attention is everything\"*). As the company rides out along the King's Road, [[person:manrock]] watches from Ashenburg's ramparts—then enters a tower where the [[person:cloaked-shapeshifter]] casts [[lore:the-grievance|a Grievance]] on him for lying about the thieves' route, ordering proof of Sir Glenn's death or eternal pursuit by the entire demon race.",
+      "Far above the muddy road northward past [[location:mossbridge]], iron ink dries slowly upon fresh calfskin inside [[location:crowspire-ruins]]—where [[person:corvax-the-ledger]] logs [[person:manrock]]'s binding debt across the echoing night skies of the Three Arms."
     ]
   },
   {
@@ -108,13 +202,36 @@
     "wordCount": 2100,
     "publishedDate": "Arc II · Part 2",
     "status": "canon",
-    "featuredLocations": ["watchtower-outcrop", "mount-umbra", "shadowcliff-castle", "glass-wastes", "bone-cathedral", "celestial-falls"],
-    "featuredPeople": ["caan-salvas", "aris", "annie", "sir-glenn", "the-old-driver"],
-    "featuredLore": ["thresholds-and-elder-wood", "folklore-and-distant-wonders"],
+    "featuredLocations": [
+      "watchtower-outcrop",
+      "mount-umbra",
+      "shadowcliff-castle",
+      "glass-wastes",
+      "bone-cathedral",
+      "celestial-falls",
+      "mirror-sea-dunes",
+      "whispering-steppe"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "aris",
+      "annie",
+      "sir-glenn",
+      "the-old-driver",
+      "sibyl-of-glass"
+    ],
+    "featuredLore": [
+      "thresholds-and-elder-wood",
+      "folklore-and-distant-wonders",
+      "outer-lands-and-slavery",
+      "forgotten-kingdom-architecture"
+    ],
     "content": [
       "Riding the quiet King's Road north through the [[location:elder-wood]], [[person:aris]] explains why demons flock to [[lineage:forgotten-kingdom]] ruins and lingering magic. At camp beside [[location:watchtower-outcrop]], [[person:sir-glenn]] asks if Caan ever felt anything unusual wielding [[item:revenge]], points out he never saw it leave the forge, and warns [[location:shadowcliff-castle]] is a thin-veiled [[lore:thresholds-and-elder-wood|threshold]].",
       "That night, Caan dreams of fire and a massive living golden **Dragon's Helm** booming: *\"You carry what is not yours. And you will pay the price.\"* Waking drenched in sweat, he earns [[person:annie]]'s \"one question per day\" rule and learns she joined Glenn three years prior.",
-      "At dawn, Aris reads the **Fortress of Veils** / [[location:mount-umbra]] entry from [[item:chronicles-forgotten-kingdom]] and mentions distant legends far beyond the King's Road ([[location:glass-wastes]], [[location:bone-cathedral]], [[location:celestial-falls]]). Caan notices the thin [[person:the-old-driver]] heaving a heavy trunk with unsettling ease before camp falls again under dreams of fire."
+      "At dawn, Aris reads the **Fortress of Veils** / [[location:mount-umbra]] entry from [[item:chronicles-forgotten-kingdom]] and mentions distant legends far beyond the King's Road ([[location:glass-wastes]], [[location:bone-cathedral]], [[location:celestial-falls]]). Caan notices the thin [[person:the-old-driver]] heaving a heavy trunk with unsettling ease before camp falls again under dreams of fire.",
+      "Beyond the trembling campfire beside [[location:watchtower-outcrop]], the vast outer legends Aris whispers aloud—[[location:glass-wastes]], [[location:bone-cathedral]], [[location:celestial-falls]], and shifting horizons past the King's Road—frame how tiny even a proud royal highway truly feels inside the ancient Spiral.",
+      "Across the trembling firelight, [[person:aris]] reaches nervously into [[item:aris-ink-satchel]] to sketch [[item:dragons-helm-dream-sketch]]—leaving Caan staring silently down at the jagged golden crown that warned him of borrowed fate."
     ]
   },
   {
@@ -127,13 +244,29 @@
     "wordCount": 1950,
     "publishedDate": "Arc II · Part 3",
     "status": "canon",
-    "featuredLocations": ["elder-wood", "mount-umbra", "shadowcliff-castle"],
-    "featuredPeople": ["caan-salvas", "sir-glenn", "annie", "aris", "the-old-driver"],
-    "featuredLore": ["thresholds-and-elder-wood"],
+    "featuredLocations": [
+      "elder-wood",
+      "mount-umbra",
+      "shadowcliff-castle",
+      "whispering-weir"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "sir-glenn",
+      "annie",
+      "aris",
+      "the-old-driver",
+      "thornmother-of-the-weir"
+    ],
+    "featuredLore": [
+      "thresholds-and-elder-wood",
+      "secrets-of-the-elder-wood"
+    ],
     "content": [
       "Leaving horses and carriage with [[person:the-old-driver]], the four march on foot into the silent, dim [[location:elder-wood]]—Caan carrying a borrowed club. [[person:sir-glenn]] forbids touching even the unnaturally still shimmering streams. As the air grows cold and metallic near [[location:mount-umbra]], trees lean away as if recoiling.",
       "Camping fireless on thick moss, Caan wakes to crackling, takes [[person:annie]]'s sword, and follows a warm pulsing light until a thorny vine chokes him unconscious. He jerks awake at dawn unmarked, Annie's sword untouched—yet pulls a real [[item:dark-curved-thorn]] bleeding from his palm. Worse, the old driver inexplicably sits in camp serving faintly metallic mushrooms, unnoticed by anyone else.",
-      "Within the hour, the trees part to reveal **[[location:shadowcliff-castle]]**: the black-granite **Shroud** manned by motionless obsidian sentinels, twin gatehouse towers carved with onyx-eyed ravens and serpents, and the silver-veined terraced fortress carved inside Mount Umbra."
+      "Within the hour, the trees part to reveal **[[location:shadowcliff-castle]]**: the black-granite **Shroud** manned by motionless obsidian sentinels, twin gatehouse towers carved with onyx-eyed ravens and serpents, and the silver-veined terraced fortress carved inside Mount Umbra.",
+      "Every silent step deeper beneath the leaning silver-barked canopy pushes the four farther from ordinary demon domains and closer to older mysteries—echoing the still, metallic hush encircling [[location:whispering-weir]] and the unreadable calm of [[person:the-old-driver]]."
     ]
   },
   {
@@ -146,13 +279,29 @@
     "wordCount": 3100,
     "publishedDate": "Arc II · Part 4",
     "status": "canon",
-    "featuredLocations": ["shadowcliff-castle"],
-    "featuredPeople": ["caan-salvas", "sir-glenn", "annie", "aris", "curran", "manrock"],
-    "featuredLore": ["demon-taxonomy-and-abilities"],
+    "featuredLocations": [
+      "shadowcliff-castle",
+      "mount-umbra"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "sir-glenn",
+      "annie",
+      "aris",
+      "curran",
+      "manrock",
+      "the-iron-warden"
+    ],
+    "featuredLore": [
+      "demon-taxonomy-and-abilities",
+      "forgotten-kingdom-architecture"
+    ],
     "content": [
       "Tripping over a frost-buried bucket in the outer bailey, Caan triggers dozens of silent unblinking ravens erupting from Mount Umbra—none crossing inside the threshold. Lighting four torches against the marrow-deep cold (ignored by [[person:sir-glenn]]), the party climbs an icy staircase for an hour and takes the narrow east corridor.",
       "Wet dragging sounds culminate in a shriek as something yanks [[person:annie]] upward into darkness. Defying Glenn's command (*\"Do not break formation!\"*), Caan grabs her frost-rimed sword and pursues—discovering giant clawed ice prints and towering bear-form [[person:curran]] wrapping unconscious Annie in iron chains while a grotesque bat-owl demon cackles overhead.",
-      "Curran smashes the annoying bat-owl dead against the wall, declares he will bring Annie to [[person:the-iron-warden]], and locks Caan completely immobile with a reality-warping paralyzing roar. As the claw falls, a massive blow strikes Curran from behind—shattering the spell as [[person:manrock]] steps from the dark with [[item:manrocks-spiked-club]]."
+      "Curran smashes the annoying bat-owl dead against the wall, declares he will bring Annie to [[person:the-iron-warden]], and locks Caan completely immobile with a reality-warping paralyzing roar. As the claw falls, a massive blow strikes Curran from behind—shattering the spell as [[person:manrock]] steps from the dark with [[item:manrocks-spiked-club]].",
+      "Every frost-rimed arch inside the Fortress of Veils remembers hands older than [[lineage:the-crown]]—its echoing stone galleries designed not for mortal banquets, but for watching thin veils stir above deep silver-veined roots.",
+      "High above the frost-slick outer bailey, [[person:silent-sentinel-umbra]] and the motionless [[lineage:the-obsidian-sentinels]] clutch towering halberds ([[item:obsidian-sentinel-halberd]]) along **the Shroud**—hollow visors sliding unseen across every torch-lit step climbing toward the east corridor."
     ]
   },
   {
@@ -165,12 +314,26 @@
     "wordCount": 1850,
     "publishedDate": "Arc II · Part 5",
     "status": "canon",
-    "featuredLocations": ["shadowcliff-castle"],
-    "featuredPeople": ["caan-salvas", "manrock", "curran", "annie"],
-    "featuredLore": ["the-grievance", "demon-taxonomy-and-abilities"],
+    "featuredLocations": [
+      "shadowcliff-castle",
+      "mount-umbra"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "manrock",
+      "curran",
+      "annie",
+      "the-iron-warden"
+    ],
+    "featuredLore": [
+      "the-grievance",
+      "demon-taxonomy-and-abilities",
+      "complete-demon-bestiary"
+    ],
     "content": [
       "Clad in heavy bear-head furs with a talking black raven handler perched on his shoulder, [[person:manrock]] twists [[item:manrocks-spiked-club]] deeper into [[person:curran]]'s shoulder until the raven begs him to stop. Manrock snaps Annie's iron chains bare-handed and Caan revives her.",
-      "Navigating the pitch-black castle without a torch, Manrock rushes them past whispering doorways out onto a vast sunlit balcony carved into Mount Umbra—where sudden bone-rattling crashes shake the entire mountain and the raven shrieks: *\"Too late! He's awake! He's awake!\"*"
+      "Navigating the pitch-black castle without a torch, Manrock rushes them past whispering doorways out onto a vast sunlit balcony carved into Mount Umbra—where sudden bone-rattling crashes shake the entire mountain and the raven shrieks: *\"Too late! He's awake! He's awake!\"*",
+      "On the vast sunlit balcony carved directly from Mount Umbra's cliffside ribs, autumn foliage gleams red and gold hundreds of feet below—sharply contrasting the waking ancient tremor rattling deep beneath their boots."
     ]
   },
   {
@@ -183,13 +346,31 @@
     "wordCount": 3000,
     "publishedDate": "Arc II · Part 6",
     "status": "canon",
-    "featuredLocations": ["shadowcliff-castle", "mount-umbra"],
-    "featuredPeople": ["caan-salvas", "annie", "manrock", "the-iron-warden", "sir-glenn", "aris"],
-    "featuredLore": ["royal-knights-and-secrecy", "demon-taxonomy-and-abilities"],
+    "featuredLocations": [
+      "shadowcliff-castle",
+      "mount-umbra",
+      "elder-wood"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie",
+      "manrock",
+      "the-iron-warden",
+      "sir-glenn",
+      "aris",
+      "dandan"
+    ],
+    "featuredLore": [
+      "royal-knights-and-secrecy",
+      "demon-taxonomy-and-abilities",
+      "seven-knights-compendium",
+      "factions-of-the-souled"
+    ],
     "content": [
       "Racing upward past an unmarked T-junction toward **the Spire**, the fugitives face [[person:the-iron-warden]]—a towering shadow-bodied demon with flaming wings and [[item:iron-wardens-whip]]. The talking raven briefly freezes the Warden using the ancient guttural demonic tongue before shrieking for flight.",
       "Bursting onto the exterior mountainside staircase, they are nearly overtaken until **[[person:sir-glenn]]** hovers overhead on **great white-and-gold feathered wings**, blasting the Warden with blue lightning from [[item:sir-glenns-sword]] (*\"I've been looking for you, Warden\"*). Both plunge below fighting.",
-      "Sheltering in the peak cavern, they discover the raven handler's charred corpse smashed against the cliff—freeing Manrock, as he bitterly explains his Grievance. Terrified [[person:aris]] staggers from the shadows and leads them into a warm hay-filled hiding room, where Manrock mutters over sleeping Aris: *\"I should have made the bear kill him.\"*"
+      "Sheltering in the peak cavern, they discover the raven handler's charred corpse smashed against the cliff—freeing Manrock, as he bitterly explains his Grievance. Terrified [[person:aris]] staggers from the shadows and leads them into a warm hay-filled hiding room, where Manrock mutters over sleeping Aris: *\"I should have made the bear kill him.\"*",
+      "For Caan, staring upward at radiant white-and-gold feathered wings splitting blue lightning across dark smoke shatters every simple tale Heartland bards sing about mortal knights serving [[location:the-eye]]."
     ]
   },
   {
@@ -202,12 +383,27 @@
     "wordCount": 1800,
     "publishedDate": "Arc II · Part 7",
     "status": "canon",
-    "featuredLocations": ["shadowcliff-castle", "elder-wood"],
-    "featuredPeople": ["caan-salvas", "annie", "aris", "manrock", "sir-glenn"],
-    "featuredLore": ["seven-enchanted-weapons"],
+    "featuredLocations": [
+      "shadowcliff-castle",
+      "elder-wood",
+      "mount-umbra"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "manrock",
+      "sir-glenn",
+      "edric-ironhand"
+    ],
+    "featuredLore": [
+      "seven-enchanted-weapons",
+      "forging-and-metallurgy"
+    ],
     "content": [
       "Resting inside the hay room, [[person:manrock]] shares the bleak rule of his youth: *\"You don't fight demons. You survive them.\"* When [[person:aris]] examines [[person:annie]]'s severely bruised legs and realizes she cannot run, Manrock threatens to abandon them.",
-      "Suddenly a heartbeat-like vibration pulls [[person:caan-salvas]] into the frigid corridor. Raising his palm, a blinding crack of light splits the shadows and **[[item:revenge]] slams into his hand**, humming in sync with his pulse. Together, Caan and Aris carry Annie down the autumn-lit mountainside staircase to the bailey—only for the iron gate to slam shut as spotless [[person:sir-glenn]] appears wreathed in dark smoky tendrils."
+      "Suddenly a heartbeat-like vibration pulls [[person:caan-salvas]] into the frigid corridor. Raising his palm, a blinding crack of light splits the shadows and **[[item:revenge]] slams into his hand**, humming in sync with his pulse. Together, Caan and Aris carry Annie down the autumn-lit mountainside staircase to the bailey—only for the iron gate to slam shut as spotless [[person:sir-glenn]] appears wreathed in dark smoky tendrils.",
+      "That blinding pulse tearing open Shadowcliff's icy corridor cements the riddle haunting smiths from [[location:the-eye]] to [[location:ironhearth]]: no ordinary blade built for coin ever answers a boy's heartbeat across granite walls."
     ]
   },
   {
@@ -220,12 +416,34 @@
     "wordCount": 2100,
     "publishedDate": "Arc II · Part 8",
     "status": "canon",
-    "featuredLocations": ["shadowcliff-castle", "elder-wood", "dreadthorn"],
-    "featuredPeople": ["caan-salvas", "sir-glenn", "manrock", "annie", "aris", "the-iron-warden", "dandan", "zyx", "curran"],
-    "featuredLore": ["the-grievance", "seven-enchanted-weapons"],
+    "featuredLocations": [
+      "shadowcliff-castle",
+      "elder-wood",
+      "dreadthorn",
+      "glass-wastes"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "sir-glenn",
+      "manrock",
+      "annie",
+      "aris",
+      "the-iron-warden",
+      "dandan",
+      "zyx",
+      "curran",
+      "corvax-the-ledger"
+    ],
+    "featuredLore": [
+      "the-grievance",
+      "seven-enchanted-weapons",
+      "factions-of-the-souled",
+      "grievances-oaths-and-demonic-law"
+    ],
     "content": [
       "As [[item:revenge]] burns with fury and fear in Caan's grip, [[person:sir-glenn]] draws his cold-blue gleaming blade and compels [[person:aris]] aside with an irresistible command (*\"I said move!\"*). Warning [[person:manrock]] that a [[lore:the-grievance|Grievance]] never ends while Glenn lives, Glenn pauses only when Caan persuades Manrock to surrender [[item:manrocks-spiked-club]] out of trust. Together Caan and Manrock grind the rusted gate winch until their fingers bleed, escaping into the autumn [[location:elder-wood]] as Manrock warns Caan never to dig for answers.",
-      "High inside Shadowcliff's Throne Room, [[person:the-iron-warden]] sheds his shadows—revealing [[item:iron-wardens-armor|ancient battle-scarred bronze armor]]—as [[person:dandan]] reports [[person:curran]] shed his bear form seeking revenge on Manrock. Noting [[person:zyx]] followed from Ashenburg, the Warden reveals the shocking truth: **Revenge is brand new**, and orders Dandan to learn why it sought out Caan."
+      "High inside Shadowcliff's Throne Room, [[person:the-iron-warden]] sheds his shadows—revealing [[item:iron-wardens-armor|ancient battle-scarred bronze armor]]—as [[person:dandan]] reports [[person:curran]] shed his bear form seeking revenge on Manrock. Noting [[person:zyx]] followed from Ashenburg, the Warden reveals the shocking truth: **Revenge is brand new**, and orders Dandan to learn why it sought out Caan.",
+      "High inside the dark Throne Room, [[person:the-iron-warden]]'s grim mention of [[person:zyx]] confirms that [[lineage:court-of-the-iron-warden]] is not alone in tracking the impossible blade—[[lineage:the-velvet-web]] watches every road leading away from the First Arm."
     ]
   },
   {
@@ -238,12 +456,27 @@
     "wordCount": 1950,
     "publishedDate": "Arc III · Part 1",
     "status": "canon",
-    "featuredLocations": ["elder-wood", "shadowcliff-castle"],
-    "featuredPeople": ["caan-salvas", "annie", "aris", "sir-glenn", "manrock"],
-    "featuredLore": ["soulrot-and-shards"],
+    "featuredLocations": [
+      "elder-wood",
+      "shadowcliff-castle",
+      "mirror-lake"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "manrock",
+      "arch-physician-lysa"
+    ],
+    "featuredLore": [
+      "soulrot-and-shards",
+      "medicine-and-soulrot-protocols"
+    ],
     "content": [
       "Less than a mile into the [[location:elder-wood]] beneath [[location:shadowcliff-castle]]'s dark silhouette, [[person:annie]] collapses beside an icy stream as black veins spider up her limbs. [[person:manrock]]—bound prisoner by [[person:sir-glenn]]—identifies **[[lore:soulrot-and-shards|Soulrot]]**, which [[person:aris]] diagnoses as a fatal demonic corruption of essence rather than ordinary poison.",
-      "Manrock offers to fetch a cure if freed; Glenn dismisses him as lying and tells Caan he is free to go now that he has [[item:revenge]]. Recalling Glenn's winged thunder powers, Caan pledges to stay only if Glenn cares for Annie—vowing to put Glenn on the same kill list as [[person:the-dragon-knight]] if she dies."
+      "Manrock offers to fetch a cure if freed; Glenn dismisses him as lying and tells Caan he is free to go now that he has [[item:revenge]]. Recalling Glenn's winged thunder powers, Caan pledges to stay only if Glenn cares for Annie—vowing to put Glenn on the same kill list as [[person:the-dragon-knight]] if she dies.",
+      "Every symptom spreading across [[person:annie]]'s skin matches the grim warnings preserved inside [[item:treatise-on-soulrot]]: crawling black veins, sudden blazing fever, and the chilling certainty that ordinary herbs buy nothing against corrupted essence."
     ]
   },
   {
@@ -256,13 +489,32 @@
     "wordCount": 2600,
     "publishedDate": "Arc III · Part 2",
     "status": "canon",
-    "featuredLocations": ["elder-wood", "lakeshore", "mirror-lake"],
-    "featuredPeople": ["caan-salvas", "annie", "aris", "sir-glenn", "manrock", "dandan", "the-old-driver"],
-    "featuredLore": ["soulrot-and-shards"],
+    "featuredLocations": [
+      "elder-wood",
+      "lakeshore",
+      "mirror-lake",
+      "greywater-landing"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "manrock",
+      "dandan",
+      "the-old-driver",
+      "apothecary-milo-reed"
+    ],
+    "featuredLore": [
+      "soulrot-and-shards",
+      "medicine-and-soulrot-protocols",
+      "magic-runes-and-witchcraft"
+    ],
     "content": [
       "Breaking camp before dawn with Annie on Glenn's makeshift gurney, the party pushes on until Annie convulses and coughs blood past midday. Enraged, Caan slices [[person:manrock]]'s ropes at swordpoint and forces him to flee for a cure.",
       "In the Elder Wood, Manrock meets a pale crimson-eyed owl (suspecting the raven/Grievance shifted form), learns he carries slower-acting Soulrot himself, and discovers Soulrot can **only** be severed by weapons deadly to demons before the owl dissolves into smoke.",
-      "Reaching the waiting carriage and [[person:the-old-driver]] on the King's Road, [[person:aris]] slows Annie's rot through bloodletting during a relentless nonstop dash—cresting the hill down past ancient runed stones into [[location:lakeshore]] beside [[location:mirror-lake]] at twilight."
+      "Reaching the waiting carriage and [[person:the-old-driver]] on the King's Road, [[person:aris]] slows Annie's rot through bloodletting during a relentless nonstop dash—cresting the hill down past ancient runed stones into [[location:lakeshore]] beside [[location:mirror-lake]] at twilight.",
+      "Worn roadside stones smoothed by rain flank the twilight descent toward [[location:mirror-lake]]—ancient boundary markers carrying swirling runes matching those above [[location:runestone-pass]], whispering quietly over the carriage rattling down into town."
     ]
   },
   {
@@ -275,12 +527,30 @@
     "wordCount": 1900,
     "publishedDate": "Arc III · Part 3",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "mirror-lake"],
-    "featuredPeople": ["count-paxis", "edgar", "lady-elara", "sir-glenn", "lakeshore-innkeeper", "caan-salvas", "aris"],
-    "featuredLore": ["folklore-and-distant-wonders"],
+    "featuredLocations": [
+      "lakeshore",
+      "mirror-lake",
+      "greywater-landing"
+    ],
+    "featuredPeople": [
+      "count-paxis",
+      "edgar",
+      "lady-elara",
+      "sir-glenn",
+      "lakeshore-innkeeper",
+      "caan-salvas",
+      "aris",
+      "lord-aldous-solvane",
+      "lady-freya-solvane"
+    ],
+    "featuredLore": [
+      "folklore-and-distant-wonders",
+      "royal-dynasty-and-vessel-secret"
+    ],
     "content": [
       "Flustered steward [[person:edgar]] wakes hungover [[person:count-paxis]] at dawn with news that the Griffin Knight arrived seeking [[person:lady-elara]]. Paxis finds his royal-blooded wife diving headfirst in her nightgown off [[location:mirror-lake]]'s pier and walking regally dripping wet through town.",
-      "At **The Mirror's Fancy**, [[person:sir-glenn]] requests Elara's urgent help; she readily agrees, humiliating Paxis into compliance. Alarmed by the [[person:lakeshore-innkeeper]]'s quiet mention of witch rumors, Paxis insists Elara is merely skilled in healing, then hurries home to send Edgar off with an urgent secret message."
+      "At **The Mirror's Fancy**, [[person:sir-glenn]] requests Elara's urgent help; she readily agrees, humiliating Paxis into compliance. Alarmed by the [[person:lakeshore-innkeeper]]'s quiet mention of witch rumors, Paxis insists Elara is merely skilled in healing, then hurries home to send Edgar off with an urgent secret message.",
+      "Across town, fishermen whispering over smoked perch remember [[person:lady-elara]]'s fearless laughter and distant royal blood from the cadet Solvane branch—never suspecting the urgent sealed letter [[person:edgar]] hurries outward carries secret consequences far beyond [[location:lakeshore]]."
     ]
   },
   {
@@ -293,12 +563,32 @@
     "wordCount": 2700,
     "publishedDate": "Arc III · Part 4",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "mirror-lake"],
-    "featuredPeople": ["caan-salvas", "sir-glenn", "lady-elara", "nadya", "zaya", "lakeshore-innkeeper", "aris"],
-    "featuredLore": ["soulrot-and-shards", "folklore-and-distant-wonders"],
+    "featuredLocations": [
+      "lakeshore",
+      "mirror-lake",
+      "elder-wood"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "sir-glenn",
+      "lady-elara",
+      "nadya",
+      "zaya",
+      "lakeshore-innkeeper",
+      "aris",
+      "torin-lakeshore-smith"
+    ],
+    "featuredLore": [
+      "soulrot-and-shards",
+      "folklore-and-distant-wonders",
+      "everyday-life-in-the-spiral",
+      "magic-runes-and-witchcraft"
+    ],
     "content": [
       "Slipping into the room next to Annie's at The Mirror's Fancy, Caan spies through a wall crack as [[person:sir-glenn]] greets [[person:lady-elara]] warmly as an old friend and asks if she holds a **\"shard\"** in Lakeshore. Despite fearing severe consequences if caught, Elara admits she has one and leaves to fetch it.",
-      "Caught spying by [[person:nadya]], Caan buys her silence with tall adventure tales for her and her younger sister [[person:zaya]]. Over meat pies, a tour of Lakeshore's market and blacksmith forge, and a joyful water fight beneath the curving lakeside tree, Nadya shares the town's witch rumors about Elara—and whispers for Caan to visit the last room on his floor that night."
+      "Caught spying by [[person:nadya]], Caan buys her silence with tall adventure tales for her and her younger sister [[person:zaya]]. Over meat pies, a tour of Lakeshore's market and blacksmith forge, and a joyful water fight beneath the curving lakeside tree, Nadya shares the town's witch rumors about Elara—and whispers for Caan to visit the last room on his floor that night.",
+      "Warm smells of peppered pastry, pine sawdust, and hammered iron from uncle [[person:torin-lakeshore-smith]]'s forge wrap Caan in a rare afternoon of ordinary peace—making the tragedy creeping toward the pier all the crueler.",
+      "Even as laughter echoes around [[location:mirror-lake]]'s dipping swimming tree, shy [[person:zaya]] carefully dusts her hands beside the kitchen dough-board—guarding the cherished [[item:mirrors-fancy-recipe-book]] that will outlive every roof beam in town."
     ]
   },
   {
@@ -311,13 +601,31 @@
     "wordCount": 2800,
     "publishedDate": "Arc III · Part 5",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "elder-wood", "mirror-lake"],
-    "featuredPeople": ["caan-salvas", "nadya", "lady-elara", "annie", "count-paxis", "curran", "dandan"],
-    "featuredLore": ["soulrot-and-shards"],
+    "featuredLocations": [
+      "lakeshore",
+      "elder-wood",
+      "mirror-lake",
+      "silvervein-hold"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "nadya",
+      "lady-elara",
+      "annie",
+      "count-paxis",
+      "curran",
+      "dandan",
+      "lady-rowena-solvane"
+    ],
+    "featuredLore": [
+      "soulrot-and-shards",
+      "grievances-oaths-and-demonic-law"
+    ],
     "content": [
       "Drinking himself into a stupor (ignoring an excited [[person:aris]] returning from the library), Caan breaks down weeping in [[person:nadya]]'s room, confessing he murdered innocent people and stole treasure to buy his sword. Nadya comforts him (*\"My noble knight\"*) and lets him sleep beside her.",
       "Sneaking later to Annie's ajar door, Caan sees [[person:lady-elara]] pressing the gleaming [[item:white-dagger-shard]] into Annie's bare chest. Lunging to shove her back, he sends the blade bouncing off the wall straight into Elara's neck—watching in horror as she blackens like spilled ink and **disintegrates completely into ash and smoke**. Terrified of the gallows, Caan steals the humming dagger, buries it beneath a mossy boulder in the [[location:elder-wood]], and lies to frantic [[person:count-paxis]].",
-      "Nearby in a thicket, [[person:curran]] writhes painfully adapting to his new decomposing human corpse form as [[person:dandan]] reports the Warden's Soulrot vanished alongside Elara."
+      "Nearby in a thicket, [[person:curran]] writhes painfully adapting to his new decomposing human corpse form as [[person:dandan]] reports the Warden's Soulrot vanished alongside Elara.",
+      "Ash drifts faint and bitter across the quiet room floor before Caan bolts outward—unaware that the humming white relic tucked inside his boots carried centuries of hidden cadet lineage back to [[person:lady-rowena-solvane]], and ancient iron-laws forbidding mortals from grasping what it truly is."
     ]
   },
   {
@@ -330,12 +638,32 @@
     "wordCount": 2300,
     "publishedDate": "Arc III · Part 6",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "mirror-lake", "the-eye"],
-    "featuredPeople": ["annie", "caan-salvas", "sir-glenn", "count-paxis", "curran", "dandan"],
-    "featuredLore": ["the-souled-and-the-old-way", "seven-enchanted-weapons"],
+    "featuredLocations": [
+      "lakeshore",
+      "mirror-lake",
+      "the-eye",
+      "sunken-sanctum-of-kan",
+      "citadel-of-shah"
+    ],
+    "featuredPeople": [
+      "annie",
+      "caan-salvas",
+      "sir-glenn",
+      "count-paxis",
+      "curran",
+      "dandan",
+      "kan-the-first-bound",
+      "shah-the-oathbreaker"
+    ],
+    "featuredLore": [
+      "the-souled-and-the-old-way",
+      "seven-enchanted-weapons",
+      "kan-shah-and-the-offspring"
+    ],
     "content": [
       "Townsfolk celebrate recovered [[person:annie]] at midday. [[person:sir-glenn]] tells Caan the King summoned all Royal Knights—including [[person:the-dragon-knight]]—to a council at [[location:the-eye]] in two weeks, and agrees to introduce them. Drunk [[person:count-paxis]] bursts in waving Elara's favorite dress before Glenn threatens to strike him down.",
-      "Stepping out to [[location:mirror-lake]]'s sandy shore, Caan follows twitching hooded [[person:curran|Curran/Curro]], who exposes his decomposing skull, explains [[event:the-truce-event|The Truce]] and demon degradation, and reveals [[item:revenge]] is an impossible **eighth enchanted weapon**. When [[person:dandan]] announces the Warden's recall and Caan asks about a **\"shard,\"** both demons recoil—then dance excitedly realizing a shard in Lakeshore is their *\"first real chance in centuries.\"*"
+      "Stepping out to [[location:mirror-lake]]'s sandy shore, Caan follows twitching hooded [[person:curran|Curran/Curro]], who exposes his decomposing skull, explains [[event:the-truce-event|The Truce]] and demon degradation, and reveals [[item:revenge]] is an impossible **eighth enchanted weapon**. When [[person:dandan]] announces the Warden's recall and Caan asks about a **\"shard,\"** both demons recoil—then dance excitedly realizing a shard in Lakeshore is their *\"first real chance in centuries.\"*",
+      "Across the glassy slate water of [[location:mirror-lake]], corpse-form [[person:curran|Curro]]'s bitter whisper carries centuries of shattered grief—binding Lakeshore directly back to the lost truces of [[location:sunken-sanctum-of-kan]] and [[location:citadel-of-shah]]."
     ]
   },
   {
@@ -348,12 +676,32 @@
     "wordCount": 2600,
     "publishedDate": "Arc III · Part 7",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "elder-wood", "dreadthorn"],
-    "featuredPeople": ["caan-salvas", "nadya", "zaya", "annie", "aris", "sir-glenn", "count-paxis", "dandan", "lakeshore-innkeeper"],
-    "featuredLore": ["soulrot-and-shards"],
+    "featuredLocations": [
+      "lakeshore",
+      "elder-wood",
+      "dreadthorn",
+      "chainmarket-of-khor"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "nadya",
+      "zaya",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "count-paxis",
+      "dandan",
+      "lakeshore-innkeeper",
+      "magister-khor-voss"
+    ],
+    "featuredLore": [
+      "soulrot-and-shards",
+      "outer-lands-and-slavery"
+    ],
     "content": [
       "Glenn declares a week-long wait for Lady Elara. After crude banter gets ale dumped into Caan's soup, [[person:aris]] privately reveals [[person:annie]] grew up enslaved beyond [[location:dreadthorn]] until Glenn killed her cruel master. Over the following days, paranoid Caan quits Aris's reading lesson within an hour.",
-      "On Day 7's dawn, [[person:zaya]] admits in the kitchen she saw Caan bury the shard; panicked Caan pins and slaps her, sparking a blowout that gets him thrown out of The Mirror's Fancy. Seeing broken [[person:count-paxis]] weeping in the library, Caan digs up the [[item:white-dagger-shard]]—intercepted by [[person:dandan]], who warns hundreds of restless souls are already marching on Lakeshore. Caan refuses and runs with Annie to warn Glenn and Paxis."
+      "On Day 7's dawn, [[person:zaya]] admits in the kitchen she saw Caan bury the shard; panicked Caan pins and slaps her, sparking a blowout that gets him thrown out of The Mirror's Fancy. Seeing broken [[person:count-paxis]] weeping in the library, Caan digs up the [[item:white-dagger-shard]]—intercepted by [[person:dandan]], who warns hundreds of restless souls are already marching on Lakeshore. Caan refuses and runs with Annie to warn Glenn and Paxis.",
+      "Learning of the [[item:khor-iron-collar]] shadow behind [[person:annie]]'s fierce discipline strips away the last illusion separating Caan from Glenn's battered company—just hours before [[person:dandan]] announces hundreds of restless souls closing rapidly around the town."
     ]
   },
   {
@@ -366,12 +714,31 @@
     "wordCount": 2000,
     "publishedDate": "Arc III · Part 8",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "elder-wood"],
-    "featuredPeople": ["sir-glenn", "orric", "jarven", "caan-salvas", "nadya", "zaya", "lakeshore-innkeeper"],
-    "featuredLore": ["demon-taxonomy-and-abilities"],
+    "featuredLocations": [
+      "lakeshore",
+      "elder-wood",
+      "ironhearth",
+      "harrowgate"
+    ],
+    "featuredPeople": [
+      "sir-glenn",
+      "orric",
+      "jarven",
+      "caan-salvas",
+      "nadya",
+      "zaya",
+      "lakeshore-innkeeper",
+      "torin-lakeshore-smith"
+    ],
+    "featuredLore": [
+      "demon-taxonomy-and-abilities",
+      "military-and-fortifications",
+      "complete-demon-bestiary"
+    ],
     "content": [
       "Under Paxis's emergency decree, [[person:sir-glenn]] rallies roughly two dozen guards and volunteers in the town square to barricade the gates and pier. Caan warns the innkeeper's family to hide and locks himself upstairs contemplating the [[item:white-dagger-shard]].",
-      "At the forest road barricade at sunset, veteran [[person:orric]] and his son [[person:jarven]] steady youths under twenty as thousands of shrieking crows burst from the trees. Twisted shadow-demons explode into smoke upon hitting the spikes and reform smiling on the inside—leaving Orric certain there will be no dawn."
+      "At the forest road barricade at sunset, veteran [[person:orric]] and his son [[person:jarven]] steady youths under twenty as thousands of shrieking crows burst from the trees. Twisted shadow-demons explode into smoke upon hitting the spikes and reform smiling on the inside—leaving Orric certain there will be no dawn.",
+      "Even sturdy wooden gates bolstered with iron forged along Lakeshore's smithy lane buckle against enemies that burst into black smoke around spear-points—repeating the grim lesson drilled into every [[lineage:the-ashen-watch]] recruit out at [[location:harrowgate]]."
     ]
   },
   {
@@ -384,12 +751,29 @@
     "wordCount": 2500,
     "publishedDate": "Arc III · Part 9",
     "status": "canon",
-    "featuredLocations": ["lakeshore"],
-    "featuredPeople": ["caan-salvas", "annie", "aris", "sir-glenn", "the-dragon-knight", "lakeshore-innkeeper", "nadya", "zaya"],
-    "featuredLore": ["demon-taxonomy-and-abilities"],
+    "featuredLocations": [
+      "lakeshore",
+      "bleeding-mire"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie",
+      "aris",
+      "sir-glenn",
+      "the-dragon-knight",
+      "lakeshore-innkeeper",
+      "nadya",
+      "zaya",
+      "grimjaw-the-stitcher"
+    ],
+    "featuredLore": [
+      "demon-taxonomy-and-abilities",
+      "complete-demon-bestiary"
+    ],
     "content": [
       "Hiding the white dagger under a loose floorboard, Caan plunges into the burning chaos—fleeing a shadow-pool (later burned with a wall torch), splitting a giant demon-raven into smoke, and fighting hooded skull-faced swordsmen beside [[person:annie]].",
-      "A cyclone of deformed birds shatters The Mirror's Fancy's windows and strips the brave [[person:lakeshore-innkeeper]] to bone in seconds while defending his girls. Dragging Nadya and unconscious [[person:zaya]] into the street, Caan faces a 20-foot patchwork colossus—until a horned, blazing knight descends from the sky and obliterates it in one blinding slash. [[person:sir-glenn]] whispers: *\"The Dragon Knight has come.\"*"
+      "A cyclone of deformed birds shatters The Mirror's Fancy's windows and strips the brave [[person:lakeshore-innkeeper]] to bone in seconds while defending his girls. Dragging Nadya and unconscious [[person:zaya]] into the street, Caan faces a 20-foot patchwork colossus—until a horned, blazing knight descends from the sky and obliterates it in one blinding slash. [[person:sir-glenn]] whispers: *\"The Dragon Knight has come.\"*",
+      "The towering twenty-foot patchwork colossus lurching over burning eaves bears the grotesque stitching craft whispered of [[person:grimjaw-the-stitcher]] deep inside [[location:bleeding-mire]]—splintered cleanly in one blinding downward slash when the blazing knight falls from the clouds."
     ]
   },
   {
@@ -402,13 +786,36 @@
     "wordCount": 2800,
     "publishedDate": "Arc III · Part 10",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "second-arm-wilds", "third-arm-frontier", "the-eye"],
-    "featuredPeople": ["the-dragon-knight", "caan-salvas", "sir-glenn", "annie", "aris", "nadya", "zaya"],
-    "featuredLore": ["royal-knights-and-secrecy", "seven-enchanted-weapons"],
+    "featuredLocations": [
+      "lakeshore",
+      "second-arm-wilds",
+      "third-arm-frontier",
+      "the-eye",
+      "greywater-landing",
+      "graveyard-of-banners"
+    ],
+    "featuredPeople": [
+      "the-dragon-knight",
+      "caan-salvas",
+      "sir-glenn",
+      "annie",
+      "aris",
+      "nadya",
+      "zaya",
+      "old-boatman-fenn",
+      "the-wolf-knight"
+    ],
+    "featuredLore": [
+      "royal-knights-and-secrecy",
+      "seven-enchanted-weapons",
+      "seven-knights-compendium",
+      "factions-of-the-souled"
+    ],
     "content": [
       "Sweeping the skies clean of tentacled swarms, [[person:the-dragon-knight]] seals all of [[location:lakeshore]] inside an inescapable living dome of fire—prompting [[person:sir-glenn]]'s chilling disclosure that Royal Knights must eliminate **all witnesses, demon or man**.",
       "The flames unlock Caan's memory of [[event:murder-of-caans-parents]]. Screaming his vow, Caan wakes **[[item:revenge]]** glowing gold: his invisible cutting wave shears off a stone chimney and snuffs out the Dragon Knight's sword-fire midair. Retaliating wildly against a fire serpent, Caan's stray slash splits a house roof that collapses directly onto newly awakened **[[person:nadya]]**, killing her.",
-      "Broken over her unmoving ankle, Caan is shielded by Sir Glenn's white light and cold wind. Warning that demon hosts pour from the [[location:second-arm-wilds|Second]] and [[location:third-arm-frontier|Third Arms]], the Dragon Knight sets the Council in [[location:the-eye]] for **one week's time** and shoots northward like a blazing star."
+      "Broken over her unmoving ankle, Caan is shielded by Sir Glenn's white light and cold wind. Warning that demon hosts pour from the [[location:second-arm-wilds|Second]] and [[location:third-arm-frontier|Third Arms]], the Dragon Knight sets the Council in [[location:the-eye]] for **one week's time** and shoots northward like a blazing star.",
+      "Across Mirror Lake's dark surface, frightened boatmen at [[location:greywater-landing]] watch the fiery cage blaze like a second fallen sun—while northward above [[location:graveyard-of-banners]], the surging outer hosts named by the Dragon Knight push the kingdom relentlessly toward reckoning inside [[location:the-eye]]."
     ]
   },
   {
@@ -421,12 +828,32 @@
     "wordCount": 3100,
     "publishedDate": "Arc IV · Part 1",
     "status": "canon",
-    "featuredLocations": ["elder-wood", "lakeshore", "the-eye"],
-    "featuredPeople": ["caan-salvas", "zaya", "annie", "sir-glenn", "aris", "dandan", "curran"],
-    "featuredLore": ["the-souled-and-the-old-way", "royal-knights-and-secrecy"],
+    "featuredLocations": [
+      "elder-wood",
+      "lakeshore",
+      "the-eye"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "zaya",
+      "annie",
+      "sir-glenn",
+      "aris",
+      "dandan",
+      "curran",
+      "the-lion-knight",
+      "the-serpent-knight"
+    ],
+    "featuredLore": [
+      "the-souled-and-the-old-way",
+      "royal-knights-and-secrecy",
+      "factions-of-the-souled",
+      "grievances-oaths-and-demonic-law"
+    ],
     "content": [
       "Waking next to unconscious [[person:zaya]] (spared only because she saw nothing) inside the [[location:elder-wood]] clearing, Caan charges [[person:sir-glenn]] bare-fisted until his knuckles bleed before [[person:aris]] and [[person:annie]] pull him back. Told the Dragon Knight is already nearly at [[location:the-eye]], Caan agrees to go.",
-      "Sneaking downhill that night into Lakeshore's blackened ruins, Caan meets [[person:dandan]], who cries out it was once a proud human lord of men before being cursed. Annie arrives mid-confrontation; accusing Glenn of being a demon himself, Caan admits he holds the shard. Dandan springs an ambush—Annie's sword shatters, both are bound in shadow-chains, and [[person:curran|Curro]] has a skeletal demon strangle Annie until Caan agrees to retrieve the [[item:white-dagger-shard]], silently vowing to wield any future power for peace."
+      "Sneaking downhill that night into Lakeshore's blackened ruins, Caan meets [[person:dandan]], who cries out it was once a proud human lord of men before being cursed. Annie arrives mid-confrontation; accusing Glenn of being a demon himself, Caan admits he holds the shard. Dandan springs an ambush—Annie's sword shatters, both are bound in shadow-chains, and [[person:curran|Curro]] has a skeletal demon strangle Annie until Caan agrees to retrieve the [[item:white-dagger-shard]], silently vowing to wield any future power for peace.",
+      "With the Council seven days away behind [[location:crownwatch-gate]], where [[person:the-lion-knight]], [[person:the-serpent-knight]], and the full Seven gather under bronze braziers, Caan steps downward into blackened ruin caught impossibly between two ruthless powers."
     ]
   },
   {
@@ -439,12 +866,33 @@
     "wordCount": 2400,
     "publishedDate": "Arc IV · Part 2",
     "status": "canon",
-    "featuredLocations": ["lakeshore", "mirror-lake", "elder-wood"],
-    "featuredPeople": ["caan-salvas", "the-iron-warden", "dandan", "annie"],
-    "featuredLore": ["the-souled-and-the-old-way", "soulrot-and-shards"],
+    "featuredLocations": [
+      "lakeshore",
+      "mirror-lake",
+      "elder-wood",
+      "sunken-sanctum-of-kan",
+      "citadel-of-shah"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "the-iron-warden",
+      "dandan",
+      "annie",
+      "kan-the-first-bound",
+      "shah-the-oathbreaker",
+      "crown-prince-julian"
+    ],
+    "featuredLore": [
+      "the-souled-and-the-old-way",
+      "soulrot-and-shards",
+      "kan-shah-and-the-offspring",
+      "royal-dynasty-and-vessel-secret"
+    ],
     "content": [
       "Digging the intact [[item:white-dagger-shard]] from beneath the scorched floorboard of **The Mirror's Fancy**, Caan dissolves two attacking demons straight into ash and smoke—demanding Annie's release.",
-      "Darkness swallows the moon as [[person:the-iron-warden]] coalesces from a storm over [[location:mirror-lake]]. Towering in [[item:iron-wardens-armor]] with [[item:iron-wardens-whip]], he **kneels** before *\"Caan Salvas, Forbidden Child,\"* reveals the balance before **Kan and Shah**, the **Offspring**, the **Souled & Unsouled**, and [[person:the-king]]'s body-hopping immortality—then vanishes declaring Caan has *\"no choice.\"* Caan carries exhausted Annie back to the [[location:elder-wood]] camp and falls asleep with his hand resting on [[item:revenge]]."
+      "Darkness swallows the moon as [[person:the-iron-warden]] coalesces from a storm over [[location:mirror-lake]]. Towering in [[item:iron-wardens-armor]] with [[item:iron-wardens-whip]], he **kneels** before *\"Caan Salvas, Forbidden Child,\"* reveals the balance before **Kan and Shah**, the **Offspring**, the **Souled & Unsouled**, and [[person:the-king]]'s body-hopping immortality—then vanishes declaring Caan has *\"no choice.\"* Caan carries exhausted Annie back to the [[location:elder-wood]] camp and falls asleep with his hand resting on [[item:revenge]].",
+      "Leaving Caan shivering beside [[item:revenge]] and the [[item:white-dagger-shard]] in the dark hush of the [[location:elder-wood]], the Iron Warden's revelation recasts the entire Spiral—casting dark new light across the six generations of House Solvane waiting back inside [[location:the-eye]].",
+      "And miles inward above the darkening Heartland valleys, [[person:herald-marcus-vane]] trims seven glowing bronze braziers inside [[location:the-eye]]'s marble Council Ring—stamping [[item:seven-brazier-council-seal]] for the supreme gathering ([[event:seven-braziers-lit]]) rushing straight toward Caan Salvas."
     ]
   },
   {
@@ -457,12 +905,606 @@
     "wordCount": 12,
     "publishedDate": "Arc IV · Part 3",
     "status": "canon",
-    "featuredLocations": ["elder-wood"],
-    "featuredPeople": ["caan-salvas", "annie"],
+    "featuredLocations": [
+      "elder-wood"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "annie"
+    ],
     "featuredLore": [],
     "content": [
       "In the manuscript (`Demon_Hunters_4.docx`), *The Council, Part Three* ends mid-sentence as an opening fragment:",
       "\"Caan wakes up to [[person:annie]] hitting him in the head. She…\""
+    ]
+  },
+  {
+    "id": "chronicle-sundering-old-way",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle I",
+    "title": "The Sundering at the Citadel of Shah",
+    "subtitle": "When the Old Way Broke in Fire and Ash",
+    "wordCount": 540,
+    "publishedDate": "Ancient Past · Expanded",
+    "status": "expanded",
+    "spoilerArc": 4,
+    "featuredLocations": [
+      "citadel-of-shah",
+      "sunken-sanctum-of-kan",
+      "third-arm-frontier"
+    ],
+    "featuredPeople": [
+      "kan-the-first-bound",
+      "shah-the-oathbreaker",
+      "king-aldrin-i"
+    ],
+    "featuredLore": [
+      "the-souled-and-the-old-way",
+      "kan-shah-and-the-offspring"
+    ],
+    "content": [
+      "Before any limestone gate ringed [[location:the-eye]], wind through the basalt terraces of [[location:citadel-of-shah]] smelled of rain and cedar incense rather than dead ash. Scholars inside [[location:sunspire-abbey]] still keep only scarred scraps of [[item:codex-of-kan-and-shah]], yet oral chants preserved by [[lineage:the-souled]] remember that twilight gathering vividly.",
+      "Beneath bronze banners depicting two clasped hands—one smooth, one clawed—elders who had kept [[person:kan-the-first-bound|Kan]]'s covenant inside [[location:sunken-sanctum-of-kan]] argued fiercely against [[person:shah-the-oathbreaker]]. Mortal towns were creeping farther along the spiral valleys every generation; timber axes rang closer to ancient halls; and proud Souled lords grew weary of surrendering unions to keep *the Offspring* chained.",
+      "*\"Why keep barren silence while Unsouled kings fence the daylight?\"* Shah roared, striking his bronze spear hard against the basalt floor until sparks skittered toward the steps. Across the circle stood elders who later marched behind [[person:the-iron-warden]], warning that breaking the restraint would hand mortal lords the exact terror they needed to unite.",
+      "By dawn, blood dried on cracked steps and fire had fused the upper arches smooth as black glass. Word raced inward along the ridges that the Old Rules were dead. Within a single summer, young mortal warlord [[person:king-aldrin-i]] turned frightened valley barons into an iron army—sealing the bitter parchment that stripped every Souled lord of name, hearth, and human skin.",
+      "Centuries later, [[lineage:the-cinder-choir]] still gathers amidst the cold soot of Shah to chant the night the sky cracked open—never admitting whether they mourn the covenant that died or the victory that slipped from their hands."
+    ]
+  },
+  {
+    "id": "chronicle-aldrin-seven-oaths",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle II",
+    "title": "The Seven Oaths of King Aldrin I",
+    "subtitle": "Founding of the Council Ring Above The Eye",
+    "wordCount": 510,
+    "publishedDate": "Centuries Ago · Expanded",
+    "status": "expanded",
+    "spoilerArc": 3,
+    "featuredLocations": [
+      "the-eye",
+      "crownwatch-gate",
+      "graveyard-of-banners"
+    ],
+    "featuredPeople": [
+      "king-aldrin-i",
+      "queen-isolde-solvane",
+      "the-lion-knight",
+      "the-wolf-knight"
+    ],
+    "featuredLore": [
+      "royal-knights-and-secrecy",
+      "seven-enchanted-weapons",
+      "governance-and-feudal-realm"
+    ],
+    "content": [
+      "No mortar stood dry yet around the marble colonnade of [[location:the-eye]]'s Council Ring when [[person:king-aldrin-i]] lit seven bronze braziers under a cold autumn dusk. Beside him waited [[person:queen-isolde-solvane]], clutching the delicate silver clasp later known as [[item:isolde-silver-locket]], her eyes sharp with quiet grief for everything the Great Hunting had already cost.",
+      "One by one, the seven winged champions knelt around the pale flagstones—their armor scarred from chasing remnant hosts past [[location:graveyard-of-banners]]. Tallest among them rose eldest champion [[person:the-lion-knight|Sir Aurelius]], resting [[item:sunbreaker-maul]] beside the marble plinth; beside him stood grim [[person:the-wolf-knight|Sir Korran]] smelling faintly of northern sleet off [[item:winterfang]].",
+      "*\"Seven weapons of the ancients keep the mountain rim,\"* Aldrin proclaimed, raising [[item:crown-of-the-eye]] high against the fading sky. *\"One crown keeps the Eye. Ride independently. Spare no threat. And swear before these seven fires that mortals shall never look upon your wings and live to sow doubt.\"*",
+      "Even Queen Isolde flinched slightly at that last clause—the cold birth of the [[lore:royal-knights-and-secrecy|Witness Protocol]]—yet not a single knight spoke against it. From that dusk onward, commoners learned to honor distant banners while quietly praying the Seven stayed far out along the wilder Arms.",
+      "Before midnight settled over the half-built terraces of [[location:crownwatch-gate]], seven streaks of flame, frost, lightning, wind, shadow, bronze, and gold lifted off the marble plateau—scattering outward to lock the Spiral tight beneath silent iron watch."
+    ]
+  },
+  {
+    "id": "chronicle-princess-lyra",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle III",
+    "title": "The Night Princess Lyra Read the Eyes",
+    "subtitle": "The First Whisper of the Vigil of the Crown",
+    "wordCount": 520,
+    "publishedDate": "Age of Crowns · Expanded",
+    "status": "expanded",
+    "spoilerArc": 4,
+    "featuredLocations": [
+      "the-eye",
+      "sunspire-abbey"
+    ],
+    "featuredPeople": [
+      "princess-lyra-solvane",
+      "king-corvus-solvane",
+      "queen-mira-ashgar"
+    ],
+    "featuredLore": [
+      "royal-dynasty-and-vessel-secret",
+      "the-souled-and-the-old-way"
+    ],
+    "content": [
+      "Rain drummed softly across the cedar roof of [[location:the-eye]]'s young Royal Library as [[person:princess-lyra-solvane]] trimmed her tallow candle. Three weeks had passed since the iron doors of the throne room finally unlocked after [[person:king-aldrin-i]]'s burial—three weeks since her bright, joking brother [[person:king-corvus-solvane]] stepped out wearing the heavy seven-pointed crown and a stillness that chilled her bones.",
+      "Spread across Lyra's ink-stained table lay two signed grain charters from [[location:grainford]]: one stamped by their dead father, one scribbled the night before by Corvus. For twenty winters Corvus had written swiftly with his right hand, looping every *S* wide like a gull's wing. Now the ink leaned sharply left, neat and clipped as a ledger clerk's.",
+      "When she confronted him quietly beside the hearth inside the High Spire—asking gently why his queen [[person:queen-mira-ashgar]] flinched whenever he walked into a room, and why he tapped his signet twice against stone exactly as Aldrin had—Corvus did not shout or summon [[lineage:the-royal-guard]]. He simply tilted his head in serene amusement.",
+      "*\"Grief changes a boy into a sovereign, little sister,\"* he murmured softly in a dry cadence that stopped the breath inside her lungs. *\"Go back to your shelves. Leave the crown to older hands.\"*",
+      "Three nights later, Lyra died quietly of \"sudden winter fever\" with zero cough and zero fever marks. Yet tucked beneath the silver clasp of [[item:isolde-silver-locket]]—and duplicated secretly inside [[location:sunspire-abbey]]—survived one tiny strip of parchment inked in shaking script: *Look at the eyes after the vigil.*"
+    ]
+  },
+  {
+    "id": "chronicle-siege-of-oakhaven",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle IV",
+    "title": "When the Winged Night Passed Over Oakhaven",
+    "subtitle": "Three Moonless Autumns Under the Gables",
+    "wordCount": 530,
+    "publishedDate": "Age of Crowns · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "oakhaven",
+      "elder-wood",
+      "mossbridge"
+    ],
+    "featuredPeople": [
+      "the-winged-night",
+      "the-stag-knight",
+      "lord-roderick-corvin"
+    ],
+    "featuredLore": [
+      "folklore-and-distant-wonders",
+      "complete-demon-bestiary",
+      "military-and-fortifications"
+    ],
+    "content": [
+      "Timber-walled [[location:oakhaven]] prides itself on stout heartwood ramparts and disciplined watchmen, yet during three moonless autumns in generations past, wooden stakes meant nothing to the sky. Watchers began calling it **the Winged Night**—never seeing more than a silent blotting of starlight across the cedar shingles before a sentry vanished without a single shout.",
+      "Morning always revealed the same chilling clue: a dropped iron spear bent slightly at the neck and soft charcoal dust clinging to wet gable nails—the calling card of [[person:the-winged-night|Malkor]], drifting silently down from dark outer ridges rather than entering the shunned heart of [[location:elder-wood]].",
+      "Desperate to keep river-rafts moving and timber guilds from fleeing down past [[location:mossbridge]], House Corvin lit triple emergency braziers and begged aid from [[lineage:the-royal-knights]]. On the fourth night of fog, every watch-bell tolled as emerald wind swept clean through the courtyard pines.",
+      "Standing invisibly atop Antler Hall's highest ridgepole in [[item:stag-knights-mantle]], **[[person:the-stag-knight|Lady Vaelen]]** drew the silver string of [[item:whisperbough]]. Three shrieking pressurized gale-shafts tore upward straight through swirling moth-wings, pinning the screaming shadow clear off Oakhaven's sky—leaving Malkor tumbling wounded back toward the wild dark hills.",
+      "By morning, [[person:lord-roderick-corvin]]'s ancestors nailed brass curfew bells onto every corner bastion and swore never to snuff a gate lantern between sunset and dawn. Every child in Oakhaven still hears the warning before climbing to bed: *Mind the shadow wider than the roof.*"
+    ]
+  },
+  {
+    "id": "chronicle-exile-of-gareth",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle V",
+    "title": "The Vault Door and the Exiled Prince",
+    "subtitle": "Chains Out Through Crownwatch Gate",
+    "wordCount": 500,
+    "publishedDate": "Age of Crowns · Expanded",
+    "status": "expanded",
+    "spoilerArc": 3,
+    "featuredLocations": [
+      "the-eye",
+      "crownwatch-gate",
+      "dreadthorn",
+      "bone-cathedral"
+    ],
+    "featuredPeople": [
+      "prince-gareth-solvane",
+      "king-aldrin-ii",
+      "queen-catherine-greymoor"
+    ],
+    "featuredLore": [
+      "royal-dynasty-and-vessel-secret",
+      "outer-lands-and-slavery"
+    ],
+    "content": [
+      "Most courtiers loved young [[person:prince-gareth-solvane]] for his sharp Ironhearth temper inherited straight from his mother [[person:queen-serena-bracken]]—laughing loudest in sparring yards, tipping beggars on the lower switchbacks, and openly grumbling at silent vault doors sealed behind royal guard halberds beneath the High Spire.",
+      "On a windy spring midnight during the Sixty-Year Quiet Reign, curiosity broke every lock. Using borrowed brass keys and a shuttered oil-lamp, Gareth pried open the lowest iron seal beneath [[location:the-eye]]'s foundations. Nobody outside the throne room ever learned cleanly what rested inside—only that Gareth stumbled back up into torchlight white as chalk, muttering feverishly about *white daggers* and *borrowed eyes*.",
+      "His brother [[person:king-aldrin-ii]] wept not once as guards hammered iron links around the prince's wrists. [[person:queen-catherine-greymoor]] begged softly for mercy beneath the marble arches; the King merely pressed cold royal wax onto a parchment stripping Gareth of title, coin, and name.",
+      "Before dawn broke over [[location:crownwatch-gate]], a shrouded prison cart rolled quietly down the King's Road toward the barren ridges past [[location:dreadthorn]]. Royal records list Prince Gareth dead of thirst on the alkali wastes—yet northern caravan singers whisper stubbornly of a gray-haired one-eyed traveler carrying a coiled royal signet vanishing northeast toward [[location:bone-cathedral]], chasing rumors of [[item:lost-shard-bone-cathedral]]."
+    ]
+  },
+  {
+    "id": "chronicle-bull-knight-bell",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle VI",
+    "title": "The Day the Bull Knight Rang Ashenburg's Bell",
+    "subtitle": "When Myth Touched the White Market Square",
+    "wordCount": 490,
+    "publishedDate": "Recent Decades · Expanded",
+    "status": "expanded",
+    "spoilerArc": 1,
+    "featuredLocations": [
+      "ashenburg",
+      "cinderwatch-citadel"
+    ],
+    "featuredPeople": [
+      "the-bull-knight",
+      "count-ashgar",
+      "lord-bram-ashgar"
+    ],
+    "featuredLore": [
+      "seven-enchanted-weapons",
+      "ashenburg-tourney-and-law"
+    ],
+    "content": [
+      "Royal Knights almost never trouble the dusty comfort of the Heartland—which made the breathless noon rider pounding through [[location:ashenburg]]'s white north gate seem half-drunk until the bronze hoofbeats echoed across Bell Square. Children climbed timber awnings while merchants abandoned olive carts to stare at the colossus dismounting in [[item:bull-knights-plate]].",
+      "Younger then—with black hair threading his beard—[[person:count-ashgar]] hurried breathless down City Hall's pale steps flanked by nervous pikemen. **[[person:the-bull-knight|Sir Torvald]]** didn't bother kneeling or demanding wine. He simply swept tired amber eyes up toward the gleaming white-and-gold bell tower rising high above the sunlit square.",
+      "*\"Keep the Watch sharp toward the outer road, Count,\"* Torvald rumbled dryly, resting one iron gauntlet around the bronze-ringed shaft of [[item:pike-of-infinity]]. *\"Your Heartland grows soft between tourneys.\"*",
+      "A boy beside the grain trough squinted upward and laughed nervously—then fell flat onto his backside as the polearm **stretched seamlessly into heaven**, rising straight up fifty feet, a hundred, two hundred, thinner than a reed yet rigid as mountain oak, until its iron tip struck [[item:bell-of-ashenburg]] with a thunderous golden boom that set every pigeon wheeling over [[location:whitequarry]].",
+      "Before the vibration even stopped rattling Ashgar's teeth, the pike snapped neatly back into nine ordinary feet. Decades later, when chaos tears open his 29th melee, Count Ashgar still shivers remembering the exact tone of that bronze ring."
+    ]
+  },
+  {
+    "id": "chronicle-beyond-dreadthorn",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle VII",
+    "title": "Iron Collars Beyond the Dreadthorn",
+    "subtitle": "The Night Sir Glenn Freed Annie in Khor",
+    "wordCount": 520,
+    "publishedDate": "3–5 Years Prior · Expanded",
+    "status": "expanded",
+    "spoilerArc": 3,
+    "featuredLocations": [
+      "chainmarket-of-khor",
+      "dreadthorn",
+      "salt-tooth-crossing"
+    ],
+    "featuredPeople": [
+      "annie",
+      "sir-glenn",
+      "magister-khor-voss"
+    ],
+    "featuredLore": [
+      "outer-lands-and-slavery",
+      "royal-knights-and-secrecy"
+    ],
+    "content": [
+      "Salt-sweat and hot copper dust choked the back courtyard of the Chain-Lord compound inside [[location:chainmarket-of-khor]]. Far beyond [[location:dreadthorn]] and the dry winch-well of [[location:salt-tooth-crossing]], no law of [[lineage:the-crown]] reached—only stamped iron, whip leather, and auction tallies tallied under [[person:magister-khor-voss]].",
+      "Young [[person:annie]] already knew every corner of that yard by scar and bruise: hauling ash-jars twice her weight, sleeping curled on stone slabs wearing [[item:khor-iron-collar]], refusing quietly to let her captors catch a single tear on her cheeks. That night, strange stillness killed the harbor barking.",
+      "Across the moonlit cistern wall stepped a figure dressed like a pale bone phantom in white-and-blue griffin armor. Spears hissed out of shadows; thunder answered indoors—clean blue lightning crackling along [[item:sir-glenns-sword]] until wooden doors splintered inward and Annie's cruel master slammed cold against stone, never rising again.",
+      "Kneeling calmly beside the terrified girl, [[person:sir-glenn]] sheared the stamped collar clean apart in a single razor flick—dropping zero pitying words, only steady cold certainty. *\"There are worse masters beyond the sand,\"* he told her quietly. *\"Stand up if you want steel instead of chains.\"*",
+      "Annie never looked backward once as they slipped out toward the alkali road. Even now, loyal through Soulrot and burning ruins, she refuses pity from every soul alive—remembering the night light walked straight into darkness and cut her free."
+    ]
+  },
+  {
+    "id": "chronicle-cold-coronation",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle VIII",
+    "title": "The Vigil of the Crown & The Cold Coronation",
+    "subtitle": "When King Valen Died Behind Bronze Doors",
+    "wordCount": 495,
+    "publishedDate": "~30 Years Ago · Expanded",
+    "status": "expanded",
+    "spoilerArc": 4,
+    "featuredLocations": [
+      "the-eye",
+      "crownwatch-gate"
+    ],
+    "featuredPeople": [
+      "the-king",
+      "king-valen-solvane",
+      "queen-elena-westford",
+      "queen-celeste-solvane",
+      "herald-marcus-vane"
+    ],
+    "featuredLore": [
+      "royal-dynasty-and-vessel-secret",
+      "the-souled-and-the-old-way"
+    ],
+    "content": [
+      "Bells across [[location:the-eye]] tolled sixty slow brass strokes on the rainy evening [[person:king-valen-solvane]] stopped drawing breath inside his shuttered bedroom. Citizens weeping beneath the lower eaves praised his peaceful road trade; nobles whispered anxiously over whether young **Aldrin III** held steel enough to steady drought-fickle counts.",
+      "Outside the bolted bronze doors of the High Spire throne chamber stood silent [[lineage:the-royal-guard]] spears and ceremonial herald [[person:herald-marcus-vane]], counting hours until dawn beside seven dim bronze braziers. Alone inside waited the anxious young heir holding [[item:crown-of-the-eye]]—keeping the sacred **Vigil of the Crown** demanded of every House Solvane monarch.",
+      "When Marcus finally unlatched the bolts to pearl-gray morning light, the boy who had bitten his knuckles in nervousness at dusk was gone. **[[person:the-king|King Aldrin III]]** stood motionless beside the marble chair, shoulders unnaturally squared, voice rich with calm centuries-old stillness that froze every welcoming cheer halfway up the nobles' throats.",
+      "Down in the family gallery, dowager [[person:queen-elena-westford]] clasped her silk scarf tight around her wrists—suddenly remembering every terrifying old rumor about dead kings refusing to leave the stone chair. From that cold breakfast onward, she never once met her own son's eyes across the table."
+    ]
+  },
+  {
+    "id": "chronicle-sewer-imp-wooltown",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle IX",
+    "title": "Whispers Beneath Wooltown's Grates",
+    "subtitle": "How Copper Ledger Bribes Become Folklore",
+    "wordCount": 480,
+    "publishedDate": "Age of Crowns · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "wooltown",
+      "ashenburg",
+      "crowspire-ruins"
+    ],
+    "featuredPeople": [
+      "the-black-imp",
+      "alderman-pewter",
+      "aris"
+    ],
+    "featuredLore": [
+      "informant-networks-and-espionage",
+      "folklore-and-distant-wonders"
+    ],
+    "content": [
+      "Lantern oil smelled sharp against wet lanolin and sour blue dye along the drainage alleys behind [[location:wooltown]]'s fulling mills. Every respectable guildmaster knew to step wide around the brick culverts after sunset—yet young clerks drowned in gambling debts always lingered near the rusted iron bars when rain hid their footsteps.",
+      "First came only a soft metallic *tick-tick-tick* against wet brick, like beetle legs tapping stone. Then two needle-bright embers lifted waist-high behind the grate, framed by the cramped ink-black smile of [[person:the-black-imp|Vexil]].",
+      "*\"Three silver clears your tavern ledger,\"* the whispered voice purred smoothly through sour ditch-fog. *\"Leave the side key unlocked beneath the Dye Hall stair on market eve, and nobody asks whose ink changed the tax scroll.\"*",
+      "Within ten years, half a dozen ambitious aldermen owned slate-roofed townhouses they couldn't explain—and townsfolk muttered darkly over ale about **\"Wooltown's dark imp of the sewers.\"** Identical wet soot prints crept beneath [[location:ashenburg]]'s Bell Square, birthing twin tales that [[person:aris]] would match line-for-line decades later without realizing both fed straight back to [[location:crowspire-ruins]]."
+    ]
+  },
+  {
+    "id": "chronicle-third-arm-banners",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle X",
+    "title": "The Gathering at the Graveyard of Banners",
+    "subtitle": "Storm Warning Before the Council at The Eye",
+    "wordCount": 515,
+    "publishedDate": "Recent Months · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "graveyard-of-banners",
+      "embercrag-watch",
+      "harrowgate",
+      "citadel-of-shah"
+    ],
+    "featuredPeople": [
+      "the-wolf-knight",
+      "vespera-of-the-ash",
+      "malakor-ash-crowned",
+      "marshal-kane-ashen"
+    ],
+    "featuredLore": [
+      "factions-of-the-souled",
+      "geography-of-the-spiral",
+      "military-and-fortifications"
+    ],
+    "content": [
+      "Wind howled across the jagged granite ribs beneath [[location:embercrag-watch]] hard enough to snap frozen pine needles flat against **[[person:the-wolf-knight|Sir Korran]]**'s frosted visor. Below him yawned the desolate stone amphitheater of [[location:graveyard-of-banners]]— ordinarily silent save for shredded century-old silk flapping endlessly against rusted spear-tips.",
+      "Not tonight. Even through driving snow-squalls, hundreds of pinprick crimson eyes winked slowly awake among the corroded lances. Low beneath the rattling cloth rose a jagged chanting rhythm rolling outward straight from [[location:citadel-of-shah]]—led by [[person:vespera-of-the-ash]] summoning restless remnants of [[lineage:the-cinder-choir]] around the half-waking bones of [[person:malakor-ash-crowned]].",
+      "Gripping [[item:winterfang]] tight enough to frost the leather handle, Korran watched dark pack-streams detach slowly from the bowl—NOT turning outward toward the open steppes, but **pouring inward along the Third Arm** toward [[location:harrowgate]] and the distant Heartland.",
+      "Down at Harrowgate's high slate wall, [[person:marshal-kane-ashen]] didn't hesitate a second when the ridge horn blared twice across black fog. Dropping pitch-soaked torches into all three iron signal baskets, he sent the crimson alarm leaping tower-by-tower toward [[location:runestone-pass]] and [[location:the-eye]]: *The Outer Coil is moving inward.*"
+    ]
+  },
+  {
+    "id": "chronicle-whitequarry-shaft",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XI",
+    "title": "The Hexagonal Shaft of Whitequarry",
+    "subtitle": "When Limestone Cracked Open Above Ashenburg",
+    "wordCount": 440,
+    "publishedDate": "3 Years Ago · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "whitequarry",
+      "ashenburg",
+      "cracked-causeway"
+    ],
+    "featuredPeople": [
+      "foreman-brigg",
+      "lord-bram-ashgar"
+    ],
+    "featuredLore": [
+      "forgotten-kingdom-architecture",
+      "chronology-and-unsolved-mysteries"
+    ],
+    "content": [
+      "Midday glare bounced blindingly off pale mica cliffs inside [[location:whitequarry]] as [[person:foreman-brigg]] signaled the lower drift crew to clear out behind oak carts. For thirty winters, blasting powder had yielded honest pale limestone bound down timber chutes toward [[location:ashenburg]]'s glowing walls—nothing more.",
+      "The echo that answered this blast sounded terribly wrong. Instead of crumbling scree, gravel tumbled outward into dead ringing hollowness—exposing a razor-clean **hexagonal shaft** paved top to bottom in unweathered black slabs ([[item:whitequarry-black-slab]]) showing zero chisel marks and zero dust.",
+      "Two stubborn miners lowered themselves thirty feet on hemp rope holding oil-lanterns. Both came back up pale, shivering, and silent—unable to remember their own names, children, or native alleys for seven full days. Even cold midnight breeze pouring up from below carried the dry incense scent rumored around [[location:cracked-causeway]].",
+      "Brigg never waited for [[person:lord-bram-ashgar]]'s polite ink inspection. Before sunset, he drove thick iron spikes straight across double oak timbers over the shaft—pocketed one black cold tile beneath his mattress, and swore his entire crew flatly to speak only of \"collapsed shale.\""
+    ]
+  },
+  {
+    "id": "chronicle-prince-marcus-hunt",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XII",
+    "title": "The Last Hunt of Prince Marcus",
+    "subtitle": "A Bent Signet Ring at Runestone Pass",
+    "wordCount": 420,
+    "publishedDate": "~12 Years Ago · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "runestone-pass",
+      "second-arm-wilds",
+      "mistford"
+    ],
+    "featuredPeople": [
+      "prince-marcus-solvane",
+      "runestone-captain-evelyn",
+      "mistford-bailiff-otto"
+    ],
+    "featuredLore": [
+      "geography-of-the-spiral",
+      "roads-caravans-and-travel-hazards"
+    ],
+    "content": [
+      "Laughing loudly beneath crimson velvet trimmed in wolf fur, [[person:prince-marcus-solvane]] waved away anxious cautions shouted from [[location:runestone-pass]]'s windswept stone arch. *\"Six good spears and twelve baying hounds beat ghost stories,\"* he mocked cheerfully, spurring downhill into the pearly morning fog wrapping [[location:mistford]] and the harsh slopes of [[location:second-arm-wilds]].",
+      "Nobody heard horns, screams, or snapping lances. Fog clung stubbornly across the valley gravel for two whole weeks while beacon guards paced freezing shale walls wondering whether the king's younger brother had drunk himself comfortable inside [[location:wooltown]].",
+      "Then came a dawn patrol stepping past the worn spiral monolith guarding the northern notch. No horse stood there. No hound barked. No drop of dried blood stained mossy granite—only Marcus's torn royal cloak folded tidily across the runes, pinned cleanly by a single bent silver signet ring.",
+      "Ever since, royal decrees bar unescorted noble sons past the First Arm—leaving [[person:runestone-captain-evelyn]] staring soberly across mist-choked ridges every evening the wind shifts cold."
+    ]
+  },
+  {
+    "id": "chronicle-ironhearth-oath",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XIII",
+    "title": "The Cold-Iron Oath of Ironhearth",
+    "subtitle": "Blast Smoke, Soot Bridges & Redstone Fire",
+    "wordCount": 430,
+    "publishedDate": "Age of Crowns · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "ironhearth",
+      "redstone-foundry",
+      "soot-bridges"
+    ],
+    "featuredPeople": [
+      "baron-rikard-bracken",
+      "talia-bracken",
+      "master-garrick-anvil",
+      "chainwright-boris"
+    ],
+    "featuredLore": [
+      "forging-and-metallurgy",
+      "military-and-fortifications"
+    ],
+    "content": [
+      "Orange cinder-light split the night clouds above [[location:redstone-foundry]] the evening trapped volcanic sulfur caught miner lanterns inside the deep chute—roaring hard enough to rattle window glass clean down inside [[location:ironhearth]]'s lower alehouses.",
+      "Where softer Heartland lords might have shuttered the mines out of panic, [[lineage:house-bracken]] and [[person:master-garrick-anvil]] hammered straight through rain and soot. Within three winters, [[lineage:the-ironwright-conclave]] riveted blackened iron spans across the chasm at [[location:soot-bridges]], bolted double iron barricade frames around every street gate, and forged thousands of stamped shackles beneath [[person:chainwright-boris]]'s deafening hammer.",
+      "Every apprentice entering Cold-Iron Alley under [[person:talia-bracken]] still places one bare thumb against cooled furnace brick before touching tongs—swearing sharply to keep iron clean, flames watched, and walls ready whenever outer drums beat."
+    ]
+  },
+  {
+    "id": "chronicle-rowena-shard",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XIV",
+    "title": "Lady Rowena and the Frost-Pale Blade",
+    "subtitle": "How a Forbidden Relic Reached Mirror Lake",
+    "wordCount": 415,
+    "publishedDate": "Age of Crowns · Expanded",
+    "status": "expanded",
+    "spoilerArc": 3,
+    "featuredLocations": [
+      "silvervein-hold",
+      "mirror-lake",
+      "lakeshore"
+    ],
+    "featuredPeople": [
+      "lady-rowena-solvane",
+      "lord-cassian-mire",
+      "lord-aldous-solvane",
+      "lady-elara"
+    ],
+    "featuredLore": [
+      "soulrot-and-shards",
+      "royal-dynasty-and-vessel-secret"
+    ],
+    "content": [
+      "Rain pattered steadily across the cedar shutters of [[person:lady-rowena-solvane]]'s quiet study above [[location:silvervein-hold]] the autumn night an unnamed gloved courier knocked three soft strokes on the side gate—carrying zero royal crest, zero letter, only a narrow oiled wool bundle radiating a faint frost-pale hum.",
+      "Rowena understood the danger the instant she unwrapped [[item:white-dagger-shard]]: **not** ordinary silver forged at [[location:silvervein-hold]], but a forbidden blade governed by *\"laws older than this world.\"* Moving quietly downhill beside gentle [[person:lord-cassian-mire]] to peaceful reed banks along [[location:mirror-lake]], she locked the humming dagger deep underneath false cedar floorboards inside her oak linen chest.",
+      "Generations later, passed silently through [[person:lord-aldous-solvane]] down to spirited [[person:lady-elara]], that hidden white blade kept watch beside Mirror Lake for decades—waiting for one desperate night when Soulrot struck [[person:annie]]."
+    ]
+  },
+  {
+    "id": "chronicle-ferryman-unlit",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XV",
+    "title": "The Ferryman's Unlit Passenger",
+    "subtitle": "One Gale Night Across the Outer River",
+    "wordCount": 430,
+    "publishedDate": "Recent Decades · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "bone-ferry",
+      "crow-gallows",
+      "harrowgate"
+    ],
+    "featuredPeople": [
+      "ferryman-corin",
+      "baron-soren-drowned",
+      "scout-tamsin"
+    ],
+    "featuredLore": [
+      "roads-caravans-and-travel-hazards",
+      "death-burial-and-funeral-pyres"
+    ],
+    "content": [
+      "Sleet lashed black sideways waves across the sulfur-stained channel at [[location:bone-ferry]] the winter night a tall hooded stranger stepped straight out of [[location:crow-gallows]] fog—carrying zero pack, zero horse, and an unlit oil-lamp swinging dead against his hip.",
+      "Missing three fingers on the iron winch chain, [[person:ferryman-corin]] squinted straight under the hood and rested one steady palm over his short oiled hatchet. *\"Keep the wick bright or stay on the mud side,\"* he rasped cleanly above roaring current.",
+      "Mid-crossing, wind snuffed Corin's bow lantern down to red ember. Instantly, **soft wet claws slid slowly along the tarred underside of the hull planks**—answered by the muted sunken chime of [[item:drowned-baron-toll-bell]] vibrating through the floor-boards as [[person:baron-soren-drowned]] rose hungry underneath. Corin struck flint with shaking knuckles, bathing the planks blazing orange just as his unlit passenger dissolved seamlessly back into fog—leaving only a single slimy river weed coiled on the bench."
+    ]
+  },
+  {
+    "id": "chronicle-forest-road-ambush",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XVI",
+    "title": "The Night Red Kaleb Struck the Forest Road",
+    "subtitle": "First Kills & The Unpaid Debt of Revenge",
+    "wordCount": 455,
+    "publishedDate": "A Few Years Prior · Expanded",
+    "status": "expanded",
+    "spoilerArc": 1,
+    "featuredLocations": [
+      "amberwell",
+      "cracked-causeway",
+      "the-eye"
+    ],
+    "featuredPeople": [
+      "caan-salvas",
+      "lynoleus-westford",
+      "lya-westford",
+      "red-kaleb",
+      "apprentice-finn-forge"
+    ],
+    "featuredLore": [
+      "forging-and-metallurgy",
+      "crime-prisons-and-the-underworld"
+    ],
+    "content": [
+      "Arrows hissed softly out of twilight oaks along the quiet timber stretch north of [[location:amberwell]]—dropping two mules flat into dry dirt as scarred [[person:red-kaleb]]'s [[lineage:the-red-road-outlaws]] tumbled laughing off overhanging limbs onto [[person:lynoleus-westford]]'s rolling caravan.",
+      "Guard to the rear at scarcely sixteen winters old, [[person:caan-salvas]] bolted instantly beneath trembling pine boughs—heart hammering cowardice straight into his throat—before guilt forced him grinding back down the shadowy lane. Catching two careless raiders dragging weeping [[person:lya-westford]] beside a fallen log, Caan struck twice in frantic silence: **his first kills**, leaving hot iron trembling inside clumsy knuckles.",
+      "Weeping furiously beside a safe farmhouse lantern, Lynoleus emptied [[item:westford-treasure-bag]] straight into Caan's hands—yet bandits caught the wounded driver's track before noon next morning, murdering both Westfords cleanly while Caan already stood knocking at [[person:edric-ironhand]]'s Royal Forge door. That night [[person:apprentice-finn-forge]] watched cold pale light slip beneath bolted planks—birthing [[item:revenge]] out of blood, guilt, and silence."
+    ]
+  },
+  {
+    "id": "chronicle-sibyl-prism",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XVII",
+    "title": "The Sibyl's Prism in the Glass Wastes",
+    "subtitle": "Mirages & Truth Beyond the King's Road",
+    "wordCount": 410,
+    "publishedDate": "Legend · Expanded",
+    "status": "expanded",
+    "spoilerArc": 0,
+    "featuredLocations": [
+      "glass-wastes",
+      "ochre-spire",
+      "mirror-sea-dunes"
+    ],
+    "featuredPeople": [
+      "sibyl-of-glass",
+      "lord-cedric-solvane"
+    ],
+    "featuredLore": [
+      "outer-lands-and-slavery",
+      "dreams-omens-and-visions"
+    ],
+    "content": [
+      "Heat shimmered cleanly off jagged obsidian ridges east of [[location:ochre-spire]] as wandering outer travelers stumbled past singing dunes toward the legendary amber dome of [[person:sibyl-of-glass]]. No map sold inside [[location:the-eye]] marks the trail—only dry water-sketches passed silently along [[location:salt-tooth-crossing]].",
+      "Holding [[item:glass-wastes-prism]] neatly between veiled thumbs, the Sibyl supposedly offers one stark bargain: lay one cherished human memory upon cool fused glass, and peer straight through honest starlight separating living fire from Souled illusion. Desert rumor whispers even missing cadet [[person:lord-cedric-solvane]] crossed that singing glare chasing whispers of his banished uncle [[person:prince-gareth-solvane]] and [[location:bone-cathedral]].",
+      "Most travelers stumble back dry-tongued swearing they dreamed the entire dome—yet wake startlingly lighter, missing precisely one bright face from childhood they can no longer picture."
+    ]
+  },
+  {
+    "id": "chronicle-seven-braziers",
+    "arc": 0,
+    "arcName": "Tales of the Spiral",
+    "number": "Chronicle XVIII",
+    "title": "Seven Braziers Lit: Eve of the Council",
+    "subtitle": "The Full Circle Gathers Above The Eye",
+    "wordCount": 495,
+    "publishedDate": "Arc IV · Expanded Eve",
+    "status": "expanded",
+    "spoilerArc": 4,
+    "featuredLocations": [
+      "the-eye",
+      "crownwatch-gate",
+      "elder-wood"
+    ],
+    "featuredPeople": [
+      "herald-marcus-vane",
+      "the-lion-knight",
+      "the-dragon-knight",
+      "the-bull-knight",
+      "the-stag-knight",
+      "the-wolf-knight",
+      "the-serpent-knight",
+      "sir-glenn"
+    ],
+    "featuredLore": [
+      "seven-knights-compendium",
+      "royal-court-etiquette-and-intrigue"
+    ],
+    "content": [
+      "Crisp dusk wind rippled crimson royal standards high above [[location:crownwatch-gate]] as [[person:herald-marcus-vane]] struck seven bronze fire-baskets bright with resin pitch inside the open marble Council Ring. One sharp golden blast from [[person:the-lion-knight|Sir Aurelius]]'s horn ([[item:lion-knights-sun-horn]]) silenced bustling vendors down through Spindle Market three terraces below.",
+      "Not since [[event:coronation-aldrin-seven-oaths]] had every living seal stood drawn together at once: **[[person:the-dragon-knight]]** blazing coldly crimson beside [[item:lightning-sword]]; **[[person:the-bull-knight]]** resting [[item:pike-of-infinity]] heavily against pale marble; **[[person:the-stag-knight]]** smelling sharply of misty pines; **[[person:the-wolf-knight]]** dusted white with northern sleet off [[item:winterfang]]; **[[person:the-serpent-knight]]** sliding quietly out of column shadows; and **[[person:the-lion-knight]]** anchoring the circle beneath the silent stare of [[person:the-king]].",
+      "Only one brazier sputtered slightly low beside the western rail—awaiting **[[person:sir-glenn]]** marching steadily inward up the King's Road alongside shocked [[person:annie]], anxious [[person:aris]], orphaned [[person:zaya]], and stoic **[[person:caan-salvas]]** carrying two secrets capable of cracking the entire Spiral in half."
     ]
   }
 ]

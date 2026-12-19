@@ -59,7 +59,7 @@ export function renderStoriesView(container, store, options = {}) {
         ${[...arcGroups.values()]
           .map(
             (g) =>
-              `<a class="tab-btn ${g.arc === activeArc ? 'active' : ''}" href="#/stories/${g.chapters[0].id}">Arc ${g.arc} · ${escapeHtml(g.name)} <span class="tab-count">${g.chapters.length}</span></a>`,
+              `<a class="tab-btn ${g.arc === activeArc ? 'active' : ''}" href="#/stories/${g.chapters[0].id}">${g.arc === 0 ? `Chronicles · ${escapeHtml(g.name)}` : `Arc ${g.arc} · ${escapeHtml(g.name)}`} <span class="tab-count">${g.chapters.length}</span></a>`,
           )
           .join('')}
       </nav>
@@ -76,13 +76,13 @@ export function renderStoriesView(container, store, options = {}) {
       <div class="story-layout">
         <article class="story-paper">
           <header class="story-header">
-            <div class="story-number">Arc ${activeArc} · ${escapeHtml(activeStory.arcName || '')} · ${escapeHtml(activeStory.number)}</div>
+            <div class="story-number">${activeArc === 0 ? `${escapeHtml(activeStory.arcName || 'Tales of the Spiral')} · ${escapeHtml(activeStory.number)}` : `Arc ${activeArc} · ${escapeHtml(activeStory.arcName || '')} · ${escapeHtml(activeStory.number)}`}</div>
             <h2 class="story-title">${escapeHtml(activeStory.title)}</h2>
             ${activeStory.subtitle ? `<p class="story-subtitle">${escapeHtml(activeStory.subtitle)}</p>` : ''}
             <div style="margin-top:0.65rem;display:flex;justify-content:center;gap:0.45rem;flex-wrap:wrap">
-              <span class="badge badge-canon">Canon</span>
+              <span class="badge ${activeStory.status === 'expanded' ? 'badge-expanded' : 'badge-canon'}">${activeStory.status === 'expanded' ? 'Expanded Chronicle' : 'Canon'}</span>
               <span class="badge">${escapeHtml(activeStory.publishedDate)}</span>
-              <span class="badge">~${activeStory.wordCount.toLocaleString()} words in manuscript</span>
+              <span class="badge">${activeStory.status === 'expanded' ? `~${activeStory.wordCount.toLocaleString()} words` : `~${activeStory.wordCount.toLocaleString()} words in manuscript`}</span>
             </div>
           </header>
 

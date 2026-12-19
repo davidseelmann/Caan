@@ -580,7 +580,9 @@ export function mountMapView(container, store, options = {}) {
     const statusBadge =
       loc.status === 'canon'
         ? '<span class="badge badge-canon">Canon</span>'
-        : '<span class="badge badge-placeholder">Placeholder</span>';
+        : loc.status === 'expanded'
+          ? '<span class="badge badge-expanded">Expanded</span>'
+          : '<span class="badge badge-placeholder">Placeholder</span>';
 
     dossier.innerHTML = `
       <div class="dossier-head">

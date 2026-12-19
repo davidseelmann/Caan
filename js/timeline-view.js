@@ -44,7 +44,7 @@ export function renderTimelineView(container, store, options = {}) {
                     <article class="timeline-entry" id="ev-${ev.id}" style="${isHi ? 'border-color:var(--gold);box-shadow:var(--shadow-md);' : ''}">
                       <div class="timeline-entry-head">
                         <span class="timeline-year">${escapeHtml(ev.yearDisplay)}</span>
-                        <span class="badge ${ev.status === 'canon' ? 'badge-canon' : 'badge-placeholder'}">${escapeHtml(ev.status || 'placeholder')}</span>
+                        <span class="badge ${ev.status === 'canon' ? 'badge-canon' : ev.status === 'expanded' ? 'badge-expanded' : 'badge-placeholder'}">${escapeHtml(ev.status || 'placeholder')}</span>
                       </div>
                       <h3 class="timeline-title">${escapeHtml(ev.name)}</h3>
                       <p class="timeline-desc">${store.renderRichText(ev.description)}</p>
